@@ -1,0 +1,16 @@
+token.txt
+.DS_Store
+__pycache__/
+*.pyc
+
+# competition data (CC BY-NC, no redistribution) and downloaded third-party datasets/notebooks
+data/
+external/
+
+# large local experiment outputs and Kaggle run artifacts (contain signed download URLs)
+work/engine/out/
+work/engine/_sample*.csv
+work/submission/kaggle_run_*/
+*.pkl
+*.npy
+*.pt

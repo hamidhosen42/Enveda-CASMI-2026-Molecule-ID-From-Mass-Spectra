@@ -1,0 +1,147 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+rdkit wheel: ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp312-cp312-manylinux_2_28_x86_64.whl']
+ 
+rdkit 2026.03.3
+V4CODE /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models/code 
+V4MOD /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models 
+V3CODE /kaggle/input/datasets/ahmedberatozer/casmi26-v3-models/code 
+POOL /kaggle/input/datasets/ahmedberatozer/casmi26-v2-pool 
+PC /kaggle/input/datasets/ahmedberatozer/casmi26-pubchem-tier 
+COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra
+64 files match MANIFEST.json; families ['derivation', 'frag2', 'analog_struct', 'model_views', 'fragnet'] 47s
+logits for 400 molecules 40s
+  pubchem 25/400 208s
+  pubchem 50/400 380s
+  pubchem 75/400 532s
+  pubchem 100/400 713s
+  pubchem 125/400 877s
+  pubchem 150/400 1062s
+  pubchem 175/400 1240s
+  pubchem 200/400 1412s
+  pubchem 225/400 1571s
+  pubchem 250/400 1751s
+  pubchem 275/400 1909s
+  pubchem 300/400 2070s
+  pubchem 325/400 2250s
+  pubchem 350/400 2419s
+  pubchem 375/400 2593s
+  pubchem 400/400 2756s
+pc_runner done 400 2757s
+
+
+pubchem lists 400 2813s
+E1 patch applied to /kaggle/working/e1code/casmi/engine.py
+rg 0: 131072 spectra, 8056471 peaks, total peaks 8056471, 13s
+rg 1: 131072 spectra, 7943857 peaks, total peaks 16000328, 20s
+rg 2: 131072 spectra, 7940932 peaks, total peaks 23941260, 26s
+rg 3: 131072 spectra, 7902093 peaks, total peaks 31843353, 33s
+rg 4: 131072 spectra, 7987759 peaks, total peaks 39831112, 40s
+rg 5: 131072 spectra, 7932300 peaks, total peaks 47763412, 48s
+rg 6: 131072 spectra, 7917009 peaks, total peaks 55680421, 55s
+rg 7: 131072 spectra, 7907716 peaks, total peaks 63588137, 62s
+rg 8: 131072 spectra, 8532604 peaks, total peaks 72120741, 70s
+rg 9: 131072 spectra, 11067599 peaks, total peaks 83188340, 76s
+rg 10: 131072 spectra, 6944108 peaks, total peaks 90132448, 81s
+rg 11: 131072 spectra, 11047607 peaks, total peaks 101180055, 88s
+rg 12: 131072 spectra, 4306455 peaks, total peaks 105486510, 91s
+rg 13: 131072 spectra, 4384884 peaks, total peaks 109871394, 94s
+rg 14: 131072 spectra, 4353287 peaks, total peaks 114224681, 96s
+rg 15: 131072 spectra, 4390836 peaks, total peaks 118615517, 99s
+rg 16: 131072 spectra, 3587033 peaks, total peaks 122202550, 102s
+rg 17: 131072 spectra, 3264195 peaks, total peaks 125466745, 105s
+rg 18: 131072 spectra, 3297555 peaks, total peaks 128764300, 107s
+rg 19: 48056 spectra, 4310906 peaks, total peaks 133075206, 109s
+rg 20: 1184 spectra, 152902 peaks, total peaks 133228108, 109s
+spectra 2539608 peaks 133228108 sid<0: 0 nm nan: 339
+done 111s
+casmi from /kaggle/working/e1code/casmi/__init__.py
+cache built 2925s
+[Library] 2,539,608 spectra, 275,810 structures, 133,228,108 peaks (1.3s)
+[Pool] 710,701 structures, nbits 10226, frag yes (13.8s)
+engine FP bank: /kaggle/input/datasets/ahmedberatozer/casmi26-fpnet-full1/fpnet_full1.pt
+[Engine] reps 445,686 (0.5s)
+derivation prior self-test mismatches: 0
+engine ready; ranker features 160 boosters 4 2964s
+  25/400 molecules 3037s
+  50/400 molecules 3089s
+  75/400 molecules 3140s
+  100/400 molecules 3193s
+  125/400 molecules 3243s
+  150/400 molecules 3294s
+  175/400 molecules 3347s
+  200/400 molecules 3397s
+  225/400 molecules 3447s
+  250/400 molecules 3498s
+  275/400 molecules 3549s
+  300/400 molecules 3599s
+  325/400 molecules 3648s
+  350/400 molecules 3696s
+  375/400 molecules 3751s
+  400/400 molecules 3803s
+errors 0
+ICE input molecules 400 candidates 21252 3804s
+[ice     1.7s] installing wheels -> /kaggle/working/ice_site
+[ice     4.5s] stubbed (absent) modules: ['pygmtools']
+[ice    31.1s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache
+[ice    32.2s] model loaded on cuda (rdkit 2025.03.6, torch 2.10.0+cu128, numba True)
+[ice   122.3s] chunk: 31 mols 3013 jobs 81.6s (31/371 covered mols scored)
+[ice   208.5s] chunk: 28 mols 3098 jobs 82.5s (59/371 covered mols scored)
+[ice   291.3s] chunk: 26 mols 3047 jobs 79.2s (85/371 covered mols scored)
+[ice   373.3s] chunk: 25 mols 3025 jobs 78.2s (110/371 covered mols scored)
+[ice   455.7s] chunk: 27 mols 3086 jobs 78.2s (137/371 covered mols scored)
+[ice   537.7s] chunk: 25 mols 3153 jobs 78.4s (162/371 covered mols scored)
+[ice   620.0s] chunk: 25 mols 3015 jobs 78.5s (187/371 covered mols scored)
+[ice   700.5s] chunk: 28 mols 3043 jobs 76.6s (215/371 covered mols scored)
+[ice   783.7s] chunk: 28 mols 3064 jobs 78.7s (243/371 covered mols scored)
+[ice   868.4s] chunk: 28 mols 3045 jobs 80.6s (271/371 covered mols scored)
+[ice   956.9s] chunk: 28 mols 3082 jobs 84.3s (299/371 covered mols scored)
+[ice  1039.8s] chunk: 26 mols 3000 jobs 79.3s (325/371 covered mols scored)
+[ice  1121.6s] chunk: 26 mols 3161 jobs 77.8s (351/371 covered mols scored)
+[ice  1181.8s] chunk: 20 mols 2198 jobs 57.1s (371/371 covered mols scored)
+[ice  1181.8s] status ok {'n_mols': 400, 'n_mols_covered': 371, 'n_mols_scored': 371, 'n_cands': 21252, 'n_scored': 19778}
+
+{'status': 'ok', 'n_mols': 400, 'n_mols_covered': 371, 'n_mols_scored': 371, 'n_cands': 21252, 'n_scored': 19778, 'seconds': 1181.79, 'pred_per_s': 37.36, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 4.21}
+ICE meta {"status": "ok", "n_mols": 400, "n_mols_scored": 371, "n_mols_covered": 371, "n_cands": 21252, "n_scored": 19778, "errors": [], "rdkit": "2025.03.6", "torch": "2.10.0+cu128", "device": "cuda", "t_load": 32.16, "n_pred": 40702, "n_pred_fail": 0, "t_pred": 1089.42, "n_bad_smiles": 0, "pred_per_s": 37.36, "max_mem_gb": 4.21, "seconds": 1181.79, "log_tail": ["[ice     1.7s] installing wheels -> /kaggle/working/ice_site", "[ice     4.5s] stubbed (absent) modules: ['pygmtools']", "[ice    31.1s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache", "[ice    32.2s] model loaded on cuda (rdkit 2025.03.6, torch 2.10.0+cu128, numba True)", "[ice   122.3s] chunk: 31 mols 3013 jobs 81.6s (31/371 covered mols scored)", "[ice   208.5s] chunk: 28 mols 3098 jobs 82.5s (59/371 covered mols scored)", "[ice   291.3s] chunk: 26 mols 3047 jobs 79.2s (85/371 covered mols scored)", "[ice   373.3s] chunk: 25 mols 3025 jobs 78.2s (110/371 covered mols scored)", "[ice   455.7s] chunk: 27 mols 3086 jobs 78.2s (137/371 covered mols scored)", "[ice   537.7s] chunk: 25 mols 3153 jobs 78.4s (162/371 covered mols scored)", "[ice   620.0s] chunk: 25 mols 3015 jobs 78.5s (187/371 covered mols scored)", "[ice   700.5s] chunk: 28 mols 3043 jobs 76.6s (215/371 covered mols scored)", "[ice   783.7s] chunk: 28 mols 3064 jobs 78.7s (243/371 covered mols scored)", "[ice   868.4s] chunk: 28 mols 3045 jobs 80.6s (271/371 covered mols scored)", "[ice   956.9s] chunk: 28 mols 3082 jobs 84.3s (299/371 covered mols scor
+[gl     0.3s] site ready (marker matches): /kaggle/working/ice_site
+[gl     0.4s] stubbed (absent) modules: ['pygmtools']
+[gl    15.5s] GLACIER loaded: 15,108,154 params 
+[gl    15.5s] model loaded on cuda (rdkit 2025.03.6, torch 2.10.0+cu128, numba True, threads 2)
+/usr/local/lib/python3.12/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+[gl    56.2s] chunk: 31 mols 3013 jobs 35.0s (31/371 covered mols scored)
+[gl    88.6s] chunk: 28 mols 3098 jobs 31.5s (59/371 covered mols scored)
+[gl   120.4s] chunk: 26 mols 3047 jobs 30.9s (85/371 covered mols scored)
+[gl   151.5s] chunk: 25 mols 3025 jobs 30.0s (110/371 covered mols scored)
+[gl   186.1s] chunk: 27 mols 3086 jobs 33.5s (137/371 covered mols scored)
+[gl   216.4s] chunk: 25 mols 3153 jobs 29.4s (162/371 covered mols scored)
+[gl   246.3s] chunk: 25 mols 3015 jobs 29.0s (187/371 covered mols scored)
+[gl   277.6s] chunk: 28 mols 3043 jobs 30.3s (215/371 covered mols scored)
+[gl   311.7s] chunk: 28 mols 3064 jobs 33.0s (243/371 covered mols scored)
+[gl   344.4s] chunk: 28 mols 3045 jobs 31.6s (271/371 covered mols scored)
+[gl   380.1s] chunk: 28 mols 3082 jobs 34.6s (299/371 covered mols scored)
+[gl   412.9s] chunk: 26 mols 3000 jobs 31.8s (325/371 covered mols scored)
+[gl   444.2s] chunk: 26 mols 3161 jobs 30.4s (351/371 covered mols scored)
+[gl   467.6s] chunk: 20 mols 2198 jobs 22.6s (371/371 covered mols scored)
+[gl   467.7s] status ok {'n_mols': 400, 'n_mols_covered': 371, 'n_mols_scored': 371, 'n_cands': 21252, 'n_scored': 19778}
+
+{'status': 'ok', 'n_mols': 400, 'n_mols_covered': 371, 'n_mols_scored': 371, 'n_cands': 21252, 'n_scored': 19778, 'seconds': 467.63, 'pred_per_s': 94.3, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 0.34}
+GL meta {"model": "glacier", "status": "ok", "n_mols": 400, "n_mols_scored": 371, "n_mols_covered": 371, "n_cands": 21252, "n_scored": 19778, "errors": [], "rdkit": "2025.03.6", "torch": "2.10.0+cu128", "device": "cuda", "t_load": 15.54, "n_pred": 40702, "n_pred_fail": 0, "n_feat_fail": 0, "t_pred": 431.6, "n_bad_smiles": 0, "pred_per_s": 94.3, "bs_final": 32, "max_mem_gb": 0.34, "seconds": 467.63, "log_tail": ["[gl     0.3s] site ready (marker matches): /kaggle/working/ice_site", "[gl     0.4s] stubbed (absent) modules: ['pygmtools']", "[gl    15.5s] GLACIER loaded: 15,108,154 params ", "[gl    15.5s] model loaded on cuda (rdkit 2025.03.6, torch 2.10.0+cu128, numba True, threads 2)", "[gl    56.2s] chunk: 31 mols 3013 jobs 35.0s (31/371 covered mols scored)", "[gl    88.6s] chunk: 28 mols 3098 jobs 31.5s (59/371 covered mols scored)", "[gl   120.4s] chunk: 26 mols 3047 jobs 30.9s (85/371 covered mols scored)", "[gl   151.5s] chunk: 25 mols 3025 jobs 30.0s (110/371 covered mols scored)", "[gl   186.1s] chunk: 27 mols 3086 jobs 33.5s (137/371 covered mols scored)", "[gl   216.4s] chunk: 25 mols 3153 jobs 29.4s (162/371 covered mols scored)", "[gl   246.3s] chunk: 25 mols 3015 jobs 29.0s (187/371 covered mols scored)", "[gl   277.6s] chunk: 28 mols 3043 jobs 30.3s (215/371 covered mols scored)", "[gl   311.7s] chunk: 28 mols 3064 jobs 33.0s (243/371 covered mols scored)", "[gl   344.4s] chunk: 28 mols 3045 jobs 31.6s (271/371 covered mols scored)", "[gl   380.1s] chunk: 28 mols 3082 jo
+ICE rerank stats {'molecules': 371, 'changed_top25': 368, 'changed_top1': 3} 5460s
+GL rerank stats {'molecules': 371, 'changed_vs_ice_top25': 364, 'changed_vs_ice_top1': 1} 5460s
+merge stats {'untouched': 400, 'gentle': 0, 'aggressive': 0, 'no_pc': 0}
+done (400, 2) 5460s
+/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 52027 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 423094 bytes to __results__.html

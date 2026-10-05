@@ -1,0 +1,8 @@
+structures 275,810  (12s)
+metric keys done (203s); keys that differ from ik14: 1.581%
+formula universe built (1376s)
+
+fold sizes (structures): {0: 55143, 1: 55158, 2: 55190, 3: 55158, 4: 55161}
+np_panel 250 | class2_proxy 1500 | same_formula_panel 1063 (n_same_formula median 26)
+class2_proxy libraries: {'gnps': 1070, 'riken': 353, 'pluskal_ms2': 347, 'mona': 274, 'spectraverse': 240, 'massbank': 207, 'msdial': 194, 'drug_plus': 50}
+done 1376s

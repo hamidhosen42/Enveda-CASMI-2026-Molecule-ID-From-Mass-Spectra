@@ -1,0 +1,203 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+rdkit wheel: ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+ 
+rdkit 2026.03.3
+V4CODE /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models/code 
+V4MOD /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models 
+V3CODE /kaggle/input/datasets/ahmedberatozer/casmi26-v3-models/code 
+POOL /kaggle/input/datasets/ahmedberatozer/casmi26-v2-pool 
+PC /kaggle/input/datasets/ahmedberatozer/casmi26-pubchem-tier 
+COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra
+64 files match MANIFEST.json; families ['derivation', 'frag2', 'analog_struct', 'model_views', 'fragnet'] 63s
+Popularity prior discovered at /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior
+PY313 ICE site fix: OK cp313 ['einops-0.8.2-py3-none-any.whl', 'lightning_utilities-0.15.3-py3-none-any.whl', 'pytorch_lightning-2.6.6-py3-none-any.whl', 'torchmetrics-1.9.0-py3-none-any.whl', 'rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl']
+RERUN True | sig 654e030e4173780e945252b4a5adf70b | COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra | ICE_BUDGET 300
+engine fp models ['/kaggle/input/datasets/prvsiyan/casmi26-fp-models-v2/fp_merged_m1.pt', '/kaggle/input/datasets/prvsiyan/casmi26-fp-models-v2/fp_single_s2.pt']
+[   152s] library mass index: formula 100.0%, timsTOF rows 45.5%
+[   153s] library 2,539,608 spectra
+[   166s] + ChEBI/LIPID MAPS 62,744 new structures
+[   167s] COCONUT 499,133; training structures to fingerprint 275,810
+[   416s] pool 774,943 structures
+[   432s] index: 2,539,608 library rows; representatives 275,810
+[   440s] fp models: 1 single + 1 merged on cuda
+[   440s] test: 1,213 spectra / 400 molecules
+[   451s]   channels 0/400
+[   644s]   channels 50/400
+[   869s]   channels 100/400
+[  1061s]   channels 150/400
+[  1285s]   channels 200/400
+[  1481s]   channels 250/400
+[  1682s]   channels 300/400
+[  1871s]   channels 350/400
+[  2085s] MetFrag-lite on 48,976 candidates
+[  2448s] our ranker: 4 GBMs on 399,790 rows x 51 features
+[  2539s] pair LambdaRank: 2 models on 399,790 rows x 39 features
+[  2605s] prvsiyan ranker: 8 GBMs on 142,762 rows x 31 features
+[  2729s] submissions ready
+lambda gate {'top1_locked_pair_tail': 400, 'baseline_only': 0}
+engine lists 400 2839s
+
+ params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+
+engine lists 400 2847s
+logits for 400 molecules 50s
+  pubchem 25/400 251s
+  pubchem 50/400 461s
+  pubchem 75/400 642s
+  pubchem 100/400 856s
+  pubchem 125/400 1051s
+  pubchem 150/400 1270s
+  pubchem 175/400 1480s
+  pubchem 200/400 1690s
+  pubchem 225/400 1882s
+  pubchem 250/400 2099s
+  pubchem 275/400 2296s
+  pubchem 300/400 2492s
+  pubchem 325/400 2712s
+  pubchem 350/400 2916s
+  pubchem 375/400 3126s
+  pubchem 400/400 3323s
+pc_runner done 400 3323s
+
+
+pubchem lists 400 6243s
+rg 0: 131072 spectra, 8056471 peaks, total peaks 8056471, 11s
+rg 1: 131072 spectra, 7943857 peaks, total peaks 16000328, 17s
+rg 2: 131072 spectra, 7940932 peaks, total peaks 23941260, 22s
+rg 3: 131072 spectra, 7902093 peaks, total peaks 31843353, 27s
+rg 4: 131072 spectra, 7987759 peaks, total peaks 39831112, 33s
+rg 5: 131072 spectra, 7932300 peaks, total peaks 47763412, 38s
+rg 6: 131072 spectra, 7917009 peaks, total peaks 55680421, 44s
+rg 7: 131072 spectra, 7907716 peaks, total peaks 63588137, 49s
+rg 8: 131072 spectra, 8532604 peaks, total peaks 72120741, 54s
+rg 9: 131072 spectra, 11067599 peaks, total peaks 83188340, 59s
+rg 10: 131072 spectra, 6944108 peaks, total peaks 90132448, 63s
+rg 11: 131072 spectra, 11047607 peaks, total peaks 101180055, 68s
+rg 12: 131072 spectra, 4306455 peaks, total peaks 105486510, 71s
+rg 13: 131072 spectra, 4384884 peaks, total peaks 109871394, 74s
+rg 14: 131072 spectra, 4353287 peaks, total peaks 114224681, 78s
+rg 15: 131072 spectra, 4390836 peaks, total peaks 118615517, 81s
+rg 16: 131072 spectra, 3587033 peaks, total peaks 122202550, 84s
+rg 17: 131072 spectra, 3264195 peaks, total peaks 125466745, 87s
+rg 18: 131072 spectra, 3297555 peaks, total peaks 128764300, 90s
+rg 19: 48056 spectra, 4310906 peaks, total peaks 133075206, 91s
+rg 20: 1184 spectra, 152902 peaks, total peaks 133228108, 91s
+spectra 2539608 peaks 133228108 sid<0: 0 nm nan: 339
+done 94s
+casmi from /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models/code/casmi/__init__.py
+cache built 6337s
+[Library] 2,539,608 spectra, 275,810 structures, 133,228,108 peaks (2.0s)
+[Pool] 710,701 structures, nbits 10226, frag yes (64.3s)
+engine FP bank: /kaggle/input/datasets/ahmedberatozer/casmi26-fpnet-full1/fpnet_full1.pt
+[Engine] reps 445,686 (0.6s)
+derivation prior self-test mismatches: 0
+engine ready; ranker features 160 boosters 4 6440s
+  25/400 molecules 6524s
+  50/400 molecules 6588s
+  75/400 molecules 6651s
+  100/400 molecules 6716s
+  125/400 molecules 6778s
+  150/400 molecules 6842s
+  175/400 molecules 6907s
+  200/400 molecules 6968s
+  225/400 molecules 7031s
+  250/400 molecules 7093s
+  275/400 molecules 7156s
+  300/400 molecules 7219s
+  325/400 molecules 7278s
+  350/400 molecules 7338s
+  375/400 molecules 7405s
+  400/400 molecules 7468s
+errors 0
+ICE_UNION: engine candidates added to ICE input: 4928
+ICE input molecules 400 candidates 26156 7469s
+[ice     0.6s] stubbed (absent) modules: ['pygmtools']
+[ice    24.9s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache
+[ice    26.6s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu128, numba True)
+/kaggle/input/datasets/ahmedberatozer/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))
+[ice   120.4s] chunk: 27 mols 3028 jobs 84.8s (27/371 covered mols scored)
+[ice   209.1s] chunk: 19 mols 3104 jobs 85.0s (46/371 covered mols scored)
+[ice   296.5s] chunk: 25 mols 3099 jobs 83.1s (71/371 covered mols scored)
+[ice   300.4s] status budget {'n_mols': 400, 'n_mols_covered': 371, 'n_mols_scored': 71, 'n_cands': 26156, 'n_scored': 4361}
+
+{'status': 'budget', 'n_mols': 400, 'n_mols_covered': 371, 'n_mols_scored': 71, 'n_cands': 26156, 'n_scored': 4361, 'seconds': 300.34, 'pred_per_s': 36.42, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 4.14}
+ICE meta {"status": "budget", "n_mols": 400, "n_mols_scored": 71, "n_mols_covered": 371, "n_cands": 26156, "n_scored": 4361, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cu128", "device": "cuda", "t_load": 26.65, "n_pred": 9187, "n_pred_fail": 0, "t_pred": 252.25, "n_bad_smiles": 0, "pred_per_s": 36.42, "max_mem_gb": 4.14, "seconds": 300.34, "log_tail": ["[ice     0.6s] stubbed (absent) modules: ['pygmtools']", "[ice    24.9s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache", "[ice    26.6s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu128, numba True)", "[ice   120.4s] chunk: 27 mols 3028 jobs 84.8s (27/371 covered mols scored)", "[ice   209.1s] chunk: 19 mols 3104 jobs 85.0s (46/371 covered mols scored)", "[ice   296.5s] chunk: 25 mols 3099 jobs 83.1s (71/371 covered mols scored)"]}
+GLACIER [M+H]+ only: molecules 366 of 400
+[gl     0.4s] site ready (marker matches): /kaggle/working/ice_site
+[gl     0.5s] stubbed (absent) modules: ['pygmtools']
+[gl    19.7s] GLACIER loaded: 15,108,154 params 
+[gl    19.7s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu128, numba True, threads 2)
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+[gl    66.6s] chunk: 27 mols 3052 jobs 41.5s (27/366 covered mols scored)
+[gl   101.2s] chunk: 19 mols 3030 jobs 33.6s (46/366 covered mols scored)
+[gl   139.0s] chunk: 24 mols 3012 jobs 36.7s (70/366 covered mols scored)
+[gl   172.1s] chunk: 19 mols 3044 jobs 32.1s (89/366 covered mols scored)
+[gl   212.4s] chunk: 23 mols 3028 jobs 39.1s (112/366 covered mols scored)
+[gl   251.1s] chunk: 20 mols 3200 jobs 37.5s (132/366 covered mols scored)
+[gl   287.9s] chunk: 20 mols 3039 jobs 35.6s (152/366 covered mols scored)
+[gl   322.4s] chunk: 21 mols 3168 jobs 33.5s (173/366 covered mols scored)
+[gl   357.2s] chunk: 22 mols 3034 jobs 33.8s (195/366 covered mols scored)
+[gl   393.7s] chunk: 21 mols 3035 jobs 35.3s (216/366 covered mols scored)
+[gl   435.1s] chunk: 24 mols 3157 jobs 40.1s (240/366 covered mols scored)
+[gl   472.9s] chunk: 24 mols 3059 jobs 36.5s (264/366 covered mols scored)
+[gl   513.7s] chunk: 23 mols 3035 jobs 39.5s (287/366 covered mols scored)
+[gl   551.9s] chunk: 22 mols 3001 jobs 37.0s (309/366 covered mols scored)
+[gl   587.0s] chunk: 22 mols 3075 jobs 34.0s (331/366 covered mols scored)
+[gl   621.7s] chunk: 22 mols 3008 jobs 33.6s (353/366 covered mols scored)
+[gl   644.3s] chunk: 13 mols 1819 jobs 21.9s (366/366 covered mols scored)
+[gl   644.4s] status ok {'n_mols': 366, 'n_mols_covered': 366, 'n_mols_scored': 366, 'n_cands': 24004, 'n_scored': 24004}
+
+{'status': 'ok', 'n_mols': 366, 'n_mols_covered': 366, 'n_mols_scored': 366, 'n_cands': 24004, 'n_scored': 24004, 'seconds': 644.34, 'pred_per_s': 81.53, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 0.36}
+GL meta {"model": "glacier", "status": "ok", "n_mols": 366, "n_mols_scored": 366, "n_mols_covered": 366, "n_cands": 24004, "n_scored": 24004, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cu128", "device": "cuda", "t_load": 19.71, "n_pred": 48847, "n_pred_fail": 0, "n_feat_fail": 0, "t_pred": 599.09, "n_bad_smiles": 0, "pred_per_s": 81.53, "bs_final": 32, "max_mem_gb": 0.36, "seconds": 644.34, "log_tail": ["[gl     0.4s] site ready (marker matches): /kaggle/working/ice_site", "[gl     0.5s] stubbed (absent) modules: ['pygmtools']", "[gl    19.7s] GLACIER loaded: 15,108,154 params ", "[gl    19.7s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu128, numba True, threads 2)", "[gl    66.6s] chunk: 27 mols 3052 jobs 41.5s (27/366 covered mols scored)", "[gl   101.2s] chunk: 19 mols 3030 jobs 33.6s (46/366 covered mols scored)", "[gl   139.0s] chunk: 24 mols 3012 jobs 36.7s (70/366 covered mols scored)", "[gl   172.1s] chunk: 19 mols 3044 jobs 32.1s (89/366 covered mols scored)", "[gl   212.4s] chunk: 23 mols 3028 jobs 39.1s (112/366 covered mols scored)", "[gl   251.1s] chunk: 20 mols 3200 jobs 37.5s (132/366 covered mols scored)", "[gl   287.9s] chunk: 20 mols 3039 jobs 35.6s (152/366 covered mols scored)", "[gl   322.4s] chunk: 21 mols 3168 jobs 33.5s (173/366 covered mols scored)", "[gl   357.2s] chunk: 22 mols 3034 jobs 33.8s (195/366 covered mols scored)", "[gl   393.7s] chunk: 21 mols 3035 jobs 35.3s (216/366 covered mols scored)", "[gl   435.1s] chunk: 24 mols 3157 j
+ICE rerank stats {'molecules': 71, 'changed_top25': 67, 'changed_top1': 0} 8422s
+GL rerank stats {'molecules': 69, 'changed_vs_ice_top25': 66, 'changed_vs_ice_top1': 0} 8422s
+merge stats {'untouched': 400, 'gentle': 0, 'aggressive': 0, 'no_pc': 0}
+done (400, 2) 8422s
+fused (+ICE) submission written; top-1 changed in 6 | ICE reordered 365 8492s
+top-1 lock disabled
+final validation passed: 400 molecules
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 171072 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 663745 bytes to __results__.html

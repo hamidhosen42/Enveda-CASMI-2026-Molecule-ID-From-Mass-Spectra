@@ -1,0 +1,122 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+v17 popularity prior 0.25 200 /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior
+rdkit wheel: ['/kaggle/input/datasets/eveliaveldrine/rdkit-wheels/rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl', '/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+ 
+rdkit 2025.03.6
+V4CODE /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models/code 
+V4MOD /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models 
+V3CODE /kaggle/input/datasets/ahmedberatozer/casmi26-v3-models/code 
+POOL /kaggle/input/datasets/ahmedberatozer/casmi26-v2-pool 
+PC /kaggle/input/datasets/ahmedberatozer/casmi26-pubchem-tier 
+COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra
+64 files match MANIFEST.json; families ['derivation', 'frag2', 'analog_struct', 'model_views', 'fragnet'] 20s
+RERUN False | sig 654e030e4173780e945252b4a5adf70b | COMP /kaggle/working/smoke_comp | ICE_BUDGET 300
+engine fp models ['/kaggle/input/datasets/prvsiyan/casmi26-fp-models-v2/fp_merged_m1.pt', '/kaggle/input/datasets/prvsiyan/casmi26-fp-models-v2/fp_single_s2.pt']
+[    83s] library mass index: formula 100.0%, timsTOF rows 45.5%
+[    83s] library 2,539,608 spectra
+[    87s] + ChEBI/LIPID MAPS 62,744 new structures
+[    89s] COCONUT 499,133; training structures to fingerprint 275,810
+[   338s] pool 774,943 structures
+[   355s] index: 2,539,608 library rows; representatives 275,810
+[   358s] fp models: 1 single + 1 merged on cuda
+[   359s] test: 41 spectra / 12 molecules
+[   370s]   channels 0/12
+[   421s] MetFrag-lite on 1,811 candidates
+[   551s] our ranker: 4 GBMs on 399,790 rows x 51 features
+[   605s] prvsiyan ranker: 8 GBMs on 142,762 rows x 31 features
+[   618s] submissions ready
+engine lists 12 630s
+
+
+engine lists 12 636s
+v17 patch appended to probe_core2: True
+logits for 12 molecules 7s
+  pubchem 12/12 96s
+pc_runner done 12 96s
+
+
+pubchem lists 12 756s
+rg 0: 131072 spectra, 8056471 peaks, total peaks 8056471, 9s
+rg 1: 131072 spectra, 7943857 peaks, total peaks 16000328, 14s
+rg 2: 131072 spectra, 7940932 peaks, total peaks 23941260, 19s
+rg 3: 131072 spectra, 7902093 peaks, total peaks 31843353, 24s
+rg 4: 131072 spectra, 7987759 peaks, total peaks 39831112, 28s
+rg 5: 131072 spectra, 7932300 peaks, total peaks 47763412, 33s
+rg 6: 131072 spectra, 7917009 peaks, total peaks 55680421, 38s
+rg 7: 131072 spectra, 7907716 peaks, total peaks 63588137, 43s
+rg 8: 131072 spectra, 8532604 peaks, total peaks 72120741, 47s
+rg 9: 131072 spectra, 11067599 peaks, total peaks 83188340, 51s
+rg 10: 131072 spectra, 6944108 peaks, total peaks 90132448, 54s
+rg 11: 131072 spectra, 11047607 peaks, total peaks 101180055, 60s
+rg 12: 131072 spectra, 4306455 peaks, total peaks 105486510, 62s
+rg 13: 131072 spectra, 4384884 peaks, total peaks 109871394, 65s
+rg 14: 131072 spectra, 4353287 peaks, total peaks 114224681, 68s
+rg 15: 131072 spectra, 4390836 peaks, total peaks 118615517, 71s
+rg 16: 131072 spectra, 3587033 peaks, total peaks 122202550, 73s
+rg 17: 131072 spectra, 3264195 peaks, total peaks 125466745, 76s
+rg 18: 131072 spectra, 3297555 peaks, total peaks 128764300, 79s
+rg 19: 48056 spectra, 4310906 peaks, total peaks 133075206, 80s
+rg 20: 1184 spectra, 152902 peaks, total peaks 133228108, 80s
+spectra 2539608 peaks 133228108 sid<0: 0 nm nan: 339
+done 82s
+casmi from /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models/code/casmi/__init__.py
+cache built 839s
+[Library] 2,539,608 spectra, 275,810 structures, 133,228,108 peaks (1.4s)
+[Pool] 710,701 structures, nbits 10226, frag yes (10.4s)
+engine FP bank: /kaggle/input/datasets/ahmedberatozer/casmi26-fpnet-full1/fpnet_full1.pt
+[Engine] reps 445,686 (0.5s)
+derivation prior self-test mismatches: 0
+engine ready; ranker features 160 boosters 4 871s
+v19 pool popularity re-rank, mu 0.15 pool 710701
+  12/12 molecules 919s
+errors 0 | popularity re-ranked lists 12
+ICE_UNION: engine candidates added to ICE input: 772
+ICE input molecules 12 candidates 772 920s
+[claw] site preseed rc 0 
+[claw] site ready; substituted ['rdkit-2025.3.6-cp312-cp312-manylinux_2_28_x86_64.whl.ice'] -> ['rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl']
+[ice     0.3s] stubbed (absent) modules: ['pygmtools']
+[ice    22.2s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache
+[ice    23.2s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu128, numba True)
+/kaggle/input/datasets/ahmedberatozer/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))
+[ice    69.8s] chunk: 11 mols 1524 jobs 41.1s (11/11 covered mols scored)
+[ice    69.8s] status ok {'n_mols': 12, 'n_mols_covered': 11, 'n_mols_scored': 11, 'n_cands': 772, 'n_scored': 754}
+
+{'status': 'ok', 'n_mols': 12, 'n_mols_covered': 11, 'n_mols_scored': 11, 'n_cands': 772, 'n_scored': 754, 'seconds': 69.79, 'pred_per_s': 37.41, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 3.75}
+ICE meta {"status": "ok", "n_mols": 12, "n_mols_scored": 11, "n_mols_covered": 11, "n_cands": 772, "n_scored": 754, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cu128", "device": "cuda", "t_load": 23.16, "n_pred": 1524, "n_pred_fail": 0, "t_pred": 40.73, "n_bad_smiles": 0, "pred_per_s": 37.41, "max_mem_gb": 3.75, "seconds": 69.79, "log_tail": ["[ice     0.3s] stubbed (absent) modules: ['pygmtools']", "[ice    22.2s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache", "[ice    23.2s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu128, numba True)", "[ice    69.8s] chunk: 11 mols 1524 jobs 41.1s (11/11 covered mols scored)"]}
+v29 GLACIER [M+H]+ only: molecules 11 of 12
+[gl     0.1s] site ready (marker matches): /kaggle/working/ice_site
+[gl     0.2s] stubbed (absent) modules: ['pygmtools']
+[gl    15.3s] GLACIER loaded: 15,108,154 params 
+[gl    15.3s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu128, numba True, threads 2)
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+[gl    37.6s] chunk: 11 mols 1524 jobs 18.1s (11/11 covered mols scored)
+[gl    37.6s] status ok {'n_mols': 11, 'n_mols_covered': 11, 'n_mols_scored': 11, 'n_cands': 754, 'n_scored': 754}
+
+{'status': 'ok', 'n_mols': 11, 'n_mols_covered': 11, 'n_mols_scored': 11, 'n_cands': 754, 'n_scored': 754, 'seconds': 37.57, 'pred_per_s': 85.82, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 0.32}
+GL meta {"model": "glacier", "status": "ok", "n_mols": 11, "n_mols_scored": 11, "n_mols_covered": 11, "n_cands": 754, "n_scored": 754, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cu128", "device": "cuda", "t_load": 15.32, "n_pred": 1524, "n_pred_fail": 0, "n_feat_fail": 0, "t_pred": 17.76, "n_bad_smiles": 0, "pred_per_s": 85.82, "bs_final": 32, "max_mem_gb": 0.32, "seconds": 37.57, "log_tail": ["[gl     0.1s] site ready (marker matches): /kaggle/working/ice_site", "[gl     0.2s] stubbed (absent) modules: ['pygmtools']", "[gl    15.3s] GLACIER loaded: 15,108,154 params ", "[gl    15.3s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu128, numba True, threads 2)", "[gl    37.6s] chunk: 11 mols 1524 jobs 18.1s (11/11 covered mols scored)"]}
+ICE rerank stats {'molecules': 0, 'changed_top25': 0, 'changed_top1': 0} 1035s
+GL rerank stats {'molecules': 0, 'changed_vs_ice_top25': 0, 'changed_vs_ice_top1': 0} 1035s
+merge/promote self-test OK
+merge stats {'untouched': 12, 'gentle': 0, 'aggressive': 0, 'no_pc': 0, 'promoted': 0}
+CLAW STAGE HEALTH | ICE NOT RUN | GL NOT RUN
+CLAW STAGE SCORED | ice=11 gl=11
+done (400, 2) 1035s
+V18 Sovereign: Note: DreaMS tail injection pass bypassed (name 'Path' is not defined)
+b421 fused submission written; top-1 changed in 1 | ICE reordered 11 | CELL19_ICE False 1043s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 135527 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 629436 bytes to __results__.html

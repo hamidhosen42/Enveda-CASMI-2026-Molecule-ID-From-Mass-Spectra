@@ -4,7 +4,7 @@ usage: python download_datasets.py <dest> <owner/slug> [...]
 import os, sys, time, zipfile, shutil, subprocess, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
-TOK = open(os.path.expanduser("~/.kaggle/access_token")).read().strip()
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kaggle_auth import TOKEN as TOK
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):

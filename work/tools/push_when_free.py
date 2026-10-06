@@ -1,9 +1,12 @@
 """Retry a Kaggle notebook push until a GPU session slot is free. usage: python push_when_free.py <ipynb> <slug> <title> <src_owner/src_slug for data sources>"""
 import json, os, sys, time, urllib.request, urllib.error
-TOK = open(os.path.expanduser('~/.kaggle/access_token')).read().strip(); H = {'Authorization': f'Bearer {TOK}'}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kaggle_auth import TOKEN as TOK; H = {'Authorization': f'Bearer {TOK}'}
 nb_path, slug, title, src_ref = sys.argv[1:5]
-u, s = src_ref.split('/')
-m = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.kaggle.com/api/v1/kernels/pull?userName={u}&kernelSlug={s}", headers=H)))['metadata']
+if src_ref.endswith('.json'):            # local data-source file (works across accounts)
+    m = json.load(open(src_ref))
+else:
+    u, s = src_ref.split('/')
+    m = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.kaggle.com/api/v1/kernels/pull?userName={u}&kernelSlug={s}", headers=H)))['metadata']
 body = {"slug": slug, "newTitle": title, "text": open(nb_path).read(), "language": "python", "kernelType": "notebook", "isPrivate": True,
         "enableGpu": True, "enableTpu": False, "enableInternet": False, "datasetDataSources": m['datasetDataSources'],
         "competitionDataSources": m['competitionDataSources'], "kernelDataSources": [], "modelDataSources": [], "categoryIds": [],

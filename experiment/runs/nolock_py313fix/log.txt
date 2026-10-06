@@ -1,0 +1,177 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+rdkit wheel: ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+ 
+rdkit 2026.03.3
+V4CODE /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models/code 
+V4MOD /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models 
+V3CODE /kaggle/input/datasets/ahmedberatozer/casmi26-v3-models/code 
+POOL /kaggle/input/datasets/ahmedberatozer/casmi26-v2-pool 
+PC /kaggle/input/datasets/ahmedberatozer/casmi26-pubchem-tier 
+COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra
+64 files match MANIFEST.json; families ['derivation', 'frag2', 'analog_struct', 'model_views', 'fragnet'] 16s
+Popularity prior discovered at /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior
+PY313 ICE site fix: OK cp313 ['einops-0.8.2-py3-none-any.whl', 'lightning_utilities-0.15.3-py3-none-any.whl', 'pytorch_lightning-2.6.6-py3-none-any.whl', 'torchmetrics-1.9.0-py3-none-any.whl', 'rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+RERUN True | sig 654e030e4173780e945252b4a5adf70b | COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra | ICE_BUDGET 300
+engine fp models ['/kaggle/input/datasets/prvsiyan/casmi26-fp-models-v2/fp_merged_m1.pt', '/kaggle/input/datasets/prvsiyan/casmi26-fp-models-v2/fp_single_s2.pt']
+[    75s] library mass index: formula 100.0%, timsTOF rows 45.5%
+[    76s] library 2,539,608 spectra
+[    79s] + ChEBI/LIPID MAPS 62,744 new structures
+[    80s] COCONUT 499,133; training structures to fingerprint 275,810
+[   332s] pool 774,943 structures
+[   348s] index: 2,539,608 library rows; representatives 275,810
+[   351s] fp models: 1 single + 1 merged on cuda
+[   351s] test: 1,213 spectra / 400 molecules
+[   362s]   channels 0/400
+[   560s]   channels 50/400
+[   793s]   channels 100/400
+[   996s]   channels 150/400
+[  1233s]   channels 200/400
+[  1428s]   channels 250/400
+[  1630s]   channels 300/400
+[  1817s]   channels 350/400
+[  2031s] MetFrag-lite on 48,976 candidates
+[  2384s] our ranker: 4 GBMs on 399,790 rows x 51 features
+[  2472s] pair LambdaRank: 2 models on 399,790 rows x 39 features
+[  2536s] prvsiyan ranker: 8 GBMs on 142,762 rows x 31 features
+[  2652s] submissions ready
+lambda gate {'top1_locked_pair_tail': 400, 'baseline_only': 0}
+engine lists 400 2745s
+
+ params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMRanker was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/lightgbm/sklearn.py:861: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+
+engine lists 400 2751s
+logits for 400 molecules 23s
+  pubchem 25/400 187s
+  pubchem 50/400 354s
+  pubchem 75/400 504s
+  pubchem 100/400 680s
+  pubchem 125/400 838s
+  pubchem 150/400 1017s
+  pubchem 175/400 1190s
+  pubchem 200/400 1361s
+  pubchem 225/400 1518s
+  pubchem 250/400 1695s
+  pubchem 275/400 1853s
+  pubchem 300/400 2013s
+  pubchem 325/400 2193s
+  pubchem 350/400 2360s
+  pubchem 375/400 2531s
+  pubchem 400/400 2694s
+pc_runner done 400 2694s
+
+
+pubchem lists 400 5467s
+rg 0: 131072 spectra, 8056471 peaks, total peaks 8056471, 9s
+rg 1: 131072 spectra, 7943857 peaks, total peaks 16000328, 13s
+rg 2: 131072 spectra, 7940932 peaks, total peaks 23941260, 18s
+rg 3: 131072 spectra, 7902093 peaks, total peaks 31843353, 23s
+rg 4: 131072 spectra, 7987759 peaks, total peaks 39831112, 27s
+rg 5: 131072 spectra, 7932300 peaks, total peaks 47763412, 32s
+rg 6: 131072 spectra, 7917009 peaks, total peaks 55680421, 36s
+rg 7: 131072 spectra, 7907716 peaks, total peaks 63588137, 41s
+rg 8: 131072 spectra, 8532604 peaks, total peaks 72120741, 45s
+rg 9: 131072 spectra, 11067599 peaks, total peaks 83188340, 49s
+rg 10: 131072 spectra, 6944108 peaks, total peaks 90132448, 52s
+rg 11: 131072 spectra, 11047607 peaks, total peaks 101180055, 57s
+rg 12: 131072 spectra, 4306455 peaks, total peaks 105486510, 59s
+rg 13: 131072 spectra, 4384884 peaks, total peaks 109871394, 62s
+rg 14: 131072 spectra, 4353287 peaks, total peaks 114224681, 65s
+rg 15: 131072 spectra, 4390836 peaks, total peaks 118615517, 67s
+rg 16: 131072 spectra, 3587033 peaks, total peaks 122202550, 70s
+rg 17: 131072 spectra, 3264195 peaks, total peaks 125466745, 72s
+rg 18: 131072 spectra, 3297555 peaks, total peaks 128764300, 75s
+rg 19: 48056 spectra, 4310906 peaks, total peaks 133075206, 76s
+rg 20: 1184 spectra, 152902 peaks, total peaks 133228108, 76s
+spectra 2539608 peaks 133228108 sid<0: 0 nm nan: 339
+done 78s
+casmi from /kaggle/input/datasets/ahmedberatozer/casmi26-v4b-models/code/casmi/__init__.py
+cache built 5546s
+[Library] 2,539,608 spectra, 275,810 structures, 133,228,108 peaks (1.2s)
+[Pool] 710,701 structures, nbits 10226, frag yes (6.5s)
+engine FP bank: /kaggle/input/datasets/ahmedberatozer/casmi26-fpnet-full1/fpnet_full1.pt
+[Engine] reps 445,686 (0.5s)
+derivation prior self-test mismatches: 0
+engine ready; ranker features 160 boosters 4 5568s
+  25/400 molecules 5636s
+  50/400 molecules 5689s
+  75/400 molecules 5739s
+  100/400 molecules 5792s
+  125/400 molecules 5843s
+  150/400 molecules 5896s
+  175/400 molecules 5949s
+  200/400 molecules 6000s
+  225/400 molecules 6051s
+  250/400 molecules 6103s
+  275/400 molecules 6155s
+  300/400 molecules 6207s
+  325/400 molecules 6256s
+  350/400 molecules 6305s
+  375/400 molecules 6360s
+  400/400 molecules 6412s
+errors 0
+ICE_UNION: engine candidates added to ICE input: 4928
+ICE input molecules 400 candidates 26156 6414s
+[ice     0.5s] stubbed (absent) modules: ['pygmtools']
+[ice     0.5s] ERROR RuntimeError('rdkit 2026.03.3 at /kaggle/working/ice_site/rdkit/__init__.py; ICEBERG needs 2025.03.x (Kekulize differs in 2026.03) -- pass --any-rdkit to override')
+[ice     0.5s] status error {'n_mols': 400, 'n_mols_covered': 0, 'n_mols_scored': 0, 'n_cands': 26156, 'n_scored': 0}
+
+{'status': 'error', 'n_mols': 400, 'n_mols_covered': 0, 'n_mols_scored': 0, 'n_cands': 26156, 'n_scored': 0, 'seconds': 0.52, 'pred_per_s': None, 'device': None, 'rdkit': None, 'max_mem_gb': None}
+ICE meta {"status": "error", "n_mols": 400, "n_mols_scored": 0, "n_mols_covered": 0, "n_cands": 26156, "n_scored": 0, "errors": ["Traceback (most recent call last):\n  File \"/kaggle/input/datasets/ahmedberatozer/casmi26-iceberg/ice_runner.py\", line 666, in main\n    meta['rdkit'] = setup_env(a, log)\n                    ~~~~~~~~~^^^^^^^^\n  File \"/kaggle/input/datasets/ahmedberatozer/casmi26-iceberg/ice_runner.py\", line 171, in setup_env\n    raise RuntimeError(f'rdkit {rdkit.__version__} at {rdkit.__file__}; ICEBERG needs {RDKIT_REQ}.x '\n                       '(Kekulize differs in 2026.03) -- pass --any-rdkit to override')\nRuntimeError: rdkit 2026.03.3 at /kaggle/working/ice_site/rdkit/__init__.py; ICEBERG needs 2025.03.x (Kekulize differs in 2026.03) -- pass --any-rdkit to override\n"], "seconds": 0.52, "log_tail": ["[ice     0.5s] stubbed (absent) modules: ['pygmtools']", "[ice     0.5s] ERROR RuntimeError('rdkit 2026.03.3 at /kaggle/working/ice_site/rdkit/__init__.py; ICEBERG needs 2025.03.x (Kekulize differs in 2026.03) -- pass --any-rdkit to override')"]}
+GLACIER [M+H]+ only: molecules 366 of 400
+[gl     0.3s] site ready (marker matches): /kaggle/working/ice_site
+[gl     0.4s] stubbed (absent) modules: ['pygmtools']
+[gl     0.4s] ERROR RuntimeError('rdkit 2026.03.3 at /kaggle/working/ice_site/rdkit/__init__.py; the GLACIER panel scores used 2025.03.x -- pass --any-rdkit to override')
+[gl     0.4s] status error {'n_mols': 366, 'n_mols_covered': 0, 'n_mols_scored': 0, 'n_cands': 24004, 'n_scored': 0}
+
+{'status': 'error', 'n_mols': 366, 'n_mols_covered': 0, 'n_mols_scored': 0, 'n_cands': 24004, 'n_scored': 0, 'seconds': 0.4, 'pred_per_s': None, 'device': None, 'rdkit': None, 'max_mem_gb': None}
+GL meta {"model": "glacier", "status": "error", "n_mols": 366, "n_mols_scored": 0, "n_mols_covered": 0, "n_cands": 24004, "n_scored": 0, "errors": ["Traceback (most recent call last):\n  File \"/kaggle/input/datasets/ahmedberatozer/casmi26-glacier/gl_runner.py\", line 801, in main\n    meta['rdkit'] = setup_env(a, log)\n                    ~~~~~~~~~^^^^^^^^\n  File \"/kaggle/input/datasets/ahmedberatozer/casmi26-glacier/gl_runner.py\", line 208, in setup_env\n    raise RuntimeError(f'rdkit {rdkit.__version__} at {rdkit.__file__}; the GLACIER panel scores used {RDKIT_REQ}.x '\n                       '-- pass --any-rdkit to override')\nRuntimeError: rdkit 2026.03.3 at /kaggle/working/ice_site/rdkit/__init__.py; the GLACIER panel scores used 2025.03.x -- pass --any-rdkit to override\n"], "seconds": 0.4, "log_tail": ["[gl     0.3s] site ready (marker matches): /kaggle/working/ice_site", "[gl     0.4s] stubbed (absent) modules: ['pygmtools']", "[gl     0.4s] ERROR RuntimeError('rdkit 2026.03.3 at /kaggle/working/ice_site/rdkit/__init__.py; the GLACIER panel scores used 2025.03.x -- pass --any-rdkit to override')"]}
+ICE rerank stats {'molecules': 0, 'changed_top25': 0, 'changed_top1': 0} 6418s
+GL rerank stats {'molecules': 0, 'changed_vs_ice_top25': 0, 'changed_vs_ice_top1': 0} 6418s
+merge stats {'untouched': 400, 'gentle': 0, 'aggressive': 0, 'no_pc': 0}
+done (400, 2) 6418s
+fused (+ICE) submission written; top-1 changed in 0 | ICE reordered 0 6476s
+top-1 lock disabled
+final validation passed: 400 molecules
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 167640 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 659132 bytes to __results__.html

@@ -228,6 +228,7 @@ E-A আর E-C, দুটোই EXP-1-এর eligible pipeline-এর ওপর�
   - [EB2_0480_massprior_c04.ipynb](EB2_0480_massprior_c04.ipynb): centre −0.4 ppm (electron-corrected)।
   - দুটোতেই free 3, full 8, W 0.15, কেবল rank 2–25। Builder: `work/eb/build_eb.py`।
   - Log: `experiment/runs/eb1.log`, `eb2.log`।
+  - **ফল:** EB1 = **0.481**, EB2 = **0.481** (base 0.480)। +0.001, অর্থাৎ noise-এর মধ্যে। Public অংশে centre −1.5 আর −0.4-এর মধ্যে কোনো পার্থক্য ধরা পড়েনি।
 - Team-এর সেরা: **0.480** (2026-11-03)। hosen42-এর 0.478।
 - Final selection-এর কৌশল আগের মতোই:
   - একটা সেরা public submission।

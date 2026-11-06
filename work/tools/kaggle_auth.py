@@ -8,7 +8,7 @@ import base64, json, os
 
 PROJ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 TOKEN, AUTH_HEADER, SOURCE = None, None, None
-for path in [os.environ.get("KAGGLE_TOKEN_FILE"), os.path.join(PROJ, "token1.txt"), os.path.join(PROJ, "kaggle.json"),
+for path in [os.environ.get("KAGGLE_TOKEN_FILE"), os.path.join(PROJ, "token1.txt"), os.path.join(PROJ, "token.txt"), os.path.join(PROJ, "kaggle.json"),
              os.path.expanduser("~/.kaggle/access_token")]:
     if not path or not os.path.exists(os.path.expanduser(path)):
         continue

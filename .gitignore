@@ -17,3 +17,6 @@ work/submission/kaggle_run_*/
 *.npy
 *.pt
 .venv/
+
+# Claude chat backups (may contain secrets)
+chat_backup/

@@ -1,6 +1,6 @@
 """Retry a Kaggle notebook push until a GPU session slot is free. usage: python push_when_free.py <ipynb> <slug> <title> <src_owner/src_slug for data sources>"""
 import json, os, sys, time, urllib.request, urllib.error
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kaggle_auth import TOKEN as TOK; H = {'Authorization': f'Bearer {TOK}'}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kaggle_auth import TOKEN as TOK, AUTH_HEADER; H = {'Authorization': AUTH_HEADER}
 nb_path, slug, title, src_ref = sys.argv[1:5]
 if src_ref.endswith('.json'):            # local data-source file (works across accounts)
     m = json.load(open(src_ref))

@@ -4,8 +4,8 @@ Submits only if the run completed and submission.csv passes the format checks.
 """
 import json, os, sys, time, subprocess, urllib.request, urllib.parse, csv
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kaggle_auth import TOKEN as TOK
-H = {"Authorization": f"Bearer {TOK}"}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kaggle_auth import TOKEN as TOK, AUTH_HEADER
+H = {"Authorization": AUTH_HEADER}
 COMP = "enveda-CASMI26-molecule-id-mass-spectra"
 owner, slug, version, desc, out = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5]
 os.makedirs(out, exist_ok=True)
@@ -69,7 +69,7 @@ if not ok:
     log("NOT SUBMITTED: validation failed"); sys.exit(1)
 
 # 4. submit (multipart form, camelCase fields)
-r = subprocess.run(["curl", "-s", "-X", "POST", "-H", f"Authorization: Bearer {TOK}", "-H", "Accept: application/json",
+r = subprocess.run(["curl", "-s", "-X", "POST", "-H", f"Authorization: {AUTH_HEADER}", "-H", "Accept: application/json",
                     "-F", f"competitionName={COMP}", "-F", f"kernelOwner={owner}", "-F", f"kernelSlug={slug}",
                     "-F", f"kernelVersion={version}", "-F", "fileName=submission.csv", "-F", f"submissionDescription={desc}",
                     f"https://www.kaggle.com/api/v1/competitions/submissions/submit-notebook/{COMP}"], capture_output=True, text=True)

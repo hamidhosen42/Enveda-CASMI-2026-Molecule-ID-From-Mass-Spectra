@@ -1,0 +1,71 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+974 public notebooks, 678 with a score, 279 of those below 0.4 not drawn
+8 modules and the pinned pipeline source ready (0.38 MB)
+Fragment source: eeacdcf0afb1
+▶ Official RDKit wheel
+Official-metric RDKit: 2026.03.3
+  done in 3 s
+▶ Public 0.465 pipeline
+  ✓    0.3 min   Documentation prior table                       3 s
+  ✓    0.7 min   Datasets, priors and wheels                    26 s
+      engine lists 12 631s
+      engine lists 12 637s
+  ✓   11.3 min   Engine 2 · two rankers                        637 s
+      pubchem lists 12 767s
+  ✓   13.1 min   PubChem channel                               104 s
+  ✓   14.6 min   Engine 1 · library, pool, spectrum cache       93 s
+  ✓   15.2 min   Engine 1 · models and rankers                  37 s
+      errors 0 | popularity re-ranked lists 12
+  ✓   16.1 min   Engine 1 · candidate lists                     52 s
+  ✓   19.1 min   GLACIER + ICEBERG forward models              177 s
+      merge stats {'untouched': 12, 'gentle': 0, 'aggressive': 0, 'no_pc': 0, 'promoted': 0}
+  ✓   19.2 min   Two-engine fusion                               7 s
+  ✓   19.3 min   Metric audit and safe tail                      8 s
+  ✓   19.5 min   Metric-identity fusion                         14 s
+  ✓   19.6 min   Fragment score gap                              2 s
+  ✓   19.8 min   Window-40 overlay                              16 s
+      RANK2_OVERLAY {"control_sha256": "efca2e8dc540543f42a4c09bdee63eb0c8ef3fea14e5b49e1fbd3d6f464ffdc0", "rows": 400, "inserted": 1, "status": "ok", "submission_sha256": "efca2e8dc5405
+  ✓   20.4 min   Execution receipt                              34 s
+  ✓   20.4 min   Example answer table                            2 s
+      EXPORTED FROZEN FINAL25 688 candidate rows
+  done in 20.6 min
+▶ Neural scorer · final lists
+      NEURAL input failures kept at baseline: 0
+      NEURAL FEATURES (688, 20) final_model.pt
+  done in 11 s
+▶ Outside candidates · collect
+      OUTSIDERS 471 candidates for 12 molecules {"pubchem": 276, "fusion_overflow": 167, "engine2": 27, "main_tail": 1} 6s
+  done in 6 s
+▶ Neural scorer · outside candidates
+      NEURAL input failures kept at baseline: 0
+      NEURAL FEATURES (471, 14) final_model.pt
+  done in 10 s
+V1 rebuilt exactly: the new code reproduces the public 0.466 file row for row.
+Exact V2 control: 23cf878d717582d6
+PARALLAX REPORT {"control_sha256": "43da482decc834e43a4d6f12cc25acc2a6d87bcabec2aad4fe7f99d31e53383e", "submission_sha256": "2227474c4abd9982328b550aa2339e7c33b1740121ad751f17c5da26857c6698", "rows": 400, "changed_rows": 4, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 5, "time_budget_exceeded": false, "elapsed_seconds": 2.55, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+SUBMISSION READY: /kaggle/working/submission.csv rows 400 control CUSTOM
+EXPERIMENT: {"control_sha256": "43da482decc834e43a4d6f12cc25acc2a6d87bcabec2aad4fe7f99d31e53383e", "submission_sha256": "2227474c4abd9982328b550aa2339e7c33b1740121ad751f17c5da26857c6698", "rows": 400, "changed_rows": 4, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 5, "time_budget_exceeded": false, "elapsed_seconds": 2.55, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+Public provenance-aware reranker: /kaggle/working/parallax_public_provenance.py
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 provenance {'status': 'disabled in this experiment'}
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 MERGE {"status": "applied", "rows": 400, "merged": 400, "leader_moves": 0, "skipped": {}, "skipped_leader_moves": 0, "output_equals_custom": true, "output_sha256": "23cf878d717582d67de76964069e35e740466559a35b0701c15239d4d050084d"}
+SUBMISSION READY /kaggle/working/submission.csv FINAL LAYER {"status": "applied", "input_sha256": "23cf878d717582d67de76964069e35e740466559a35b0701c15239d4d050084d", "prior_file": "/kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior/pool_popularity.csv", "rows": 400, "reordered": 12, "pinned": 0, "dup_removed": 0, "outsider_fills": 0, "tail_admitted": 59, "top1_changed": 0, "changed_rows": 12, "output_sha256": "800e4334120bbdbff26fa44280fb300e7918400c1cee33729ae697e1a44ab35c"}
+Commit run: the counts cover the 12 visible smoke molecules; the hidden scoring rerun is not shown to anyone.
+spectral_parallax_report.json {"control_sha256": "43da482decc834e43a4d6f12cc25acc2a6d87bcabec2aad4fe7f99d31e53383e", "submission_sha256": "2227474c4abd9982328b550aa2339e7c33b1740121ad751f17c5da26857c6698", "rows": 400, "changed_rows": 4, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 5, "time_budget_exceeded": false, "elapsed_seconds": 2.55, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+merge_report.json {"status": "applied", "input_sha256": {"physical_v2": "2227474c4abd9982328b550aa2339e7c33b1740121ad751f17c5da26857c6698", "v2": "43da482decc834e43a4d6f12cc25acc2a6d87bcabec2aad4fe7f99d31e53383e", "custom": "23cf878d717582d67de76964069e35e740466559a35b0701c15239d4d050084d"}, "overlay": {"control_sha256": "43da482decc834e43a4d6f12cc25acc2a6d87bcabec2aad4fe7f99d31e53383e", "submission_sha256": "2227474c4abd9982328b550aa2339e7c33b1740121ad751f17c5da26857c6698", "changed_rows": 4, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 5}, "rows": 400, "merged": 400, "leader_moves": 0, "skipped": {
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 872151 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 1458006 bytes to __results__.html

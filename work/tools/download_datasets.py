@@ -4,7 +4,7 @@ usage: python download_datasets.py <dest> <owner/slug> [...]
 import os, sys, time, zipfile, shutil, subprocess, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kaggle_auth import TOKEN as TOK
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kaggle_auth import TOKEN as TOK, AUTH_HEADER
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -17,7 +17,7 @@ def signed_url(ref):
     for _ in range(10):
         try:
             opener.open(urllib.request.Request(f"https://www.kaggle.com/api/v1/datasets/download/{ref}",
-                                               headers={"Authorization": f"Bearer {TOK}"}), timeout=60)
+                                               headers={"Authorization": AUTH_HEADER}), timeout=60)
             return None
         except urllib.error.HTTPError as e:
             if e.code in (301, 302, 303, 307, 308):

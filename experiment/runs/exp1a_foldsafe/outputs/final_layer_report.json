@@ -1,0 +1,14 @@
+{
+  "status": "applied",
+  "input_sha256": "23cf878d717582d67de76964069e35e740466559a35b0701c15239d4d050084d",
+  "prior_file": "/kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior/pool_popularity.csv",
+  "rows": 400,
+  "reordered": 12,
+  "pinned": 0,
+  "dup_removed": 0,
+  "outsider_fills": 0,
+  "tail_admitted": 59,
+  "top1_changed": 0,
+  "changed_rows": 12,
+  "output_sha256": "800e4334120bbdbff26fa44280fb300e7918400c1cee33729ae697e1a44ab35c"
+}

@@ -1,0 +1,31 @@
+[06:27:00] Tautomer enumeration stopped at 387 tautomers: max transforms reached
+[06:27:00] Tautomer enumeration stopped at 219 tautomers: max transforms reached
+[06:27:01] Tautomer enumeration stopped at 285 tautomers: max transforms reached
+[06:27:01] Tautomer enumeration stopped at 244 tautomers: max transforms reached
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+[06:27:02] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+[06:27:03] Can't kekulize mol.  Unkekulized atoms: 2 3 4
+[06:27:03] Can't kekulize mol.  Unkekulized atoms: 2 3 4
+[06:27:05] Can't kekulize mol.  Unkekulized atoms: 2 6
+[06:27:05] Can't kekulize mol.  Unkekulized atoms: 2 6
+[06:27:05] Can't kekulize mol.  Unkekulized atoms: 2 6
+[06:27:05] Can't kekulize mol.  Unkekulized atoms: 2 6
+[06:27:05] Can't kekulize mol.  Unkekulized atoms: 2 6
+[06:27:05] Can't kekulize mol.  Unkekulized atoms: 2 6
+[06:27:06] Can't kekulize mol.  Unkekulized atoms: 2 6
+[06:27:06] Can't kekulize mol.  Unkekulized atoms: 14 15 17
+[06:27:06] Can't kekulize mol.  Unkekulized atoms: 9 13
+[06:27:06] Can't kekulize mol.  Unkekulized atoms: 9 13
+[06:27:06] Can't kekulize mol.  Unkekulized atoms: 9 13
+NEURAL input failures kept at baseline: 0
+NEURAL FEATURES (471, 14) final_model.pt

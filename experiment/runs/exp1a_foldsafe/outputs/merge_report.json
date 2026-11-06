@@ -1,0 +1,24 @@
+{
+  "status": "applied",
+  "input_sha256": {
+    "physical_v2": "2227474c4abd9982328b550aa2339e7c33b1740121ad751f17c5da26857c6698",
+    "v2": "43da482decc834e43a4d6f12cc25acc2a6d87bcabec2aad4fe7f99d31e53383e",
+    "custom": "23cf878d717582d67de76964069e35e740466559a35b0701c15239d4d050084d"
+  },
+  "overlay": {
+    "control_sha256": "43da482decc834e43a4d6f12cc25acc2a6d87bcabec2aad4fe7f99d31e53383e",
+    "submission_sha256": "2227474c4abd9982328b550aa2339e7c33b1740121ad751f17c5da26857c6698",
+    "changed_rows": 4,
+    "top1_changed": 0,
+    "tail_changed": 0,
+    "adjacent_swaps": 5
+  },
+  "rows": 400,
+  "merged": 400,
+  "leader_moves": 0,
+  "skipped": {},
+  "skipped_leader_moves": 0,
+  "moved_ids": [],
+  "output_sha256": "23cf878d717582d67de76964069e35e740466559a35b0701c15239d4d050084d",
+  "output_equals_custom": true
+}

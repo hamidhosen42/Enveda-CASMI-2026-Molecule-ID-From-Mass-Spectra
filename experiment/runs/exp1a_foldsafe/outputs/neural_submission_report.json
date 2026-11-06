@@ -1,0 +1,13 @@
+{
+  "method": "baseline rank + neural rank reciprocal-rank fusion AFTER every baseline rule",
+  "neural_weight": 0.25,
+  "rrf_offset": 3.0,
+  "weight_is_validated": false,
+  "validation_scope": "Fixed-weight submission experiment; no validation performed",
+  "candidate_set_preserved": true,
+  "changed_rows": 12,
+  "changed_top1": 1,
+  "rows": 400,
+  "frozen_sha256": "efca2e8dc540543f42a4c09bdee63eb0c8ef3fea14e5b49e1fbd3d6f464ffdc0",
+  "experimental_sha256": "987ebb1720fe9f171a9f61037187f07f972856c9e365783e9848bd90f24d6809"
+}

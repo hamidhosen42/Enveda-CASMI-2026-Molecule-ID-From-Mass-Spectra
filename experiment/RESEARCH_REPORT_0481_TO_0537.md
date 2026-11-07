@@ -167,3 +167,37 @@ REQUIRE_LOG='E-A REPORT \{"status": "on"' .venv/bin/python -I work/tools/run_val
 - **Final submission দুটো:**
   1. সেরা public: EA1/EA2-এর ফল অনুযায়ী, না হলে EB2।
   2. Eligible line: EXP-1b, তার ওপর E-A।
+
+---
+
+## 8. 2026-11-07: E-C (নতুন library) আর tri-force
+
+- **নতুন dataset `hosen42/casmi26-newlib-refs` (private):**
+  - MassBank 2026.03-এর open records আর GNPS community library (CC0)।
+  - শুধু train-এ নেই এমন structure: 1,238টা structure, 4,940টা spectrum।
+  - Code: `work/ec/build_refs.py`, `match.py`, `calibrate.py`।
+- **Calibration** (enveda-np-examples, timsTOF):
+  - পুরো library (547k spectra) ব্যবহার করলে, truth library-তে না থাকা অবস্থায় ভুল hit-এর হার খুব বেশি। TAU 0.85 আর K 5-এ 17.6%, কারণ NP-দের কাছাকাছি analog থাকে।
+  - শুধু নতুন structure রাখলে ভুল hit 0/250 (TAU ≥ 0.8)। Truth library-তে থাকলে precision ~0.90।
+  - নিয়ম: TAU 0.80, K 5, `lib_max < 0.9`।
+- **Submission:**
+
+| # | কী | Score |
+|---|---|---|
+| EB3 | EB2 + tri-force neural (0.50 sanpier + 0.25 bgunshui v2 + 0.25 v4) | **0.475** (−0.006, বাতিল) |
+| EC1 | EB2 + নতুন library overlay | **0.481** (EB2-এর সমান; public অংশে overlay কোনো list বদলায়নি, ক্ষতিহীন) |
+| EC3 | EB3 + নতুন library overlay | 0.475 (EB3-এর সমান) |
+
+## 9. Pipeline replay validation (RP1, 2026-11-07)
+
+E-A ব্যর্থ হওয়ার কারণ ছিল offline panel-এর candidate pipeline-এর আসল list-এর মতো নয়। RP1 পুরো EB2 pipeline-টা (৪০০ molecule) একটা
+labelled panel-এ চালায় (commit run, কোনো submission নয়)।
+
+- Panel: `work/rp/build_replay.py`। MassBank 2026.03 (open) + GNPS (CC0)-এর raw spectrum, এমন structure যা train-এ **নেই**,
+  তাই pipeline-এর কোনো model, library বা prior এদের দেখেনি (class 2/3-এর সৎ simulation)। Adduct-গুলো ৭টা test adduct-এ map করা,
+  precursor ±10 ppm, CE সংখ্যায় (NCE→eV, অজানা হলে 30 eV)। ১৬১টা main pool-এ, ১৭৮টা COCONUT-এ আছে।
+- Kaggle dataset: `hosen42/casmi26-replay-panel` (private, শুধু spectrum; structure নেই)। Truth local-এ:
+  `work/rp/out/truth.parquet`।
+- Notebook: `experiment/RP1_eb2_replay_newlib.ipynb` (`work/rp/build_rp_nb.py`)। Frozen cell 30-এ smoke switch-এর মতো
+  `COMP` replay folder-এ বসানো হয়; `CASMI_REPLAY_DIR` থাকলে `IS_RERUN` হয় True।
+- Evaluation: `work/rp/eval_rp.py experiment/runs/rp1`।

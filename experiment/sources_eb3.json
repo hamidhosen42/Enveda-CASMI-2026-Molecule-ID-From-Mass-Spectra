@@ -1,0 +1,18 @@
+{
+ "datasetDataSources": [
+  "sanpier/casmi-spectrum-model-v1",
+  "dmitriigluzdov/casmi26-fold-safe-fpnet",
+  "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+  "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+  "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+  "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+  "sanpier/catalogue-experiment-saner",
+  "metric/rdkit-2026-3-3-wheel",
+  "bgunshui/casmi26-scorer-v2-model",
+  "bgunshui/casmi26-scorer-v4-model"
+ ],
+ "competitionDataSources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "machineShape": "NvidiaTeslaT4"
+}

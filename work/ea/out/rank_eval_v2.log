@@ -1,0 +1,24 @@
+queries {'NP': 238, 'VAL': 1921} | mean cands 33.1
+
+== single scorers (MRR@25) ==
+NP fr_mz1 0.415 | fr_def 0.412 | fr_lin10 0.397 | fr_sqrt5 0.384 | nn_sanpier 0.379 | fr_top10 0.360 | fr_l1 0.349 | fr_base 0.346 | fr_l2 0.266 | ds_carboxyl 0.230 | ds_hbd 0.229 | ds_tpsa 0.224
+VAL fr_mz1 0.431 | fr_def 0.423 | fr_lin10 0.419 | fr_sqrt5 0.419 | fr_l1 0.401 | fr_base 0.380 | fr_top10 0.377 | nn_sanpier 0.369 | fr_l2 0.243 | ds_rot 0.182 | -ds_fsp3 0.180 | -ds_hba 0.179
+
+== LightGBM lambdarank, 5-fold GroupKFold by formula (OOF MRR@25) ==
+FR        NP 0.446 | VAL 0.452
+FR+DS     NP 0.466 | VAL 0.468
+FR+NN     VAL 0.496
+FR+DS+NN  VAL 0.507
+NN        VAL 0.355
+DS        NP 0.216 | VAL 0.208
+
+== paired bootstrap vs MetFrag-lite default (fr_def) ==
+NP  FR        delta +0.034  95% CI [+0.004, +0.064]
+VAL FR        delta +0.029  95% CI [+0.017, +0.042]
+NP  FR+DS     delta +0.054  95% CI [+0.018, +0.087]
+VAL FR+DS     delta +0.046  95% CI [+0.033, +0.059]
+VAL FR+NN     delta +0.073  95% CI [+0.059, +0.087]
+VAL FR+DS+NN  delta +0.085  95% CI [+0.071, +0.099]
+VAL NN        delta -0.068  95% CI [-0.086, -0.049]
+NP  DS        delta -0.196  95% CI [-0.241, -0.150]
+VAL DS        delta -0.215  95% CI [-0.235, -0.196]

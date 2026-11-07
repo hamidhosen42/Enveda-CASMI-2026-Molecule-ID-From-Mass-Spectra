@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/tools/push_when_free.py", line 10, in <module>
+    body = {"slug": slug, "newTitle": title, "text": open(nb_path).read(), "language": "python", "kernelType": "notebook", "isPrivate": True,
+FileNotFoundError: [Errno 2] No such file or directory: 'experiment/EA2_eb2_isomer_rr_a20 casmi26-ea2-isomer-rr-a20 casmi26 ea2 isomer rr a20.ipynb'

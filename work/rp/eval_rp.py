@@ -10,6 +10,9 @@ import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 RUN = sys.argv[1]
 truth = pd.read_parquet(os.path.join(HERE, "out", "truth.parquet"))
+_run_ids = set(pd.read_csv(os.path.join(RUN, "submission.csv"), dtype=str).molecule_id) if os.path.exists(os.path.join(RUN, "submission.csv")) else None
+if _run_ids:                                               # smoke runs hold a subset of the panel
+    truth = truth[truth.molecule_id.isin(_run_ids)].reset_index(drop=True)
 T = dict(zip(truth.molecule_id, truth.key))
 
 

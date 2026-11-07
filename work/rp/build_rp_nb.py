@@ -1,4 +1,4 @@
-"""RP1: replay the EB2 pipeline (LB 0.481) on a labelled panel (hosen42/casmi26-replay-r1) in a commit run.
+"""RP1/RP2: replay the EB2 pipeline (LB 0.481) on a labelled panel (hosen42/casmi26-replay-r2) in a commit run.
 
 The panel's test.parquet / sample_submission.csv replace the visible test exactly the way the pipeline's own smoke
 switch replaces it (cell 30 of the frozen 0.465 notebook sets COMP to another folder); train.parquet stays the
@@ -6,26 +6,35 @@ competition's. With CASMI_REPLAY_DIR set, the frozen cell 30 also sets IS_RERUN 
 the preflight id list. Nothing is submitted: the outputs (lists, evidence, neural scores, variants) are scored offline
 against work/rp/out/truth.parquet.
 
-usage: python build_rp_nb.py [base] [name] -> experiment/<name>.ipynb + experiment/sources_<name>.json
+usage: python build_rp_nb.py [base] [name] [smoke_n=0] -> experiment/<name>.ipynb + experiment/sources_<name>.json
 """
 import json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJ = os.path.abspath(os.path.join(HERE, "..", ".."))
 base = sys.argv[1] if len(sys.argv) > 1 else os.path.join(PROJ, "experiment", "EB2_0480_massprior_c04.ipynb")
-name = sys.argv[2] if len(sys.argv) > 2 else "RP1_eb2_replay_newlib"
+name = sys.argv[2] if len(sys.argv) > 2 else "RP2_eb2_replay_massmatched"
+SMOKE_N = int(sys.argv[3]) if len(sys.argv) > 3 else 0     # >0: a mass-spread subset of the panel (end-to-end smoke test)
 nb = json.load(open(base))
 cfg = json.load(open(os.path.join(HERE, "panel", "REPLAY.json")))
 
 SETUP = r'''# ── RP (hosen42): pipeline replay on a labelled panel, commit run only ───────────────────────────────────────
 import glob as _g, base64 as _b64, json as _js, hashlib as _hl, shutil as _sh
 _m = sorted(_g.glob('/kaggle/input/**/REPLAY.json', recursive=True), key=len)
-assert _m, 'attach hosen42/casmi26-replay-r1'
+assert _m, 'attach hosen42/casmi26-replay-r2'
 _src = Path(_m[0]).parent; _cfg = _js.load(open(_m[0]))
 assert _hl.sha256((_src / 'replay_test.parquet').read_bytes()).hexdigest() == %(sha)r, 'replay panel differs'
 RP_DIR = Path('/tmp/replay_comp'); RP_DIR.mkdir(parents=True, exist_ok=True)
 for _f in ('test.parquet', 'sample_submission.csv'):      # renamed in the dataset so the pipeline's find() never sees them
     _sh.copyfile(_src / ('replay_' + _f), RP_DIR / _f)
+if %(smoke)d:                                              # smoke: every k-th molecule by neutral mass
+    _t = pd.read_parquet(RP_DIR / 'test.parquet')
+    _o = _t.groupby('molecule_id').precursor_mz.median().sort_values()
+    _keep = set(_o.index[np.linspace(0, len(_o) - 1, %(smoke)d).round().astype(int)])
+    _t[_t.molecule_id.isin(_keep)].to_parquet(RP_DIR / 'test.parquet', index=False)
+    _ss = pd.read_csv(RP_DIR / 'sample_submission.csv', dtype=str)
+    _ss[_ss.molecule_id.isin(_keep)].to_csv(RP_DIR / 'sample_submission.csv', index=False)
+    print('RP SMOKE subset', len(_keep), 'molecules', flush=True)
 if not (RP_DIR / 'train.parquet').exists():
     os.symlink(COMP / 'train.parquet', RP_DIR / 'train.parquet')
 os.environ['CASMI_REPLAY_DIR'] = str(RP_DIR)
@@ -64,13 +73,13 @@ print('RP OUTPUTS', sorted(p.name for p in ROOT.iterdir()), flush=True)
 cells = nb["cells"]
 i14 = [i for i, c in enumerate(cells) if c["cell_type"] == "code" and "".join(c["source"]).startswith("BUNDLE = materialise_sources()")]
 assert len(i14) == 1
-cells.insert(i14[0], dict(cell_type="code", execution_count=None, metadata={}, outputs=[], source=(SETUP % dict(sha=cfg["test_sha256"])).splitlines(keepends=True)))
+cells.insert(i14[0], dict(cell_type="code", execution_count=None, metadata={}, outputs=[], source=(SETUP % dict(sha=cfg["test_sha256"], smoke=SMOKE_N)).splitlines(keepends=True)))
 cells.append(dict(cell_type="code", execution_count=None, metadata={}, outputs=[], source=CLEAN.splitlines(keepends=True)))
 cells[0]["source"] = ("# %s · pipeline replay (no submission)\n\n**hosen42 experiment.** The EB2 pipeline (LB 0.481) run on a labelled replay "
                       "panel (%s, %d molecules) instead of the visible test, for offline validation of re-ranking rules.\n\n---\n\n"
                       % (name, cfg["panel"], cfg["molecules"])) + "".join(cells[0]["source"])
 json.dump(nb, open(os.path.join(PROJ, "experiment", name + ".ipynb"), "w"), indent=1, ensure_ascii=False)
 src = json.load(open(os.path.join(PROJ, "experiment", "sources_eb.json")))
-src["datasetDataSources"] = src["datasetDataSources"] + ["hosen42/casmi26-replay-r1"]
+src["datasetDataSources"] = src["datasetDataSources"] + ["hosen42/casmi26-replay-r2"]
 json.dump(src, open(os.path.join(PROJ, "experiment", "sources_" + name + ".json"), "w"), indent=1)
 print("wrote", name, "| setup cell at", i14[0], "| cells", len(cells))

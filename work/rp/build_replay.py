@@ -6,7 +6,11 @@ Spectra: the raw records (all peaks, base peak = 1), adduct mapped to the 7 test
 the structure's exact mass, >= 5 peaks; at most 5 spectra per molecule ([M+H]+ / [M-H]- first, distinct CE).
 Selection: every key in the main pool or COCONUT, then a seeded random fill up to N molecules.
 
-usage: python build_replay.py [N=400]
+R2 (default): only CHNOPS + halogens, and the molecule's neutral mass matched to the visible test's mass deciles
+(equal count per decile; pool / COCONUT keys first inside each decile). R1 (heavier, median 404 Da vs 328) ran the ICE
+stage past its 5400 s budget, which the frozen pipeline's final pass rejects.
+
+usage: python build_replay.py [N=300] [TAG=R2]
  -> work/rp/panel/replay_test.parquet + replay_sample_submission.csv   (the Kaggle dataset; no structures in it)
  -> work/rp/out/truth.parquet                            (local only: molecule_id -> key, smiles, flags)
 """
@@ -16,7 +20,8 @@ import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJ = os.path.abspath(os.path.join(HERE, "..", ".."))
 LIBS = os.path.join(PROJ, "external", "libs")
-N = int(sys.argv[1]) if len(sys.argv) > 1 else 400
+N = int(sys.argv[1]) if len(sys.argv) > 1 else 300
+TAG = sys.argv[2] if len(sys.argv) > 2 else "R2"
 PANEL, OUT = os.path.join(HERE, "panel"), os.path.join(HERE, "out")
 os.makedirs(PANEL, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 
@@ -110,9 +115,29 @@ def main():
     in_pool, in_coco = set(pool.key.str[:14]), set(coco.scorer_inchikey14_rdkit_2026_03_3.astype(str))
     keys = pd.DataFrame(dict(key=sorted(R.key.unique())))
     keys["in_pool"] = keys.key.isin(in_pool); keys["in_coconut"] = keys.key.isin(in_coco)
-    pri = keys[keys.in_pool | keys.in_coconut]
-    rest = keys[~(keys.in_pool | keys.in_coconut)].sample(frac=1.0, random_state=0)
-    sel = pd.concat([pri, rest]).head(N).reset_index(drop=True)
+    if TAG == "R1":
+        pri = keys[keys.in_pool | keys.in_coconut]
+        rest = keys[~(keys.in_pool | keys.in_coconut)].sample(frac=1.0, random_state=0)
+        sel = pd.concat([pri, rest]).head(N).reset_index(drop=True)
+    else:
+        smi = R.drop_duplicates("key").set_index("key").smiles_canonical
+        keys["nm"] = keys.key.map(R.drop_duplicates("key").set_index("key").exact)
+        ok_el = set("C H N O S P F Cl Br I".split())
+        from rdkit import Chem
+        def _els(s):
+            m = Chem.MolFromSmiles(s)
+            return m is not None and {a.GetSymbol() for a in m.GetAtoms()} <= ok_el and Chem.GetFormalCharge(m) == 0
+        keys = keys[keys.key.map(smi).map(_els)].copy()
+        ref = pd.read_parquet(os.path.join(PROJ, "data", "test.parquet"), columns=["molecule_id", "precursor_mz", "adduct"])
+        ref_nm = (ref.precursor_mz - ref.adduct.map(DELTA)).groupby(ref.molecule_id).median()
+        edges = np.quantile(ref_nm, np.linspace(0, 1, 11)); edges[0], edges[-1] = edges[0] - 1, edges[-1] + 1
+        keys["bin"] = pd.cut(keys.nm, edges, labels=False)
+        keys = keys[keys.bin.notna()].sample(frac=1.0, random_state=0)
+        keys["p"] = ~(keys.in_pool | keys.in_coconut)
+        keys = keys.sort_values(["bin", "p"], kind="stable")
+        print("available per mass decile", keys.groupby("bin").size().to_dict())
+        sel = keys.groupby("bin", group_keys=False).head(int(np.ceil(N / 10)))
+        sel = sel.sample(frac=1.0, random_state=2).head(N)[["key", "in_pool", "in_coconut"]].reset_index(drop=True)
     rng = np.random.default_rng(20261107)
     sel["molecule_id"] = ["r_" + hashlib.md5(f"{k}{rng.random()}".encode()).hexdigest()[:6] for k in sel.key]
     assert sel.molecule_id.is_unique
@@ -139,6 +164,13 @@ def main():
     print("in pool", int(truth.in_pool.sum()), "| in COCONUT", int(truth.in_coconut.sum()), "| src", truth.src.value_counts().to_dict())
     print(test.adduct.value_counts().to_dict()); print(test.collision_energy_orig_units.value_counts().to_dict())
     print(truth.instrument.value_counts().head(8).to_dict())
+    import json, datetime
+    sha = hashlib.sha256(open(os.path.join(PANEL, "replay_test.parquet"), "rb").read()).hexdigest()
+    json.dump(dict(panel=f"{TAG}_newlib_not_in_train" + ("" if TAG == "R1" else "_massmatched"), molecules=len(ids), test_sha256=sha,
+                   built=datetime.date.today().isoformat(), ce="NCE->eV (NCE*mz/500), unknown->30 eV"),
+              open(os.path.join(PANEL, "REPLAY.json"), "w"), indent=1)
+    nm = (test.precursor_mz - test.adduct.map(DELTA)).groupby(test.molecule_id).median()
+    print("panel mass q", nm.quantile([.1, .25, .5, .75, .9]).round(0).tolist(), "| sha", sha[:16])
 
 
 if __name__ == "__main__":

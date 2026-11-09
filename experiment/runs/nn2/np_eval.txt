@@ -1,0 +1,1598 @@
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 12 13 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 12 13 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 10 12 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 10 12 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 12 13 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 12 13 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 12 13 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 12 13 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 12 13 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 10 12 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 10 12 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 10 12 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 10 12 15
+[05:07:07] Can't kekulize mol.  Unkekulized atoms: 6 8 9 10 12 15
+[05:07:07] Tautomer enumeration stopped at 241 tautomers: max transforms reached
+[05:07:08] Tautomer enumeration stopped at 477 tautomers: max transforms reached
+[05:07:09] Tautomer enumeration stopped at 324 tautomers: max transforms reached
+[05:07:09] Tautomer enumeration stopped at 183 tautomers: max transforms reached
+[05:07:09] Tautomer enumeration stopped at 713 tautomers: max transforms reached
+[05:07:10] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:11] Tautomer enumeration stopped at 956 tautomers: max transforms reached
+[05:07:11] Tautomer enumeration stopped at 742 tautomers: max transforms reached
+[05:07:11] Tautomer enumeration stopped at 742 tautomers: max transforms reached
+[05:07:12] Tautomer enumeration stopped at 971 tautomers: max transforms reached
+[05:07:12] Tautomer enumeration stopped at 804 tautomers: max transforms reached
+[05:07:13] Tautomer enumeration stopped at 804 tautomers: max transforms reached
+[05:07:13] Tautomer enumeration stopped at 937 tautomers: max transforms reached
+[05:07:14] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:14] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:14] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:16] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:16] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:17] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+[05:07:17] Tautomer enumeration stopped at 226 tautomers: max transforms reached
+[05:07:18] Tautomer enumeration stopped at 215 tautomers: max transforms reached
+[05:07:19] Tautomer enumeration stopped at 384 tautomers: max transforms reached
+[05:07:19] Tautomer enumeration stopped at 384 tautomers: max transforms reached
+[05:07:20] Tautomer enumeration stopped at 394 tautomers: max transforms reached
+[05:07:20] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:21] Tautomer enumeration stopped at 263 tautomers: max transforms reached
+[05:07:22] Tautomer enumeration stopped at 849 tautomers: max transforms reached
+[05:07:23] Tautomer enumeration stopped at 309 tautomers: max transforms reached
+[05:07:23] Tautomer enumeration stopped at 267 tautomers: max transforms reached
+[05:07:23] Tautomer enumeration stopped at 493 tautomers: max transforms reached
+[05:07:24] Tautomer enumeration stopped at 541 tautomers: max transforms reached
+[05:07:24] Tautomer enumeration stopped at 333 tautomers: max transforms reached
+[05:07:24] Tautomer enumeration stopped at 262 tautomers: max transforms reached
+[05:07:25] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:07:25] Tautomer enumeration stopped at 345 tautomers: max transforms reached
+[05:07:25] Tautomer enumeration stopped at 329 tautomers: max transforms reached
+[05:07:25] Tautomer enumeration stopped at 342 tautomers: max transforms reached
+[05:07:25] Tautomer enumeration stopped at 375 tautomers: max transforms reached
+[05:07:26] Tautomer enumeration stopped at 203 tautomers: max transforms reached
+[05:07:26] Tautomer enumeration stopped at 246 tautomers: max transforms reached
+[05:07:26] Tautomer enumeration stopped at 259 tautomers: max transforms reached
+[05:07:26] Tautomer enumeration stopped at 402 tautomers: max transforms reached
+[05:07:26] Tautomer enumeration stopped at 225 tautomers: max transforms reached
+[05:07:27] Tautomer enumeration stopped at 355 tautomers: max transforms reached
+[05:07:27] Tautomer enumeration stopped at 294 tautomers: max transforms reached
+[05:07:27] Tautomer enumeration stopped at 408 tautomers: max transforms reached
+[05:07:27] Tautomer enumeration stopped at 361 tautomers: max transforms reached
+[05:07:27] Tautomer enumeration stopped at 399 tautomers: max transforms reached
+[05:07:28] Tautomer enumeration stopped at 460 tautomers: max transforms reached
+[05:07:28] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:28] Tautomer enumeration stopped at 550 tautomers: max transforms reached
+[05:07:29] Tautomer enumeration stopped at 171 tautomers: max transforms reached
+[05:07:29] Tautomer enumeration stopped at 274 tautomers: max transforms reached
+[05:07:29] Tautomer enumeration stopped at 171 tautomers: max transforms reached
+[05:07:30] Tautomer enumeration stopped at 475 tautomers: max transforms reached
+[05:07:30] Tautomer enumeration stopped at 242 tautomers: max transforms reached
+[05:07:30] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:31] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:31] Tautomer enumeration stopped at 939 tautomers: max transforms reached
+[05:07:31] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:32] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:32] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:34] Tautomer enumeration stopped at 512 tautomers: max transforms reached
+[05:07:34] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:35] Tautomer enumeration stopped at 840 tautomers: max transforms reached
+[05:07:35] Tautomer enumeration stopped at 259 tautomers: max transforms reached
+[05:07:35] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:07:35] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:07:35] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:07:35] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:07:35] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:07:35] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:07:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:37] Tautomer enumeration stopped at 831 tautomers: max transforms reached
+[05:07:37] Tautomer enumeration stopped at 321 tautomers: max transforms reached
+[05:07:37] Tautomer enumeration stopped at 316 tautomers: max transforms reached
+[05:07:37] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:37] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:38] Tautomer enumeration stopped at 562 tautomers: max transforms reached
+[05:07:39] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:39] Tautomer enumeration stopped at 770 tautomers: max transforms reached
+[05:07:39] Tautomer enumeration stopped at 774 tautomers: max transforms reached
+[05:07:40] Tautomer enumeration stopped at 424 tautomers: max transforms reached
+[05:07:40] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:40] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:40] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:42] Tautomer enumeration stopped at 824 tautomers: max transforms reached
+[05:07:43] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:43] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:43] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:43] Tautomer enumeration stopped at 953 tautomers: max transforms reached
+[05:07:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:46] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:46] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:46] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:46] Tautomer enumeration stopped at 602 tautomers: max transforms reached
+[05:07:47] Tautomer enumeration stopped at 741 tautomers: max transforms reached
+[05:07:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:49] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:49] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:49] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:49] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:49] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:55] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:55] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:55] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:55] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:55] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:07:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:00] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:00] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:00] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:01] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:01] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:01] Tautomer enumeration stopped at 320 tautomers: max transforms reached
+[05:08:01] Tautomer enumeration stopped at 418 tautomers: max transforms reached
+[05:08:02] Tautomer enumeration stopped at 594 tautomers: max transforms reached
+[05:08:02] Tautomer enumeration stopped at 316 tautomers: max transforms reached
+[05:08:02] Tautomer enumeration stopped at 322 tautomers: max transforms reached
+[05:08:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:04] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:04] Tautomer enumeration stopped at 602 tautomers: max transforms reached
+[05:08:04] Tautomer enumeration stopped at 525 tautomers: max transforms reached
+[05:08:05] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:05] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:05] Tautomer enumeration stopped at 827 tautomers: max transforms reached
+[05:08:06] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:06] Tautomer enumeration stopped at 978 tautomers: max transforms reached
+[05:08:06] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:06] Tautomer enumeration stopped at 742 tautomers: max transforms reached
+[05:08:07] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:07] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:07] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:07] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:07] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:08] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:08] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:08] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:08] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:08] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:09] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:09] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:09] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:09] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:10] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:10] Tautomer enumeration stopped at 827 tautomers: max transforms reached
+[05:08:10] Tautomer enumeration stopped at 320 tautomers: max transforms reached
+[05:08:10] Tautomer enumeration stopped at 422 tautomers: max transforms reached
+[05:08:11] Tautomer enumeration stopped at 914 tautomers: max transforms reached
+[05:08:11] Tautomer enumeration stopped at 430 tautomers: max transforms reached
+[05:08:11] Tautomer enumeration stopped at 323 tautomers: max transforms reached
+[05:08:11] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:12] Tautomer enumeration stopped at 324 tautomers: max transforms reached
+[05:08:12] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:12] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:13] Tautomer enumeration stopped at 720 tautomers: max transforms reached
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 16 18 19 22 23
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 16 18 19 21 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 16 18 19 22 23
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 16 18 19 21 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 16 18 19 22 23
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 16 18 19 21 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14 15 22
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 10 14
+[05:08:14] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:08:14] Tautomer enumeration stopped at 230 tautomers: max transforms reached
+[05:08:14] Tautomer enumeration stopped at 461 tautomers: max transforms reached
+[05:08:16] Tautomer enumeration stopped at 300 tautomers: max transforms reached
+[05:08:16] Tautomer enumeration stopped at 225 tautomers: max transforms reached
+[05:08:16] Tautomer enumeration stopped at 214 tautomers: max transforms reached
+[05:08:16] Tautomer enumeration stopped at 273 tautomers: max transforms reached
+[05:08:17] Tautomer enumeration stopped at 235 tautomers: max transforms reached
+[05:08:17] Tautomer enumeration stopped at 356 tautomers: max transforms reached
+[05:08:17] Tautomer enumeration stopped at 777 tautomers: max transforms reached
+[05:08:17] Tautomer enumeration stopped at 337 tautomers: max transforms reached
+[05:08:19] Tautomer enumeration stopped at 812 tautomers: max transforms reached
+[05:08:19] Tautomer enumeration stopped at 346 tautomers: max transforms reached
+[05:08:19] Tautomer enumeration stopped at 601 tautomers: max transforms reached
+[05:08:20] Tautomer enumeration stopped at 363 tautomers: max transforms reached
+[05:08:20] Tautomer enumeration stopped at 609 tautomers: max transforms reached
+[05:08:20] Tautomer enumeration stopped at 447 tautomers: max transforms reached
+[05:08:21] Tautomer enumeration stopped at 235 tautomers: max transforms reached
+[05:08:21] Tautomer enumeration stopped at 979 tautomers: max transforms reached
+[05:08:22] Tautomer enumeration stopped at 527 tautomers: max transforms reached
+[05:08:22] Tautomer enumeration stopped at 426 tautomers: max transforms reached
+[05:08:23] Tautomer enumeration stopped at 824 tautomers: max transforms reached
+[05:08:24] Tautomer enumeration stopped at 964 tautomers: max transforms reached
+[05:08:24] Tautomer enumeration stopped at 495 tautomers: max transforms reached
+[05:08:24] Tautomer enumeration stopped at 277 tautomers: max transforms reached
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9 11 12
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9 11 12
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9 11 12
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:08:25] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:08:26] Tautomer enumeration stopped at 232 tautomers: max transforms reached
+[05:08:27] Tautomer enumeration stopped at 215 tautomers: max transforms reached
+[05:08:28] Tautomer enumeration stopped at 366 tautomers: max transforms reached
+[05:08:28] Tautomer enumeration stopped at 490 tautomers: max transforms reached
+[05:08:29] Tautomer enumeration stopped at 274 tautomers: max transforms reached
+[05:08:29] Tautomer enumeration stopped at 186 tautomers: max transforms reached
+[05:08:29] Tautomer enumeration stopped at 186 tautomers: max transforms reached
+[05:08:29] Tautomer enumeration stopped at 519 tautomers: max transforms reached
+[05:08:29] Tautomer enumeration stopped at 873 tautomers: max transforms reached
+[05:08:30] Tautomer enumeration stopped at 876 tautomers: max transforms reached
+[05:08:30] Tautomer enumeration stopped at 168 tautomers: max transforms reached
+[05:08:30] Tautomer enumeration stopped at 476 tautomers: max transforms reached
+[05:08:30] Tautomer enumeration stopped at 233 tautomers: max transforms reached
+[05:08:31] Tautomer enumeration stopped at 236 tautomers: max transforms reached
+[05:08:31] Tautomer enumeration stopped at 287 tautomers: max transforms reached
+[05:08:31] Tautomer enumeration stopped at 256 tautomers: max transforms reached
+[05:08:32] Tautomer enumeration stopped at 286 tautomers: max transforms reached
+[05:08:32] Tautomer enumeration stopped at 335 tautomers: max transforms reached
+[05:08:32] Tautomer enumeration stopped at 325 tautomers: max transforms reached
+[05:08:32] Tautomer enumeration stopped at 327 tautomers: max transforms reached
+[05:08:32] Tautomer enumeration stopped at 273 tautomers: max transforms reached
+[05:08:32] Tautomer enumeration stopped at 204 tautomers: max transforms reached
+[05:08:33] Tautomer enumeration stopped at 390 tautomers: max transforms reached
+[05:08:33] Tautomer enumeration stopped at 477 tautomers: max transforms reached
+[05:08:34] Tautomer enumeration stopped at 793 tautomers: max transforms reached
+[05:08:34] Tautomer enumeration stopped at 398 tautomers: max transforms reached
+[05:08:34] Tautomer enumeration stopped at 222 tautomers: max transforms reached
+[05:08:34] Tautomer enumeration stopped at 291 tautomers: max transforms reached
+[05:08:35] Tautomer enumeration stopped at 294 tautomers: max transforms reached
+[05:08:35] Tautomer enumeration stopped at 444 tautomers: max transforms reached
+[05:08:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:37] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:37] Tautomer enumeration stopped at 848 tautomers: max transforms reached
+[05:08:38] Tautomer enumeration stopped at 520 tautomers: max transforms reached
+[05:08:38] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:08:38] Tautomer enumeration stopped at 911 tautomers: max transforms reached
+[05:08:39] Tautomer enumeration stopped at 651 tautomers: max transforms reached
+[05:08:39] Tautomer enumeration stopped at 766 tautomers: max transforms reached
+[05:08:40] Tautomer enumeration stopped at 376 tautomers: max transforms reached
+[05:08:40] Tautomer enumeration stopped at 219 tautomers: max transforms reached
+[05:08:40] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:40] Tautomer enumeration stopped at 508 tautomers: max transforms reached
+[05:08:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:41] Tautomer enumeration stopped at 583 tautomers: max transforms reached
+[05:08:41] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:08:42] Tautomer enumeration stopped at 291 tautomers: max transforms reached
+[05:08:42] Tautomer enumeration stopped at 234 tautomers: max transforms reached
+[05:08:42] Tautomer enumeration stopped at 248 tautomers: max transforms reached
+[05:08:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:43] Tautomer enumeration stopped at 446 tautomers: max transforms reached
+[05:08:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:45] Tautomer enumeration stopped at 302 tautomers: max transforms reached
+[05:08:45] Tautomer enumeration stopped at 507 tautomers: max transforms reached
+[05:08:46] Tautomer enumeration stopped at 872 tautomers: max transforms reached
+[05:08:46] Tautomer enumeration stopped at 243 tautomers: max transforms reached
+[05:08:46] Tautomer enumeration stopped at 903 tautomers: max transforms reached
+[05:08:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:49] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:49] Tautomer enumeration stopped at 349 tautomers: max transforms reached
+[05:08:49] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:55] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:55] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:08:58] Tautomer enumeration stopped at 687 tautomers: max transforms reached
+[05:08:58] Tautomer enumeration stopped at 741 tautomers: max transforms reached
+[05:08:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:00] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:00] Tautomer enumeration stopped at 523 tautomers: max transforms reached
+[05:09:00] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:01] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:01] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:01] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:02] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:02] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:02] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:02] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:03] Tautomer enumeration stopped at 523 tautomers: max transforms reached
+[05:09:04] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:04] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:04] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:05] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:05] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:06] Tautomer enumeration stopped at 531 tautomers: max transforms reached
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:06] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:09:07] Can't kekulize mol.  Unkekulized atoms: 4 17
+[05:09:07] Can't kekulize mol.  Unkekulized atoms: 4 17
+[05:09:07] Can't kekulize mol.  Unkekulized atoms: 4 17
+[05:09:07] Can't kekulize mol.  Unkekulized atoms: 4 17
+[05:09:07] Can't kekulize mol.  Unkekulized atoms: 5 23
+[05:09:07] Can't kekulize mol.  Unkekulized atoms: 5 23
+[05:09:07] Can't kekulize mol.  Unkekulized atoms: 5 23
+[05:09:08] Tautomer enumeration stopped at 364 tautomers: max transforms reached
+[05:09:09] Tautomer enumeration stopped at 288 tautomers: max transforms reached
+[05:09:09] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:09:09] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:09:10] Tautomer enumeration stopped at 315 tautomers: max transforms reached
+[05:09:13] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:09:13] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:13] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:13] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:14] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:14] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:14] Tautomer enumeration stopped at 433 tautomers: max transforms reached
+[05:09:14] Tautomer enumeration stopped at 414 tautomers: max transforms reached
+[05:09:14] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:15] Tautomer enumeration stopped at 820 tautomers: max transforms reached
+[05:09:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:16] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:17] Tautomer enumeration stopped at 222 tautomers: max transforms reached
+[05:09:17] Tautomer enumeration stopped at 206 tautomers: max transforms reached
+[05:09:18] Tautomer enumeration stopped at 927 tautomers: max transforms reached
+[05:09:18] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:22] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:23] Tautomer enumeration stopped at 474 tautomers: max transforms reached
+[05:09:23] Tautomer enumeration stopped at 792 tautomers: max transforms reached
+[05:09:24] Tautomer enumeration stopped at 948 tautomers: max transforms reached
+[05:09:24] Tautomer enumeration stopped at 232 tautomers: max transforms reached
+[05:09:24] Tautomer enumeration stopped at 862 tautomers: max transforms reached
+[05:09:25] Tautomer enumeration stopped at 288 tautomers: max transforms reached
+[05:09:25] Tautomer enumeration stopped at 254 tautomers: max transforms reached
+[05:09:27] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:27] Tautomer enumeration stopped at 833 tautomers: max transforms reached
+[05:09:27] Tautomer enumeration stopped at 455 tautomers: max transforms reached
+[05:09:28] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:28] Tautomer enumeration stopped at 243 tautomers: max transforms reached
+[05:09:28] Tautomer enumeration stopped at 891 tautomers: max transforms reached
+[05:09:29] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:29] Tautomer enumeration stopped at 243 tautomers: max transforms reached
+[05:09:29] Tautomer enumeration stopped at 434 tautomers: max transforms reached
+[05:09:30] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:30] Tautomer enumeration stopped at 408 tautomers: max transforms reached
+[05:09:30] Tautomer enumeration stopped at 606 tautomers: max transforms reached
+[05:09:32] Tautomer enumeration stopped at 188 tautomers: max transforms reached
+[05:09:33] Tautomer enumeration stopped at 188 tautomers: max transforms reached
+[05:09:34] Tautomer enumeration stopped at 285 tautomers: max transforms reached
+[05:09:34] Tautomer enumeration stopped at 285 tautomers: max transforms reached
+[05:09:35] Tautomer enumeration stopped at 209 tautomers: max transforms reached
+[05:09:35] Tautomer enumeration stopped at 182 tautomers: max transforms reached
+[05:09:36] Tautomer enumeration stopped at 322 tautomers: max transforms reached
+[05:09:36] Tautomer enumeration stopped at 285 tautomers: max transforms reached
+[05:09:36] Tautomer enumeration stopped at 206 tautomers: max transforms reached
+[05:09:37] Tautomer enumeration stopped at 305 tautomers: max transforms reached
+[05:09:38] Tautomer enumeration stopped at 335 tautomers: max transforms reached
+[05:09:38] Tautomer enumeration stopped at 329 tautomers: max transforms reached
+[05:09:38] Tautomer enumeration stopped at 184 tautomers: max transforms reached
+[05:09:38] Tautomer enumeration stopped at 368 tautomers: max transforms reached
+[05:09:38] Tautomer enumeration stopped at 482 tautomers: max transforms reached
+[05:09:39] Tautomer enumeration stopped at 361 tautomers: max transforms reached
+[05:09:39] Tautomer enumeration stopped at 326 tautomers: max transforms reached
+[05:09:39] Tautomer enumeration stopped at 264 tautomers: max transforms reached
+[05:09:40] Tautomer enumeration stopped at 499 tautomers: max transforms reached
+[05:09:40] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:09:40] Tautomer enumeration stopped at 594 tautomers: max transforms reached
+[05:09:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:43] Tautomer enumeration stopped at 580 tautomers: max transforms reached
+[05:09:43] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:43] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:44] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:46] Tautomer enumeration stopped at 448 tautomers: max transforms reached
+[05:09:46] Tautomer enumeration stopped at 841 tautomers: max transforms reached
+[05:09:47] Tautomer enumeration stopped at 362 tautomers: max transforms reached
+[05:09:47] Tautomer enumeration stopped at 876 tautomers: max transforms reached
+[05:09:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:48] Tautomer enumeration stopped at 658 tautomers: max transforms reached
+[05:09:48] Tautomer enumeration stopped at 507 tautomers: max transforms reached
+[05:09:48] Tautomer enumeration stopped at 184 tautomers: max transforms reached
+[05:09:49] Tautomer enumeration stopped at 471 tautomers: max transforms reached
+[05:09:49] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:09:49] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:09:49] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:09:50] Tautomer enumeration stopped at 269 tautomers: max transforms reached
+[05:09:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16 17 18
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16 17 18
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16 17 18
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16
+[05:09:51] Can't kekulize mol.  Unkekulized atoms: 12 16
+[05:09:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:53] Tautomer enumeration stopped at 720 tautomers: max transforms reached
+[05:09:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:54] Tautomer enumeration stopped at 419 tautomers: max transforms reached
+[05:09:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:55] Tautomer enumeration stopped at 909 tautomers: max transforms reached
+[05:09:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:56] Tautomer enumeration stopped at 310 tautomers: max transforms reached
+[05:09:56] Tautomer enumeration stopped at 256 tautomers: max transforms reached
+[05:09:56] Tautomer enumeration stopped at 321 tautomers: max transforms reached
+[05:09:57] Tautomer enumeration stopped at 533 tautomers: max transforms reached
+[05:09:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:58] Tautomer enumeration stopped at 894 tautomers: max transforms reached
+[05:09:58] Tautomer enumeration stopped at 777 tautomers: max transforms reached
+[05:09:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:09:59] Tautomer enumeration stopped at 643 tautomers: max transforms reached
+[05:09:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:00] Tautomer enumeration stopped at 394 tautomers: max transforms reached
+[05:10:01] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:01] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:02] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:02] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:02] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:03] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:03] Tautomer enumeration stopped at 569 tautomers: max transforms reached
+[05:10:04] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:04] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:05] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:05] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:05] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:06] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:06] Tautomer enumeration stopped at 938 tautomers: max transforms reached
+[05:10:06] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:07] Tautomer enumeration stopped at 318 tautomers: max transforms reached
+[05:10:07] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:08] Tautomer enumeration stopped at 579 tautomers: max transforms reached
+[05:10:08] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:08] Tautomer enumeration stopped at 797 tautomers: max transforms reached
+[05:10:09] Tautomer enumeration stopped at 628 tautomers: max transforms reached
+[05:10:09] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:10] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:10] Tautomer enumeration stopped at 741 tautomers: max transforms reached
+[05:10:10] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:10:12] Tautomer enumeration stopped at 311 tautomers: max transforms reached
+[05:10:13] Tautomer enumeration stopped at 867 tautomers: max transforms reached
+[05:10:14] Tautomer enumeration stopped at 678 tautomers: max transforms reached
+[05:10:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:16] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:16] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:17] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:17] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:17] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:17] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:18] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:18] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:18] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:19] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:19] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:19] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:20] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:20] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:20] Tautomer enumeration stopped at 676 tautomers: max transforms reached
+[05:10:20] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:21] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:10:21] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:10:21] Can't kekulize mol.  Unkekulized atoms: 5 10
+[05:10:21] Tautomer enumeration stopped at 270 tautomers: max transforms reached
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 15 16 18
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 15 16 18
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 15 18 19
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 15 18 19
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 10 11 13
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 10 11 13
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 10 13 14
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 10 11 13
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 10 13 14
+[05:10:22] Can't kekulize mol.  Unkekulized atoms: 10 13 14
+[05:10:22] Tautomer enumeration stopped at 233 tautomers: max transforms reached
+[05:10:22] Tautomer enumeration stopped at 231 tautomers: max transforms reached
+[05:10:22] Tautomer enumeration stopped at 227 tautomers: max transforms reached
+[05:10:22] Tautomer enumeration stopped at 231 tautomers: max transforms reached
+[05:10:23] Tautomer enumeration stopped at 482 tautomers: max transforms reached
+[05:10:23] Tautomer enumeration stopped at 566 tautomers: max transforms reached
+[05:10:23] Tautomer enumeration stopped at 595 tautomers: max transforms reached
+[05:10:24] Tautomer enumeration stopped at 752 tautomers: max transforms reached
+[05:10:25] Tautomer enumeration stopped at 362 tautomers: max transforms reached
+[05:10:26] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:28] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:28] Tautomer enumeration stopped at 413 tautomers: max transforms reached
+[05:10:29] Tautomer enumeration stopped at 857 tautomers: max transforms reached
+[05:10:29] Tautomer enumeration stopped at 440 tautomers: max transforms reached
+[05:10:29] Tautomer enumeration stopped at 598 tautomers: max transforms reached
+[05:10:29] Tautomer enumeration stopped at 256 tautomers: max transforms reached
+[05:10:29] Tautomer enumeration stopped at 303 tautomers: max transforms reached
+[05:10:30] Tautomer enumeration stopped at 922 tautomers: max transforms reached
+[05:10:30] Tautomer enumeration stopped at 983 tautomers: max transforms reached
+[05:10:31] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:31] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:31] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:32] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:32] Tautomer enumeration stopped at 593 tautomers: max transforms reached
+[05:10:32] Tautomer enumeration stopped at 584 tautomers: max transforms reached
+[05:10:33] Tautomer enumeration stopped at 550 tautomers: max transforms reached
+[05:10:33] Tautomer enumeration stopped at 340 tautomers: max transforms reached
+[05:10:33] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:34] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:34] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:10:34] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:10:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:36] Tautomer enumeration stopped at 215 tautomers: max transforms reached
+[05:10:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:38] Tautomer enumeration stopped at 238 tautomers: max transforms reached
+[05:10:38] Tautomer enumeration stopped at 328 tautomers: max transforms reached
+[05:10:38] Tautomer enumeration stopped at 243 tautomers: max transforms reached
+[05:10:39] Tautomer enumeration stopped at 241 tautomers: max transforms reached
+[05:10:39] Tautomer enumeration stopped at 598 tautomers: max transforms reached
+[05:10:39] Tautomer enumeration stopped at 303 tautomers: max transforms reached
+[05:10:39] Tautomer enumeration stopped at 321 tautomers: max transforms reached
+[05:10:39] Tautomer enumeration stopped at 429 tautomers: max transforms reached
+[05:10:40] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:40] Tautomer enumeration stopped at 934 tautomers: max transforms reached
+[05:10:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:41] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:42] Tautomer enumeration stopped at 286 tautomers: max transforms reached
+[05:10:42] Tautomer enumeration stopped at 286 tautomers: max transforms reached
+[05:10:42] Tautomer enumeration stopped at 480 tautomers: max transforms reached
+[05:10:43] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:43] Tautomer enumeration stopped at 539 tautomers: max transforms reached
+[05:10:43] Tautomer enumeration stopped at 242 tautomers: max transforms reached
+[05:10:44] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:44] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:45] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:45] Tautomer enumeration stopped at 962 tautomers: max transforms reached
+[05:10:46] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:46] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:47] Tautomer enumeration stopped at 383 tautomers: max transforms reached
+[05:10:47] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:10:47] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:10:47] Tautomer enumeration stopped at 383 tautomers: max transforms reached
+[05:10:47] Tautomer enumeration stopped at 238 tautomers: max transforms reached
+[05:10:47] Tautomer enumeration stopped at 238 tautomers: max transforms reached
+[05:10:47] Tautomer enumeration stopped at 238 tautomers: max transforms reached
+[05:10:48] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:10:48] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:48] Tautomer enumeration stopped at 615 tautomers: max transforms reached
+[05:10:49] Tautomer enumeration stopped at 615 tautomers: max transforms reached
+[05:10:49] Tautomer enumeration stopped at 373 tautomers: max transforms reached
+[05:10:49] Tautomer enumeration stopped at 263 tautomers: max transforms reached
+[05:10:49] Tautomer enumeration stopped at 350 tautomers: max transforms reached
+[05:10:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:50] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:50] Tautomer enumeration stopped at 287 tautomers: max transforms reached
+[05:10:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:51] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:52] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:52] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:10:53] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:10:53] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:54] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:54] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:54] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:10:55] Tautomer enumeration stopped at 615 tautomers: max transforms reached
+[05:10:55] Tautomer enumeration stopped at 380 tautomers: max transforms reached
+[05:10:55] Tautomer enumeration stopped at 289 tautomers: max transforms reached
+[05:10:56] Tautomer enumeration stopped at 962 tautomers: max transforms reached
+[05:10:56] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:57] Tautomer enumeration stopped at 615 tautomers: max transforms reached
+[05:10:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:58] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:10:59] Tautomer enumeration stopped at 546 tautomers: max transforms reached
+[05:10:59] Tautomer enumeration stopped at 546 tautomers: max transforms reached
+[05:11:00] Tautomer enumeration stopped at 962 tautomers: max transforms reached
+[05:11:00] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:01] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:01] Tautomer enumeration stopped at 962 tautomers: max transforms reached
+[05:11:02] Tautomer enumeration stopped at 772 tautomers: max transforms reached
+[05:11:03] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:11:03] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:11:03] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:11:03] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:11:03] Tautomer enumeration stopped at 280 tautomers: max transforms reached
+[05:11:04] Tautomer enumeration stopped at 407 tautomers: max transforms reached
+[05:11:05] Tautomer enumeration stopped at 263 tautomers: max transforms reached
+[05:11:05] Tautomer enumeration stopped at 169 tautomers: max transforms reached
+[05:11:05] Tautomer enumeration stopped at 204 tautomers: max transforms reached
+[05:11:05] Tautomer enumeration stopped at 215 tautomers: max transforms reached
+[05:11:06] Tautomer enumeration stopped at 759 tautomers: max transforms reached
+[05:11:06] Tautomer enumeration stopped at 271 tautomers: max transforms reached
+[05:11:06] Tautomer enumeration stopped at 266 tautomers: max transforms reached
+[05:11:06] Tautomer enumeration stopped at 223 tautomers: max transforms reached
+[05:11:07] Tautomer enumeration stopped at 242 tautomers: max transforms reached
+[05:11:07] Tautomer enumeration stopped at 212 tautomers: max transforms reached
+[05:11:07] Tautomer enumeration stopped at 169 tautomers: max transforms reached
+[05:11:07] Tautomer enumeration stopped at 264 tautomers: max transforms reached
+[05:11:07] Tautomer enumeration stopped at 289 tautomers: max transforms reached
+[05:11:07] Tautomer enumeration stopped at 263 tautomers: max transforms reached
+[05:11:08] Tautomer enumeration stopped at 330 tautomers: max transforms reached
+[05:11:08] Tautomer enumeration stopped at 273 tautomers: max transforms reached
+[05:11:08] Tautomer enumeration stopped at 241 tautomers: max transforms reached
+[05:11:08] Tautomer enumeration stopped at 169 tautomers: max transforms reached
+[05:11:08] Tautomer enumeration stopped at 169 tautomers: max transforms reached
+[05:11:08] Tautomer enumeration stopped at 216 tautomers: max transforms reached
+[05:11:09] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:09] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:09] Tautomer enumeration stopped at 163 tautomers: max transforms reached
+[05:11:09] Can't kekulize mol.  Unkekulized atoms: 5 6 7
+[05:11:09] Can't kekulize mol.  Unkekulized atoms: 5 6 7
+[05:11:09] Can't kekulize mol.  Unkekulized atoms: 6 21
+[05:11:09] Can't kekulize mol.  Unkekulized atoms: 6 21
+[05:11:09] Can't kekulize mol.  Unkekulized atoms: 15 19
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 7 8 9 10 11 12
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 20 21 22
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 19 20 22
+[05:11:10] Tautomer enumeration stopped at 283 tautomers: max transforms reached
+[05:11:10] Tautomer enumeration stopped at 261 tautomers: max transforms reached
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:10] Tautomer enumeration stopped at 169 tautomers: max transforms reached
+[05:11:10] Tautomer enumeration stopped at 264 tautomers: max transforms reached
+[05:11:11] Tautomer enumeration stopped at 169 tautomers: max transforms reached
+[05:11:11] Tautomer enumeration stopped at 242 tautomers: max transforms reached
+[05:11:11] Tautomer enumeration stopped at 253 tautomers: max transforms reached
+[05:11:11] Tautomer enumeration stopped at 169 tautomers: max transforms reached
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Can't kekulize mol.  Unkekulized atoms: 4 5 6
+[05:11:11] Tautomer enumeration stopped at 204 tautomers: max transforms reached
+[05:11:12] Can't kekulize mol.  Unkekulized atoms: 21 25
+[05:11:12] Can't kekulize mol.  Unkekulized atoms: 21 25
+[05:11:12] Can't kekulize mol.  Unkekulized atoms: 21 25
+[05:11:12] Can't kekulize mol.  Unkekulized atoms: 21 25
+[05:11:12] Can't kekulize mol.  Unkekulized atoms: 21 25
+[05:11:12] Can't kekulize mol.  Unkekulized atoms: 21 25
+[05:11:12] Can't kekulize mol.  Unkekulized atoms: 21 25
+[05:11:12] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:11:15] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:11:15] Tautomer enumeration stopped at 689 tautomers: max transforms reached
+[05:11:16] Tautomer enumeration stopped at 375 tautomers: max transforms reached
+[05:11:16] Tautomer enumeration stopped at 218 tautomers: max transforms reached
+[05:11:18] Can't kekulize mol.  Unkekulized atoms: 16 20
+[05:11:18] Can't kekulize mol.  Unkekulized atoms: 16 20
+[05:11:18] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:11:18] Tautomer enumeration stopped at 726 tautomers: max transforms reached
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 12
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 21
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 18
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 18
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 18
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 17
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 16
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 15 16 17
+[05:11:19] Can't kekulize mol.  Unkekulized atoms: 3 14 15 17
+[05:11:20] Can't kekulize mol.  Unkekulized atoms: 11 12 13 17
+[05:11:20] Can't kekulize mol.  Unkekulized atoms: 11 12 13 17
+[05:11:20] Can't kekulize mol.  Unkekulized atoms: 11 12 13 17
+[05:11:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:11:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:11:20] Can't kekulize mol.  Unkekulized atoms: 2 6 8 9 29 30
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 9
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 9
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 24
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 24
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 25
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 16
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 16
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 16
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 19
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 19
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 19
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 18
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 4 20
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:11:21] Tautomer enumeration stopped at 168 tautomers: max transforms reached
+[05:11:21] Can't kekulize mol.  Unkekulized atoms: 5 6 8
+[05:11:22] Tautomer enumeration stopped at 333 tautomers: max transforms reached
+[05:11:23] Tautomer enumeration stopped at 376 tautomers: max transforms reached
+[05:11:24] Tautomer enumeration stopped at 487 tautomers: max transforms reached
+[05:11:24] Tautomer enumeration stopped at 438 tautomers: max transforms reached
+[05:11:24] Tautomer enumeration stopped at 249 tautomers: max transforms reached
+[05:11:24] Tautomer enumeration stopped at 264 tautomers: max transforms reached
+[05:11:24] Tautomer enumeration stopped at 283 tautomers: max transforms reached
+[05:11:25] Tautomer enumeration stopped at 194 tautomers: max transforms reached
+[05:11:26] Tautomer enumeration stopped at 579 tautomers: max transforms reached
+[05:11:29] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7 8 9 11 12 15 16
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7 8 9 11 12 14 15
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7 8 15
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7 8 15
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7 8 15
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7 8 15
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:11:30] Tautomer enumeration stopped at 363 tautomers: max transforms reached
+[05:11:30] Tautomer enumeration stopped at 276 tautomers: max transforms reached
+[05:11:30] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:31] Tautomer enumeration stopped at 959 tautomers: max transforms reached
+[05:11:31] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:31] Can't kekulize mol.  Unkekulized atoms: 16 22
+[05:11:32] Tautomer enumeration stopped at 602 tautomers: max transforms reached
+[05:11:32] Tautomer enumeration stopped at 528 tautomers: max transforms reached
+[05:11:32] Tautomer enumeration stopped at 321 tautomers: max transforms reached
+[05:11:32] Tautomer enumeration stopped at 279 tautomers: max transforms reached
+[05:11:33] Tautomer enumeration stopped at 283 tautomers: max transforms reached
+[05:11:33] Tautomer enumeration stopped at 168 tautomers: max transforms reached
+[05:11:33] Tautomer enumeration stopped at 570 tautomers: max transforms reached
+[05:11:33] Tautomer enumeration stopped at 556 tautomers: max transforms reached
+[05:11:34] Tautomer enumeration stopped at 243 tautomers: max transforms reached
+[05:11:34] Tautomer enumeration stopped at 243 tautomers: max transforms reached
+[05:11:34] Tautomer enumeration stopped at 189 tautomers: max transforms reached
+[05:11:34] Tautomer enumeration stopped at 262 tautomers: max transforms reached
+[05:11:34] Tautomer enumeration stopped at 327 tautomers: max transforms reached
+[05:11:35] Tautomer enumeration stopped at 290 tautomers: max transforms reached
+[05:11:35] Tautomer enumeration stopped at 505 tautomers: max transforms reached
+[05:11:35] Tautomer enumeration stopped at 438 tautomers: max transforms reached
+[05:11:35] Tautomer enumeration stopped at 558 tautomers: max transforms reached
+[05:11:35] Tautomer enumeration stopped at 448 tautomers: max transforms reached
+[05:11:36] Tautomer enumeration stopped at 607 tautomers: max transforms reached
+[05:11:36] Tautomer enumeration stopped at 424 tautomers: max transforms reached
+[05:11:36] Tautomer enumeration stopped at 424 tautomers: max transforms reached
+[05:11:37] Can't kekulize mol.  Unkekulized atoms: 18 19 35
+[05:11:37] Can't kekulize mol.  Unkekulized atoms: 18 19 35
+[05:11:37] Can't kekulize mol.  Unkekulized atoms: 18 35 36
+[05:11:37] Can't kekulize mol.  Unkekulized atoms: 18 35 36
+[05:11:37] Tautomer enumeration stopped at 741 tautomers: max transforms reached
+[05:11:37] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:39] Tautomer enumeration stopped at 371 tautomers: max transforms reached
+[05:11:39] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:11:39] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:11:39] Tautomer enumeration stopped at 257 tautomers: max transforms reached
+[05:11:39] Tautomer enumeration stopped at 651 tautomers: max transforms reached
+[05:11:40] Tautomer enumeration stopped at 846 tautomers: max transforms reached
+[05:11:40] Tautomer enumeration stopped at 290 tautomers: max transforms reached
+[05:11:40] Tautomer enumeration stopped at 285 tautomers: max transforms reached
+[05:11:40] Can't kekulize mol.  Unkekulized atoms: 5 10 15 16 19 22
+[05:11:41] Tautomer enumeration stopped at 358 tautomers: max transforms reached
+[05:11:42] Tautomer enumeration stopped at 412 tautomers: max transforms reached
+[05:11:42] Tautomer enumeration stopped at 531 tautomers: max transforms reached
+[05:11:43] Can't kekulize mol.  Unkekulized atoms: 23 27
+[05:11:43] Can't kekulize mol.  Unkekulized atoms: 23 27
+[05:11:43] Can't kekulize mol.  Unkekulized atoms: 23 27
+[05:11:43] Can't kekulize mol.  Unkekulized atoms: 23 27
+[05:11:43] Can't kekulize mol.  Unkekulized atoms: 23 27
+[05:11:43] Can't kekulize mol.  Unkekulized atoms: 23 27
+[05:11:43] Tautomer enumeration stopped at 207 tautomers: max transforms reached
+[05:11:44] Tautomer enumeration stopped at 555 tautomers: max transforms reached
+[05:11:44] Tautomer enumeration stopped at 255 tautomers: max transforms reached
+[05:11:44] Tautomer enumeration stopped at 243 tautomers: max transforms reached
+[05:11:44] Tautomer enumeration stopped at 243 tautomers: max transforms reached
+[05:11:45] Tautomer enumeration stopped at 809 tautomers: max transforms reached
+[05:11:46] Tautomer enumeration stopped at 313 tautomers: max transforms reached
+[05:11:46] Tautomer enumeration stopped at 391 tautomers: max transforms reached
+[05:11:46] Tautomer enumeration stopped at 314 tautomers: max transforms reached
+[05:11:46] Tautomer enumeration stopped at 364 tautomers: max transforms reached
+[05:11:46] Tautomer enumeration stopped at 244 tautomers: max transforms reached
+[05:11:46] Tautomer enumeration stopped at 393 tautomers: max transforms reached
+[05:11:47] Tautomer enumeration stopped at 420 tautomers: max transforms reached
+[05:11:47] Tautomer enumeration stopped at 269 tautomers: max transforms reached
+[05:11:47] Tautomer enumeration stopped at 476 tautomers: max transforms reached
+[05:11:47] Tautomer enumeration stopped at 435 tautomers: max transforms reached
+[05:11:47] Tautomer enumeration stopped at 350 tautomers: max transforms reached
+[05:11:48] Tautomer enumeration stopped at 351 tautomers: max transforms reached
+[05:11:48] Tautomer enumeration stopped at 351 tautomers: max transforms reached
+[05:11:48] Tautomer enumeration stopped at 350 tautomers: max transforms reached
+[05:11:48] Tautomer enumeration stopped at 350 tautomers: max transforms reached
+[05:11:49] Tautomer enumeration stopped at 408 tautomers: max transforms reached
+[05:11:49] Tautomer enumeration stopped at 208 tautomers: max transforms reached
+[05:11:50] Tautomer enumeration stopped at 896 tautomers: max transforms reached
+[05:11:51] Can't kekulize mol.  Unkekulized atoms: 28 32
+[05:11:52] Can't kekulize mol.  Unkekulized atoms: 8 19 20 21 28
+[05:11:52] Can't kekulize mol.  Unkekulized atoms: 8 19 20 21 28
+[05:11:52] Can't kekulize mol.  Unkekulized atoms: 8 19 20 21 28
+[05:11:52] Can't kekulize mol.  Unkekulized atoms: 5 9
+[05:11:52] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:11:52] Tautomer enumeration stopped at 325 tautomers: max transforms reached
+[05:11:53] Tautomer enumeration stopped at 933 tautomers: max transforms reached
+[05:11:54] Tautomer enumeration stopped at 905 tautomers: max transforms reached
+[05:11:54] Tautomer enumeration stopped at 316 tautomers: max transforms reached
+[05:11:54] Tautomer enumeration stopped at 306 tautomers: max transforms reached
+[05:11:55] Tautomer enumeration stopped at 367 tautomers: max transforms reached
+[05:11:55] Tautomer enumeration stopped at 187 tautomers: max transforms reached
+[05:11:55] Tautomer enumeration stopped at 190 tautomers: max transforms reached
+[05:11:56] Tautomer enumeration stopped at 387 tautomers: max transforms reached
+[05:11:56] Tautomer enumeration stopped at 278 tautomers: max transforms reached
+[05:11:57] Tautomer enumeration stopped at 377 tautomers: max transforms reached
+[05:11:58] Tautomer enumeration stopped at 162 tautomers: max transforms reached
+[05:11:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:11:59] Tautomer enumeration stopped at 802 tautomers: max transforms reached
+[05:11:59] Tautomer enumeration stopped at 327 tautomers: max transforms reached
+[05:12:00] Tautomer enumeration stopped at 157 tautomers: max transforms reached
+[05:12:00] Tautomer enumeration stopped at 601 tautomers: max transforms reached
+[05:12:00] Can't kekulize mol.  Unkekulized atoms: 14 18
+[05:12:00] Tautomer enumeration stopped at 306 tautomers: max transforms reached
+[05:12:01] Tautomer enumeration stopped at 333 tautomers: max transforms reached
+[05:12:02] Tautomer enumeration stopped at 263 tautomers: max transforms reached
+[05:12:03] Tautomer enumeration stopped at 225 tautomers: max transforms reached
+[05:12:03] Tautomer enumeration stopped at 347 tautomers: max transforms reached
+[05:12:03] Tautomer enumeration stopped at 192 tautomers: max transforms reached
+[05:12:04] Tautomer enumeration stopped at 192 tautomers: max transforms reached
+[05:12:04] Tautomer enumeration stopped at 534 tautomers: max transforms reached
+[05:12:04] Can't kekulize mol.  Unkekulized atoms: 12 16
+[05:12:05] Tautomer enumeration stopped at 424 tautomers: max transforms reached
+[05:12:06] Tautomer enumeration stopped at 165 tautomers: max transforms reached
+[05:12:06] Tautomer enumeration stopped at 428 tautomers: max transforms reached
+[05:12:06] Tautomer enumeration stopped at 335 tautomers: max transforms reached
+[05:12:06] Tautomer enumeration stopped at 335 tautomers: max transforms reached
+[05:12:07] Tautomer enumeration stopped at 607 tautomers: max transforms reached
+[05:12:07] Tautomer enumeration stopped at 239 tautomers: max transforms reached
+[05:12:07] Tautomer enumeration stopped at 250 tautomers: max transforms reached
+[05:12:07] Tautomer enumeration stopped at 290 tautomers: max transforms reached
+[05:12:09] Tautomer enumeration stopped at 225 tautomers: max transforms reached
+[05:12:09] Tautomer enumeration stopped at 299 tautomers: max transforms reached
+[05:12:09] Tautomer enumeration stopped at 194 tautomers: max transforms reached
+[05:12:09] Tautomer enumeration stopped at 230 tautomers: max transforms reached
+[05:12:10] Tautomer enumeration stopped at 462 tautomers: max transforms reached
+[05:12:10] Tautomer enumeration stopped at 205 tautomers: max transforms reached
+[05:12:10] Can't kekulize mol.  Unkekulized atoms: 17 18 25
+[05:12:11] Can't kekulize mol.  Unkekulized atoms: 17 21
+[05:12:11] Can't kekulize mol.  Unkekulized atoms: 17 21
+[05:12:11] Can't kekulize mol.  Unkekulized atoms: 17 21
+[05:12:11] Can't kekulize mol.  Unkekulized atoms: 17 21
+[05:12:11] Can't kekulize mol.  Unkekulized atoms: 17 21
+[05:12:11] Can't kekulize mol.  Unkekulized atoms: 17 21
+[05:12:11] Can't kekulize mol.  Unkekulized atoms: 17 21
+[05:12:12] Tautomer enumeration stopped at 400 tautomers: max transforms reached
+[05:12:12] Tautomer enumeration stopped at 339 tautomers: max transforms reached
+[05:12:12] Can't kekulize mol.  Unkekulized atoms: 7 23
+[05:12:12] Can't kekulize mol.  Unkekulized atoms: 7 23
+[05:12:12] Can't kekulize mol.  Unkekulized atoms: 7 23
+[05:12:12] Tautomer enumeration stopped at 343 tautomers: max transforms reached
+[05:12:13] Tautomer enumeration stopped at 322 tautomers: max transforms reached
+[05:12:13] Tautomer enumeration stopped at 696 tautomers: max transforms reached
+[05:12:14] Tautomer enumeration stopped at 743 tautomers: max transforms reached
+[05:12:14] Tautomer enumeration stopped at 522 tautomers: max transforms reached
+[05:12:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:15] Can't kekulize mol.  Unkekulized atoms: 10 14 15 16
+[05:12:16] Tautomer enumeration stopped at 322 tautomers: max transforms reached
+[05:12:16] Tautomer enumeration stopped at 262 tautomers: max transforms reached
+[05:12:18] Tautomer enumeration stopped at 638 tautomers: max transforms reached
+[05:12:18] Can't kekulize mol.  Unkekulized atoms: 7
+[05:12:18] Can't kekulize mol.  Unkekulized atoms: 7
+[05:12:19] Can't kekulize mol.  Unkekulized atoms: 8 9 23 27
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 20 24
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 20 24
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 20 24
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 20 24
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 20 24
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 20 24
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:20] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:21] Tautomer enumeration stopped at 668 tautomers: max transforms reached
+[05:12:21] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:12:21] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:22] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:22] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:23] Tautomer enumeration stopped at 772 tautomers: max transforms reached
+[05:12:23] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:23] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:23] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:23] Tautomer enumeration stopped at 419 tautomers: max transforms reached
+[05:12:23] Can't kekulize mol.  Unkekulized atoms: 3 12
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 3 4 5 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 2 9 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 2 9 10
+[05:12:24] Can't kekulize mol.  Unkekulized atoms: 2 4 5
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6 7
+[05:12:25] Tautomer enumeration stopped at 309 tautomers: max transforms reached
+[05:12:25] Tautomer enumeration stopped at 212 tautomers: max transforms reached
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:25] Tautomer enumeration stopped at 231 tautomers: max transforms reached
+[05:12:25] Can't kekulize mol.  Unkekulized atoms: 2 5 9
+[05:12:26] Tautomer enumeration stopped at 337 tautomers: max transforms reached
+[05:12:26] Tautomer enumeration stopped at 426 tautomers: max transforms reached
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 1 2 14
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 11
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 6 7 19
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 6 7 18
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:26] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:26] Tautomer enumeration stopped at 555 tautomers: max transforms reached
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 16
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 5 6 17
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 17
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 5 6 27
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 27
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 27
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 5 6 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 5 6 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 5 6 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 5 6 28
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 28
+[05:12:27] Tautomer enumeration stopped at 187 tautomers: max transforms reached
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 5 6 13
+[05:12:27] Can't kekulize mol.  Unkekulized atoms: 2 13
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 1 2 3 5 6 8 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 1 2 3 5 6 7 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 5 6 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 5 6 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 5 6 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 5 6 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 18 22
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 6 10
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 6 10
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 6 10
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 1 2 9
+[05:12:28] Can't kekulize mol.  Unkekulized atoms: 1 2 16
+[05:12:29] Tautomer enumeration stopped at 607 tautomers: max transforms reached
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 18
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 16
+[05:12:29] Can't kekulize mol.  Unkekulized atoms: 2 16
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 15 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 15 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 15 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 15 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 15 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 15 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 15 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 17 18 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 16 17 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 14 15 16
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 13 14 16
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 18 19 20
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 17 18 20
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 17
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 18
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 12
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 16
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 18 19 20
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 17 18 20
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 22 23 24
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 21 22 24
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 18 19 20
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 17 18 20
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 16
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 16
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 17
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 13
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 6 10
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 6 10
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 6 10
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 6 10
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 6 10
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 19
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 14
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 12
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 12
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 12
+[05:12:30] Can't kekulize mol.  Unkekulized atoms: 2 15
+[05:12:30] Tautomer enumeration stopped at 294 tautomers: max transforms reached
+[05:12:31] Tautomer enumeration stopped at 346 tautomers: max transforms reached
+[05:12:31] Tautomer enumeration stopped at 517 tautomers: max transforms reached
+[05:12:31] Tautomer enumeration stopped at 402 tautomers: max transforms reached
+[05:12:31] Tautomer enumeration stopped at 473 tautomers: max transforms reached
+[05:12:32] Tautomer enumeration stopped at 469 tautomers: max transforms reached
+[05:12:32] Tautomer enumeration stopped at 415 tautomers: max transforms reached
+[05:12:32] Tautomer enumeration stopped at 841 tautomers: max transforms reached
+[05:12:33] Tautomer enumeration stopped at 188 tautomers: max transforms reached
+[05:12:33] Tautomer enumeration stopped at 880 tautomers: max transforms reached
+[05:12:33] Tautomer enumeration stopped at 189 tautomers: max transforms reached
+[05:12:33] Tautomer enumeration stopped at 208 tautomers: max transforms reached
+[05:12:33] Tautomer enumeration stopped at 208 tautomers: max transforms reached
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 3 5
+[05:12:33] Can't kekulize mol.  Unkekulized atoms: 2 5 6
+[05:12:33] Tautomer enumeration stopped at 531 tautomers: max transforms reached
+[05:12:34] Tautomer enumeration stopped at 480 tautomers: max transforms reached
+[05:12:34] Tautomer enumeration stopped at 220 tautomers: max transforms reached
+[05:12:34] Tautomer enumeration stopped at 410 tautomers: max transforms reached
+[05:12:34] Can't kekulize mol.  Unkekulized atoms: 2 6
+[05:12:34] Tautomer enumeration stopped at 388 tautomers: max transforms reached
+[05:12:34] Tautomer enumeration stopped at 321 tautomers: max transforms reached
+[05:12:34] Tautomer enumeration stopped at 247 tautomers: max transforms reached
+[05:12:35] Tautomer enumeration stopped at 252 tautomers: max transforms reached
+[05:12:35] Tautomer enumeration stopped at 508 tautomers: max transforms reached
+[05:12:35] Can't kekulize mol.  Unkekulized atoms: 2 3 25
+[05:12:35] Can't kekulize mol.  Unkekulized atoms: 2 3 25
+[05:12:35] Can't kekulize mol.  Unkekulized atoms: 2 3 20
+[05:12:35] Tautomer enumeration stopped at 806 tautomers: max transforms reached
+[05:12:35] Tautomer enumeration stopped at 834 tautomers: max transforms reached
+[05:12:36] Tautomer enumeration stopped at 549 tautomers: max transforms reached
+[05:12:36] Tautomer enumeration stopped at 689 tautomers: max transforms reached
+[05:12:36] Tautomer enumeration stopped at 629 tautomers: max transforms reached
+[05:12:36] Tautomer enumeration stopped at 629 tautomers: max transforms reached
+[05:12:37] Tautomer enumeration stopped at 179 tautomers: max transforms reached
+[05:12:37] Can't kekulize mol.  Unkekulized atoms: 2 3 4 20
+[05:12:37] Can't kekulize mol.  Unkekulized atoms: 2 3 4 20
+[05:12:37] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 17
+[05:12:37] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 17
+[05:12:37] Tautomer enumeration stopped at 170 tautomers: max transforms reached
+[05:12:37] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:12:38] Can't kekulize mol.  Unkekulized atoms: 11 15
+[05:12:38] Can't kekulize mol.  Unkekulized atoms: 18 19 21
+[05:12:38] Can't kekulize mol.  Unkekulized atoms: 18 19 21
+[05:12:38] Can't kekulize mol.  Unkekulized atoms: 18 21 22
+[05:12:38] Can't kekulize mol.  Unkekulized atoms: 18 21 22
+[05:12:39] Can't kekulize mol.  Unkekulized atoms: 2 3 4
+[05:12:39] Can't kekulize mol.  Unkekulized atoms: 2 3 4
+[05:12:39] Can't kekulize mol.  Unkekulized atoms: 2 3 4
+[05:12:39] Can't kekulize mol.  Unkekulized atoms: 7 8 24
+[05:12:39] Can't kekulize mol.  Unkekulized atoms: 7 8 24
+[05:12:39] Can't kekulize mol.  Unkekulized atoms: 7 8 24
+[05:12:39] Can't kekulize mol.  Unkekulized atoms: 7 11
+[05:12:40] Can't kekulize mol.  Unkekulized atoms: 14 18 19 20
+[05:12:40] Can't kekulize mol.  Unkekulized atoms: 14 18 19 20
+[05:12:40] Can't kekulize mol.  Unkekulized atoms: 14 18 19 20
+[05:12:41] Can't kekulize mol.  Unkekulized atoms: 2 3 4
+[05:12:41] Tautomer enumeration stopped at 594 tautomers: max transforms reached
+[05:12:42] Tautomer enumeration stopped at 281 tautomers: max transforms reached
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 10 11 12
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 10 11 12
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 10 11 12
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 10 11 12
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 10 11 12
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 10 11 12
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 7 25
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 7 25
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 7 25
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 7 25
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 7 25
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 7 25
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 2 3 4 5 6 7 25
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:12:42] Can't kekulize mol.  Unkekulized atoms: 13 17
+[05:12:42] Tautomer enumeration stopped at 555 tautomers: max transforms reached
+[05:12:43] Tautomer enumeration stopped at 324 tautomers: max transforms reached
+[05:12:43] Tautomer enumeration stopped at 479 tautomers: max transforms reached
+[05:12:43] Can't kekulize mol.  Unkekulized atoms: 2 4 5 25 26 27
+[05:12:43] Can't kekulize mol.  Unkekulized atoms: 2 4 5 25 26 27
+[05:12:44] Can't kekulize mol.  Unkekulized atoms: 2 30
+[05:12:44] Can't kekulize mol.  Unkekulized atoms: 2 25
+[05:12:44] Can't kekulize mol.  Unkekulized atoms: 2 25
+[05:12:44] Can't kekulize mol.  Unkekulized atoms: 2 4 5 6 7 8 9 14
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 21
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 21
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 22
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 20
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 20
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 10
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 11
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 17
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 3 17
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 1 5
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 1 5
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 1 5
+[05:12:45] Can't kekulize mol.  Unkekulized atoms: 1 5
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 10
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 8
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 8
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:46] Can't kekulize mol.  Unkekulized atoms: 3 13
+[05:12:46] Tautomer enumeration stopped at 517 tautomers: max transforms reached
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 8
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 11 22
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 6 8 12
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 6 8 12
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 6 8 12
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 19 20 29
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 19 20 29
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 19 20 29
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 19 20 29
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 6 7 11
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 6 7 11
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 6 7 11
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 6 7 11
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 4 5 6 7 11
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 7
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 5 7 12
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 5 7 12
+[05:12:47] Can't kekulize mol.  Unkekulized atoms: 3 5 6 10
+[05:12:48] Can't kekulize mol.  Unkekulized atoms: 3 28
+[05:12:48] Can't kekulize mol.  Unkekulized atoms: 3 28
+[05:12:48] Can't kekulize mol.  Unkekulized atoms: 3 19
+[05:12:48] Can't kekulize mol.  Unkekulized atoms: 3 18
+[05:12:52] Tautomer enumeration stopped at 696 tautomers: max transforms reached
+[05:12:53] Tautomer enumeration stopped at 345 tautomers: max transforms reached
+[05:12:53] Tautomer enumeration stopped at 596 tautomers: max transforms reached
+[05:12:54] Tautomer enumeration stopped at 215 tautomers: max transforms reached
+[05:12:54] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:55] Tautomer enumeration stopped at 254 tautomers: max transforms reached
+[05:12:56] Tautomer enumeration stopped at 217 tautomers: max transforms reached
+[05:12:56] Tautomer enumeration stopped at 741 tautomers: max transforms reached
+[05:12:56] Tautomer enumeration stopped at 311 tautomers: max transforms reached
+[05:12:56] Tautomer enumeration stopped at 209 tautomers: max transforms reached
+[05:12:57] Tautomer enumeration stopped at 287 tautomers: max transforms reached
+[05:12:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:57] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:58] Tautomer enumeration stopped at 342 tautomers: max transforms reached
+[05:12:58] Tautomer enumeration stopped at 222 tautomers: max transforms reached
+[05:12:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:59] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:12:59] Tautomer enumeration stopped at 248 tautomers: max transforms reached
+[05:13:00] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:00] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:01] Tautomer enumeration stopped at 875 tautomers: max transforms reached
+[05:13:02] Tautomer enumeration stopped at 229 tautomers: max transforms reached
+[05:13:02] Tautomer enumeration stopped at 162 tautomers: max transforms reached
+[05:13:03] Tautomer enumeration stopped at 162 tautomers: max transforms reached
+[05:13:03] Tautomer enumeration stopped at 164 tautomers: max transforms reached
+[05:13:04] Tautomer enumeration stopped at 402 tautomers: max transforms reached
+[05:13:04] Tautomer enumeration stopped at 342 tautomers: max transforms reached
+[05:13:04] Tautomer enumeration stopped at 355 tautomers: max transforms reached
+[05:13:05] Tautomer enumeration stopped at 473 tautomers: max transforms reached
+[05:13:05] Tautomer enumeration stopped at 474 tautomers: max transforms reached
+[05:13:05] Tautomer enumeration stopped at 458 tautomers: max transforms reached
+[05:13:05] Tautomer enumeration stopped at 159 tautomers: max transforms reached
+[05:13:06] Tautomer enumeration stopped at 196 tautomers: max transforms reached
+[05:13:06] Tautomer enumeration stopped at 226 tautomers: max transforms reached
+[05:13:06] Tautomer enumeration stopped at 427 tautomers: max transforms reached
+[05:13:07] Tautomer enumeration stopped at 219 tautomers: max transforms reached
+[05:13:07] Tautomer enumeration stopped at 224 tautomers: max transforms reached
+[05:13:07] Tautomer enumeration stopped at 502 tautomers: max transforms reached
+[05:13:07] Tautomer enumeration stopped at 279 tautomers: max transforms reached
+[05:13:08] Tautomer enumeration stopped at 226 tautomers: max transforms reached
+[05:13:08] Tautomer enumeration stopped at 328 tautomers: max transforms reached
+[05:13:08] Tautomer enumeration stopped at 192 tautomers: max transforms reached
+[05:13:08] Tautomer enumeration stopped at 424 tautomers: max transforms reached
+[05:13:08] Tautomer enumeration stopped at 248 tautomers: max transforms reached
+[05:13:09] Tautomer enumeration stopped at 482 tautomers: max transforms reached
+[05:13:09] Tautomer enumeration stopped at 428 tautomers: max transforms reached
+[05:13:09] Tautomer enumeration stopped at 428 tautomers: max transforms reached
+[05:13:10] Tautomer enumeration stopped at 269 tautomers: max transforms reached
+[05:13:10] Tautomer enumeration stopped at 224 tautomers: max transforms reached
+[05:13:10] Tautomer enumeration stopped at 599 tautomers: max transforms reached
+[05:13:11] Tautomer enumeration stopped at 611 tautomers: max transforms reached
+[05:13:11] Tautomer enumeration stopped at 614 tautomers: max transforms reached
+[05:13:13] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:13:13] Can't kekulize mol.  Unkekulized atoms: 4 8
+[05:13:13] Tautomer enumeration stopped at 312 tautomers: max transforms reached
+[05:13:14] Tautomer enumeration stopped at 203 tautomers: max transforms reached
+[05:13:18] Tautomer enumeration stopped at 452 tautomers: max transforms reached
+[05:13:18] Tautomer enumeration stopped at 441 tautomers: max transforms reached
+[05:13:19] Tautomer enumeration stopped at 630 tautomers: max transforms reached
+[05:13:19] Tautomer enumeration stopped at 196 tautomers: max transforms reached
+[05:13:19] Tautomer enumeration stopped at 196 tautomers: max transforms reached
+[05:13:19] Tautomer enumeration stopped at 651 tautomers: max transforms reached
+[05:13:20] Tautomer enumeration stopped at 210 tautomers: max transforms reached
+[05:13:20] Tautomer enumeration stopped at 249 tautomers: max transforms reached
+[05:13:20] Tautomer enumeration stopped at 317 tautomers: max transforms reached
+[05:13:21] Tautomer enumeration stopped at 247 tautomers: max transforms reached
+[05:13:21] Tautomer enumeration stopped at 166 tautomers: max transforms reached
+[05:13:21] Tautomer enumeration stopped at 164 tautomers: max transforms reached
+[05:13:21] Tautomer enumeration stopped at 164 tautomers: max transforms reached
+[05:13:22] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:22] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:23] Can't kekulize mol.  Unkekulized atoms: 7 10 11 24 25 27
+[05:13:23] Can't kekulize mol.  Unkekulized atoms: 7 10 11 24 25 27
+[05:13:23] Can't kekulize mol.  Unkekulized atoms: 7 10 11 24 25 27
+[05:13:23] Can't kekulize mol.  Unkekulized atoms: 7 10 11 24 25 27
+[05:13:23] Tautomer enumeration stopped at 215 tautomers: max transforms reached
+[05:13:23] Tautomer enumeration stopped at 352 tautomers: max transforms reached
+[05:13:24] Tautomer enumeration stopped at 453 tautomers: max transforms reached
+[05:13:24] Can't kekulize mol.  Unkekulized atoms: 4 16 18 19 20 21
+[05:13:24] Tautomer enumeration stopped at 312 tautomers: max transforms reached
+[05:13:25] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:26] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:26] Tautomer enumeration stopped at 633 tautomers: max transforms reached
+[05:13:26] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:27] Tautomer enumeration stopped at 919 tautomers: max transforms reached
+[05:13:27] Tautomer enumeration stopped at 918 tautomers: max transforms reached
+[05:13:28] Tautomer enumeration stopped at 920 tautomers: max transforms reached
+[05:13:28] Tautomer enumeration stopped at 920 tautomers: max transforms reached
+[05:13:28] Tautomer enumeration stopped at 690 tautomers: max transforms reached
+[05:13:28] Tautomer enumeration stopped at 732 tautomers: max transforms reached
+[05:13:29] Tautomer enumeration stopped at 302 tautomers: max transforms reached
+[05:13:29] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:30] Tautomer enumeration stopped at 311 tautomers: max transforms reached
+[05:13:30] Tautomer enumeration stopped at 245 tautomers: max transforms reached
+[05:13:31] Tautomer enumeration stopped at 334 tautomers: max transforms reached
+[05:13:31] Tautomer enumeration stopped at 407 tautomers: max transforms reached
+[05:13:32] Tautomer enumeration stopped at 449 tautomers: max transforms reached
+[05:13:33] Tautomer enumeration stopped at 265 tautomers: max transforms reached
+[05:13:34] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:35] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:37] Tautomer enumeration stopped at 332 tautomers: max transforms reached
+[05:13:37] Tautomer enumeration stopped at 417 tautomers: max transforms reached
+[05:13:37] Tautomer enumeration stopped at 331 tautomers: max transforms reached
+[05:13:37] Tautomer enumeration stopped at 354 tautomers: max transforms reached
+[05:13:38] Tautomer enumeration stopped at 397 tautomers: max transforms reached
+[05:13:38] Tautomer enumeration stopped at 504 tautomers: max transforms reached
+[05:13:38] Tautomer enumeration stopped at 195 tautomers: max transforms reached
+[05:13:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:39] Tautomer enumeration stopped at 396 tautomers: max transforms reached
+[05:13:40] Tautomer enumeration stopped at 429 tautomers: max transforms reached
+[05:13:40] Tautomer enumeration stopped at 379 tautomers: max transforms reached
+[05:13:40] Tautomer enumeration stopped at 273 tautomers: max transforms reached
+[05:13:40] Tautomer enumeration stopped at 409 tautomers: max transforms reached
+[05:13:40] Tautomer enumeration stopped at 302 tautomers: max transforms reached
+[05:13:41] Tautomer enumeration stopped at 194 tautomers: max transforms reached
+[05:13:42] Tautomer enumeration stopped at 237 tautomers: max transforms reached
+[05:13:43] Tautomer enumeration stopped at 672 tautomers: max transforms reached
+[05:13:46] Tautomer enumeration stopped at 463 tautomers: max transforms reached
+[05:13:46] Tautomer enumeration stopped at 437 tautomers: max transforms reached
+[05:13:46] Tautomer enumeration stopped at 495 tautomers: max transforms reached
+[05:13:47] Tautomer enumeration stopped at 907 tautomers: max transforms reached
+[05:13:47] Tautomer enumeration stopped at 786 tautomers: max transforms reached
+[05:13:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[05:13:48] Tautomer enumeration stopped at 841 tautomers: max transforms reached
+[05:13:48] Tautomer enumeration stopped at 628 tautomers: max transforms reached
+[05:13:48] Tautomer enumeration stopped at 878 tautomers: max transforms reached
+[05:13:48] Tautomer enumeration stopped at 458 tautomers: max transforms reached
+[05:13:49] Tautomer enumeration stopped at 477 tautomers: max transforms reached
+[05:13:49] Tautomer enumeration stopped at 509 tautomers: max transforms reached
+[05:13:49] Tautomer enumeration stopped at 307 tautomers: max transforms reached
+[05:13:50] Tautomer enumeration stopped at 796 tautomers: max transforms reached
+[05:13:50] Tautomer enumeration stopped at 857 tautomers: max transforms reached
+[05:13:50] Tautomer enumeration stopped at 577 tautomers: max transforms reached
+[05:13:50] Tautomer enumeration stopped at 303 tautomers: max transforms reached
+[05:13:51] Tautomer enumeration stopped at 180 tautomers: max transforms reached
+[05:13:51] Tautomer enumeration stopped at 303 tautomers: max transforms reached
+[05:13:51] Tautomer enumeration stopped at 180 tautomers: max transforms reached
+[05:13:51] Tautomer enumeration stopped at 428 tautomers: max transforms reached
+[05:13:52] Tautomer enumeration stopped at 344 tautomers: max transforms reached
+[05:13:52] Tautomer enumeration stopped at 239 tautomers: max transforms reached
+[05:13:52] Tautomer enumeration stopped at 415 tautomers: max transforms reached
+[05:13:52] Tautomer enumeration stopped at 502 tautomers: max transforms reached
+[05:13:52] Tautomer enumeration stopped at 521 tautomers: max transforms reached
+[05:13:53] Tautomer enumeration stopped at 489 tautomers: max transforms reached
+[05:13:53] Tautomer enumeration stopped at 305 tautomers: max transforms reached
+[05:13:53] Tautomer enumeration stopped at 364 tautomers: max transforms reached
+[05:13:53] Tautomer enumeration stopped at 405 tautomers: max transforms reached
+[05:13:53] Tautomer enumeration stopped at 383 tautomers: max transforms reached
+[05:13:54] Tautomer enumeration stopped at 443 tautomers: max transforms reached
+[05:13:54] Tautomer enumeration stopped at 715 tautomers: max transforms reached
+NP identities 250 | spectra 1184 | unique candidates 49128
+nn1_80                                   MRR 0.3732  top1 0.200
+a144                                     MRR 0.4566  top1 0.304
+a160                                     MRR 0.4392  top1 0.292
+b112                                     MRR 0.4530  top1 0.296
+b120                                     MRR 0.4525  top1 0.288
+--- 0.5/0.5 z blends (paired vs the better single) ---
+nn1_80 + a144: MRR 0.4414 top1 0.272 | vs a144 -0.0152 [-0.0427,+0.0114]
+nn1_80 + a160: MRR 0.4375 top1 0.272 | vs a160 -0.0017 [-0.0294,+0.0274]
+nn1_80 + b112: MRR 0.4551 top1 0.288 | vs b112 +0.0021 [-0.0285,+0.0319]
+nn1_80 + b120: MRR 0.4477 top1 0.272 | vs b120 -0.0047 [-0.0339,+0.0251]
+a144 + a160: MRR 0.4514 top1 0.300 | vs a144 -0.0052 [-0.0252,+0.0149]
+a144 + b112: MRR 0.4834 top1 0.328 | vs a144 +0.0267 [+0.0021,+0.0500]
+a144 + b120: MRR 0.4779 top1 0.316 | vs a144 +0.0213 [-0.0041,+0.0469]
+a160 + b112: MRR 0.4852 top1 0.336 | vs b112 +0.0322 [+0.0034,+0.0623]
+a160 + b120: MRR 0.4676 top1 0.304 | vs b120 +0.0151 [-0.0146,+0.0426]
+b112 + b120: MRR 0.4653 top1 0.300 | vs b112 +0.0123 [-0.0084,+0.0332]

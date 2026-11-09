@@ -128,16 +128,21 @@ def main():
             m = Chem.MolFromSmiles(s)
             return m is not None and {a.GetSymbol() for a in m.GetAtoms()} <= ok_el and Chem.GetFormalCharge(m) == 0
         keys = keys[keys.key.map(smi).map(_els)].copy()
-        ref = pd.read_parquet(os.path.join(PROJ, "data", "test.parquet"), columns=["molecule_id", "precursor_mz", "adduct"])
-        ref_nm = (ref.precursor_mz - ref.adduct.map(DELTA)).groupby(ref.molecule_id).median()
-        edges = np.quantile(ref_nm, np.linspace(0, 1, 11)); edges[0], edges[-1] = edges[0] - 1, edges[-1] + 1
-        keys["bin"] = pd.cut(keys.nm, edges, labels=False)
-        keys = keys[keys.bin.notna()].sample(frac=1.0, random_state=0)
-        keys["p"] = ~(keys.in_pool | keys.in_coconut)
-        keys = keys.sort_values(["bin", "p"], kind="stable")
-        print("available per mass decile", keys.groupby("bin").size().to_dict())
-        sel = keys.groupby("bin", group_keys=False).head(int(np.ceil(N / 10)))
-        sel = sel.sample(frac=1.0, random_state=2).head(N)[["key", "in_pool", "in_coconut"]].reset_index(drop=True)
+        if TAG == "R3":                                    # only queries whose answer the pipeline's candidate pools can hold
+            keys = keys[(keys.in_pool | keys.in_coconut) & (keys.nm <= 600)]
+            sel = keys.sample(frac=1.0, random_state=0).head(N)[["key", "in_pool", "in_coconut"]].reset_index(drop=True)
+            print("R3 keys", len(sel))
+        if TAG == "R2":
+            ref = pd.read_parquet(os.path.join(PROJ, "data", "test.parquet"), columns=["molecule_id", "precursor_mz", "adduct"])
+            ref_nm = (ref.precursor_mz - ref.adduct.map(DELTA)).groupby(ref.molecule_id).median()
+            edges = np.quantile(ref_nm, np.linspace(0, 1, 11)); edges[0], edges[-1] = edges[0] - 1, edges[-1] + 1
+            keys["bin"] = pd.cut(keys.nm, edges, labels=False)
+            keys = keys[keys.bin.notna()].sample(frac=1.0, random_state=0)
+            keys["p"] = ~(keys.in_pool | keys.in_coconut)
+            keys = keys.sort_values(["bin", "p"], kind="stable")
+            print("available per mass decile", keys.groupby("bin").size().to_dict())
+            sel = keys.groupby("bin", group_keys=False).head(int(np.ceil(N / 10)))
+            sel = sel.sample(frac=1.0, random_state=2).head(N)[["key", "in_pool", "in_coconut"]].reset_index(drop=True)
     rng = np.random.default_rng(20261107)
     sel["molecule_id"] = ["r_" + hashlib.md5(f"{k}{rng.random()}".encode()).hexdigest()[:6] for k in sel.key]
     assert sel.molecule_id.is_unique
@@ -166,7 +171,7 @@ def main():
     print(truth.instrument.value_counts().head(8).to_dict())
     import json, datetime
     sha = hashlib.sha256(open(os.path.join(PANEL, "replay_test.parquet"), "rb").read()).hexdigest()
-    json.dump(dict(panel=f"{TAG}_newlib_not_in_train" + ("" if TAG == "R1" else "_massmatched"), molecules=len(ids), test_sha256=sha,
+    json.dump(dict(panel=f"{TAG}_newlib_not_in_train" + {"R1": "", "R2": "_massmatched", "R3": "_pool_le600"}[TAG], molecules=len(ids), test_sha256=sha,
                    built=datetime.date.today().isoformat(), ce="NCE->eV (NCE*mz/500), unknown->30 eV"),
               open(os.path.join(PANEL, "REPLAY.json"), "w"), indent=1)
     nm = (test.precursor_mz - test.adduct.map(DELTA)).groupby(test.molecule_id).median()

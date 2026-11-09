@@ -201,3 +201,21 @@ labelled panel-এ চালায় (commit run, কোনো submission ন�
 - Notebook: `experiment/RP1_eb2_replay_newlib.ipynb` (`work/rp/build_rp_nb.py`)। Frozen cell 30-এ smoke switch-এর মতো
   `COMP` replay folder-এ বসানো হয়; `CASMI_REPLAY_DIR` থাকলে `IS_RERUN` হয় True।
 - Evaluation: `work/rp/eval_rp.py experiment/runs/rp1`।
+
+## 10. 2026-11-08: replay বন্ধ, single-knob probe, neural NP holdout
+
+- **Replay (RP2–RP4):** সব panel leaked। RP3 (pool ≤600 Da) MRR 0.75, RP4 (np-examples, train row বাদ দিয়ে) MRR 0.93, অথচ LB 0.48।
+  জানা ৫টা LB জোড়ার সাথে concordance দুটোতেই 1/5। Replay দিয়ে tuning বন্ধ (`work/rp/concord_rp.py`)।
+- **LB probe (EB2-এর ওপর, একটা করে পরিবর্তন):**
+
+| # | পরিবর্তন | LB |
+|---|---|---|
+| ED1 | RP3-tuned (W_NEUR 0.5, OFFSET 6, MASS_W 0, CUSTOM leader) | 0.469 |
+| ED2 | W_NEUR 0.75 → 1.0 | 0.478 |
+| ED3 | NP_W 0.02 → 0.12 | 0.481 |
+| ED4 | SPEC_W 0.05 → 0.10 | 0.481 |
+| ED5 | LIB_HIT_GATE 0.87 → 0.78 | 0.481 |
+| ED6 | POP_W 0.10 → 0.05 | 0.480 |
+
+  Final layer শেষ: কোনো knob noise-এর বাইরে যায় না।
+- **NN1 (চলছে):** sanpier v1 মাত্র 16 epoch train হয়েছিল, আর তখনও উন্নতি হচ্ছিল। কিন্তু busyaprime-এর e1 → e3-এ long-trained model random holdout-এ ভালো হলেও (0.484 → 0.718) LB-তে খারাপ হয়েছে (0.472 → 0.453)। NN1 একই recipe-তে np-examples (250 timsTOF NP) সম্পূর্ণ বাদ রেখে train করে, আর প্রতি epoch-এ random holdout আর NP holdout মাপে। NP curve আগে peak করলে LB-র সাথে মিলবে, তখন এটা neural model-এর জন্য leak-মুক্ত, test-এর মতো validation হবে (`work/nn/build_nn1.py`)।

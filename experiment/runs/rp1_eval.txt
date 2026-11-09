@@ -1,0 +1,13 @@
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/rp/eval_rp.py:51: RuntimeWarning: Mean of empty slice.
+  return dict(n=len(r), mrr=round(float(rr.mean()), 4), top1=round(float((r == 1).mean()), 3), hit25=round(float((r > 0).mean()), 3))
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/.venv/lib/python3.9/site-packages/numpy/_core/_methods.py:140: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret / rcount
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/rp/eval_rp.py:51: RuntimeWarning: Mean of empty slice.
+  return dict(n=len(r), mrr=round(float(rr.mean()), 4), top1=round(float((r == 1).mean()), 3), hit25=round(float((r > 0).mean()), 3))
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/.venv/lib/python3.9/site-packages/numpy/_core/_methods.py:140: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret / rcount
+                   file  n  mrr  top1  hit25
+baseline_submission.csv  0  NaN   NaN    NaN
+         submission.csv  0  NaN   NaN    NaN
+
+== submission.csv by subgroup ==

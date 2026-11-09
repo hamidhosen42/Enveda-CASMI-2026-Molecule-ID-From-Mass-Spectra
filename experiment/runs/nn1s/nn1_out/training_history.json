@@ -1,0 +1,29 @@
+[
+  {
+    "epoch": 1,
+    "loss": 5.0615306973457335,
+    "steps": 40,
+    "seconds": 3.535339095999916,
+    "partial_epoch": false,
+    "diagnostic_mrr25": 0.024696438296003514,
+    "top1": 0.0072
+  },
+  {
+    "epoch": 2,
+    "loss": 4.838542842864991,
+    "steps": 40,
+    "seconds": 1.2799610099998517,
+    "partial_epoch": false,
+    "diagnostic_mrr25": 0.028858498690851633,
+    "top1": 0.0112
+  },
+  {
+    "epoch": 3,
+    "loss": 4.677353000640869,
+    "steps": 40,
+    "seconds": 1.3161375390000103,
+    "partial_epoch": false,
+    "diagnostic_mrr25": 0.029891926839108157,
+    "top1": 0.0128
+  }
+]

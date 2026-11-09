@@ -1,0 +1,33 @@
+                          file  n    mrr  top1  hit25
+       baseline_submission.csv 40 0.9583 0.925    1.0
+   submission_e004_control.csv 40 0.9583 0.925    1.0
+   submission_e006_control.csv 40 0.9583 0.925    1.0
+      submission_reference.csv 40 0.9583 0.925    1.0
+   submission_baseline0465.csv 40 0.9542 0.925    1.0
+    variants/submission_V0.csv 40 0.9542 0.925    1.0
+     submission_public0466.csv 40 0.9500 0.925    1.0
+    variants/submission_V1.csv 40 0.9500 0.925    1.0
+    variants/submission_V2.csv 40 0.9458 0.925    1.0
+    variants/submission_V3.csv 40 0.9458 0.925    1.0
+     submission_control_V2.csv 40 0.9432 0.925    1.0
+variants/submission_CUSTOM.csv 40 0.9432 0.925    1.0
+    variants/submission_V4.csv 40 0.9411 0.925    1.0
+                submission.csv 40 0.9258 0.875    1.0
+
+== submission.csv by subgroup ==
+  in_pool=False: {'n': 2, 'mrr': 1.0, 'top1': 1.0, 'hit25': 1.0}
+  in_pool=True: {'n': 38, 'mrr': 0.9219, 'top1': 0.868, 'hit25': 1.0}
+  in_coconut=False: {'n': 40, 'mrr': 0.9258, 'top1': 0.875, 'hit25': 1.0}
+  src=np-examples: {'n': 40, 'mrr': 0.9258, 'top1': 0.875, 'hit25': 1.0}
+
+truth present in stage lists: {'prefusion': np.float64(1.0), 'engine2': np.float64(1.0), 'pubchem': np.float64(0.0), 'base_tail': np.float64(1.0), 'fusion_overflow': np.float64(0.0)}
+evidence columns: ['molecule_id', 'smiles', 'metric_key', 'baseline_rank', 'processed', 'library_max', 'proxy_gl', 'ice', 'gl', 'main_rank', 'prefusion_rank', 'engine2_rank', 'pubchem_rank']
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/none'
+R4 train rewritten: kept 2482825 dropped 56783
+R4 panel: molecules 243 | spectra 1139 | excluded IK14 250
+REPLAY {'panel': 'R4', 'molecules': 243} | molecules 40 | frozen patched c66fa09cf58f
+"status": "ok", "n_mols": 40, "n_mols_scored": 35
+"status": "ok", "n_mols": 35, "n_mols_scored": 35
+"status": "ok", "n_mols": 40, "n_mols_scored": 35
+"status": "ok", "n_mols": 35, "n_mols_scored": 35

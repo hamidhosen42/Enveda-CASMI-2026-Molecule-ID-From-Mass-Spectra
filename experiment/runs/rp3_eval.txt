@@ -1,0 +1,31 @@
+                          file  n    mrr  top1  hit25
+       baseline_submission.csv 80 0.5338 0.388  0.863
+      submission_reference.csv 80 0.4969 0.388  0.713
+   submission_e006_control.csv 80 0.4878 0.375  0.700
+   submission_e004_control.csv 80 0.4851 0.375  0.700
+   submission_baseline0465.csv 80 0.4808 0.375  0.688
+    variants/submission_V0.csv 80 0.4808 0.375  0.688
+     submission_public0466.csv 80 0.4776 0.375  0.688
+    variants/submission_V1.csv 80 0.4776 0.375  0.688
+    variants/submission_V2.csv 80 0.4697 0.375  0.688
+    variants/submission_V3.csv 80 0.4697 0.375  0.688
+                submission.csv 80 0.4679 0.362  0.688
+     submission_control_V2.csv 80 0.4649 0.375  0.688
+variants/submission_CUSTOM.csv 80 0.4649 0.375  0.688
+    variants/submission_V4.csv 80 0.4605 0.375  0.688
+
+== submission.csv by subgroup ==
+  in_pool=False: {'n': 16, 'mrr': 0.0, 'top1': 0.0, 'hit25': 0.0}
+  in_pool=True: {'n': 64, 'mrr': 0.5848, 'top1': 0.453, 'hit25': 0.859}
+  in_coconut=False: {'n': 5, 'mrr': 0.0, 'top1': 0.0, 'hit25': 0.0}
+  in_coconut=True: {'n': 75, 'mrr': 0.4991, 'top1': 0.387, 'hit25': 0.733}
+  src=gnps: {'n': 50, 'mrr': 0.3302, 'top1': 0.2, 'hit25': 0.62}
+  src=massbank: {'n': 30, 'mrr': 0.6972, 'top1': 0.633, 'hit25': 0.8}
+
+truth present in stage lists: {'prefusion': np.float64(0.675), 'engine2': np.float64(0.862), 'pubchem': np.float64(0.0), 'base_tail': np.float64(0.712), 'fusion_overflow': np.float64(0.0)}
+evidence columns: ['molecule_id', 'smiles', 'metric_key', 'baseline_rank', 'processed', 'library_max', 'proxy_gl', 'ice', 'gl', 'main_rank', 'prefusion_rank', 'engine2_rank', 'pubchem_rank']
+default params reproduce 80/80 final lists
+"status": "ok", "n_mols": 80, "n_mols_scored": 65
+"status": "ok", "n_mols": 62, "n_mols_scored": 62
+"status": "ok", "n_mols": 80, "n_mols_scored": 65
+"status": "ok", "n_mols": 62, "n_mols_scored": 62

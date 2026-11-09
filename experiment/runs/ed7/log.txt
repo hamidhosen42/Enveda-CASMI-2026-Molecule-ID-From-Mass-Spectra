@@ -1,0 +1,83 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+974 public notebooks, 678 with a score, 279 of those below 0.4 not drawn
+8 modules and the pinned pipeline source ready (0.37 MB)
+Fragment source: eeacdcf0afb1
+в–¶ Official RDKit wheel
+Official-metric RDKit: 2026.03.3
+  done in 3 s
+ED NN BUNDLE /kaggle/working/nn_bundle | from /kaggle/input/datasets/hosen42/casmi26-nn1-ep080/nn1_ep080.pt | replaces /kaggle/input/datasets/sanpier/casmi-spectrum-model-v1/casmi_spectrum_model_v1
+OURS model sha256 c08d2101154d0578 from /kaggle/input/datasets/bgunshui/casmi26-scorer-v2-model | candidates ['/kaggle/input/datasets/bgunshui/casmi26-scorer-v2-model/final_model.pt']
+OURS BUNDLE READY: ['config.json', 'config_used.json', 'features.py', 'final_model.pt', 'model.py'] from /kaggle/input/datasets/bgunshui/casmi26-scorer-v2-model
+в–¶ Public 0.465 pipeline
+  вњ“    0.1 min   Documentation prior table                       3 s
+  вњ“    0.4 min   Datasets, priors and wheels                    13 s
+      engine lists 12 585s
+      engine lists 12 592s
+  вњ“   10.2 min   Engine 2 В· two rankers                       592 s
+      pubchem lists 12 704s
+  вњ“   11.9 min   PubChem channel                                99 s
+  вњ“   13.3 min   Engine 1 В· library, pool, spectrum cache       88 s
+  вњ“   13.7 min   Engine 1 В· models and rankers                 24 s
+      errors 0 | popularity re-ranked lists 12
+  вњ“   14.5 min   Engine 1 В· candidate lists                    47 s
+  вњ“   17.1 min   GLACIER + ICEBERG forward models              156 s
+      merge stats {'untouched': 12, 'gentle': 0, 'aggressive': 0, 'no_pc': 0, 'promoted': 0}
+  вњ“   17.2 min   Two-engine fusion                               6 s
+  вњ“   17.3 min   Metric audit and safe tail                      5 s
+  вњ“   17.5 min   Metric-identity fusion                         13 s
+  вњ“   17.6 min   Fragment score gap                              2 s
+  вњ“   17.8 min   Window-40 overlay                              15 s
+      RANK2_OVERLAY {"control_sha256": "1a329efa23e758afcdd33be4a2801c70de0e9aedf450f01897dd465d75dcea3b", "rows": 400, "inserted": 1, "status": "ok", "submission_sha256": "1a329efa23e75
+  вњ“   18.1 min   Execution receipt                              17 s
+  вњ“   18.2 min   Example answer table                            3 s
+      EXPORTED FROZEN FINAL25 688 candidate rows
+  done in 18.3 min
+в–¶ Neural scorer В· final lists
+      NEURAL input failures kept at baseline: 0
+      NEURAL FEATURES (688, 20) final_model.pt
+  done in 10 s
+в–¶ Neural scorer В· final lists
+      NEURAL input failures kept at baseline: 0
+      NEURAL FEATURES (688, 20) final_model.pt
+  done in 10 s
+ENSEMBLE neural = 0.5*z(public) + 0.5*z(ours)
+в–¶ Outside candidates В· collect
+      OUTSIDERS 240 candidates for 12 molecules {"pubchem": 122, "fusion_overflow": 113, "engine2": 4, "main_tail": 1} 2s
+  done in 3 s
+в–¶ Neural scorer В· outside candidates
+      NEURAL input failures kept at baseline: 0
+      NEURAL FEATURES (240, 14) final_model.pt
+  done in 6 s
+V1 rebuilt exactly: the new code reproduces the public 0.466 file row for row.
+Exact V2 control: e9018af0596e7ddd
+PARALLAX REPORT {"control_sha256": "a2bf268a3b543389222bf872e47eba633f8f227ed19c46eca6553d58b36a3260", "submission_sha256": "c7980221b35f72cd04f796484fc42c2f49e0908df3461a98c7fdbdff72b15db3", "rows": 400, "changed_rows": 3, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 4, "time_budget_exceeded": false, "elapsed_seconds": 2.54, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+SUBMISSION READY: /kaggle/working/submission.csv rows 400 control CUSTOM
+EXPERIMENT: {"control_sha256": "a2bf268a3b543389222bf872e47eba633f8f227ed19c46eca6553d58b36a3260", "submission_sha256": "c7980221b35f72cd04f796484fc42c2f49e0908df3461a98c7fdbdff72b15db3", "rows": 400, "changed_rows": 3, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 4, "time_budget_exceeded": false, "elapsed_seconds": 2.54, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+Public provenance-aware reranker: /kaggle/working/parallax_public_provenance.py
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 provenance {'status': 'disabled in this experiment'}
+E-B MASS PRIOR {"status": "on", "center": -0.4, "free": 3.0, "full": 8.0, "w": 0.15, "molecules": 400, "candidates": 688, "penalised": 441, "beyond_5ppm": 434, "lists_touched": 395, "unknown_adducts": []}
+Documentation Prior: loaded 710701 pool records from pool_popularity.csv
+Final layer: outsider fills 0, old leader pinned 0, library-hit molecules 12, POP_W 0.1, NP_W 0.02
+InChIKey14 Deduplication: reclaimed 0 redundant isomer slots!
+Documentation Prior: reordered secondary ranks in 12 / 400 rows.
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 MERGE {"status": "applied", "rows": 400, "merged": 400, "leader_moves": 0, "ranks_reordered": 12, "dedup_swaps": 0, "output_equals_custom": false, "outsider_fills": 0, "old_leader_pinned": 0, "lib_hit_molecules": 12, "output_sha256": "4e16070fcf32edba2776b935e0e8ec43577c770d97943cdafe314703dd1b0c1a"}
+Commit run: the counts cover the 12 visible smoke molecules; the hidden scoring rerun is not shown to anyone.
+spectral_parallax_report.json {"control_sha256": "a2bf268a3b543389222bf872e47eba633f8f227ed19c46eca6553d58b36a3260", "submission_sha256": "c7980221b35f72cd04f796484fc42c2f49e0908df3461a98c7fdbdff72b15db3", "rows": 400, "changed_rows": 3, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 4, "time_budget_exceeded": false, "elapsed_seconds": 2.54, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+merge_report.json {"status": "applied", "input_sha256": {"physical_v2": "c7980221b35f72cd04f796484fc42c2f49e0908df3461a98c7fdbdff72b15db3", "v2": "a2bf268a3b543389222bf872e47eba633f8f227ed19c46eca6553d58b36a3260", "custom": "e9018af0596e7ddde407f07eb82acdc9614d54d5a6f216f8aa18b4d7f48514e0"}, "overlay": {"control_sha256": "a2bf268a3b543389222bf872e47eba633f8f227ed19c46eca6553d58b36a3260", "submission_sha256": "c7980221b35f72cd04f796484fc42c2f49e0908df3461a98c7fdbdff72b15db3", "changed_rows": 3, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 4}, "lib_hit_molecules": 12, "dedup_swaps": 0, "outsider_fills"
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 875672 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 1489347 bytes to __results__.html

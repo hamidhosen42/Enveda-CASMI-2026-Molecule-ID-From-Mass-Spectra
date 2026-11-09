@@ -20,3 +20,10 @@ work/submission/kaggle_run_*/
 
 # Claude chat backups (may contain secrets)
 chat_backup/
+
+# replay panels and truth (competition-derived / third-party spectra; never commit)
+work/rp/out/
+work/rp/panel*/
+experiment/runs/rp*/
+work/ec/out/
+work/ec/dataset/

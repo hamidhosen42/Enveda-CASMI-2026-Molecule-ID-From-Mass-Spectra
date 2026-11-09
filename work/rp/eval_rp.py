@@ -1,6 +1,6 @@
-"""Score every answer file of a replay run against the panel truth (MRR@25 on tautomer InChIKey14, one RDKit for both).
+"""Score every answer file of a replay run against the panel truth (MRR@25 with the competition metric identity, applied to both sides).
 
-usage: python eval_rp.py <run_dir>     (run_dir holds the downloaded kernel outputs: *.csv, variants/*.csv, ...)
+usage: python eval_rp.py <run_dir> [truth.parquet]   (run_dir holds the downloaded kernel outputs: *.csv, variants/*.csv, ...)
 prints MRR / top-1 / hit@25 per file, per subgroup for the main files, and where the truth was lost (candidate stages).
 """
 import glob, json, os, sys
@@ -9,15 +9,15 @@ import numpy as np, pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RUN = sys.argv[1]
-truth = pd.read_parquet(os.path.join(HERE, "out", "truth.parquet"))
+truth = pd.read_parquet(sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "out", "truth.parquet"))
 _run_ids = set(pd.read_csv(os.path.join(RUN, "submission.csv"), dtype=str).molecule_id) if os.path.exists(os.path.join(RUN, "submission.csv")) else None
 if _run_ids:                                               # smoke runs hold a subset of the panel
     truth = truth[truth.molecule_id.isin(_run_ids)].reset_index(drop=True)
-T = dict(zip(truth.molecule_id, truth.key))
 
 
 @lru_cache(maxsize=None)
 def key(smi):
+    """The competition metric's identity (frozen cell 47): stereo removed BEFORE tautomer canonicalisation, InChIKey14."""
     from rdkit import Chem, RDLogger
     from rdkit.Chem.MolStandardize import rdMolStandardize
     RDLogger.DisableLog("rdApp.*")
@@ -25,11 +25,13 @@ def key(smi):
         m = Chem.MolFromSmiles(smi)
         if m is None:
             return None
-        m = rdMolStandardize.FragmentParent(m)
-        te = rdMolStandardize.TautomerEnumerator(); te.SetMaxTautomers(200)
-        return Chem.MolToInchiKey(te.Canonicalize(m))[:14] or None
+        Chem.RemoveStereochemistry(m)
+        return Chem.MolToInchiKey(rdMolStandardize.TautomerEnumerator().Canonicalize(m))[:14] or None
     except Exception:
         return None
+
+
+T = {m: key(s) for m, s in zip(truth.molecule_id, truth.smiles)}   # truth through the same metric function
 
 
 def ranks(path):

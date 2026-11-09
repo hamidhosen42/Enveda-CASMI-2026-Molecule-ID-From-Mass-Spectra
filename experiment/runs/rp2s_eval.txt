@@ -1,0 +1,28 @@
+                          file  n    mrr  top1  hit25
+       baseline_submission.csv 40 0.0915 0.025  0.225
+   submission_baseline0465.csv 40 0.0748 0.025  0.175
+   submission_e004_control.csv 40 0.0748 0.025  0.175
+   submission_e006_control.csv 40 0.0748 0.025  0.175
+      submission_reference.csv 40 0.0748 0.025  0.175
+    variants/submission_V0.csv 40 0.0748 0.025  0.175
+     submission_control_V2.csv 40 0.0740 0.025  0.175
+variants/submission_CUSTOM.csv 40 0.0740 0.025  0.175
+     submission_public0466.csv 40 0.0736 0.025  0.175
+    variants/submission_V1.csv 40 0.0736 0.025  0.175
+    variants/submission_V2.csv 40 0.0719 0.025  0.175
+    variants/submission_V3.csv 40 0.0719 0.025  0.175
+    variants/submission_V4.csv 40 0.0716 0.025  0.175
+                submission.csv 40 0.0708 0.025  0.175
+
+== submission.csv by subgroup ==
+  in_pool=False: {'n': 36, 'mrr': 0.0303, 'top1': 0.0, 'hit25': 0.083}
+  in_pool=True: {'n': 4, 'mrr': 0.4357, 'top1': 0.25, 'hit25': 1.0}
+  in_coconut=False: {'n': 34, 'mrr': 0.0321, 'top1': 0.0, 'hit25': 0.088}
+  in_coconut=True: {'n': 6, 'mrr': 0.2905, 'top1': 0.167, 'hit25': 0.667}
+  src=gnps: {'n': 39, 'mrr': 0.0727, 'top1': 0.026, 'hit25': 0.179}
+  src=massbank: {'n': 1, 'mrr': 0.0, 'top1': 0.0, 'hit25': 0.0}
+
+truth present in stage lists: {'prefusion': np.float64(0.175), 'engine2': np.float64(0.15), 'pubchem': np.float64(0.025), 'base_tail': np.float64(0.175), 'fusion_overflow': np.float64(0.0)}
+evidence columns: ['molecule_id', 'smiles', 'metric_key', 'baseline_rank', 'processed', 'library_max', 'proxy_gl', 'ice', 'gl', 'main_rank', 'prefusion_rank', 'engine2_rank', 'pubchem_rank']
+default params reproduce 40/40 final lists
+RP OUTPUTS ['__notebook__.ipynb', 'baseline_submission.csv', 'bootstrap.log', 'candidate_audit.csv', 'candidate_audit.json', 'e004_candidate_inputs.json', 'e004_verification.json', 'effective_query_spectra.parquet', 'eng_lists.json', 'execution_receipt.json', 'experiment_audit.csv', 'experiment_audit.json', 'experiment_audit_factorial.csv', 'experiment_audit_factorial.json', 'experiment_verificati

@@ -219,3 +219,34 @@ labelled panel-এ চালায় (commit run, কোনো submission ন�
 
   Final layer শেষ: কোনো knob noise-এর বাইরে যায় না।
 - **NN1 (চলছে):** sanpier v1 মাত্র 16 epoch train হয়েছিল, আর তখনও উন্নতি হচ্ছিল। কিন্তু busyaprime-এর e1 → e3-এ long-trained model random holdout-এ ভালো হলেও (0.484 → 0.718) LB-তে খারাপ হয়েছে (0.472 → 0.453)। NN1 একই recipe-তে np-examples (250 timsTOF NP) সম্পূর্ণ বাদ রেখে train করে, আর প্রতি epoch-এ random holdout আর NP holdout মাপে। NP curve আগে peak করলে LB-র সাথে মিলবে, তখন এটা neural model-এর জন্য leak-মুক্ত, test-এর মতো validation হবে (`work/nn/build_nn1.py`)।
+
+## 11. 2026-11-09: neural public half-এ নিজের model — পথ বন্ধ
+
+- **NN1/NN2 (np-examples বাদ রেখে train):** NP curve-এ আগে peak হয়নি। দুই holdout-ই epoch আর width-এর সাথে বেড়েছে।
+  নিচের সংখ্যা `work/nn/eval_np.py` থেকে: 250টা identity, প্রতিটার সাথে 255টা decoy।
+
+| model | NP holdout MRR |
+|---|---|
+| sanpier v1 (16 ep) | 0.223 |
+| NN1 ep80 | 0.373 |
+| NN2a w192 ep160 / ep144 | 0.439 / 0.457 |
+| NN2b w256 ep120 / ep112 | 0.453 / 0.453 |
+| NN2a ep160 + NN2b ep120 (z-blend) | 0.468 |
+
+  - Width 192 আর 256-এর model মেশালে সেরা একক model-এর চেয়ে +0.02–0.03 বাড়ে। NN1-এর সাথে, বা একই run-এর দুই epoch মেশালে বাড়ে না।
+
+- **LB:** প্রতিটা submission-এ শুধু EB2-এর `PUB_BUNDLE` (neural ensemble-এর public অর্ধেক) বদলানো হয়েছে।
+  Notebook বানায় `work/nn/build_ed7.py` আর `build_ed8.py`।
+
+| # | public half | NP holdout | LB |
+|---|---|---|---|
+| EB2 | sanpier v1 16 ep | 0.223 | **0.481** |
+| ED7 | NN1 ep80 | 0.373 | 0.470 |
+| ED8 | NN2a ep160 + NN2b ep120 | 0.468 | 0.451 |
+
+- **উপসংহার:** NP holdout আর LB-র সম্পর্ক উল্টো, তিনটা বিন্দুতেই একই ধারা। busyaprime-এর e1 → e3-ও (0.472 → 0.453) একই দিকে।
+  - এই অর্ধেকে শক্তিশালী model বসানোর পথ বন্ধ।
+  - শুধু np-examples না দেখা দিয়ে এটা ব্যাখ্যা হয় না, কারণ ED7 আর ED8 দুটোই সেগুলো দেখেনি, তবু ED8 আরও খারাপ। এজন্য NN3 (সব data দিয়ে refit) আর চালানো হয়নি। সেই run 10:48-এ বাইরে থেকে cancel হয়েছিল।
+  - সম্ভাব্য কারণ (যাচাই করা হয়নি): পরের ধাপগুলো (consensus, mass prior, Variant M) sanpier v1-এর score-এর বণ্টন ধরে tune করা।
+- **Commit run-এর submission.csv** fast-commit placeholder, তাই visible test-এ ED7/ED8-এর list EB2-এর সাথে offline তুলনা করা যায় না।
+- 11-09 থেকে ব্যবহারকারীর নির্দেশ: আপাতত নতুন submission নয়।

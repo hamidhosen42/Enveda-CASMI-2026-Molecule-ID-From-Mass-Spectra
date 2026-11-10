@@ -8,7 +8,7 @@ epoch, (a) 1000 random holdout identities on all their competition spectra, (b) 
 spectra only. If (b) peaks early while (a) keeps rising, the NP holdout reproduces the LB result and can steer the neural
 model (epochs, augmentation, instrument weighting). Checkpoints are kept at milestone epochs. Nothing is submitted.
 
-usage: python build_nn1.py [name] [smoke 0|1] [epochs]
+usage: python build_nn1.py [name] [smoke 0|1] [epochs] [VARIANTS json] [refit 0|1]
 """
 import json, os, sys
 
@@ -18,6 +18,7 @@ name = sys.argv[1] if len(sys.argv) > 1 else "NN1_sanpier_np_holdout"
 SMOKE = int(sys.argv[2]) if len(sys.argv) > 2 else 0
 EPOCHS = int(sys.argv[3]) if len(sys.argv) > 3 else 80
 VARIANTS = sys.argv[4] if len(sys.argv) > 4 else '[{"tag": "nn1_out"}]'   # JSON list of config overrides, one training run each
+REFIT = int(sys.argv[5]) if len(sys.argv) > 5 else 0   # 1: deployment models, every identity (np-examples included) trains, no holdout
 
 md = f"""# {name} · neural model curve on a timsTOF NP holdout (no submission)
 
@@ -42,7 +43,7 @@ import torch; print('torch', torch.__version__, '| cuda', torch.cuda.is_availabl
 c1 = r'''import os, sys, json, glob, shutil, time, hashlib
 from pathlib import Path
 import numpy as np, pandas as pd, pyarrow.parquet as pq, pyarrow.compute as pc
-SMOKE, EPOCHS = %(smoke)d, %(epochs)d
+SMOKE, EPOCHS, REFIT = %(smoke)d, %(epochs)d, %(refit)d
 VARIANTS = json.loads(%(variants)r)
 _b = sorted(glob.glob('/kaggle/input/**/casmi_spectrum_model_v1/train.py', recursive=True), key=len)
 assert _b, 'attach sanpier/casmi-spectrum-model-v1'
@@ -82,7 +83,7 @@ mol = pd.read_parquet(W / 'molecules.parquet'); spec = pd.read_parquet(W / 'spec
 npkeys = set(spec.loc[spec.original_molecule_id.eq('enveda-np-examples'), 'key'])
 others = sorted(set(mol.key) - npkeys, key=lambda k: hashlib.sha256((str(cfg['seed']) + k).encode()).hexdigest())
 randkeys = set(others[:1000])
-mol['split'] = np.where(mol.key.isin(npkeys | randkeys), 'validation', 'train')
+mol['split'] = np.where(mol.key.isin(npkeys | randkeys), 'validation', 'train')   # refit ignores the split (all identities)
 spec['split'] = spec.key.map(dict(zip(mol.key, mol.split)))
 mol.to_parquet(W / 'molecules.parquet', index=False); spec.to_parquet(W / 'spectra.parquet', index=False)
 print('np identities', len(npkeys), '| random', len(randkeys), '| train identities', int(mol.split.eq('train').sum()),
@@ -130,22 +131,27 @@ for V in VARIANTS:
     cfg = dict(BASE_CFG, **{k: v for k, v in V.items() if k != 'tag'}); CURVE = []
     OUT = Path('/kaggle/working') / V['tag']; OUT.mkdir(parents=True, exist_ok=True)
     print('VARIANT', V, flush=True)
-    res = train_stage(data, cfg, OUT, device, deadline=time.monotonic() + cfg['holdout_hours'] * 3600)
+    if REFIT:   # all identities, fixed epoch count, final_model.pt written every epoch
+        res = train_stage(data, cfg, OUT, device, refit=True, epochs=cfg['epochs'], deadline=time.monotonic() + cfg['holdout_hours'] * 3600)
+        _h = hashlib.sha256((OUT / 'final_model.pt').read_bytes()).hexdigest(); print('FINAL', V['tag'], _h[:16], flush=True)
+    else:
+        res = train_stage(data, cfg, OUT, device, deadline=time.monotonic() + cfg['holdout_hours'] * 3600)
     json.dump(dict(cfg, result=res), open(OUT / 'config_used.json', 'w'), indent=1, default=str)
     RUNS[V['tag']] = CURVE; print('RESULT', V['tag'], res, flush=True)
 '''
 
 c5 = r'''for _tag, _c in RUNS.items():
     cur = pd.DataFrame(_c); OUT = Path('/kaggle/working') / _tag
-    print(_tag); print(cur.iloc[::8].round(4).to_string(index=False))
-    print(_tag, 'best np epoch', int(cur.loc[cur.np_mrr.idxmax(), 'epoch']), '| best random epoch', int(cur.loc[cur.rand_mrr.idxmax(), 'epoch']))
+    if len(cur):
+        print(_tag); print(cur.iloc[::8].round(4).to_string(index=False))
+        print(_tag, 'best np epoch', int(cur.loc[cur.np_mrr.idxmax(), 'epoch']), '| best random epoch', int(cur.loc[cur.rand_mrr.idxmax(), 'epoch']))
     for p in OUT.glob('*_validation_model.pt'): p.unlink()     # duplicates of the milestone files
     print(sorted((p.name, p.stat().st_size >> 20) for p in OUT.iterdir()))
 shutil.rmtree(BASE_CFG['work'], ignore_errors=True)
 '''
 
 cells = [dict(cell_type="markdown", metadata={}, source=md.splitlines(keepends=True))]
-for c in (c0, c1 % dict(smoke=SMOKE, epochs=EPOCHS, variants=VARIANTS), c2, c3, c4, c5):
+for c in (c0, c1 % dict(smoke=SMOKE, epochs=EPOCHS, variants=VARIANTS, refit=REFIT), c2, c3, c4, c5):
     cells.append(dict(cell_type="code", execution_count=None, metadata={}, outputs=[], source=c.splitlines(keepends=True)))
 nb = dict(cells=cells, metadata=dict(kernelspec=dict(display_name="Python 3", language="python", name="python3"),
                                      language_info=dict(name="python")), nbformat=4, nbformat_minor=5)

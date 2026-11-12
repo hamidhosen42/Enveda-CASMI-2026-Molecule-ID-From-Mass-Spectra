@@ -1,2 +1,24 @@
 20:10 PUSHED https://www.kaggle.com/code/hosen42/casmi26-ef3-promos version 1
 20:11 PUSHED https://www.kaggle.com/code/hosen42/casmi26-ef4-extlib825 version 1
+20:11 waiting: Maximum batch GPU session count of 2 reached.
+20:21 PUSHED https://www.kaggle.com/code/hosen42/casmi26-ef5-massrank24 version 1
+== EF2_lotus
+11-11 20:10 run complete 
+11-11 20:10 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-11 20:10 submit response: {"message":"","ref":58240393}
+11-12 01:23 SCORE complete 0.487 
+== EF3_promos
+11-11 20:14 run complete 
+11-11 20:14 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-11 20:14 submit response: {"message":"","ref":58240538}
+11-12 00:55 SCORE complete 0.487 
+== EF4_extlib825
+11-11 20:15 run complete 
+11-11 20:15 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-11 20:15 submit response: {"message":"","ref":58240556}
+11-12 00:51 SCORE complete 0.487 
+== EF5_massrank24
+11-11 20:25 run complete 
+11-11 20:25 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-11 20:26 submit response: {"message":"","ref":58240870}
+11-12 00:58 SCORE complete 0.487 

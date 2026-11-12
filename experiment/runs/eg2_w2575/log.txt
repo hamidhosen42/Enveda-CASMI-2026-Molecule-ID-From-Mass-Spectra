@@ -1,0 +1,40 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+974 public notebooks, 678 with a score, 279 of those below 0.4 not drawn
+8 modules and the pinned pipeline source ready (0.37 MB)
+Fragment source: eeacdcf0afb1
+BUNDLE FALLBACK candidates 1
+в–¶ Official RDKit wheel
+Official-metric RDKit: 2026.03.3
+  done in 3 s
+OURS BUNDLE READY: ['config.json', 'config_used.json', 'features.py', 'final_model.pt', 'model.py'] from /kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/casmi_spectrum_model_ours_v80
+Fast commit: unique dummy SMILES written cleanly; scoring rerun runs full pipeline.
+SUBMISSION READY: /kaggle/working/submission.csv rows 400 control sample (fast commit)
+EXPERIMENT: {"status": "skipped_fast_commit"}
+Public provenance-aware reranker: /kaggle/working/parallax_public_provenance.py
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 provenance {'status': 'disabled in this experiment'}
+V8 MASS | mass prior {"status": "off: no pipeline answer in this run"}
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 MERGE {"status": "skipped_fast_commit"}
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 | V8 MASS | mass lead {"status": "off: no mass table"} | RR {"status": "off in this preset"}
+[apex-extlib] Loading Takumu Hata extlib from /kaggle/input/datasets/takumuhata/casmi26-extlib/ext_meta.parquet...
+[apex-extlib] Loaded 200724 reference spectra from Source A.
+[apex-extlib] Loading MassBank harmonized from /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet...
+[apex-extlib] Total references after Source B: 324884 spectra.
+[apex-extlib] SUCCESS: 0 library matches (TAU=0.8, K=4), 0 Rank-1 promotions applied in 45.8s.
+Fast commit: skipping layer audit plot.
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 999776 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 1710597 bytes to __results__.html

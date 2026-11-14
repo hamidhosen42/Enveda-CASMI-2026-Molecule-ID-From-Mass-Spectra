@@ -1,0 +1,12 @@
+02:21 smoke pushed
+02:39 smoke:  | RESULT=4 SWA=4 Traceback=0
+02:39 full run pushed: 02:39 PUSHED https://www.kaggle.com/code/hosen42/casmi26-nn4-recipe-sweep version 1
+08:38 full run fetched: 11-14 08:38 downloaded 58 files to experiment/runs/nn4
+SWA saved nn4a_hn64 | epochs averaged 24
+RESULT nn4a_hn64 {'best_epoch': 116, 'best_diagnostic_mrr25': 0.5285288020716813, 'completed_epochs': 120, 'time_budget_exhausted': False} | minutes 77.7
+SWA saved nn4b_aux1 | epochs averaged 24
+RESULT nn4b_aux1 {'best_epoch': 104, 'best_diagnostic_mrr25': 0.5013094282222765, 'completed_epochs': 120, 'time_budget_exhausted': False} | minutes 45.4
+SWA saved nn4c_hn64_aux1_pd | epochs averaged 24
+RESULT nn4c_hn64_aux1_pd {'best_epoch': 104, 'best_diagnostic_mrr25': 0.5080283357483963, 'completed_epochs': 120, 'time_budget_exhausted': False} | minutes 59.1
+SWA saved nn4d_hn64_aux1_pd_l4 | epochs averaged 24
+RESULT nn4d_hn64_aux1_pd_l4 {'best_epoch': 100, 'best_diagnostic_mrr25': 0.5126789353817837, 'completed_epochs': 120, 'time_budget_exhausted': False} | minutes 68.1

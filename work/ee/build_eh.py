@@ -25,7 +25,7 @@ assert N1C.count(SIG) == 1 and N1C.count("_n1c()") == 1
 
 VARS = {"EH1_n1c": (0.25, 0.6), "EH2_lam40": (0.40, 0.6), "EH3_lam15": (0.15, 0.6),
         "EH4_tau50": (0.25, 0.5), "EH5_tau70": (0.25, 0.7),
-        "EH6_lam60": (0.60, 0.6), "EH7_lam80": (0.80, 0.6)}   # 11-14: LAM 0.15/0.25/0.40 scored 0.487/0.488/0.490
+        "EH6_lam60": (0.60, 0.6), "EH7_lam80": (0.80, 0.6), "EH8_lam100": (1.00, 0.6)}   # 11-14: LAM 0.15/0.25/0.40 scored 0.487/0.488/0.490
 for name, (lam, tau) in VARS.items():
     nb = json.load(open(V589))
     assert "APEX OVERLAY" in "".join(nb["cells"][24]["source"])

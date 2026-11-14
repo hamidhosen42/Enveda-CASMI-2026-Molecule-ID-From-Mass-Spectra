@@ -1,0 +1,12 @@
+10:58 PUSHED https://www.kaggle.com/code/hosen42/casmi26-eh7-lam80 version 1
+10:59 PUSHED https://www.kaggle.com/code/hosen42/casmi26-eh8-lam100 version 1
+== EH7_lam80
+11-14 11:02 run complete 
+11-14 11:02 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-14 11:02 submit response: {"message":"","ref":58332353}
+11-14 16:03 SCORE complete 0.473 
+== EH8_lam100
+11-14 11:03 run complete 
+11-14 11:03 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-14 11:03 submit response: {"message":"","ref":58332371}
+11-14 16:09 SCORE complete 0.472 

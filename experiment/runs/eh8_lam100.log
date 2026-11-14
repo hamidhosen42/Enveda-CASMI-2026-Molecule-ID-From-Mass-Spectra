@@ -1,0 +1,4 @@
+11-14 11:03 run complete 
+11-14 11:03 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-14 11:03 submit response: {"message":"","ref":58332371}
+11-14 16:09 SCORE complete 0.472 

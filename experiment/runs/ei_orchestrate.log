@@ -2,3 +2,18 @@
 23:43 PUSHED https://www.kaggle.com/code/hosen42/casmi26-ei2-ours48 version 1
 23:44 waiting: Maximum batch GPU session count of 2 reached.
 23:54 PUSHED https://www.kaggle.com/code/hosen42/casmi26-ei3-ours80 version 1
+== EI1_pub16
+11-14 06:02 run complete 
+11-14 06:02 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-14 06:02 submit response: {"message":"","ref":58324639}
+11-14 10:43 SCORE complete 0.471 
+== EI2_ours48
+11-14 06:02 run complete 
+11-14 06:03 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-14 06:03 submit response: {"message":"","ref":58324734}
+11-14 10:33 SCORE complete 0.475 
+== EI3_ours80
+11-14 06:01 run complete 
+11-14 06:01 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-14 06:01 submit response: {"message":"","ref":58324493}
+11-14 10:42 SCORE complete 0.477 

@@ -60,6 +60,8 @@ def build(name):
                     f"(frozen pin {sha_old[:12]} -> {sha_new[:12]})")
     elif kind == "n1c_tail":
         put(i_n1c[0], one(src(i_n1c[0]), N1C_OLD, N1C_TAIL)); what.append("N-1c leader from LAM 0.40, ranks 2-25 by LAM 0.80")
+    elif kind == "lam35":
+        put(i_n1c[0], one(src(i_n1c[0]), "LAM=0.4, TAU=0.6", "LAM=0.35, TAU=0.6")); what.append("N-1c LAM 0.40 -> 0.35")
     elif kind == "lam50":
         put(i_n1c[0], one(src(i_n1c[0]), "LAM=0.4, TAU=0.6", "LAM=0.5, TAU=0.6")); what.append("N-1c LAM 0.40 -> 0.50")
     else:

@@ -1,0 +1,22 @@
+{
+ "datasetDataSources": [
+  "sanpier/casmi-spectrum-model-v1",
+  "dmitriigluzdov/casmi26-fold-safe-fpnet",
+  "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+  "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+  "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+  "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+  "heliosli/casmi26-rr-v3",
+  "heliosli/casmi26-denovo-v3",
+  "heliosli/casmi26-frigid-e1",
+  "heliosli/casmi26-joint-ranker",
+  "heliosli/casmi26-pxv2-deploy",
+  "heliosli/casmi26-rt-np",
+  "sanpier/catalogue-experiment-saner"
+ ],
+ "kernelDataSources": [],
+ "competitionDataSources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "machineShape": "NvidiaTeslaT4"
+}

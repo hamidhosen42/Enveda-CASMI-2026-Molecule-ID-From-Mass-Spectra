@@ -1,0 +1,1552 @@
+[
+ {
+  "title": "MassBank Europe",
+  "url": "https://massbank.eu/MassBank/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Per-record CC BY / CC BY-SA / CC BY-NC-SA (mixed)",
+  "description": "Open community repository of high-resolution MS/MS reference spectra with structures, searchable online and downloadable.",
+  "why": "Core open MS/MS library for spectral matching and model training; allowed (check per-record NC terms).",
+  "tier": 1
+ },
+ {
+  "title": "MassBank Europe spectrum search",
+  "url": "https://massbank.eu/MassBank/Search",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Mixed CC BY family",
+  "description": "Web search interface of MassBank EU by peak list, formula, mass or structure.",
+  "why": "Quick manual lookup of reference spectra for sanity-checking predictions.",
+  "tier": 3
+ },
+ {
+  "title": "MassBank data release on Zenodo (2025.05.1)",
+  "url": "https://zenodo.org/records/17127198",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC0 (record); spectra keep per-record licences",
+  "description": "Versioned archival release of the full MassBank-data collection.",
+  "why": "Frozen, citable bulk download of MassBank for reproducible training; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "MassBank of North America (MoNA)",
+  "url": "https://mona.fiehnlab.ucdavis.edu/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Mostly CC BY 4.0; mixed per sub-library",
+  "description": "Large aggregated spectral repository combining experimental and in-silico spectra from many contributors.",
+  "why": "Largest free MS/MS aggregate (includes ReSpect, HMDB, MassBank, LipidBlast); allowed, deduplicate against other sources.",
+  "tier": 1
+ },
+ {
+  "title": "MoNA downloads",
+  "url": "https://mona.fiehnlab.ucdavis.edu/downloads",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Mostly CC BY 4.0",
+  "description": "Bulk download page for MoNA libraries in MSP/JSON/SDF formats, filterable by experimental LC-MS/MS and in-silico subsets.",
+  "why": "Direct source for experimental LC-MS/MS training spectra (incl. LipidBlast in-silico set); allowed.",
+  "tier": 1
+ },
+ {
+  "title": "MassBank.us (MoNA alias)",
+  "url": "https://massbank.us/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Mostly CC BY 4.0",
+  "description": "Alternative domain for MassBank of North America.",
+  "why": "Same content as MoNA; useful mirror.",
+  "tier": 3
+ },
+ {
+  "title": "GNPS public spectral libraries (GNPS2 external)",
+  "url": "https://external.gnps2.org/gnpslibrary",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Mostly CC0; some libraries CC BY",
+  "description": "Download index for all GNPS community and third-party MS/MS libraries in MGF/MSP/JSON.",
+  "why": "Largest open natural-product-rich MS/MS library; prime external training data; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "GNPS library index (UCSD mirror)",
+  "url": "https://gnps-external.ucsd.edu/gnpslibrary",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Mostly CC0",
+  "description": "Legacy UCSD-hosted download listing of GNPS spectral libraries.",
+  "why": "Mirror of GNPS libraries if the GNPS2 host is slow.",
+  "tier": 2
+ },
+ {
+  "title": "Full GNPS library cleaned with matchms (Zenodo)",
+  "url": "https://zenodo.org/records/19217442",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC0",
+  "description": "GNPS library processed with matchms filters (metadata repair, SMILES/InChI harmonisation) for ML use.",
+  "why": "Saves cleaning effort for training retrieval models; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "GNPS nearest-neighbour suspect spectral library (Zenodo)",
+  "url": "https://zenodo.org/records/8282733",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC0",
+  "description": "Suspect library of propagated annotations derived from GNPS molecular networking.",
+  "why": "Extra (lower-confidence) spectra-structure pairs for augmentation; allowed but noisy.",
+  "tier": 3
+ },
+ {
+  "title": "MSnLib spectral libraries (Zenodo, latest)",
+  "url": "https://zenodo.org/records/21105617",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC BY 4.0",
+  "description": "Open MS2/MSn libraries of ~30k+ compounds (incl. natural-product collections) acquired on Orbitrap, in MGF/JSON.",
+  "why": "High-quality multi-energy spectra including NP libraries; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "MSnLib libraries v.2024 (Zenodo)",
+  "url": "https://zenodo.org/records/13911806",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC BY 4.0",
+  "description": "Earlier MSnLib release with MS2-only and MSn files per compound library and polarity.",
+  "why": "Same data family; pin exact version for reproducibility.",
+  "tier": 2
+ },
+ {
+  "title": "MSnLib MS2 in MassSpecGym format (Zenodo)",
+  "url": "https://zenodo.org/records/23494858",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC BY 4.0",
+  "description": "MSnLib v8 MS2 spectra converted into the MassSpecGym TSV format.",
+  "why": "Drop-in extra training data for MassSpecGym-style pipelines; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "MS2Query 2 reference library (Zenodo)",
+  "url": "https://zenodo.org/records/19206616",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC BY 4.0",
+  "description": "Reference spectra and embeddings used by MS2Query 2 for analogue search.",
+  "why": "Pre-built cleaned library plus embeddings for retrieval baselines; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "HMDB spectra downloads",
+  "url": "https://www.hmdb.ca/downloads",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Free for non-commercial use with citation",
+  "description": "Downloads of HMDB experimental and predicted MS/MS spectra and metabolite structures.",
+  "why": "Human-metabolite spectra/predicted spectra; non-commercial use OK for competition (site blocks bots).",
+  "tier": 2
+ },
+ {
+  "title": "RIKEN PRIMe (ReSpect host)",
+  "url": "https://prime.psc.riken.jp/menta.cgi/prime/index",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Free; ReSpect spectra CC BY via MoNA",
+  "description": "RIKEN Platform for RIKEN Metabolomics hosting ReSpect phytochemical MS/MS spectra and tools.",
+  "why": "ReSpect is a plant-metabolite MS/MS library highly relevant to NPs; obtain via MoNA if host unreachable.",
+  "tier": 2
+ },
+ {
+  "title": "MS-DIAL software and MSP spectral libraries",
+  "url": "https://systemsomicslab.github.io/compms/msdial/main.html",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Free; per-source licences (CC BY family)",
+  "description": "CompMS page distributing MS-DIAL (untargeted MS processing with timsTOF/ion-mobility support) plus curated MSP spectral libraries compiled from public sources.",
+  "why": "Convenient merged public library in MSP format; allowed (exclude any NIST-derived parts).",
+  "tier": 1
+ },
+ {
+  "title": "ISDB: In Silico Spectral Database of Natural Products (Zenodo)",
+  "url": "https://zenodo.org/records/14887271",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC BY 4.0",
+  "description": "CFM-ID-predicted MS/MS spectra for LOTUS/COCONUT natural products.",
+  "why": "In-silico NP spectra for candidate re-ranking and pretraining; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "ISDB project page",
+  "url": "https://oolonek.github.io/ISDB/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC BY 4.0 (data)",
+  "description": "Project page describing the in-silico NP spectral database and taxonomically informed scoring.",
+  "why": "Explains how to use ISDB with taxonomic reweighting for NP annotation.",
+  "tier": 2
+ },
+ {
+  "title": "METLIN",
+  "url": "https://metlin.scripps.edu/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Registration; METLIN-CCS free download; MS/MS library proprietary",
+  "description": "Scripps metabolite MS/MS and CCS database with web search.",
+  "why": "METLIN-CCS subset is free; MS/MS spectra are not openly redistributable, so avoid for training.",
+  "tier": 3
+ },
+ {
+  "title": "Bruker MetaboBASE spectral libraries (catalogue)",
+  "url": "https://bruker.com/en/products-and-solutions/mass-spectrometry/ms-software/metabolomics-spectral-libraries.html",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Commercial",
+  "description": "Bruker catalogue page for MetaboBASE and other timsTOF-compatible MS/MS libraries.",
+  "why": "Commercial, not open: NOT allowed as external data; context only for timsTOF libraries.",
+  "tier": 3
+ },
+ {
+  "title": "Spectral libraries lecture, Summer School on Non-Target Metabolomics (Zenodo)",
+  "url": "https://zenodo.org/records/16781547",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": "CC BY 4.0",
+  "description": "Teaching material on building, curating and using spectral libraries.",
+  "why": "Background on library quality issues relevant to training-data cleaning.",
+  "tier": 3
+ },
+ {
+  "title": "CCSbase",
+  "url": "https://ccsbase.net/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Open access",
+  "description": "Database and ML predictor of collision cross sections aggregated from public CCS datasets.",
+  "why": "timsTOF data include ion mobility; CCS predictions can filter candidates; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "PubChemLite with CCSbase-predicted CCS (Zenodo)",
+  "url": "https://zenodo.org/records/15309951",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0",
+  "description": "PubChemLite for Exposomics enriched with CCSbase-predicted CCS values.",
+  "why": "Candidate structures with predicted CCS for ion-mobility filtering; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "PubChemLite plus CCS values (Zenodo)",
+  "url": "https://zenodo.org/records/17151491",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0",
+  "description": "PubChemLite with experimental/predicted CCS values for non-target screening.",
+  "why": "Alternate CCS-annotated candidate list; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "Unified CCS Compendium (Zenodo)",
+  "url": "https://zenodo.org/records/6860818",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC BY 4.0",
+  "description": "Curated compilation of experimental drift-tube CCS values for small molecules.",
+  "why": "Experimental CCS reference for training CCS predictors; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "OMP CCS Compendium (Zenodo)",
+  "url": "https://zenodo.org/records/8375655",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "CC BY 4.0",
+  "description": "CCS compendium dataset of organic micropollutants.",
+  "why": "Additional CCS training data; marginal NP relevance.",
+  "tier": 3
+ },
+ {
+  "title": "AllCCS",
+  "url": "https://allccs.zhulab.cn/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Free web access; code CC BY-NC-ND 4.0",
+  "description": "Atlas of experimental and ML-predicted CCS values for ~1.6M small molecules (AllCCS2).",
+  "why": "Predicted CCS for candidates; NC data allowed per rules (host slow from some regions).",
+  "tier": 2
+ },
+ {
+  "title": "MassIVE repository",
+  "url": "https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Public datasets, mostly CC0",
+  "description": "Public mass spectrometry raw data repository underpinning GNPS.",
+  "why": "Source of raw timsTOF/NP datasets for domain adaptation; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "MetaboLights",
+  "url": "https://www.ebi.ac.uk/metabolights/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Public studies, CC0/CC BY",
+  "description": "EMBL-EBI repository of metabolomics studies with raw data and annotations.",
+  "why": "Raw MS/MS data and annotations; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "Metabolomics Workbench",
+  "url": "https://www.metabolomicsworkbench.org/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Public data",
+  "description": "NIH metabolomics data repository with studies, RefMet and tools.",
+  "why": "Raw data and standardized names; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "METASPACE",
+  "url": "https://metaspace2020.org/",
+  "source": "Database",
+  "topic": "Spectral libraries",
+  "license": "Public datasets",
+  "description": "Cloud platform and knowledge base for imaging MS metabolite annotation.",
+  "why": "Low relevance (MALDI imaging), FDR-based annotation ideas only.",
+  "tier": 3
+ },
+ {
+  "title": "PubChem",
+  "url": "https://pubchem.ncbi.nlm.nih.gov/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Public domain (mostly)",
+  "description": "NCBI open chemistry database of >100M compounds with properties and links.",
+  "why": "Universal candidate source and identifier mapping; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "PubChem FTP",
+  "url": "https://ftp.ncbi.nlm.nih.gov/pubchem/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Public domain (mostly)",
+  "description": "Bulk download area for PubChem compound SDF/SMILES/InChI files.",
+  "why": "Bulk SMILES/InChIKey for candidate generation; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "PubChem PUG-REST documentation",
+  "url": "https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest",
+  "source": "Learning",
+  "topic": "Structure databases",
+  "license": "Public domain",
+  "description": "REST API documentation for programmatic PubChem queries.",
+  "why": "Formula/mass queries for candidate retrieval.",
+  "tier": 2
+ },
+ {
+  "title": "PubChemLite for Exposomics (Zenodo, 2026)",
+  "url": "https://zenodo.org/records/22953038",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0",
+  "description": "Curated ~400k-compound PubChem subset with annotation categories, used in MetFrag.",
+  "why": "Compact, well-annotated candidate set with literature counts as prior; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "COCONUT 2.0",
+  "url": "https://coconut.naturalproducts.net/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC0",
+  "description": "Largest open collection of natural product structures (~700k) with sources and annotations.",
+  "why": "Key NP candidate/prior database for ranking; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "COCONUT downloads",
+  "url": "https://coconut.naturalproducts.net/download",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC0",
+  "description": "Bulk download page for COCONUT SDF/CSV/DB dumps.",
+  "why": "Direct bulk access for NP prior features; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "LOTUS natural products online",
+  "url": "https://lotus.naturalproducts.net/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC0",
+  "description": "Web interface to LOTUS structure-organism pairs.",
+  "why": "Taxonomy-aware NP prior; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "LOTUS download page",
+  "url": "https://lotus.naturalproducts.net/download",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC0",
+  "description": "Download page for the LOTUS dataset.",
+  "why": "Bulk NP-organism pairs; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "LOTUS frozen Wikidata dataset (Zenodo)",
+  "url": "https://zenodo.org/records/7534071",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC BY 4.0",
+  "description": "Frozen union of LOTUS structure-organism pairs with metadata.",
+  "why": "Reproducible snapshot of LOTUS for priors; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "LOTUS Wikidata query results (Zenodo)",
+  "url": "https://zenodo.org/records/7534083",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC BY 4.0",
+  "description": "Archived results of LOTUS Wikidata SPARQL queries.",
+  "why": "Alternate LOTUS snapshot.",
+  "tier": 3
+ },
+ {
+  "title": "LOTUS with NPClassifier annotations and spatial scores (Zenodo)",
+  "url": "https://zenodo.org/records/22809171",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC BY 4.0",
+  "description": "LOTUS structures annotated with NPClassifier classes and normalized spacial scores.",
+  "why": "Ready-made class labels for class-conditional priors; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "Hammer-classified LOTUS dataset (Zenodo)",
+  "url": "https://zenodo.org/records/13951644",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC BY 4.0",
+  "description": "LOTUS natural products annotated with a natural-product classifier.",
+  "why": "Alternative class labels for NP structures.",
+  "tier": 3
+ },
+ {
+  "title": "Wikidata WikiProject Chemistry / Natural products",
+  "url": "https://www.wikidata.org/wiki/Wikidata:WikiProject_Chemistry/Natural_products",
+  "source": "Learning",
+  "topic": "Natural products data",
+  "license": "CC0",
+  "description": "Wikidata project page documenting NP data modelling and LOTUS queries.",
+  "why": "How to query structure-taxon pairs live; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "Wikidata Query Service",
+  "url": "https://query.wikidata.org/",
+  "source": "Software",
+  "topic": "Natural products data",
+  "license": "CC0",
+  "description": "SPARQL endpoint for Wikidata including LOTUS compound-taxon data.",
+  "why": "Live NP queries; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "QLever Wikidata",
+  "url": "https://qlever.dev/wikidata",
+  "source": "Software",
+  "topic": "Natural products data",
+  "license": "CC0 (data)",
+  "description": "Fast SPARQL engine over Wikidata for large queries.",
+  "why": "Faster bulk Wikidata extraction.",
+  "tier": 3
+ },
+ {
+  "title": "Natural Products Atlas (NPAtlas)",
+  "url": "https://www.npatlas.org/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC BY 4.0",
+  "description": "Curated database of microbial natural product structures with origin and literature.",
+  "why": "Microbial NP candidate/prior set; allowed.",
+  "tier": 1
+ },
+ {
+  "title": "NPAtlas download",
+  "url": "https://www.npatlas.org/download",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC BY 4.0",
+  "description": "Bulk TSV/JSON/SDF download of NPAtlas.",
+  "why": "Bulk access; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "NPAtlas MetFrag local CSV (Zenodo)",
+  "url": "https://zenodo.org/records/13148840",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "CC BY 4.0",
+  "description": "NPAtlas formatted as a MetFrag local candidate database.",
+  "why": "Ready candidate file for MetFrag-based features.",
+  "tier": 3
+ },
+ {
+  "title": "ChEBI",
+  "url": "https://www.ebi.ac.uk/chebi/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0",
+  "description": "EMBL-EBI dictionary of molecular entities with ontology classes.",
+  "why": "Curated biologically relevant structures and classes; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "ChEBI downloads",
+  "url": "https://www.ebi.ac.uk/chebi/downloads/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0",
+  "description": "Bulk SDF/TSV/OWL downloads of ChEBI.",
+  "why": "Bulk access; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "ChEMBL",
+  "url": "https://www.ebi.ac.uk/chembl/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY-SA 3.0",
+  "description": "Database of bioactive molecules with drug-like properties and activities.",
+  "why": "Broad candidate set incl. NPs; allowed (share-alike).",
+  "tier": 2
+ },
+ {
+  "title": "ChEMBL latest release FTP",
+  "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY-SA 3.0",
+  "description": "FTP folder with the latest ChEMBL dumps.",
+  "why": "Bulk access; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "KEGG COMPOUND",
+  "url": "https://www.kegg.jp/kegg/compound/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Free web use; bulk/FTP requires licence",
+  "description": "KEGG database of metabolites and other small molecules linked to pathways.",
+  "why": "Pathway-relevant metabolites; bulk download not free, use API sparingly.",
+  "tier": 3
+ },
+ {
+  "title": "KEGG REST API",
+  "url": "https://rest.kegg.jp/",
+  "source": "Software",
+  "topic": "Structure databases",
+  "license": "Academic use; restrictions apply",
+  "description": "REST interface to KEGG entries.",
+  "why": "Small-scale programmatic lookups only.",
+  "tier": 3
+ },
+ {
+  "title": "ZINC20",
+  "url": "https://zinc20.docking.org/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Free",
+  "description": "Database of commercially available compounds for virtual screening (incl. NP subsets).",
+  "why": "Large candidate pool; mostly synthetic, limited NP relevance.",
+  "tier": 3
+ },
+ {
+  "title": "ZINC (main portal)",
+  "url": "https://zinc.docking.org/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Free",
+  "description": "Portal of the ZINC compound database family.",
+  "why": "Same as above.",
+  "tier": 3
+ },
+ {
+  "title": "NP-MRD",
+  "url": "https://np-mrd.org/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "Free, open access",
+  "description": "Natural Products Magnetic Resonance Database with ~280k NPs and NMR data.",
+  "why": "NP structure list usable as candidate/prior; allowed (site slow).",
+  "tier": 2
+ },
+ {
+  "title": "KNApSAcK Family",
+  "url": "https://www.knapsackfamily.com/KNApSAcK_Family/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "Free web access",
+  "description": "Species-metabolite relationship databases focused on plant natural products.",
+  "why": "Plant NP structure-species pairs; no official bulk download.",
+  "tier": 2
+ },
+ {
+  "title": "KNApSAcK Core",
+  "url": "https://www.knapsackfamily.com/KNApSAcK/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "Free web access",
+  "description": "Searchable core species-metabolite database of KNApSAcK.",
+  "why": "Lookup of plant NPs by formula/mass.",
+  "tier": 3
+ },
+ {
+  "title": "SuperNatural 3.0",
+  "url": "https://bioinf-applied.charite.de/supernatural_3",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "Free, no login",
+  "description": "Database of ~449k natural products and NP-derived compounds.",
+  "why": "Alternative to Dictionary of Natural Products; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "NPASS",
+  "url": "https://bidd.group/NPASS/index.php",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "Free",
+  "description": "Natural product activity and species source database (~200k NPs).",
+  "why": "NP structures with species sources for priors; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "CMNPD (Comprehensive Marine NP Database)",
+  "url": "https://www.cmnpd.org/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "Free",
+  "description": "Database of marine natural products with sources and activities.",
+  "why": "Marine NP candidates; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "MINE databases",
+  "url": "https://minedatabase.ci.northwestern.edu/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Free",
+  "description": "Metabolic In silico Network Expansion databases of predicted enzymatic products of known metabolites.",
+  "why": "Expands candidate space for unknown metabolites; allowed.",
+  "tier": 3
+ },
+ {
+  "title": "AnalytiCon Discovery (MEGx catalogue)",
+  "url": "https://ac-discovery.com/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "Commercial catalogue",
+  "description": "Supplier of purified natural product libraries (MEGx, NATx).",
+  "why": "Many NP reference libraries (e.g. in MSnLib) derive from such catalogues; context only.",
+  "tier": 3
+ },
+ {
+  "title": "AnalytiCon screening libraries",
+  "url": "https://ac-discovery.com/screening-libraries/",
+  "source": "Database",
+  "topic": "Natural products data",
+  "license": "Commercial catalogue",
+  "description": "Catalogue page for AnalytiCon NP screening libraries.",
+  "why": "Context on NP standard collections.",
+  "tier": 3
+ },
+ {
+  "title": "LIPID MAPS Structure Database",
+  "url": "https://www.lipidmaps.org/databases/lmsd/browse",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0",
+  "description": "Curated database of ~48k lipid structures with classification.",
+  "why": "Lipid candidates (common NP class); allowed.",
+  "tier": 3
+ },
+ {
+  "title": "LIPID MAPS MS tools",
+  "url": "https://www.lipidmaps.org/resources/tools/ms",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Web tools for lipid MS annotation and m/z prediction.",
+  "why": "Lipid-specific annotation helper.",
+  "tier": 3
+ },
+ {
+  "title": "Rhea",
+  "url": "https://www.rhea-db.org/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0",
+  "description": "Expert-curated biochemical reaction database based on ChEBI.",
+  "why": "Biotransformation context; low direct relevance.",
+  "tier": 3
+ },
+ {
+  "title": "UniChem",
+  "url": "https://www.ebi.ac.uk/unichem/",
+  "source": "Software",
+  "topic": "Structure databases",
+  "license": "CC0/open",
+  "description": "Cross-reference service mapping structures between chemistry databases.",
+  "why": "Identifier mapping between COCONUT, ChEMBL, PubChem etc.",
+  "tier": 3
+ },
+ {
+  "title": "NCI CACTUS Chemical Identifier Resolver",
+  "url": "https://cactus.nci.nih.gov/chemical/structure",
+  "source": "Software",
+  "topic": "Structure databases",
+  "license": "Free",
+  "description": "Web service converting between names, SMILES, InChI and other identifiers.",
+  "why": "Quick identifier conversion.",
+  "tier": 3
+ },
+ {
+  "title": "OPSIN",
+  "url": "https://www.ebi.ac.uk/opsin/",
+  "source": "Software",
+  "topic": "Structure databases",
+  "license": "MIT",
+  "description": "IUPAC name to structure parser.",
+  "why": "Converting names in libraries to SMILES.",
+  "tier": 3
+ },
+ {
+  "title": "RefMet (Metabolomics Workbench)",
+  "url": "https://www.metabolomicsworkbench.org/databases/refmet/index.php",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Free",
+  "description": "Reference nomenclature for metabolites with standardized classes.",
+  "why": "Name standardisation; low priority.",
+  "tier": 3
+ },
+ {
+  "title": "NORMAN Suspect List Exchange",
+  "url": "https://www.norman-network.com/nds/SLE/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0 (lists)",
+  "description": "Collection of open suspect lists for non-target screening.",
+  "why": "Additional candidate lists; mostly environmental.",
+  "tier": 3
+ },
+ {
+  "title": "NORMAN-SLE Zenodo community",
+  "url": "https://zenodo.org/communities/norman-sle/records",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "CC BY 4.0",
+  "description": "Zenodo community hosting all NORMAN suspect lists.",
+  "why": "Bulk lists; low NP relevance.",
+  "tier": 3
+ },
+ {
+  "title": "US EPA CompTox Chemicals Dashboard",
+  "url": "https://comptox.epa.gov/dashboard/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Public domain",
+  "description": "EPA database of ~1M chemicals with properties and identifiers.",
+  "why": "Candidate source for exposome; low NP relevance.",
+  "tier": 3
+ },
+ {
+  "title": "MetaboAnalyst",
+  "url": "https://www.metaboanalyst.ca/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free web tool",
+  "description": "Web platform for metabolomics statistics, functional and pathway analysis.",
+  "why": "General metabolomics context; low direct relevance.",
+  "tier": 3
+ },
+ {
+  "title": "NMRShiftDB",
+  "url": "https://nmrshiftdb.nmr.uni-koeln.de/",
+  "source": "Database",
+  "topic": "Structure databases",
+  "license": "Open (CC BY-SA/GPL)",
+  "description": "Open NMR database of organic structures and spectra.",
+  "why": "Small additional structure set; low relevance.",
+  "tier": 3
+ },
+ {
+  "title": "SIRIUS (official site)",
+  "url": "https://sirius-ms.io/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Software AGPL/free academic; web services need account",
+  "description": "Java framework for MS/MS analysis: formula (SIRIUS/ZODIAC), structure (CSI:FingerID) and class (CANOPUS) prediction.",
+  "why": "State-of-the-art baseline/feature generator for candidate ranking.",
+  "tier": 1
+ },
+ {
+  "title": "SIRIUS documentation",
+  "url": "https://v6.docs.sirius-ms.io/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "User and method documentation for SIRIUS 6 including CSI:FingerID and CANOPUS.",
+  "why": "Guides on fragmentation trees, fingerprints and database search.",
+  "tier": 1
+ },
+ {
+  "title": "SIRIUS methods background",
+  "url": "https://v6.docs.sirius-ms.io/methods-background/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Explanations of methods behind SIRIUS, ZODIAC, CSI:FingerID, CANOPUS, COSMIC.",
+  "why": "Conceptual basis for fingerprint-based retrieval.",
+  "tier": 2
+ },
+ {
+  "title": "SIRIUS at Boecker lab (Jena)",
+  "url": "https://bio.informatik.uni-jena.de/software/sirius/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": null,
+  "description": "Original academic page for SIRIUS at Friedrich Schiller University Jena.",
+  "why": "Background/versions of SIRIUS.",
+  "tier": 3
+ },
+ {
+  "title": "Bright Giant",
+  "url": "https://bright-giant.com/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Commercial/academic licences",
+  "description": "Company developing and distributing SIRIUS.",
+  "why": "Licensing info for SIRIUS web services.",
+  "tier": 3
+ },
+ {
+  "title": "MS-FINDER",
+  "url": "https://systemsomicslab.github.io/compms/msfinder/main.html",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Formula and structure annotation by hydrogen-rearrangement-rule fragmentation scoring.",
+  "why": "Alternative in-silico scoring features for candidates.",
+  "tier": 2
+ },
+ {
+  "title": "CompMS (Tsugawa lab) portal",
+  "url": "https://systemsomicslab.github.io/compms/index.html",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Portal for MS-DIAL, MS-FINDER, MS-CleanR and related libraries.",
+  "why": "Entry point to RIKEN tools and libraries.",
+  "tier": 3
+ },
+ {
+  "title": "MZmine",
+  "url": "https://mzmine.github.io/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "MIT (open source)",
+  "description": "Open LC-MS/IMS data processing platform with timsTOF support and library generation (MSnLib).",
+  "why": "Native Bruker .d/ion-mobility processing; allowed tool.",
+  "tier": 2
+ },
+ {
+  "title": "MZmine documentation",
+  "url": "https://mzmine.github.io/mzmine_documentation/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Documentation for MZmine modules incl. ion mobility and spectral library search.",
+  "why": "How-to for timsTOF processing and library matching.",
+  "tier": 2
+ },
+ {
+  "title": "mzio (MZmine company)",
+  "url": "https://mzio.io/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": null,
+  "description": "Company site behind MZmine with news and services.",
+  "why": "Context on MZmine development.",
+  "tier": 3
+ },
+ {
+  "title": "GNPS2",
+  "url": "https://gnps2.org/homepage",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Next-generation GNPS platform for molecular networking, library search and MASST.",
+  "why": "Library search and networking on NP data.",
+  "tier": 1
+ },
+ {
+  "title": "GNPS (classic)",
+  "url": "https://gnps.ucsd.edu/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Global Natural Products Social Molecular Networking web platform.",
+  "why": "Community NP spectral ecosystem.",
+  "tier": 2
+ },
+ {
+  "title": "MASST",
+  "url": "https://masst.gnps2.org/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Mass Spectrometry Search Tool querying a spectrum against public repositories.",
+  "why": "Find repository occurrences of query spectra.",
+  "tier": 2
+ },
+ {
+  "title": "microbeMASST",
+  "url": "https://masst.gnps2.org/microbemasst/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Taxonomically informed MASST against microbial monoculture data.",
+  "why": "Taxonomic context for microbial NPs.",
+  "tier": 3
+ },
+ {
+  "title": "FASST fast search",
+  "url": "https://fasst.gnps2.org/fastsearch/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Fast indexed spectral search across GNPS/MassIVE data and libraries.",
+  "why": "Fast library lookups.",
+  "tier": 3
+ },
+ {
+  "title": "NPClassifier web",
+  "url": "https://npclassifier.gnps2.org/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Deep-learning classifier of natural products into pathway/superclass/class.",
+  "why": "Class priors/features for candidate ranking.",
+  "tier": 2
+ },
+ {
+  "title": "Metabolomics USI resolver",
+  "url": "https://metabolomics-usi.gnps2.org/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Resolver and plotter for Universal Spectrum Identifiers.",
+  "why": "Visualise/compare spectra by USI.",
+  "tier": 3
+ },
+ {
+  "title": "ReDU (Reanalysis of Data User interface)",
+  "url": "https://redu.gnps2.org/selection/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Interface for finding and reanalysing public metabolomics files by metadata.",
+  "why": "Find public NP raw data.",
+  "tier": 3
+ },
+ {
+  "title": "GNPS dashboard",
+  "url": "https://dashboard2.gnps2.org/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Web viewer for raw public MS data.",
+  "why": "Inspect raw data quickly.",
+  "tier": 3
+ },
+ {
+  "title": "ClassyFire",
+  "url": "http://classyfire.wishartlab.com/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Automated chemical taxonomy assignment from structures.",
+  "why": "Class labels for candidates.",
+  "tier": 2
+ },
+ {
+  "title": "ClassyFire Batch (Fiehn lab)",
+  "url": "https://cfb.fiehnlab.ucdavis.edu/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Batch interface to ClassyFire classifications by InChIKey.",
+  "why": "Bulk class annotation.",
+  "tier": 3
+ },
+ {
+  "title": "MetFrag",
+  "url": "https://ipb-halle.github.io/MetFrag/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "LGPL (open source)",
+  "description": "Combinatorial in-silico fragmenter ranking candidates from databases.",
+  "why": "Classic candidate-scoring feature; allowed.",
+  "tier": 2
+ },
+ {
+  "title": "MetFrag Web",
+  "url": "https://ipb-halle.github.io/MetFrag/projects/metfragweb/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Web interface of MetFrag with PubChem/PubChemLite/local DB candidates.",
+  "why": "Interactive candidate scoring.",
+  "tier": 3
+ },
+ {
+  "title": "CFM-ID 4.0 web server",
+  "url": "https://cfmid.wishartlab.com/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free web; code open source",
+  "description": "Competitive fragmentation modelling for spectrum prediction, annotation and compound ID.",
+  "why": "In-silico spectra for candidate re-ranking.",
+  "tier": 2
+ },
+ {
+  "title": "CFM-ID Docker image",
+  "url": "https://hub.docker.com/r/wishartlab/cfmid",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Open source",
+  "description": "Docker image for running CFM-ID locally.",
+  "why": "Batch prediction of candidate spectra.",
+  "tier": 2
+ },
+ {
+  "title": "BioTransformer 3.0",
+  "url": "https://biotransformer.ca/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Web server predicting metabolic transformation products.",
+  "why": "Generate plausible derivatives as candidates.",
+  "tier": 3
+ },
+ {
+  "title": "msbuddy documentation",
+  "url": "https://msbuddy.readthedocs.io/",
+  "source": "Learning",
+  "topic": "Software & web tools",
+  "license": null,
+  "description": "Docs for msbuddy, ML-based molecular formula annotation from MS/MS.",
+  "why": "Formula filtering of candidates.",
+  "tier": 2
+ },
+ {
+  "title": "matchms documentation",
+  "url": "https://matchms.readthedocs.io/en/latest/",
+  "source": "Learning",
+  "topic": "Software & web tools",
+  "license": "Apache 2.0",
+  "description": "Docs for matchms, Python library for spectral import, cleaning and similarity.",
+  "why": "Library cleaning and cosine baselines.",
+  "tier": 1
+ },
+ {
+  "title": "pyOpenMS documentation",
+  "url": "https://pyopenms.readthedocs.io/en/latest/",
+  "source": "Learning",
+  "topic": "Software & web tools",
+  "license": "BSD",
+  "description": "Python bindings docs for OpenMS.",
+  "why": "Spectrum IO/processing in Python.",
+  "tier": 3
+ },
+ {
+  "title": "OpenMS",
+  "url": "https://openms.de/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "BSD",
+  "description": "Open-source C++ library and tools for LC-MS data processing.",
+  "why": "General MS processing.",
+  "tier": 3
+ },
+ {
+  "title": "XCMS (Bioconductor)",
+  "url": "https://bioconductor.org/packages/release/bioc/html/xcms.html",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "GPL",
+  "description": "R package for LC-MS feature detection and alignment.",
+  "why": "General metabolomics processing; low direct relevance.",
+  "tier": 3
+ },
+ {
+  "title": "XCMS Online",
+  "url": "https://xcmsonline.scripps.edu/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Free registration",
+  "description": "Cloud XCMS platform; also hosts METLIN-CCS download.",
+  "why": "Access to METLIN-CCS data.",
+  "tier": 3
+ },
+ {
+  "title": "Spectra (RforMassSpectrometry)",
+  "url": "https://rformassspectrometry.github.io/Spectra/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Artistic-2.0",
+  "description": "R infrastructure for MS spectra handling.",
+  "why": "R-based spectra handling.",
+  "tier": 3
+ },
+ {
+  "title": "MetaboAnnotation (Bioconductor)",
+  "url": "https://www.bioconductor.org/packages/release/bioc/html/MetaboAnnotation.html",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Artistic-2.0",
+  "description": "R package for annotation of untargeted metabolomics data.",
+  "why": "R matching utilities.",
+  "tier": 3
+ },
+ {
+  "title": "Skyline",
+  "url": "https://skyline.ms/project/home/software/Skyline/begin.view",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Apache 2.0",
+  "description": "Targeted MS software supporting small molecules and ion mobility.",
+  "why": "IMS/CCS handling; low priority.",
+  "tier": 3
+ },
+ {
+  "title": "Cytoscape",
+  "url": "https://cytoscape.org/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "LGPL",
+  "description": "Network visualisation platform used for molecular networks.",
+  "why": "Visualise molecular networks.",
+  "tier": 3
+ },
+ {
+  "title": "RDKit",
+  "url": "https://www.rdkit.org/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "BSD",
+  "description": "Open-source cheminformatics toolkit.",
+  "why": "Essential for SMILES/InChIKey standardisation and fingerprints.",
+  "tier": 1
+ },
+ {
+  "title": "RDKit Getting Started in Python",
+  "url": "https://www.rdkit.org/docs/GettingStartedInPython.html",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": "BSD",
+  "description": "Official RDKit Python tutorial.",
+  "why": "Fingerprints, canonicalisation, tautomers for scoring.",
+  "tier": 2
+ },
+ {
+  "title": "Chemistry Development Kit (CDK)",
+  "url": "https://cdk.github.io/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "LGPL",
+  "description": "Java cheminformatics library.",
+  "why": "Alternative toolkit (used by MetFrag/SIRIUS).",
+  "tier": 3
+ },
+ {
+  "title": "ProteoWizard",
+  "url": "https://proteowizard.sourceforge.io/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "Apache 2.0",
+  "description": "msConvert and libraries for converting vendor raw formats.",
+  "why": "Convert Bruker .d to mzML.",
+  "tier": 3
+ },
+ {
+  "title": "KNIME",
+  "url": "https://www.knime.com/",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "GPL (desktop)",
+  "description": "Visual workflow platform with cheminformatics extensions.",
+  "why": "Optional workflow tool.",
+  "tier": 3
+ },
+ {
+  "title": "bio.tools registry",
+  "url": "https://bio.tools/",
+  "source": "Learning",
+  "topic": "Software & web tools",
+  "license": "Free",
+  "description": "Registry of bioinformatics tools including MS software.",
+  "why": "Discover further MS tools.",
+  "tier": 3
+ },
+ {
+  "title": "Kaggle: Enveda CASMI 2026 competition",
+  "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": "Competition rules",
+  "description": "Kaggle competition ranking 25 candidate SMILES per timsTOF MS/MS spectrum, scored by MRR@25.",
+  "why": "Primary target competition.",
+  "tier": 1
+ },
+ {
+  "title": "Kaggle CASMI 2026 data page",
+  "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/data",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": "Competition rules",
+  "description": "Data description and files for the competition.",
+  "why": "Official data and formats.",
+  "tier": 1
+ },
+ {
+  "title": "Kaggle CASMI 2026 discussion",
+  "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "Forum incl. external-data threads.",
+  "why": "Check allowed external data declarations here.",
+  "tier": 1
+ },
+ {
+  "title": "Kaggle CASMI 2026 leaderboard",
+  "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "Public leaderboard of the competition.",
+  "why": "Track standing.",
+  "tier": 2
+ },
+ {
+  "title": "Enveda on Kaggle",
+  "url": "https://www.kaggle.com/organizations/enveda",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "Kaggle organisation page of the CASMI 2026 host.",
+  "why": "Organiser contact.",
+  "tier": 3
+ },
+ {
+  "title": "CASMI contest home / CASMI 2026",
+  "url": "http://www.casmi-contest.org/2026/index.shtml",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "Official CASMI site announcing CASMI 2026 run by Enveda on Kaggle.",
+  "why": "Links the competition to the CASMI series.",
+  "tier": 1
+ },
+ {
+  "title": "CASMI 2022",
+  "url": "http://www.casmi-contest.org/2022/index.shtml",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "CASMI 2022 contest with LC-MS/MS challenges and results.",
+  "why": "Most recent prior CASMI; challenges usable for validation.",
+  "tier": 1
+ },
+ {
+  "title": "CASMI 2017",
+  "url": "http://www.casmi-contest.org/2017/",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "CASMI 2017 contest with NP-rich challenges, solutions and results.",
+  "why": "Validation spectra and method comparison.",
+  "tier": 2
+ },
+ {
+  "title": "CASMI 2016",
+  "url": "http://www.casmi-contest.org/2016/",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "CASMI 2016 contest, a standard benchmark for in-silico tools.",
+  "why": "Classic benchmark (CFM-ID, CSI:FingerID).",
+  "tier": 2
+ },
+ {
+  "title": "CASMI 2014",
+  "url": "http://www.casmi-contest.org/2014/",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "CASMI 2014 contest challenges and results.",
+  "why": "Historic benchmark.",
+  "tier": 3
+ },
+ {
+  "title": "CASMI 2013",
+  "url": "http://www.casmi-contest.org/2013/",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "CASMI 2013 contest challenges and results.",
+  "why": "Historic benchmark.",
+  "tier": 3
+ },
+ {
+  "title": "CASMI 2012",
+  "url": "http://www.casmi-contest.org/index2012.shtml",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "First CASMI contest page.",
+  "why": "Historic context.",
+  "tier": 3
+ },
+ {
+  "title": "MassSpecGym dataset (Hugging Face)",
+  "url": "https://huggingface.co/datasets/roman-bushuiev/MassSpecGym",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": "CC BY 4.0 (mixed source licences)",
+  "description": "Benchmark dataset of 231k MS/MS spectra with retrieval, de novo and simulation tasks and candidate sets.",
+  "why": "Closest public benchmark (retrieval with candidates); allowed.",
+  "tier": 1
+ },
+ {
+  "title": "MassSpecGym paper page (Hugging Face)",
+  "url": "https://huggingface.co/papers/2410.23326",
+  "source": "Learning",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "Paper page for MassSpecGym with discussion and linked models.",
+  "why": "Baselines and evaluation protocol.",
+  "tier": 2
+ },
+ {
+  "title": "MassSpecGym MIST dataset & weights (Zenodo)",
+  "url": "https://zenodo.org/records/11580401",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": "CC BY 4.0",
+  "description": "MIST model weights and data in MassSpecGym format.",
+  "why": "Pretrained fingerprint predictor baseline.",
+  "tier": 2
+ },
+ {
+  "title": "ms-pred ICEBERG 2.1 public models (Zenodo)",
+  "url": "https://zenodo.org/records/24285358",
+  "source": "Software",
+  "topic": "Software & web tools",
+  "license": "CC BY 4.0",
+  "description": "Released public ms-pred models including ICEBERG spectrum simulator.",
+  "why": "Forward simulation for candidate re-ranking.",
+  "tier": 2
+ },
+ {
+  "title": "CASP Prediction Center",
+  "url": "https://predictioncenter.org/",
+  "source": "Benchmark",
+  "topic": "Benchmarks & contests",
+  "license": null,
+  "description": "Home of CASP critical assessment for protein structure prediction.",
+  "why": "Model for blind critical-assessment design; low relevance.",
+  "tier": 3
+ },
+ {
+  "title": "GNPS documentation",
+  "url": "https://ccms-ucsd.github.io/GNPSDocumentation/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Documentation for GNPS workflows, libraries and networking.",
+  "why": "Learn library conventions and networking.",
+  "tier": 2
+ },
+ {
+  "title": "GNPS quickstart",
+  "url": "https://ccms-ucsd.github.io/GNPSDocumentation/quickstart/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Quick start guide to GNPS.",
+  "why": "Onboarding.",
+  "tier": 3
+ },
+ {
+  "title": "GNPS spectral libraries docs",
+  "url": "https://ccms-ucsd.github.io/GNPSDocumentation/gnpslibraries/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Explains GNPS library types, quality levels and licences.",
+  "why": "Choose library subsets by quality.",
+  "tier": 2
+ },
+ {
+  "title": "Feature-Based Molecular Networking docs",
+  "url": "https://ccms-ucsd.github.io/GNPSDocumentation/featurebasedmolecularnetworking/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Documentation for FBMN workflow.",
+  "why": "Networking concepts.",
+  "tier": 3
+ },
+ {
+  "title": "GNPS2 documentation",
+  "url": "https://wang-bioinformatics-lab.github.io/GNPS2_Documentation/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Documentation for GNPS2 workflows.",
+  "why": "Current GNPS2 usage.",
+  "tier": 3
+ },
+ {
+  "title": "GNPS YouTube channel",
+  "url": "https://www.youtube.com/@GNPS",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Video tutorials and lectures on GNPS and MS/MS annotation.",
+  "why": "Learning NP MS/MS annotation.",
+  "tier": 3
+ },
+ {
+  "title": "MZmine YouTube channel",
+  "url": "https://www.youtube.com/@mzmine",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Tutorials on MZmine incl. ion-mobility workflows.",
+  "why": "timsTOF processing tutorials.",
+  "tier": 3
+ },
+ {
+  "title": "EMBL-EBI: Introduction to metabolomics (course)",
+  "url": "https://www.ebi.ac.uk/training/online/courses/metabolomics-introduction/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": "CC BY 4.0",
+  "description": "Free online course on metabolomics and MS-based identification.",
+  "why": "Domain background.",
+  "tier": 2
+ },
+ {
+  "title": "EMBL-EBI Training",
+  "url": "https://www.ebi.ac.uk/training/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Catalogue of free bioinformatics courses incl. metabolomics.",
+  "why": "More courses.",
+  "tier": 3
+ },
+ {
+  "title": "Introduction to MetFrag (HZDR training material)",
+  "url": "https://kcd.tesshub.hzdr.de/materials/introduction-to-metfrag",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Tutorial material on using MetFrag for compound identification.",
+  "why": "Practical candidate ranking tutorial.",
+  "tier": 3
+ },
+ {
+  "title": "SpectraTutorials (RforMassSpectrometry)",
+  "url": "https://jorainer.github.io/SpectraTutorials/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Tutorials for handling and matching MS/MS spectra in R.",
+  "why": "Spectral matching tutorial.",
+  "tier": 3
+ },
+ {
+  "title": "LibreTexts: Mass Spectrometry module",
+  "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_(Analytical_Chemistry)/Instrumentation_and_Analysis/Mass_Spectrometry",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": "CC BY-NC-SA",
+  "description": "Open textbook chapters on MS principles and fragmentation.",
+  "why": "Fundamentals of fragmentation.",
+  "tier": 3
+ },
+ {
+  "title": "MetaboLights guides",
+  "url": "https://ebi-metabolights.github.io/guides/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Guides to metabolomics data standards and submission.",
+  "why": "Data standards background.",
+  "tier": 3
+ },
+ {
+  "title": "Metabolomics Society",
+  "url": "https://metabolomicssociety.org/",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "International society for metabolomics with events and resources.",
+  "why": "Community resources.",
+  "tier": 3
+ },
+ {
+  "title": "Skyline small-molecule tutorials",
+  "url": "https://skyline.ms/wiki/home/software/Skyline/page.view?name=tutorial_small_molecule",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Skyline tutorials for small molecule/IMS analysis.",
+  "why": "IMS/CCS learning.",
+  "tier": 3
+ },
+ {
+  "title": "MetaboAnalyst tutorials",
+  "url": "https://www.metaboanalyst.ca/docs/Tutorials.xhtml",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Tutorials for MetaboAnalyst workflows.",
+  "why": "General metabolomics learning.",
+  "tier": 3
+ },
+ {
+  "title": "Bruker timsTOF product page",
+  "url": "https://www.bruker.com/en/products-and-solutions/mass-spectrometry/timstof.html",
+  "source": "Learning",
+  "topic": "Learning resources",
+  "license": null,
+  "description": "Vendor page describing timsTOF trapped ion mobility instruments.",
+  "why": "Understand instrument behind competition data.",
+  "tier": 3
+ }
+]

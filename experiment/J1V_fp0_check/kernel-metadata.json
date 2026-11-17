@@ -1,0 +1,4 @@
+{"id": "hosen42/casmi26-j1v-fp0-check", "title": "casmi26 j1v fp0 check", "code_file": "fp0_check.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": false,
+ "dataset_sources": ["dmitriigluzdov/casmi26-fold-safe-fpnet", "dmitriigluzdov/casmi26-natural-product-panel-benchmark", "ahmedberatozer/casmi26-v4b-models"],
+ "competition_sources": ["enveda-CASMI26-molecule-id-mass-spectra"], "kernel_sources": []}

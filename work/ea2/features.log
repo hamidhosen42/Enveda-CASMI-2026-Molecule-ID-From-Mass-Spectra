@@ -1,0 +1,76 @@
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+frag 200/1500 4s
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: divide by zero encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: overflow encountered in matmul
+  return float(iw @ best)
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/ea/frag_rescore.py:252: RuntimeWarning: invalid value encountered in matmul
+  return float(iw @ best)
+frag 400/1500 5s
+frag 600/1500 6s
+frag 800/1500 7s
+frag 1000/1500 8s
+frag 1200/1500 9s
+frag 1400/1500 10s
+desc done 13s
+neural done 13s
+features (37252, 38)

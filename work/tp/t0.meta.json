@@ -1,0 +1,59 @@
+{
+ "languageNullable": "python",
+ "kernelTypeNullable": "notebook",
+ "isPrivateNullable": false,
+ "enableGpuNullable": true,
+ "enableTpuNullable": false,
+ "enableInternetNullable": false,
+ "currentVersionNumberNullable": 2,
+ "dockerImageNullable": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+ "machineShapeNullable": "NvidiaTeslaT4",
+ "id": 145765572,
+ "ref": "taeyangg4/casmi26-lb-0-495-network-fr-p5-tail",
+ "title": "CASMI26 LB 0.495 Network + FR + P5 Tail",
+ "author": "Taeyang",
+ "slug": "casmi26-lb-0-495-network-fr-p5-tail",
+ "lastRunTime": "2026-11-15T17:24:03.5412113Z",
+ "language": "python",
+ "hasLanguage": true,
+ "kernelType": "notebook",
+ "hasKernelType": true,
+ "isPrivate": false,
+ "hasIsPrivate": true,
+ "enableGpu": true,
+ "hasEnableGpu": true,
+ "enableTpu": false,
+ "hasEnableTpu": true,
+ "enableInternet": false,
+ "hasEnableInternet": true,
+ "categoryIds": [
+  "gpu"
+ ],
+ "datasetDataSources": [
+  "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+  "sanpier/casmi-spectrum-model-v1",
+  "taeyangg4/casmi26-extlib-gnps-full",
+  "dmitriigluzdov/casmi26-fold-safe-fpnet",
+  "taeyangg4/casmi26-fr3to25-clean",
+  "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+  "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+  "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+  "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+  "sanpier/catalogue-experiment-saner",
+  "metric/rdkit-2026-3-3-wheel"
+ ],
+ "kernelDataSources": [
+  "popwenman/casmi26-scorer-train-v80"
+ ],
+ "competitionDataSources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "modelDataSources": [],
+ "totalVotes": 1,
+ "currentVersionNumber": 2,
+ "hasCurrentVersionNumber": true,
+ "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+ "hasDockerImage": true,
+ "machineShape": "NvidiaTeslaT4",
+ "hasMachineShape": true
+}

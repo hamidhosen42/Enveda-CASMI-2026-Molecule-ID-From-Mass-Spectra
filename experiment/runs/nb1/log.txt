@@ -1,0 +1,207 @@
+[{"stream_name":"stdout","time":144.323932101,"data":"pipeline MRR 0.5376 top1 34 n 80\n"}
+,{"stream_name":"stdout","time":146.268197972,"data":"spectra 73 graph nodes 17 edges 12\n"}
+,{"stream_name":"stdout","time":505.799627632,"data":"library {'[M+H]+': 243924, '[M-H]-': 98447} 497s\n"}
+,{"stream_name":"stdout","time":523.364808922,"data":"tau 0.5 raw lib edges 3303\n"}
+,{"stream_name":"stdout","time":537.653384996,"data":"tau 0.6 raw lib edges 1819\n"}
+,{"stream_name":"stdout","time":549.551978406,"data":"tau 0.7 raw lib edges 841\n"}
+,{"stream_name":"stdout","time":549.734927917,"data":"base lam0.35                             MRR 0.5384 (+0.0008) +1 -2 top1 34\n"}
+,{"stream_name":"stdout","time":550.967748902,"data":"D tau0.5 K1 lam0.20 nolock (q_lib=58)    MRR 0.5367 (-0.0009) +2 -3 top1 34\n"}
+,{"stream_name":"stdout","time":550.96875757,"data":"D tau0.5 K1 lam0.20 lock                 MRR 0.5367 (-0.0009) +2 -3 top1 34\n"}
+,{"stream_name":"stdout","time":552.192734539,"data":"D tau0.5 K1 lam0.35 nolock (q_lib=58)    MRR 0.5355 (-0.0020) +4 -7 top1 34\n"}
+,{"stream_name":"stdout","time":552.193746728,"data":"D tau0.5 K1 lam0.35 lock                 MRR 0.5355 (-0.0020) +4 -7 top1 34\n"}
+,{"stream_name":"stdout","time":553.450839876,"data":"D tau0.5 K1 lam0.50 nolock (q_lib=58)    MRR 0.5321 (-0.0055) +3 -8 top1 34\n"}
+,{"stream_name":"stdout","time":553.451961733,"data":"D tau0.5 K1 lam0.50 lock                 MRR 0.5321 (-0.0055) +3 -8 top1 34\n"}
+,{"stream_name":"stdout","time":554.668328939,"data":"D tau0.5 K1 lam0.75 nolock (q_lib=58)    MRR 0.5169 (-0.0207) +5 -12 top1 32\n"}
+,{"stream_name":"stdout","time":554.669350254,"data":"D tau0.5 K1 lam0.75 lock                 MRR 0.5294 (-0.0082) +5 -10 top1 34\n"}
+,{"stream_name":"stdout","time":555.885998045,"data":"D tau0.5 K1 lam1.00 nolock (q_lib=58)    MRR 0.4947 (-0.0429) +4 -17 top1 30\n"}
+,{"stream_name":"stdout","time":555.887055908,"data":"D tau0.5 K1 lam1.00 lock                 MRR 0.5228 (-0.0148) +4 -13 top1 34\n"}
+,{"stream_name":"stdout","time":557.112111194,"data":"D tau0.5 K1 lam1.50 nolock (q_lib=58)    MRR 0.4813 (-0.0563) +4 -17 top1 29\n"}
+,{"stream_name":"stdout","time":557.113180944,"data":"D tau0.5 K1 lam1.50 lock                 MRR 0.5188 (-0.0188) +4 -12 top1 34\n"}
+,{"stream_name":"stdout","time":558.429164624,"data":"D tau0.5 K3 lam0.20 nolock (q_lib=58)    MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":558.430122355,"data":"D tau0.5 K3 lam0.20 lock                 MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":559.734572077,"data":"D tau0.5 K3 lam0.35 nolock (q_lib=58)    MRR 0.5408 (+0.0032) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":559.735714446,"data":"D tau0.5 K3 lam0.35 lock                 MRR 0.5408 (+0.0032) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":561.049320504,"data":"D tau0.5 K3 lam0.50 nolock (q_lib=58)    MRR 0.5366 (-0.0010) +7 -7 top1 34\n"}
+,{"stream_name":"stdout","time":561.050361107,"data":"D tau0.5 K3 lam0.50 lock                 MRR 0.5366 (-0.0010) +7 -7 top1 34\n"}
+,{"stream_name":"stdout","time":562.369087203,"data":"D tau0.5 K3 lam0.75 nolock (q_lib=58)    MRR 0.5283 (-0.0093) +8 -11 top1 33\n"}
+,{"stream_name":"stdout","time":562.370183936,"data":"D tau0.5 K3 lam0.75 lock                 MRR 0.5346 (-0.0030) +8 -10 top1 34\n"}
+,{"stream_name":"stdout","time":563.707404776,"data":"D tau0.5 K3 lam1.00 nolock (q_lib=58)    MRR 0.5217 (-0.0159) +8 -11 top1 32\n"}
+,{"stream_name":"stdout","time":563.708498298,"data":"D tau0.5 K3 lam1.00 lock                 MRR 0.5321 (-0.0055) +8 -9 top1 34\n"}
+,{"stream_name":"stdout","time":565.015399743,"data":"D tau0.5 K3 lam1.50 nolock (q_lib=58)    MRR 0.5254 (-0.0122) +8 -11 top1 33\n"}
+,{"stream_name":"stdout","time":565.0168693,"data":"D tau0.5 K3 lam1.50 lock                 MRR 0.5317 (-0.0059) +8 -9 top1 34\n"}
+,{"stream_name":"stdout","time":566.405144965,"data":"D tau0.5 K5 lam0.20 nolock (q_lib=58)    MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":566.406186561,"data":"D tau0.5 K5 lam0.20 lock                 MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":567.7865035,"data":"D tau0.5 K5 lam0.35 nolock (q_lib=58)    MRR 0.5417 (+0.0041) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":567.787579141,"data":"D tau0.5 K5 lam0.35 lock                 MRR 0.5417 (+0.0041) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":569.168656722,"data":"D tau0.5 K5 lam0.50 nolock (q_lib=58)    MRR 0.5376 (+0.0001) +7 -7 top1 34\n"}
+,{"stream_name":"stdout","time":569.16973178,"data":"D tau0.5 K5 lam0.50 lock                 MRR 0.5376 (+0.0001) +7 -7 top1 34\n"}
+,{"stream_name":"stdout","time":570.549732728,"data":"D tau0.5 K5 lam0.75 nolock (q_lib=58)    MRR 0.5342 (-0.0034) +8 -8 top1 33\n"}
+,{"stream_name":"stdout","time":570.55088232,"data":"D tau0.5 K5 lam0.75 lock                 MRR 0.5383 (+0.0008) +8 -7 top1 34\n"}
+,{"stream_name":"stdout","time":571.933953331,"data":"D tau0.5 K5 lam1.00 nolock (q_lib=58)    MRR 0.5329 (-0.0046) +7 -9 top1 33\n"}
+,{"stream_name":"stdout","time":571.935080731,"data":"D tau0.5 K5 lam1.00 lock                 MRR 0.5392 (+0.0016) +7 -7 top1 34\n"}
+,{"stream_name":"stdout","time":573.349572275,"data":"D tau0.5 K5 lam1.50 nolock (q_lib=58)    MRR 0.5270 (-0.0105) +7 -11 top1 33\n"}
+,{"stream_name":"stdout","time":573.350651244,"data":"D tau0.5 K5 lam1.50 lock                 MRR 0.5364 (-0.0012) +7 -9 top1 34\n"}
+,{"stream_name":"stdout","time":574.901599879,"data":"D tau0.5 K10 lam0.20 nolock (q_lib=58)   MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":574.902642813,"data":"D tau0.5 K10 lam0.20 lock                MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":576.445833241,"data":"D tau0.5 K10 lam0.35 nolock (q_lib=58)   MRR 0.5418 (+0.0042) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":576.446918984,"data":"D tau0.5 K10 lam0.35 lock                MRR 0.5418 (+0.0042) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":577.984247523,"data":"D tau0.5 K10 lam0.50 nolock (q_lib=58)   MRR 0.5368 (-0.0008) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":577.985396096,"data":"D tau0.5 K10 lam0.50 lock                MRR 0.5368 (-0.0008) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":579.520539737,"data":"D tau0.5 K10 lam0.75 nolock (q_lib=58)   MRR 0.5342 (-0.0034) +9 -8 top1 33\n"}
+,{"stream_name":"stdout","time":579.521631809,"data":"D tau0.5 K10 lam0.75 lock                MRR 0.5373 (-0.0003) +8 -7 top1 34\n"}
+,{"stream_name":"stdout","time":581.055139413,"data":"D tau0.5 K10 lam1.00 nolock (q_lib=58)   MRR 0.5323 (-0.0052) +9 -7 top1 33\n"}
+,{"stream_name":"stdout","time":581.056256459,"data":"D tau0.5 K10 lam1.00 lock                MRR 0.5376 (-0.0000) +7 -5 top1 34\n"}
+,{"stream_name":"stdout","time":582.632654114,"data":"D tau0.5 K10 lam1.50 nolock (q_lib=58)   MRR 0.5290 (-0.0086) +8 -11 top1 33\n"}
+,{"stream_name":"stdout","time":582.633798464,"data":"D tau0.5 K10 lam1.50 lock                MRR 0.5348 (-0.0027) +7 -9 top1 34\n"}
+,{"stream_name":"stdout","time":584.422105183,"data":"D tau0.5 K20 lam0.20 nolock (q_lib=58)   MRR 0.5399 (+0.0024) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":584.423109385,"data":"D tau0.5 K20 lam0.20 lock                MRR 0.5399 (+0.0024) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":586.202418464,"data":"D tau0.5 K20 lam0.35 nolock (q_lib=58)   MRR 0.5424 (+0.0049) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":586.20347973,"data":"D tau0.5 K20 lam0.35 lock                MRR 0.5424 (+0.0049) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":587.970325266,"data":"D tau0.5 K20 lam0.50 nolock (q_lib=58)   MRR 0.5389 (+0.0013) +8 -6 top1 34\n"}
+,{"stream_name":"stdout","time":587.971397377,"data":"D tau0.5 K20 lam0.50 lock                MRR 0.5368 (-0.0008) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":589.746620193,"data":"D tau0.5 K20 lam0.75 nolock (q_lib=58)   MRR 0.5476 (+0.0100) +11 -6 top1 35\n"}
+,{"stream_name":"stdout","time":589.747678095,"data":"D tau0.5 K20 lam0.75 lock                MRR 0.5382 (+0.0006) +9 -6 top1 34\n"}
+,{"stream_name":"stdout","time":591.528385026,"data":"D tau0.5 K20 lam1.00 nolock (q_lib=58)   MRR 0.5408 (+0.0033) +11 -8 top1 34\n"}
+,{"stream_name":"stdout","time":591.529453045,"data":"D tau0.5 K20 lam1.00 lock                MRR 0.5408 (+0.0033) +9 -6 top1 34\n"}
+,{"stream_name":"stdout","time":593.333510105,"data":"D tau0.5 K20 lam1.50 nolock (q_lib=58)   MRR 0.5380 (+0.0005) +9 -8 top1 34\n"}
+,{"stream_name":"stdout","time":593.334497733,"data":"D tau0.5 K20 lam1.50 lock                MRR 0.5391 (+0.0015) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":594.48871172,"data":"D tau0.6 K1 lam0.20 nolock (q_lib=51)    MRR 0.5367 (-0.0009) +2 -3 top1 34\n"}
+,{"stream_name":"stdout","time":594.489760229,"data":"D tau0.6 K1 lam0.20 lock                 MRR 0.5367 (-0.0009) +2 -3 top1 34\n"}
+,{"stream_name":"stdout","time":595.660336772,"data":"D tau0.6 K1 lam0.35 nolock (q_lib=51)    MRR 0.5355 (-0.0020) +4 -7 top1 34\n"}
+,{"stream_name":"stdout","time":595.661430197,"data":"D tau0.6 K1 lam0.35 lock                 MRR 0.5355 (-0.0020) +4 -7 top1 34\n"}
+,{"stream_name":"stdout","time":596.823473318,"data":"D tau0.6 K1 lam0.50 nolock (q_lib=51)    MRR 0.5352 (-0.0024) +3 -7 top1 34\n"}
+,{"stream_name":"stdout","time":596.824506194,"data":"D tau0.6 K1 lam0.50 lock                 MRR 0.5352 (-0.0024) +3 -7 top1 34\n"}
+,{"stream_name":"stdout","time":597.97526636,"data":"D tau0.6 K1 lam0.75 nolock (q_lib=51)    MRR 0.5200 (-0.0175) +5 -11 top1 32\n"}
+,{"stream_name":"stdout","time":597.976374946,"data":"D tau0.6 K1 lam0.75 lock                 MRR 0.5325 (-0.0050) +5 -9 top1 34\n"}
+,{"stream_name":"stdout","time":599.14169528,"data":"D tau0.6 K1 lam1.00 nolock (q_lib=51)    MRR 0.5040 (-0.0335) +4 -15 top1 31\n"}
+,{"stream_name":"stdout","time":599.142849939,"data":"D tau0.6 K1 lam1.00 lock                 MRR 0.5259 (-0.0117) +4 -12 top1 34\n"}
+,{"stream_name":"stdout","time":600.292251519,"data":"D tau0.6 K1 lam1.50 nolock (q_lib=51)    MRR 0.4907 (-0.0469) +4 -15 top1 30\n"}
+,{"stream_name":"stdout","time":600.293338056,"data":"D tau0.6 K1 lam1.50 lock                 MRR 0.5219 (-0.0157) +4 -11 top1 34\n"}
+,{"stream_name":"stdout","time":601.522177576,"data":"D tau0.6 K3 lam0.20 nolock (q_lib=51)    MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":601.523210779,"data":"D tau0.6 K3 lam0.20 lock                 MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":602.773834528,"data":"D tau0.6 K3 lam0.35 nolock (q_lib=51)    MRR 0.5401 (+0.0026) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":602.774889701,"data":"D tau0.6 K3 lam0.35 lock                 MRR 0.5401 (+0.0026) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":603.997622747,"data":"D tau0.6 K3 lam0.50 nolock (q_lib=51)    MRR 0.5397 (+0.0021) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":603.998678881,"data":"D tau0.6 K3 lam0.50 lock                 MRR 0.5397 (+0.0021) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":605.23753734,"data":"D tau0.6 K3 lam0.75 nolock (q_lib=51)    MRR 0.5241 (-0.0134) +8 -11 top1 32\n"}
+,{"stream_name":"stdout","time":605.238742077,"data":"D tau0.6 K3 lam0.75 lock                 MRR 0.5366 (-0.0009) +8 -9 top1 34\n"}
+,{"stream_name":"stdout","time":606.468153824,"data":"D tau0.6 K3 lam1.00 nolock (q_lib=51)    MRR 0.5227 (-0.0149) +8 -10 top1 32\n"}
+,{"stream_name":"stdout","time":606.469170781,"data":"D tau0.6 K3 lam1.00 lock                 MRR 0.5342 (-0.0034) +8 -8 top1 34\n"}
+,{"stream_name":"stdout","time":607.678446814,"data":"D tau0.6 K3 lam1.50 nolock (q_lib=51)    MRR 0.5119 (-0.0257) +8 -11 top1 31\n"}
+,{"stream_name":"stdout","time":607.679515234,"data":"D tau0.6 K3 lam1.50 lock                 MRR 0.5317 (-0.0059) +8 -8 top1 34\n"}
+,{"stream_name":"stdout","time":608.959009237,"data":"D tau0.6 K5 lam0.20 nolock (q_lib=51)    MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":608.960127993,"data":"D tau0.6 K5 lam0.20 lock                 MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":609.678060043,"data":"A tau0.6 K5 lam0.20 nolock (q_lib=51)    MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":609.679084621,"data":"A tau0.6 K5 lam0.20 lock                 MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":610.945497634,"data":"D tau0.6 K5 lam0.35 nolock (q_lib=51)    MRR 0.5400 (+0.0024) +5 -4 top1 34\n"}
+,{"stream_name":"stdout","time":610.946693705,"data":"D tau0.6 K5 lam0.35 lock                 MRR 0.5400 (+0.0024) +5 -4 top1 34\n"}
+,{"stream_name":"stdout","time":611.665488244,"data":"A tau0.6 K5 lam0.35 nolock (q_lib=51)    MRR 0.5401 (+0.0025) +5 -4 top1 34\n"}
+,{"stream_name":"stdout","time":611.666562267,"data":"A tau0.6 K5 lam0.35 lock                 MRR 0.5401 (+0.0025) +5 -4 top1 34\n"}
+,{"stream_name":"stdout","time":612.980926036,"data":"D tau0.6 K5 lam0.50 nolock (q_lib=51)    MRR 0.5397 (+0.0021) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":612.9821896,"data":"D tau0.6 K5 lam0.50 lock                 MRR 0.5397 (+0.0021) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":613.69792733,"data":"A tau0.6 K5 lam0.50 nolock (q_lib=51)    MRR 0.5393 (+0.0017) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":613.699013192,"data":"A tau0.6 K5 lam0.50 lock                 MRR 0.5393 (+0.0017) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":614.9705451,"data":"D tau0.6 K5 lam0.75 nolock (q_lib=51)    MRR 0.5279 (-0.0097) +8 -8 top1 32\n"}
+,{"stream_name":"stdout","time":614.971626205,"data":"D tau0.6 K5 lam0.75 lock                 MRR 0.5404 (+0.0028) +8 -6 top1 34\n"}
+,{"stream_name":"stdout","time":615.688376529,"data":"A tau0.6 K5 lam0.75 nolock (q_lib=51)    MRR 0.5267 (-0.0108) +8 -9 top1 32\n"}
+,{"stream_name":"stdout","time":615.689449466,"data":"A tau0.6 K5 lam0.75 lock                 MRR 0.5392 (+0.0017) +8 -7 top1 34\n"}
+,{"stream_name":"stdout","time":616.951876887,"data":"D tau0.6 K5 lam1.00 nolock (q_lib=51)    MRR 0.5277 (-0.0098) +7 -8 top1 32\n"}
+,{"stream_name":"stdout","time":616.952922254,"data":"D tau0.6 K5 lam1.00 lock                 MRR 0.5392 (+0.0016) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":617.661848835,"data":"A tau0.6 K5 lam1.00 nolock (q_lib=51)    MRR 0.5277 (-0.0098) +7 -8 top1 32\n"}
+,{"stream_name":"stdout","time":617.662923242,"data":"A tau0.6 K5 lam1.00 lock                 MRR 0.5392 (+0.0016) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":618.927286637,"data":"D tau0.6 K5 lam1.50 nolock (q_lib=51)    MRR 0.5135 (-0.0241) +7 -11 top1 31\n"}
+,{"stream_name":"stdout","time":618.92839564,"data":"D tau0.6 K5 lam1.50 lock                 MRR 0.5364 (-0.0012) +7 -8 top1 34\n"}
+,{"stream_name":"stdout","time":619.64372307,"data":"A tau0.6 K5 lam1.50 nolock (q_lib=51)    MRR 0.5169 (-0.0207) +8 -12 top1 32\n"}
+,{"stream_name":"stdout","time":619.644824141,"data":"A tau0.6 K5 lam1.50 lock                 MRR 0.5336 (-0.0040) +7 -9 top1 34\n"}
+,{"stream_name":"stdout","time":621.012515189,"data":"D tau0.6 K10 lam0.20 nolock (q_lib=51)   MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":621.013495383,"data":"D tau0.6 K10 lam0.20 lock                MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":622.3747352,"data":"D tau0.6 K10 lam0.35 nolock (q_lib=51)   MRR 0.5395 (+0.0020) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":622.375904725,"data":"D tau0.6 K10 lam0.35 lock                MRR 0.5395 (+0.0020) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":623.771667933,"data":"D tau0.6 K10 lam0.50 nolock (q_lib=51)   MRR 0.5399 (+0.0024) +7 -5 top1 34\n"}
+,{"stream_name":"stdout","time":623.772763678,"data":"D tau0.6 K10 lam0.50 lock                MRR 0.5399 (+0.0024) +7 -5 top1 34\n"}
+,{"stream_name":"stdout","time":625.148679525,"data":"D tau0.6 K10 lam0.75 nolock (q_lib=51)   MRR 0.5300 (-0.0076) +9 -8 top1 32\n"}
+,{"stream_name":"stdout","time":625.149757695,"data":"D tau0.6 K10 lam0.75 lock                MRR 0.5404 (+0.0028) +8 -6 top1 34\n"}
+,{"stream_name":"stdout","time":626.512938406,"data":"D tau0.6 K10 lam1.00 nolock (q_lib=51)   MRR 0.5355 (-0.0021) +9 -6 top1 33\n"}
+,{"stream_name":"stdout","time":626.513968596,"data":"D tau0.6 K10 lam1.00 lock                MRR 0.5407 (+0.0031) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":627.864412907,"data":"D tau0.6 K10 lam1.50 nolock (q_lib=51)   MRR 0.5217 (-0.0159) +8 -11 top1 32\n"}
+,{"stream_name":"stdout","time":627.865570187,"data":"D tau0.6 K10 lam1.50 lock                MRR 0.5369 (-0.0006) +7 -8 top1 34\n"}
+,{"stream_name":"stdout","time":629.384440713,"data":"D tau0.6 K20 lam0.20 nolock (q_lib=51)   MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":629.385464058,"data":"D tau0.6 K20 lam0.20 lock                MRR 0.5393 (+0.0017) +4 -2 top1 34\n"}
+,{"stream_name":"stdout","time":630.90220221,"data":"D tau0.6 K20 lam0.35 nolock (q_lib=51)   MRR 0.5401 (+0.0026) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":630.903277938,"data":"D tau0.6 K20 lam0.35 lock                MRR 0.5401 (+0.0026) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":632.414764061,"data":"D tau0.6 K20 lam0.50 nolock (q_lib=51)   MRR 0.5420 (+0.0044) +8 -5 top1 34\n"}
+,{"stream_name":"stdout","time":632.415839593,"data":"D tau0.6 K20 lam0.50 lock                MRR 0.5399 (+0.0024) +7 -5 top1 34\n"}
+,{"stream_name":"stdout","time":633.949835223,"data":"D tau0.6 K20 lam0.75 nolock (q_lib=51)   MRR 0.5434 (+0.0058) +11 -6 top1 34\n"}
+,{"stream_name":"stdout","time":633.950882968,"data":"D tau0.6 K20 lam0.75 lock                MRR 0.5413 (+0.0038) +9 -5 top1 34\n"}
+,{"stream_name":"stdout","time":635.471579484,"data":"D tau0.6 K20 lam1.00 nolock (q_lib=51)   MRR 0.5367 (-0.0009) +11 -6 top1 33\n"}
+,{"stream_name":"stdout","time":635.472681328,"data":"D tau0.6 K20 lam1.00 lock                MRR 0.5419 (+0.0043) +9 -4 top1 34\n"}
+,{"stream_name":"stdout","time":636.985975294,"data":"D tau0.6 K20 lam1.50 nolock (q_lib=51)   MRR 0.5248 (-0.0128) +9 -8 top1 32\n"}
+,{"stream_name":"stdout","time":636.987002719,"data":"D tau0.6 K20 lam1.50 lock                MRR 0.5394 (+0.0018) +7 -5 top1 34\n"}
+,{"stream_name":"stdout","time":638.060516573,"data":"D tau0.7 K1 lam0.20 nolock (q_lib=46)    MRR 0.5363 (-0.0013) +1 -3 top1 34\n"}
+,{"stream_name":"stdout","time":638.061613798,"data":"D tau0.7 K1 lam0.20 lock                 MRR 0.5363 (-0.0013) +1 -3 top1 34\n"}
+,{"stream_name":"stdout","time":639.14402357,"data":"D tau0.7 K1 lam0.35 nolock (q_lib=46)    MRR 0.5352 (-0.0023) +3 -6 top1 34\n"}
+,{"stream_name":"stdout","time":639.145129689,"data":"D tau0.7 K1 lam0.35 lock                 MRR 0.5352 (-0.0023) +3 -6 top1 34\n"}
+,{"stream_name":"stdout","time":640.218690662,"data":"D tau0.7 K1 lam0.50 nolock (q_lib=46)    MRR 0.5343 (-0.0033) +2 -6 top1 34\n"}
+,{"stream_name":"stdout","time":640.219726728,"data":"D tau0.7 K1 lam0.50 lock                 MRR 0.5343 (-0.0033) +2 -6 top1 34\n"}
+,{"stream_name":"stdout","time":641.302354604,"data":"D tau0.7 K1 lam0.75 nolock (q_lib=46)    MRR 0.5255 (-0.0120) +4 -9 top1 33\n"}
+,{"stream_name":"stdout","time":641.303436517,"data":"D tau0.7 K1 lam0.75 lock                 MRR 0.5318 (-0.0058) +4 -8 top1 34\n"}
+,{"stream_name":"stdout","time":642.376832986,"data":"D tau0.7 K1 lam1.00 nolock (q_lib=46)    MRR 0.5106 (-0.0270) +3 -13 top1 32\n"}
+,{"stream_name":"stdout","time":642.377865188,"data":"D tau0.7 K1 lam1.00 lock                 MRR 0.5252 (-0.0124) +3 -11 top1 34\n"}
+,{"stream_name":"stdout","time":643.470140933,"data":"D tau0.7 K1 lam1.50 nolock (q_lib=46)    MRR 0.5055 (-0.0320) +3 -12 top1 32\n"}
+,{"stream_name":"stdout","time":643.471213054,"data":"D tau0.7 K1 lam1.50 lock                 MRR 0.5212 (-0.0164) +3 -10 top1 34\n"}
+,{"stream_name":"stdout","time":644.597161092,"data":"D tau0.7 K3 lam0.20 nolock (q_lib=46)    MRR 0.5388 (+0.0012) +3 -3 top1 34\n"}
+,{"stream_name":"stdout","time":644.598309606,"data":"D tau0.7 K3 lam0.20 lock                 MRR 0.5388 (+0.0012) +3 -3 top1 34\n"}
+,{"stream_name":"stdout","time":645.721841319,"data":"D tau0.7 K3 lam0.35 nolock (q_lib=46)    MRR 0.5395 (+0.0019) +4 -4 top1 34\n"}
+,{"stream_name":"stdout","time":645.722900972,"data":"D tau0.7 K3 lam0.35 lock                 MRR 0.5395 (+0.0019) +4 -4 top1 34\n"}
+,{"stream_name":"stdout","time":646.842306484,"data":"D tau0.7 K3 lam0.50 nolock (q_lib=46)    MRR 0.5384 (+0.0009) +5 -6 top1 34\n"}
+,{"stream_name":"stdout","time":646.843359386,"data":"D tau0.7 K3 lam0.50 lock                 MRR 0.5384 (+0.0009) +5 -6 top1 34\n"}
+,{"stream_name":"stdout","time":647.964750963,"data":"D tau0.7 K3 lam0.75 nolock (q_lib=46)    MRR 0.5291 (-0.0084) +6 -10 top1 33\n"}
+,{"stream_name":"stdout","time":647.965776192,"data":"D tau0.7 K3 lam0.75 lock                 MRR 0.5354 (-0.0022) +6 -9 top1 34\n"}
+,{"stream_name":"stdout","time":649.086886088,"data":"D tau0.7 K3 lam1.00 nolock (q_lib=46)    MRR 0.5191 (-0.0184) +6 -11 top1 32\n"}
+,{"stream_name":"stdout","time":649.088025337,"data":"D tau0.7 K3 lam1.00 lock                 MRR 0.5316 (-0.0059) +6 -9 top1 34\n"}
+,{"stream_name":"stdout","time":650.201368884,"data":"D tau0.7 K3 lam1.50 nolock (q_lib=46)    MRR 0.5116 (-0.0260) +6 -11 top1 31\n"}
+,{"stream_name":"stdout","time":650.202507904,"data":"D tau0.7 K3 lam1.50 lock                 MRR 0.5303 (-0.0073) +6 -8 top1 34\n"}
+,{"stream_name":"stdout","time":651.361738474,"data":"D tau0.7 K5 lam0.20 nolock (q_lib=46)    MRR 0.5388 (+0.0012) +3 -3 top1 34\n"}
+,{"stream_name":"stdout","time":651.362813037,"data":"D tau0.7 K5 lam0.20 lock                 MRR 0.5388 (+0.0012) +3 -3 top1 34\n"}
+,{"stream_name":"stdout","time":652.531940382,"data":"D tau0.7 K5 lam0.35 nolock (q_lib=46)    MRR 0.5389 (+0.0013) +4 -4 top1 34\n"}
+,{"stream_name":"stdout","time":652.531974609,"data":"D tau0.7 K5 lam0.35 lock                 MRR 0.5389 (+0.0013) +4 -4 top1 34\n"}
+,{"stream_name":"stdout","time":653.678362877,"data":"D tau0.7 K5 lam0.50 nolock (q_lib=46)    MRR 0.5384 (+0.0009) +5 -6 top1 34\n"}
+,{"stream_name":"stdout","time":653.679427623,"data":"D tau0.7 K5 lam0.50 lock                 MRR 0.5384 (+0.0009) +5 -6 top1 34\n"}
+,{"stream_name":"stdout","time":654.831859148,"data":"D tau0.7 K5 lam0.75 nolock (q_lib=46)    MRR 0.5329 (-0.0047) +6 -7 top1 33\n"}
+,{"stream_name":"stdout","time":654.832935547,"data":"D tau0.7 K5 lam0.75 lock                 MRR 0.5392 (+0.0016) +6 -6 top1 34\n"}
+,{"stream_name":"stdout","time":655.979417073,"data":"D tau0.7 K5 lam1.00 nolock (q_lib=46)    MRR 0.5245 (-0.0131) +6 -9 top1 32\n"}
+,{"stream_name":"stdout","time":655.980453385,"data":"D tau0.7 K5 lam1.00 lock                 MRR 0.5370 (-0.0006) +6 -7 top1 34\n"}
+,{"stream_name":"stdout","time":657.119616233,"data":"D tau0.7 K5 lam1.50 nolock (q_lib=46)    MRR 0.5165 (-0.0211) +6 -10 top1 31\n"}
+,{"stream_name":"stdout","time":657.120629931,"data":"D tau0.7 K5 lam1.50 lock                 MRR 0.5352 (-0.0023) +6 -7 top1 34\n"}
+,{"stream_name":"stdout","time":658.313160312,"data":"D tau0.7 K10 lam0.20 nolock (q_lib=46)   MRR 0.5388 (+0.0012) +3 -3 top1 34\n"}
+,{"stream_name":"stdout","time":658.314219568,"data":"D tau0.7 K10 lam0.20 lock                MRR 0.5388 (+0.0012) +3 -3 top1 34\n"}
+,{"stream_name":"stdout","time":659.515053524,"data":"D tau0.7 K10 lam0.35 nolock (q_lib=46)   MRR 0.5389 (+0.0013) +4 -4 top1 34\n"}
+,{"stream_name":"stdout","time":659.516155869,"data":"D tau0.7 K10 lam0.35 lock                MRR 0.5389 (+0.0013) +4 -4 top1 34\n"}
+,{"stream_name":"stdout","time":660.716974724,"data":"D tau0.7 K10 lam0.50 nolock (q_lib=46)   MRR 0.5387 (+0.0011) +5 -5 top1 34\n"}
+,{"stream_name":"stdout","time":660.718083643,"data":"D tau0.7 K10 lam0.50 lock                MRR 0.5387 (+0.0011) +5 -5 top1 34\n"}
+,{"stream_name":"stdout","time":661.914028214,"data":"D tau0.7 K10 lam0.75 nolock (q_lib=46)   MRR 0.5329 (-0.0047) +6 -7 top1 33\n"}
+,{"stream_name":"stdout","time":661.915080968,"data":"D tau0.7 K10 lam0.75 lock                MRR 0.5392 (+0.0016) +6 -6 top1 34\n"}
+,{"stream_name":"stdout","time":663.147305613,"data":"D tau0.7 K10 lam1.00 nolock (q_lib=46)   MRR 0.5311 (-0.0065) +7 -8 top1 33\n"}
+,{"stream_name":"stdout","time":663.1483906,"data":"D tau0.7 K10 lam1.00 lock                MRR 0.5374 (-0.0002) +6 -6 top1 34\n"}
+,{"stream_name":"stdout","time":664.349613341,"data":"D tau0.7 K10 lam1.50 nolock (q_lib=46)   MRR 0.5227 (-0.0148) +7 -10 top1 32\n"}
+,{"stream_name":"stdout","time":664.350672284,"data":"D tau0.7 K10 lam1.50 lock                MRR 0.5352 (-0.0023) +6 -7 top1 34\n"}
+,{"stream_name":"stdout","time":665.628496491,"data":"D tau0.7 K20 lam0.20 nolock (q_lib=46)   MRR 0.5388 (+0.0012) +3 -3 top1 34\n"}
+,{"stream_name":"stdout","time":665.629519329,"data":"D tau0.7 K20 lam0.20 lock                MRR 0.5388 (+0.0012) +3 -3 top1 34\n"}
+,{"stream_name":"stdout","time":666.907300436,"data":"D tau0.7 K20 lam0.35 nolock (q_lib=46)   MRR 0.5389 (+0.0013) +4 -4 top1 34\n"}
+,{"stream_name":"stdout","time":666.908404547,"data":"D tau0.7 K20 lam0.35 lock                MRR 0.5389 (+0.0013) +4 -4 top1 34\n"}
+,{"stream_name":"stdout","time":668.199344528,"data":"D tau0.7 K20 lam0.50 nolock (q_lib=46)   MRR 0.5387 (+0.0011) +5 -5 top1 34\n"}
+,{"stream_name":"stdout","time":668.200411351,"data":"D tau0.7 K20 lam0.50 lock                MRR 0.5387 (+0.0011) +5 -5 top1 34\n"}
+,{"stream_name":"stdout","time":669.48106717,"data":"D tau0.7 K20 lam0.75 nolock (q_lib=46)   MRR 0.5397 (+0.0021) +8 -6 top1 34\n"}
+,{"stream_name":"stdout","time":669.48212829,"data":"D tau0.7 K20 lam0.75 lock                MRR 0.5397 (+0.0021) +7 -5 top1 34\n"}
+,{"stream_name":"stdout","time":670.756337389,"data":"D tau0.7 K20 lam1.00 nolock (q_lib=46)   MRR 0.5320 (-0.0055) +8 -8 top1 33\n"}
+,{"stream_name":"stdout","time":670.757364094,"data":"D tau0.7 K20 lam1.00 lock                MRR 0.5383 (+0.0007) +7 -6 top1 34\n"}
+,{"stream_name":"stdout","time":672.028529314,"data":"D tau0.7 K20 lam1.50 nolock (q_lib=46)   MRR 0.5230 (-0.0146) +7 -9 top1 32\n"}
+,{"stream_name":"stdout","time":672.029582263,"data":"D tau0.7 K20 lam1.50 lock                MRR 0.5355 (-0.0021) +6 -6 top1 34\n"}
+,{"stream_name":"stdout","time":672.065438534,"data":"done 663s\n"}
+,{"stream_name":"stderr","time":675.18971968,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":675.189755627,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":675.505339193,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":675.505370233,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":676.66183483,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":677.960040417,"data":"[NbConvertApp] Writing 670350 bytes to __results__.html\n"}
+]

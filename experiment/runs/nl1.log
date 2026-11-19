@@ -1,0 +1,5 @@
+11-19 08:12 run complete 
+11-19 08:12 NOT SUBMITTED: log requirements not met: ['\\[n035net\\].*nl1.*applied']
+11-19 08:12 run complete 
+11-19 08:12 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-19 08:12 submit response: {"message":"","ref":58536134}

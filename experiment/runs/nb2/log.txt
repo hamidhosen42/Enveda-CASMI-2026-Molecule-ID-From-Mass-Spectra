@@ -1,0 +1,74 @@
+[{"stream_name":"stdout","time":144.177000441,"data":"pipeline MRR 0.5376 truth rank histogram {0: 17, 1: 34, 2: 9, 3: 8, 4: 3, 5: 1, 6: 2, 7: 1, 10: 2, 12: 1, 13: 1, 19: 1}\n"}
+,{"stream_name":"stdout","time":502.793420826,"data":"net built 493s\n"}
+,{"stream_name":"stderr","time":508.134521676,"data":"/tmp/fr3to25_code_3332lelh/model.py:38: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n"}
+,{"stream_name":"stderr","time":508.134559696,"data":"  self.peak_tf = nn.TransformerEncoder(enc, peak_layers)\n"}
+,{"stream_name":"stderr","time":512.163908303,"data":"/tmp/fr3to25_code_3332lelh/model.py:61: UserWarning: index_reduce() is in beta and the API may change at any time. (Triggered internally at /pytorch/aten/src/ATen/native/TensorAdvancedIndexing.cpp:1513.)\n"}
+,{"stream_name":"stderr","time":512.16398486,"data":"  hmax = torch.full((ng, h.shape[1]), -1e4, device=h.device).index_reduce_(0, g, h, 'amax')\n"}
+,{"stream_name":"stdout","time":512.199731547,"data":"FR loaded [{'file': 'fr_model.pt', 'seed': 20261113, 'epoch': 9, 'params': 767942}] {'lock_checks': 'passed', 'blend_checks': 'passed', 'max_w': 3.0, 'keep': 2, 'toy_scores': [[-2.7604, -1.5291, -5.9145]]}\n"}
+,{"stream_name":"stdout","time":552.750027822,"data":"FR scored 543s\n"}
+,{"stream_name":"stdout","time":552.750992981,"data":"pipe                         MRR 0.5376 (+0.0000) +0 -0 top1 34\n"}
+,{"stream_name":"stdout","time":552.757583169,"data":"pipe FR keep0 W0.5           MRR 0.5465 (+0.0090) +5 -0 top1 35\n"}
+,{"stream_name":"stdout","time":552.763836925,"data":"pipe FR keep0 W1             MRR 0.5487 (+0.0111) +6 -1 top1 35\n"}
+,{"stream_name":"stdout","time":552.770213687,"data":"pipe FR keep0 W2             MRR 0.5422 (+0.0046) +11 -6 top1 33\n"}
+,{"stream_name":"stdout","time":552.776386496,"data":"pipe FR keep0 W3             MRR 0.5355 (-0.0021) +14 -9 top1 32\n"}
+,{"stream_name":"stdout","time":552.782801996,"data":"pipe FR keep0 W5             MRR 0.5284 (-0.0092) +15 -13 top1 31\n"}
+,{"stream_name":"stdout","time":552.789173986,"data":"pipe FR keep0 W8             MRR 0.5287 (-0.0089) +16 -16 top1 32\n"}
+,{"stream_name":"stdout","time":552.795251222,"data":"pipe FR keep1 W0.5           MRR 0.5403 (+0.0027) +4 -0 top1 34\n"}
+,{"stream_name":"stdout","time":552.801457219,"data":"pipe FR keep1 W1             MRR 0.5404 (+0.0028) +4 -1 top1 34\n"}
+,{"stream_name":"stdout","time":552.807634422,"data":"pipe FR keep1 W2             MRR 0.5464 (+0.0088) +8 -3 top1 34\n"}
+,{"stream_name":"stdout","time":552.813968043,"data":"pipe FR keep1 W3             MRR 0.5480 (+0.0104) +10 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.820055981,"data":"pipe FR keep1 W5             MRR 0.5523 (+0.0148) +11 -5 top1 34\n"}
+,{"stream_name":"stdout","time":552.826242133,"data":"pipe FR keep1 W8             MRR 0.5497 (+0.0122) +11 -7 top1 34\n"}
+,{"stream_name":"stdout","time":552.832402618,"data":"pipe FR keep2 W0.5           MRR 0.5382 (+0.0006) +3 -0 top1 34\n"}
+,{"stream_name":"stdout","time":552.838464319,"data":"pipe FR keep2 W1             MRR 0.5383 (+0.0007) +3 -1 top1 34\n"}
+,{"stream_name":"stdout","time":552.844651318,"data":"pipe FR keep2 W2             MRR 0.5391 (+0.0015) +5 -3 top1 34\n"}
+,{"stream_name":"stdout","time":552.850918633,"data":"pipe FR keep2 W3             MRR 0.5376 (-0.0000) +5 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.857123049,"data":"pipe FR keep2 W5             MRR 0.5378 (+0.0002) +6 -5 top1 34\n"}
+,{"stream_name":"stdout","time":552.863459697,"data":"pipe FR keep2 W8             MRR 0.5364 (-0.0012) +6 -7 top1 34\n"}
+,{"stream_name":"stdout","time":552.86416846,"data":"netL1                        MRR 0.5400 (+0.0024) +5 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.870372764,"data":"netL1 FR keep0 W0.5          MRR 0.5490 (+0.0114) +7 -4 top1 35\n"}
+,{"stream_name":"stdout","time":552.876660821,"data":"netL1 FR keep0 W1            MRR 0.5524 (+0.0149) +9 -4 top1 35\n"}
+,{"stream_name":"stdout","time":552.882849462,"data":"netL1 FR keep0 W2            MRR 0.5485 (+0.0109) +11 -7 top1 34\n"}
+,{"stream_name":"stdout","time":552.88906178,"data":"netL1 FR keep0 W3            MRR 0.5486 (+0.0111) +14 -8 top1 34\n"}
+,{"stream_name":"stdout","time":552.895422652,"data":"netL1 FR keep0 W5            MRR 0.5400 (+0.0024) +15 -12 top1 33\n"}
+,{"stream_name":"stdout","time":552.902015824,"data":"netL1 FR keep0 W8            MRR 0.5382 (+0.0006) +16 -16 top1 33\n"}
+,{"stream_name":"stdout","time":552.90800249,"data":"netL1 FR keep1 W0.5          MRR 0.5427 (+0.0051) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.914191384,"data":"netL1 FR keep1 W1            MRR 0.5441 (+0.0065) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.920282503,"data":"netL1 FR keep1 W2            MRR 0.5464 (+0.0088) +8 -5 top1 34\n"}
+,{"stream_name":"stdout","time":552.926536069,"data":"netL1 FR keep1 W3            MRR 0.5486 (+0.0111) +10 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.932766388,"data":"netL1 FR keep1 W5            MRR 0.5525 (+0.0149) +11 -5 top1 34\n"}
+,{"stream_name":"stdout","time":552.938901768,"data":"netL1 FR keep1 W8            MRR 0.5492 (+0.0116) +11 -7 top1 34\n"}
+,{"stream_name":"stdout","time":552.944985017,"data":"netL1 FR keep2 W0.5          MRR 0.5406 (+0.0031) +5 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.951087553,"data":"netL1 FR keep2 W1            MRR 0.5420 (+0.0045) +6 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.957353551,"data":"netL1 FR keep2 W2            MRR 0.5422 (+0.0047) +7 -5 top1 34\n"}
+,{"stream_name":"stdout","time":552.963445305,"data":"netL1 FR keep2 W3            MRR 0.5424 (+0.0048) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.969754194,"data":"netL1 FR keep2 W5            MRR 0.5425 (+0.0049) +8 -5 top1 34\n"}
+,{"stream_name":"stdout","time":552.975992614,"data":"netL1 FR keep2 W8            MRR 0.5404 (+0.0029) +8 -7 top1 34\n"}
+,{"stream_name":"stdout","time":552.976696934,"data":"nl1                          MRR 0.5424 (+0.0049) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":552.982812463,"data":"nl1 FR keep0 W0.5            MRR 0.5509 (+0.0134) +9 -4 top1 35\n"}
+,{"stream_name":"stdout","time":552.989058262,"data":"nl1 FR keep0 W1              MRR 0.5574 (+0.0198) +10 -4 top1 35\n"}
+,{"stream_name":"stdout","time":552.995364284,"data":"nl1 FR keep0 W2              MRR 0.5586 (+0.0210) +12 -6 top1 35\n"}
+,{"stream_name":"stdout","time":553.001673126,"data":"nl1 FR keep0 W3              MRR 0.5491 (+0.0115) +14 -9 top1 34\n"}
+,{"stream_name":"stdout","time":553.00786032,"data":"nl1 FR keep0 W5              MRR 0.5442 (+0.0066) +15 -14 top1 34\n"}
+,{"stream_name":"stdout","time":553.014196689,"data":"nl1 FR keep0 W8              MRR 0.5366 (-0.0010) +16 -17 top1 33\n"}
+,{"stream_name":"stdout","time":553.02042309,"data":"nl1 FR keep1 W0.5            MRR 0.5447 (+0.0071) +8 -4 top1 34\n"}
+,{"stream_name":"stdout","time":553.026599344,"data":"nl1 FR keep1 W1              MRR 0.5491 (+0.0115) +8 -4 top1 34\n"}
+,{"stream_name":"stdout","time":553.032779962,"data":"nl1 FR keep1 W2              MRR 0.5502 (+0.0127) +9 -5 top1 34\n"}
+,{"stream_name":"stdout","time":553.039153254,"data":"nl1 FR keep1 W3              MRR 0.5491 (+0.0115) +10 -5 top1 34\n"}
+,{"stream_name":"stdout","time":553.045388537,"data":"nl1 FR keep1 W5              MRR 0.5504 (+0.0129) +11 -7 top1 34\n"}
+,{"stream_name":"stdout","time":553.052592626,"data":"nl1 FR keep1 W8              MRR 0.5464 (+0.0088) +11 -8 top1 34\n"}
+,{"stream_name":"stdout","time":553.058779709,"data":"nl1 FR keep2 W0.5            MRR 0.5426 (+0.0050) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":553.064965506,"data":"nl1 FR keep2 W1              MRR 0.5449 (+0.0073) +7 -4 top1 34\n"}
+,{"stream_name":"stdout","time":553.071059787,"data":"nl1 FR keep2 W2              MRR 0.5440 (+0.0064) +8 -5 top1 34\n"}
+,{"stream_name":"stdout","time":553.077242609,"data":"nl1 FR keep2 W3              MRR 0.5439 (+0.0063) +8 -4 top1 34\n"}
+,{"stream_name":"stdout","time":553.083894469,"data":"nl1 FR keep2 W5              MRR 0.5425 (+0.0049) +8 -6 top1 34\n"}
+,{"stream_name":"stdout","time":553.090185046,"data":"nl1 FR keep2 W8              MRR 0.5407 (+0.0032) +8 -7 top1 34\n"}
+,{"stream_name":"stdout","time":553.094628352,"data":"FR-only top1 among truth-in-list 0.403 pipeline top1 0.548 n 62\n"}
+,{"stream_name":"stdout","time":553.114846746,"data":"done 543s\n"}
+,{"stream_name":"stderr","time":557.04791088,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":557.047947529,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":557.397877793,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":557.397945306,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":558.465626396,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":559.851525515,"data":"[NbConvertApp] Writing 707913 bytes to __results__.html\n"}
+]

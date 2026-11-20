@@ -1,0 +1,17 @@
+{
+ "version": "LG-1.0.0",
+ "k": 3,
+ "pos": 2,
+ "margin": 0.0,
+ "maxins": 1,
+ "status": "fast commit: dry run on 12 molecules, submission.csv unchanged",
+ "library_s": 230.7,
+ "molecules": 12,
+ "with_neighbours": 12,
+ "skipped_anchor": 11,
+ "parents": 3,
+ "parents_done": 3,
+ "gen_s": 2.2,
+ "molecules_with_products": 1,
+ "inserted_molecules": 0
+}

@@ -1,0 +1,36 @@
+[{"stream_name":"stdout","time":17.527558462000002,"data":"[    6s] queries 234 rows 845\n"}
+,{"stream_name":"stdout","time":387.229460441,"data":"[  376s] library {'[M+H]+': 243924, '[M-H]-': 98447}\n"}
+,{"stream_name":"stdout","time":465.023608084,"data":"[  454s] raw edges 19005\n"}
+,{"stream_name":"stdout","time":466.548878498,"data":"[  455s] parents 2108 queries with \u003e=1 library neighbour 226\n"}
+,{"stream_name":"stdout","time":471.313461452,"data":"[  460s] gen 0 2108\n"}
+,{"stream_name":"stdout","time":817.177124563,"data":"[  806s] gen 200 2108\n"}
+,{"stream_name":"stdout","time":1382.878023265,"data":"[ 1371s] gen 400 2108\n"}
+,{"stream_name":"stdout","time":2304.237625012,"data":"[ 2293s] gen 600 2108\n"}
+,{"stream_name":"stdout","time":2889.059262189,"data":"[ 2878s] gen 800 2108\n"}
+,{"stream_name":"stdout","time":3409.765936677,"data":"[ 3398s] gen 1000 2108\n"}
+,{"stream_name":"stdout","time":3630.74120648,"data":"[ 3619s] gen 1200 2108\n"}
+,{"stream_name":"stdout","time":3920.757273572,"data":"[ 3909s] gen 1400 2108\n"}
+,{"stream_name":"stdout","time":4262.262109728,"data":"[ 4251s] gen 1600 2108\n"}
+,{"stream_name":"stdout","time":5002.564069154,"data":"[ 4991s] gen 1800 2108\n"}
+,{"stream_name":"stdout","time":5331.388577806,"data":"[ 5320s] gen 2000 2108\n"}
+,{"stream_name":"stdout","time":5416.879705036,"data":"[ 5405s] queries 234 with lib neighbour 226\n"}
+,{"stream_name":"stdout","time":5416.92548633,"data":"[ 5406s] K=1 recall (any parent generates truth) 48/234 = 0.205 of all queries; median union products 0\n"}
+,{"stream_name":"stdout","time":5416.955939099,"data":"[ 5406s] K=3 recall (any parent generates truth) 89/234 = 0.380 of all queries; median union products 3\n"}
+,{"stream_name":"stdout","time":5416.989543619,"data":"[ 5406s] K=5 recall (any parent generates truth) 103/234 = 0.440 of all queries; median union products 6\n"}
+,{"stream_name":"stdout","time":5417.023527975,"data":"[ 5406s] K=10 recall (any parent generates truth) 118/234 = 0.504 of all queries; median union products 10\n"}
+,{"stream_name":"stdout","time":5417.026729965,"data":"[ 5406s] cos\u003e=0.5: queries 226 hit 118 (0.522)\n"}
+,{"stream_name":"stdout","time":5417.029460455,"data":"[ 5406s] cos\u003e=0.6: queries 210 hit 111 (0.529)\n"}
+,{"stream_name":"stdout","time":5417.031967184,"data":"[ 5406s] cos\u003e=0.7: queries 183 hit 90 (0.492)\n"}
+,{"stream_name":"stdout","time":5417.034306401,"data":"[ 5406s] cos\u003e=0.8: queries 107 hit 35 (0.327)\n"}
+,{"stream_name":"stdout","time":5417.036187566,"data":"[ 5406s] cos\u003e=0.9: queries 23 hit 6 (0.261)\n"}
+,{"stream_name":"stderr","time":5417.052990231,"data":"/kaggle/src/script.py:80: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.\n"}
+,{"stream_name":"stderr","time":5417.053061294,"data":"  log('hit by tanimoto(parent,truth) bins', M.groupby(pd.cut(M.tani,[0,.3,.5,.7,.9,1.0])).hit.agg(['mean','count']).to_dict())\n"}
+,{"stream_name":"stdout","time":5417.089511445,"data":"[ 5406s] hit by tanimoto(parent,truth) bins {'mean': {Interval(0.0, 0.3, closed='right'): 0.014617368873602751, Interval(0.3, 0.5, closed='right'): 0.07397959183673469, Interval(0.5, 0.7, closed='right'): 0.3100303951367781, Interval(0.7, 0.9, closed='right'): 0.5882352941176471, Interval(0.9, 1.0, closed='right'): 0.55}, 'count': {Interval(0.0, 0.3, closed='right'): 1163, Interval(0.3, 0.5, closed='right'): 392, Interval(0.5, 0.7, closed='right'): 329, Interval(0.7, 0.9, closed='right'): 204, Interval(0.9, 1.0, closed='right'): 20}}\n"}
+,{"stream_name":"stdout","time":5417.089570729,"data":"[ 5406s] done\n"}
+,{"stream_name":"stderr","time":5422.547224588,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5422.547283356,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5423.079804802,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5423.079910882,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5425.392440946,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5427.12595818,"data":"[NbConvertApp] Writing 395301 bytes to __results__.html\n"}
+]

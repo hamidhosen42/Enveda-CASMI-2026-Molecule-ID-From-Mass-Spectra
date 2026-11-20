@@ -1,0 +1,29 @@
+[{"stream_name":"stdout","time":18.740235857000002,"data":"[    5s] np queries 250\n"}
+,{"stream_name":"stdout","time":52.267557852,"data":"[   38s] logits 250\n"}
+,{"stream_name":"stdout","time":397.85954417,"data":"[  384s] library loaded\n"}
+,{"stream_name":"stdout","time":475.580525593,"data":"[  462s] parents 2108\n"}
+,{"stream_name":"stdout","time":480.42331598,"data":"[  467s] gen 0 2108\n"}
+,{"stream_name":"stdout","time":981.306329467,"data":"[  967s] gen 300 2108\n"}
+,{"stream_name":"stdout","time":2309.609266947,"data":"[ 2296s] gen 600 2108\n"}
+,{"stream_name":"stdout","time":3324.24923327,"data":"[ 3310s] gen 900 2108\n"}
+,{"stream_name":"stdout","time":3669.261192141,"data":"[ 3655s] gen 1200 2108\n"}
+,{"stream_name":"stdout","time":4080.985473589,"data":"[ 4067s] gen 1500 2108\n"}
+,{"stream_name":"stdout","time":5001.213642887,"data":"[ 4987s] gen 1800 2108\n"}
+,{"stream_name":"stdout","time":5405.011088373,"data":"[ 5391s] gen 2100 2108\n"}
+,{"stream_name":"stdout","time":5514.878776481,"data":"[ 5501s] products 14464 queries with products 175\n"}
+,{"stream_name":"stdout","time":5520.89949735,"data":"[ 5507s] queries 250 gen_hit 118 median decoys 55.0 median new products 6.0\n"}
+,{"stream_name":"stdout","time":5520.901788033,"data":"[ 5507s] truth rank among products (hits): top1 0.483 top3 0.669 median 2.0\n"}
+,{"stream_name":"stdout","time":5520.901820309,"data":"[ 5507s] Class-3 scenario MRR (truth absent from pool; base = 0): merge_fp 0.0790\n"}
+,{"stream_name":"stdout","time":5520.901880878,"data":"[ 5507s] Class-2 base MRR 0.7999\n"}
+,{"stream_name":"stdout","time":5520.90249089,"data":"[ 5507s] k1@1 C3 0.2280 C2 0.5696 | k1@2 C3 0.1140 C2 0.7776 | k1@3 C3 0.0767 C2 0.7936 |\n"}
+,{"stream_name":"stdout","time":5520.902859441,"data":"[ 5507s] k2@1 C3 0.2620 C2 0.4930 | k2@2 C3 0.1367 C2 0.7657 | k2@3 C3 0.0937 C2 0.7897 |\n"}
+,{"stream_name":"stdout","time":5520.90329988,"data":"[ 5507s] k3@1 C3 0.2687 C2 0.4564 | k3@2 C3 0.1417 C2 0.7584 | k3@3 C3 0.0977 C2 0.7870 |\n"}
+,{"stream_name":"stdout","time":5520.903703755,"data":"[ 5507s] k5@1 C3 0.2761 C2 0.4211 | k5@2 C3 0.1477 C2 0.7498 | k5@3 C3 0.1027 C2 0.7836 |\n"}
+,{"stream_name":"stdout","time":5520.903720139,"data":"[ 5507s] done\n"}
+,{"stream_name":"stderr","time":5526.295405941,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5526.295463207,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5526.640510854,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5526.640546439,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5527.752548081,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5529.190260573,"data":"[NbConvertApp] Writing 430050 bytes to __results__.html\n"}
+]

@@ -1,0 +1,79 @@
+[{"stream_name":"stderr","time":9.222875571,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.223050541,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.713085685,"data":"0.01s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.71313691,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.713142176,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.71314518,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.554783535,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.554822399,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.554828465,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.554832972,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.995461071,"data":"[npv] XN pseudo-test: 578 spectra / 396 molecules (ext rows 582); adducts {'[M+H]+': 315, '[M+NH4]+': 79, '[M-H]-': 56, '[M-H2O+H]+': 49, '[M+Na]+': 44, '[M-2H2O+H]+': 29, '[M+K]+': 3, '[M+CH2O2-H]-': 3} | 4 s\n"}
+,{"stream_name":"stdout","time":18.04684032,"data":"molecule_id                     object\n"}
+,{"stream_name":"stdout","time":18.046877844,"data":"spectrum_id                     object\n"}
+,{"stream_name":"stdout","time":18.046884141,"data":"ms2_mzs                         object\n"}
+,{"stream_name":"stdout","time":18.046888519,"data":"ms2_normalized_intensities      object\n"}
+,{"stream_name":"stdout","time":18.046893333,"data":"base_peak_intensity            float64\n"}
+,{"stream_name":"stdout","time":18.046898103,"data":"adduct                          object\n"}
+,{"stream_name":"stdout","time":18.046902009,"data":"ionization_mode                 object\n"}
+,{"stream_name":"stdout","time":18.046906115,"data":"instrument_type                 object\n"}
+,{"stream_name":"stdout","time":18.046910044,"data":"precursor_mz                   float64\n"}
+,{"stream_name":"stdout","time":18.046913921,"data":"collision_energy_orig           object\n"}
+,{"stream_name":"stdout","time":18.046917783,"data":"collision_energy_ev             object\n"}
+,{"stream_name":"stdout","time":18.04692173,"data":"collision_energy_orig_units     object\n"}
+,{"stream_name":"stdout","time":18.046925555,"data":"dtype: object\n"}
+,{"stream_name":"stdout","time":18.046952655,"data":"                                                                             0  \\\n"}
+,{"stream_name":"stdout","time":18.046955761,"data":"molecule_id                                                           m_00b776   \n"}
+,{"stream_name":"stdout","time":18.046958642,"data":"spectrum_id                                                           xn_00000   \n"}
+,{"stream_name":"stdout","time":18.046962885,"data":"ms2_mzs                      [50.853668212890625, 51.02402114868164, 53.151...   \n"}
+,{"stream_name":"stdout","time":18.046996818,"data":"ms2_normalized_intensities   [0.029393421486020088, 0.034531280398368835, 0...   \n"}
+,{"stream_name":"stdout","time":18.047016566,"data":"base_peak_intensity                                                    10000.0   \n"}
+,{"stream_name":"stdout","time":18.047021011,"data":"adduct                                                                  [M+H]+   \n"}
+,{"stream_name":"stdout","time":18.04702511,"data":"ionization_mode                                                       positive   \n"}
+,{"stream_name":"stdout","time":18.047029146,"data":"instrument_type                                                        timsTOF   \n"}
+,{"stream_name":"stdout","time":18.047033161,"data":"precursor_mz                                                           218.154   \n"}
+,{"stream_name":"stdout","time":18.047037202,"data":"collision_energy_orig                                                       30   \n"}
+,{"stream_name":"stdout","time":18.047041204,"data":"collision_energy_ev                                                     [30.0]   \n"}
+,{"stream_name":"stdout","time":18.047045246,"data":"collision_energy_orig_units                                                 eV   \n"}
+,{"stream_name":"stdout","time":18.047049386,"data":"\n"}
+,{"stream_name":"stdout","time":18.047053037,"data":"                                                                             1  \\\n"}
+,{"stream_name":"stdout","time":18.047059338,"data":"molecule_id                                                           m_00b776   \n"}
+,{"stream_name":"stdout","time":18.04706846,"data":"spectrum_id                                                           xn_00001   \n"}
+,{"stream_name":"stdout","time":18.047071283,"data":"ms2_mzs                      [52.8260383605957, 59.092830657958984, 71.6603...   \n"}
+,{"stream_name":"stdout","time":18.047074994,"data":"ms2_normalized_intensities   [0.24784518778324127, 0.24458177387714386, 0.2...   \n"}
+,{"stream_name":"stdout","time":18.047094479,"data":"base_peak_intensity                                                    10000.0   \n"}
+,{"stream_name":"stdout","time":18.047100708,"data":"adduct                                                                 [M+Na]+   \n"}
+,{"stream_name":"stdout","time":18.047105463,"data":"ionization_mode                                                       positive   \n"}
+,{"stream_name":"stdout","time":18.047110208,"data":"instrument_type                                                        timsTOF   \n"}
+,{"stream_name":"stdout","time":18.04711483,"data":"precursor_mz                                                           240.136   \n"}
+,{"stream_name":"stdout","time":18.047119055,"data":"collision_energy_orig                                                       30   \n"}
+,{"stream_name":"stdout","time":18.047123079,"data":"collision_energy_ev                                                     [30.0]   \n"}
+,{"stream_name":"stdout","time":18.047127054,"data":"collision_energy_orig_units                                                 eV   \n"}
+,{"stream_name":"stdout","time":18.047131126,"data":"\n"}
+,{"stream_name":"stdout","time":18.047134792,"data":"                                                                             2  \n"}
+,{"stream_name":"stdout","time":18.047138891,"data":"molecule_id                                                           m_00b814  \n"}
+,{"stream_name":"stdout","time":18.04714292,"data":"spectrum_id                                                           xn_00002  \n"}
+,{"stream_name":"stdout","time":18.047146862,"data":"ms2_mzs                      [50.23598098754883, 55.70220184326172, 57.0707...  \n"}
+,{"stream_name":"stdout","time":18.047150949,"data":"ms2_normalized_intensities   [0.041536759585142136, 0.04263104870915413, 0....  \n"}
+,{"stream_name":"stdout","time":18.047159539,"data":"base_peak_intensity                                                    10000.0  \n"}
+,{"stream_name":"stdout","time":18.047163606,"data":"adduct                                                                [M+NH4]+  \n"}
+,{"stream_name":"stdout","time":18.047168414,"data":"ionization_mode                                                       positive  \n"}
+,{"stream_name":"stdout","time":18.047172902,"data":"instrument_type                                                        timsTOF  \n"}
+,{"stream_name":"stdout","time":18.047177392,"data":"precursor_mz                                                           274.274  \n"}
+,{"stream_name":"stdout","time":18.047181535,"data":"collision_energy_orig                                                       30  \n"}
+,{"stream_name":"stdout","time":18.047187011,"data":"collision_energy_ev                                                     [30.0]  \n"}
+,{"stream_name":"stdout","time":18.047191598,"data":"collision_energy_orig_units                                                 eV  \n"}
+,{"stream_name":"stdout","time":18.047196244,"data":"peaks per spectrum {'count': 578.0, 'mean': 36.9, 'std': 31.4, 'min': 3.0, '25%': 18.0, '50%': 28.0, '75%': 45.0, 'max': 128.0}\n"}
+,{"stream_name":"stdout","time":18.047201623,"data":"spectra/mol {'count': 396.0, 'mean': 1.46, 'std': 0.77, 'min': 1.0, '25%': 1.0, '50%': 1.0, '75%': 2.0, 'max': 6.0}\n"}
+,{"stream_name":"stdout","time":18.047205585,"data":"{'LC-ESI-Orbitrap': 315, 'Exploris 240 Thermo Scientific': 50, 'QExactive Plus': 13, 'Orbitrap ID-X': 5, 'ESI-Orbitrap': 4}\n"}
+,{"stream_name":"stdout","time":18.047210542,"data":"ppm {'count': 396.0, 'mean': -0.04, 'std': 1.86, 'min': -10.37, '25%': -0.93, '50%': 0.0, '75%': 0.84, 'max': 6.8}\n"}
+,{"stream_name":"stdout","time":18.04721444,"data":"schema equal ['molecule_id', 'spectrum_id', 'ms2_mzs', 'ms2_normalized_intensities', 'base_peak_intensity', 'adduct', 'ionization_mode', 'instrument_type', 'precursor_mz', 'collision_energy_orig', 'collision_energy_ev', 'collision_energy_orig_units']\n"}
+,{"stream_name":"stderr","time":21.876815302,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21.876856645,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":22.111023181,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":22.111056188,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":23.190437033,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":23.28806673,"data":"[NbConvertApp] Writing 32625 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":26.969181604,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":27.75157018,"data":"[NbConvertApp] Writing 404774 bytes to __results__.html\n"}
+]

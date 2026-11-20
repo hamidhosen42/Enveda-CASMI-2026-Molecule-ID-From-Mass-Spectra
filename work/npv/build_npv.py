@@ -25,7 +25,7 @@ PROJ = Path(__file__).resolve().parents[2]
 SRC = PROJ / 'work/tp/t0.ipynb'
 NAME, REGIME = sys.argv[1], sys.argv[2]
 NMAX = int(sys.argv[3]) if len(sys.argv) > 3 else 0
-assert REGIME in ('c1', 'c2'), REGIME
+assert REGIME in ('c1', 'c2', 'x2'), REGIME
 
 nb = json.loads(SRC.read_text())
 cells = nb['cells']
@@ -102,7 +102,10 @@ c27 = replace_once(c27, "    if not refs:\n        print('[apex-extlib] No exter
 set_src(27, c27)
 
 # ---- 5. prelude and evaluation cells ------------------------------------------------------------------------------
-PRELUDE = (Path(__file__).parent / 'npv_prelude.py').read_text().replace('__REGIME__', REGIME).replace('__NMAX__', str(NMAX))
+if REGIME == 'x2':   # XN bench: extlib structures not in train (work/xn)
+    PRELUDE = (PROJ / 'work/xn/xn_prelude.py').read_text().replace('__XN_KEYS__', (PROJ / 'work/xn/xn_keys_mass.json').read_text())
+else:
+    PRELUDE = (Path(__file__).parent / 'npv_prelude.py').read_text().replace('__REGIME__', REGIME).replace('__NMAX__', str(NMAX))
 EVAL = (Path(__file__).parent / 'npv_eval.py').read_text()
 
 

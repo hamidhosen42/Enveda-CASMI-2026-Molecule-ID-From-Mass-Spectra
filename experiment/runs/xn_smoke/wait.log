@@ -1,0 +1,82 @@
+00:00 running
+00:02 complete
+downloaded 1 of 1 files
+le since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.01s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[npv] XN pseudo-test: 578 spectra / 396 molecules (ext rows 582); adducts {'[M+H]+': 315, '[M+NH4]+': 79, '[M-H]-': 56, '[M-H2O+H]+': 49, '[M+Na]+': 44, '[M-2H2O+H]+': 29, '[M+K]+': 3, '[M+CH2O2-H]-': 3} | 4 s
+molecule_id                     object
+spectrum_id                     object
+ms2_mzs                         object
+ms2_normalized_intensities      object
+base_peak_intensity            float64
+adduct                          object
+ionization_mode                 object
+instrument_type                 object
+precursor_mz                   float64
+collision_energy_orig           object
+collision_energy_ev             object
+collision_energy_orig_units     object
+dtype: object
+                                                                             0  \
+molecule_id                                                           m_00b776   
+spectrum_id                                                           xn_00000   
+ms2_mzs                      [50.853668212890625, 51.02402114868164, 53.151...   
+ms2_normalized_intensities   [0.029393421486020088, 0.034531280398368835, 0...   
+base_peak_intensity                                                    10000.0   
+adduct                                                                  [M+H]+   
+ionization_mode                                                       positive   
+instrument_type                                                        timsTOF   
+precursor_mz                                                           218.154   
+collision_energy_orig                                                       30   
+collision_energy_ev                                                     [30.0]   
+collision_energy_orig_units                                                 eV   
+
+                                                                             1  \
+molecule_id                                                           m_00b776   
+spectrum_id                                                           xn_00001   
+ms2_mzs                      [52.8260383605957, 59.092830657958984, 71.6603...   
+ms2_normalized_intensities   [0.24784518778324127, 0.24458177387714386, 0.2...   
+base_peak_intensity                                                    10000.0   
+adduct                                                                 [M+Na]+   
+ionization_mode                                                       positive   
+instrument_type                                                        timsTOF   
+precursor_mz                                                           240.136   
+collision_energy_orig                                                       30   
+collision_energy_ev                                                     [30.0]   
+collision_energy_orig_units                                                 eV   
+
+                                                                             2  
+molecule_id                                                           m_00b814  
+spectrum_id                                                           xn_00002  
+ms2_mzs                      [50.23598098754883, 55.70220184326172, 57.0707...  
+ms2_normalized_intensities   [0.041536759585142136, 0.04263104870915413, 0....  
+base_peak_intensity                                                    10000.0  
+adduct                                                                [M+NH4]+  
+ionization_mode                                                       positive  
+instrument_type                                                        timsTOF  
+precursor_mz                                                           274.274  
+collision_energy_orig                                                       30  
+collision_energy_ev                                                     [30.0]  
+collision_energy_orig_units                                                 eV  
+peaks per spectrum {'count': 578.0, 'mean': 36.9, 'std': 31.4, 'min': 3.0, '25%': 18.0, '50%': 28.0, '75%': 45.0, 'max': 128.0}
+spectra/mol {'count': 396.0, 'mean': 1.46, 'std': 0.77, 'min': 1.0, '25%': 1.0, '50%': 1.0, '75%': 2.0, 'max': 6.0}
+{'LC-ESI-Orbitrap': 315, 'Exploris 240 Thermo Scientific': 50, 'QExactive Plus': 13, 'Orbitrap ID-X': 5, 'ESI-Orbitrap': 4}
+ppm {'count': 396.0, 'mean': -0.04, 'std': 1.86, 'min': -10.37, '25%': -0.93, '50%': 0.0, '75%': 0.84, 'max': 6.8}
+schema equal ['molecule_id', 'spectrum_id', 'ms2_mzs', 'ms2_normalized_intensities', 'base_peak_intensity', 'adduct', 'ionization_mode', 'instrument_type', 'precursor_mz', 'collision_energy_orig', 'collision_energy_ev', 'collision_energy_orig_units']
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 32625 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 404774 bytes to __results__.html
+

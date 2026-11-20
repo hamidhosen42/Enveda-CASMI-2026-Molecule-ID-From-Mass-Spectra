@@ -1,0 +1,328 @@
+PIPELINE CELL 2 START
+Official-metric RDKit: 2026.03.3
+PIPELINE CELL 2 DONE
+PIPELINE CELL 3 START
+PIPELINE CELL 3 DONE
+PIPELINE CELL 4 START
+PIPELINE CELL 4 DONE
+PIPELINE CELL 5 START
+PIPELINE CELL 5 DONE
+PIPELINE CELL 6 START
+<pandas.io.formats.style.Styler at 0x7d0c4a9c5be0>
+training structures (distinct inchikey14): 275,810; test molecules: 400
+PIPELINE CELL 6 DONE
+PIPELINE CELL 9 START
+<pandas.io.formats.style.Styler at 0x7d0c4b4bce10>
+PIPELINE CELL 9 DONE
+PIPELINE CELL 12 START
+<pandas.io.formats.style.Styler at 0x7d0c4b4bce10>
+PIPELINE CELL 12 DONE
+PIPELINE CELL 14 START
+documentation prior alone: MRR@25 = 0.8034 (250 molecules)
+<pandas.io.formats.style.Styler at 0x7d0c4a8a7ed0>
+PIPELINE CELL 14 DONE
+PIPELINE CELL 16 START
+<pandas.io.formats.style.Styler at 0x7d0c4a8a7d90>
+<pandas.io.formats.style.Styler at 0x7d0c4a8a7d90>
+Prior-only ranking of the PubChem candidates with the answer formula; 250 molecules, ties averaged
+<pandas.io.formats.style.Styler at 0x7d0c4a8a7d90>
+<pandas.io.formats.style.Styler at 0x7d0c4a8a7d90>
+PubChem-channel shortlist with the documentation prior; 250 molecules
+<pandas.io.formats.style.Styler at 0x7d0c4a8a7d90>
+PIPELINE CELL 16 DONE
+PIPELINE CELL 18 START
+<pandas.io.formats.style.Styler at 0x7d0c4a8a7d90>
+<pandas.io.formats.style.Styler at 0x7d0c4a8a7d90>
+PIPELINE CELL 18 DONE
+PIPELINE CELL 20 START
+PIPELINE CELL 20 DONE
+PIPELINE CELL 21 START
+PIPELINE CELL 21 DONE
+PIPELINE CELL 22 START
+PIPELINE CELL 22 DONE
+PIPELINE CELL 23 START
+PIPELINE CELL 23 DONE
+PIPELINE CELL 24 START
+PIPELINE CELL 24 DONE
+PIPELINE CELL 25 START
+PIPELINE CELL 25 DONE
+PIPELINE CELL 26 START
+PubChem fold-safe model: /kaggle/input/datasets/dmitriigluzdov/casmi26-fold-safe-fpnet/fpnet_fold0.pt
+v17 popularity prior 0.15 200 /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior
+depositor-source bonus 0.5 bits 1
+natural-product bonus 1.0
+LOTUS literature prior 0.5
+PubChem synonym prior 0.5 (pc_lsynonyms.npy)
+PubChem supplements: legacy delta 36303 rows + growth 11177 rows
+rdkit wheel: ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl', '/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+ 
+rdkit 2026.03.3
+V4CODE /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v4b-models/code 
+V4MOD /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v4b-models 
+V3CODE /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v3-models/code 
+POOL /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v2-pool 
+PC /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior/casmi26-pubchem-tier 
+COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra
+64 files match MANIFEST.json; families ['derivation', 'frag2', 'analog_struct', 'model_views', 'fragnet'] 17s
+Simulator RDKit wheel: /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-wheels/rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl
+PIPELINE CELL 26 DONE
+PIPELINE CELL 27 START
+PIPELINE CELL 27 DONE
+PIPELINE CELL 28 START
+E004_PREFLIGHT {"runtime_input_path": "/kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra", "python": "3.13.16", "rdkit": "2026.03.3", "gpu": "Tesla T4\nTesla T4"}
+PIPELINE CELL 28 DONE
+PIPELINE CELL 29 START
+PIPELINE CELL 29 DONE
+PIPELINE CELL 30 START
+RERUN True | sig 654e030e4173780e945252b4a5adf70b | COMP /kaggle/working/npv_comp | ICE_BUDGET 5400
+PIPELINE CELL 30 DONE
+PIPELINE CELL 31 START
+PIPELINE CELL 31 DONE
+PIPELINE CELL 32 START
+engine fp models ['/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-fp-models-v2/fp_merged_m1.pt', '/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-fp-models-v2/fp_single_s2.pt']
+[    71s] library mass index: formula 100.0%, timsTOF rows 45.5%
+[    71s] library 2,538,424 spectra
+[    75s] + ChEBI/LIPID MAPS 98,433 new structures
+[    78s] + PubChemLite CC0 356,820 new structures
+[    80s] COCONUT 891,642; training structures to fingerprint 245,591
+[   308s] pool 1,137,233 structures
+[   325s] index: 2,538,424 library rows; representatives 275,810
+[   328s] fp models: 1 single + 1 merged on cuda
+[   328s] test: 1,183 spectra / 250 molecules
+[   339s]   channels 0/250
+[   669s]   channels 50/250
+[   997s]   channels 100/250
+[  1351s]   channels 150/250
+[  1743s]   channels 200/250
+[  1993s] MetFrag-lite on 27,368 candidates
+[  2241s] our ranker: 4 GBMs on 399,790 rows x 51 features
+[  2323s] prvsiyan ranker: 8 GBMs on 142,762 rows x 31 features
+[  2522s] submissions ready
+engine lists 250 2831s
+
+
+engine lists 250 2838s
+PIPELINE CELL 32 DONE
+PIPELINE CELL 33 START
+PIPELINE CELL 33 DONE
+PIPELINE CELL 34 START
+v17 patch appended to probe_core2: True
+logits for 250 molecules 21s
+  pubchem 25/250 280s
+  pubchem 50/250 509s
+  pubchem 75/250 699s
+  pubchem 100/250 940s
+  pubchem 125/250 1201s
+  pubchem 150/250 1456s
+  pubchem 175/250 1626s
+  pubchem 200/250 1777s
+  pubchem 225/250 2003s
+  pubchem 250/250 2347s
+pc_runner done 250 2347s
+
+
+pubchem lists 250 5206s
+PIPELINE CELL 34 DONE
+PIPELINE CELL 35 START
+PIPELINE CELL 35 DONE
+PIPELINE CELL 36 START
+rg 0: 100000 spectra, 6171480 peaks, total peaks 6171480, 8s
+rg 1: 100000 spectra, 6097222 peaks, total peaks 12268702, 12s
+rg 2: 100000 spectra, 6046429 peaks, total peaks 18315131, 16s
+rg 3: 100000 spectra, 6040127 peaks, total peaks 24355258, 20s
+rg 4: 100000 spectra, 6011614 peaks, total peaks 30366872, 23s
+rg 5: 100000 spectra, 6070613 peaks, total peaks 36437485, 27s
+rg 6: 100000 spectra, 6077827 peaks, total peaks 42515312, 31s
+rg 7: 100000 spectra, 6076517 peaks, total peaks 48591829, 35s
+rg 8: 100000 spectra, 6027275 peaks, total peaks 54619104, 39s
+rg 9: 100000 spectra, 6037277 peaks, total peaks 60656381, 43s
+rg 10: 100000 spectra, 6054884 peaks, total peaks 66711265, 47s
+rg 11: 100000 spectra, 7110559 peaks, total peaks 73821824, 50s
+rg 12: 100000 spectra, 8414665 peaks, total peaks 82236489, 53s
+rg 13: 100000 spectra, 6855304 peaks, total peaks 89091793, 56s
+rg 14: 100000 spectra, 4262592 peaks, total peaks 93354385, 59s
+rg 15: 100000 spectra, 8694784 peaks, total peaks 102049169, 63s
+rg 16: 100000 spectra, 3308568 peaks, total peaks 105357737, 65s
+rg 17: 100000 spectra, 3334955 peaks, total peaks 108692692, 67s
+rg 18: 100000 spectra, 3331800 peaks, total peaks 112024492, 69s
+rg 19: 100000 spectra, 3330574 peaks, total peaks 115355066, 71s
+rg 20: 100000 spectra, 3356039 peaks, total peaks 118711105, 73s
+rg 21: 100000 spectra, 2770194 peaks, total peaks 121481299, 75s
+rg 22: 100000 spectra, 2469582 peaks, total peaks 123950881, 77s
+rg 23: 100000 spectra, 2546515 peaks, total peaks 126497396, 79s
+rg 24: 100000 spectra, 3097942 peaks, total peaks 129595338, 81s
+rg 25: 38424 spectra, 3479868 peaks, total peaks 133075206, 82s
+spectra 2538424 peaks 133075206 sid<0: 0 nm nan: 339
+done 85s
+casmi from /kaggle/working/v43_v4code/casmi/__init__.py
+cache built 5299s
+PIPELINE CELL 36 DONE
+PIPELINE CELL 37 START
+[Library] 2,539,175 spectra, 275,810 structures, 133,129,544 peaks (1.2s)
+[Pool] 710,701 structures, nbits 10226, frag yes (7.0s)
+engine FP bank: /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-fpnet-full1/fpnet_full1.pt
+[Engine] reps 445,469 (0.5s)
+external reference spectra: 751 added for 469 structures
+derivation prior self-test mismatches: 0
+engine ready; ranker features 160 boosters 4 5325s
+PIPELINE CELL 37 DONE
+PIPELINE CELL 38 START
+PIPELINE CELL 38 DONE
+PIPELINE CELL 39 START
+v19 pool popularity re-rank, mu 0.15 pool 710701
+  25/250 molecules 5525s
+  50/250 molecules 5697s
+  75/250 molecules 5826s
+  100/250 molecules 6030s
+  125/250 molecules 6255s
+  150/250 molecules 6331s
+  175/250 molecules 6401s
+  200/250 molecules 6490s
+  225/250 molecules 6613s
+  250/250 molecules 6945s
+errors 0 | popularity re-ranked lists 250
+PIPELINE CELL 39 DONE
+PIPELINE CELL 40 START
+PIPELINE CELL 40 DONE
+PIPELINE CELL 41 START
+ICE_UNION: engine candidates added to ICE input: 16972
+ICE input molecules 250 candidates 21251 6947s
+[claw] site preseed rc 0 
+[claw] site ready; substituted ['rdkit-2025.3.6-cp312-cp312-manylinux_2_28_x86_64.whl.ice'] -> ['rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl']
+[ice     0.5s] stubbed (absent) modules: ['pygmtools']
+[ice    28.3s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache
+[ice    28.9s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True)
+/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))
+[ice   137.0s] chunk: 20 mols 3006 jobs 98.4s (20/216 covered mols scored)
+[ice   253.4s] chunk: 17 mols 3299 jobs 112.1s (37/216 covered mols scored)
+[ice   354.5s] chunk: 13 mols 3074 jobs 98.0s (50/216 covered mols scored)
+[ice   466.2s] chunk: 14 mols 3152 jobs 107.5s (64/216 covered mols scored)
+[ice   544.9s] chunk: 13 mols 3043 jobs 75.6s (77/216 covered mols scored)
+[ice   647.6s] chunk: 17 mols 3002 jobs 98.4s (94/216 covered mols scored)
+[ice   751.6s] chunk: 11 mols 3060 jobs 101.0s (105/216 covered mols scored)
+[ice   880.9s] chunk: 11 mols 3507 jobs 126.0s (116/216 covered mols scored)
+[ice   963.9s] chunk: 10 mols 3024 jobs 80.8s (126/216 covered mols scored)
+[ice  1046.8s] chunk: 10 mols 3110 jobs 80.4s (136/216 covered mols scored)
+[ice  1165.7s] chunk: 14 mols 3017 jobs 115.6s (150/216 covered mols scored)
+[ice  1278.0s] chunk: 10 mols 3143 jobs 109.9s (160/216 covered mols scored)
+[ice  1385.6s] chunk: 13 mols 3009 jobs 104.9s (173/216 covered mols scored)
+[ice  1474.4s] chunk: 14 mols 3066 jobs 86.3s (187/216 covered mols scored)
+[ice  1582.3s] chunk: 11 mols 3191 jobs 105.3s (198/216 covered mols scored)
+[ice  1681.3s] chunk: 14 mols 3156 jobs 95.9s (212/216 covered mols scored)
+[ice  1687.3s] chunk: 4 mols 261 jobs 5.6s (216/216 covered mols scored)
+[ice  1687.3s] status ok {'n_mols': 250, 'n_mols_covered': 216, 'n_mols_scored': 216, 'n_cands': 21251, 'n_scored': 18300}
+
+{'status': 'ok', 'n_mols': 250, 'n_mols_covered': 216, 'n_mols_scored': 216, 'n_cands': 21251, 'n_scored': 18300, 'seconds': 1687.26, 'pred_per_s': 31.14, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 5.14}
+ICE meta {"status": "ok", "n_mols": 250, "n_mols_scored": 216, "n_mols_covered": 216, "n_cands": 21251, "n_scored": 18300, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cu130", "device": "cuda", "t_load": 28.92, "n_pred": 49814, "n_pred_fail": 0, "t_pred": 1599.83, "n_bad_smiles": 0, "pred_per_s": 31.14, "max_mem_gb": 5.14, "seconds": 1687.26, "log_tail": ["[ice     0.5s] stubbed (absent) modules: ['pygmtools']", "[ice    28.3s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache", "[ice    28.9s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True)", "[ice   137.0s] chunk: 20 mols 3006 jobs 98.4s (20/216 covered mols scored)", "[ice   253.4s] chunk: 17 mols 3299 jobs 112.1s (37/216 covered mols scored)", "[ice   354.5s] chunk: 13 mols 3074 jobs 98.0s (50/216 covered mols scored)", "[ice   466.2s] chunk: 14 mols 3152 jobs 107.5s (64/216 covered mols scored)", "[ice   544.9s] chunk: 13 mols 3043 jobs 75.6s (77/216 covered mols scored)", "[ice   647.6s] chunk: 17 mols 3002 jobs 98.4s (94/216 covered mols scored)", "[ice   751.6s] chunk: 11 mols 3060 jobs 101.0s (105/216 covered mols scored)", "[ice   880.9s] chunk: 11 mols 3507 jobs 126.0s (116/216 covered mols scored)", "[ice   963.9s] chunk: 10 mols 3024 jobs 80.8s (126/216 covered mols scored)", "[ice  1046.8s] chunk: 10 mols 3110 jobs 80.4s (136/216 covered mols scored)", "[ice  1165.7s] chunk: 14 mols 3017 jobs 115.6s (150/216 covered mols scored)", "[ice  1278.0s] chunk: 10 mols 3143 jobs 109.9s (160/216
+v29 GLACIER [M+H]+ only: molecules 210 of 250
+[gl     0.2s] site ready (marker matches): /kaggle/working/ice_site
+[gl     0.3s] stubbed (absent) modules: ['pygmtools']
+[gl    15.0s] GLACIER loaded: 15,108,154 params 
+[gl    15.0s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True, threads 2)
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+[gl    74.8s] chunk: 22 mols 3041 jobs 54.7s (22/210 covered mols scored)
+[gl   120.6s] chunk: 14 mols 3011 jobs 44.7s (36/210 covered mols scored)
+[gl   170.7s] chunk: 16 mols 3206 jobs 49.0s (52/210 covered mols scored)
+[gl   205.8s] chunk: 17 mols 3019 jobs 34.1s (69/210 covered mols scored)
+[gl   241.4s] chunk: 14 mols 3019 jobs 34.6s (83/210 covered mols scored)
+[gl   292.3s] chunk: 17 mols 3341 jobs 49.5s (100/210 covered mols scored)
+[gl   334.5s] chunk: 15 mols 3062 jobs 41.1s (115/210 covered mols scored)
+[gl   360.6s] chunk: 10 mols 3020 jobs 25.4s (125/210 covered mols scored)
+[gl   385.7s] chunk: 13 mols 3024 jobs 24.4s (138/210 covered mols scored)
+[gl   436.7s] chunk: 12 mols 3489 jobs 50.0s (150/210 covered mols scored)
+[gl   472.2s] chunk: 14 mols 3080 jobs 34.7s (164/210 covered mols scored)
+[gl   506.4s] chunk: 16 mols 3098 jobs 33.3s (180/210 covered mols scored)
+[gl   541.0s] chunk: 13 mols 3030 jobs 33.7s (193/210 covered mols scored)
+[gl   574.1s] chunk: 17 mols 2823 jobs 32.2s (210/210 covered mols scored)
+[gl   574.1s] status ok {'n_mols': 210, 'n_mols_covered': 210, 'n_mols_scored': 210, 'n_cands': 17722, 'n_scored': 17722}
+
+{'status': 'ok', 'n_mols': 210, 'n_mols_covered': 210, 'n_mols_scored': 210, 'n_cands': 17722, 'n_scored': 17722, 'seconds': 574.07, 'pred_per_s': 78.82, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 0.45}
+GL meta {"model": "glacier", "status": "ok", "n_mols": 210, "n_mols_scored": 210, "n_mols_covered": 210, "n_cands": 17722, "n_scored": 17722, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cu130", "device": "cuda", "t_load": 15.04, "n_pred": 42534, "n_pred_fail": 0, "n_feat_fail": 0, "t_pred": 539.63, "n_bad_smiles": 0, "pred_per_s": 78.82, "bs_final": 32, "max_mem_gb": 0.45, "seconds": 574.07, "log_tail": ["[gl     0.2s] site ready (marker matches): /kaggle/working/ice_site", "[gl     0.3s] stubbed (absent) modules: ['pygmtools']", "[gl    15.0s] GLACIER loaded: 15,108,154 params ", "[gl    15.0s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True, threads 2)", "[gl    74.8s] chunk: 22 mols 3041 jobs 54.7s (22/210 covered mols scored)", "[gl   120.6s] chunk: 14 mols 3011 jobs 44.7s (36/210 covered mols scored)", "[gl   170.7s] chunk: 16 mols 3206 jobs 49.0s (52/210 covered mols scored)", "[gl   205.8s] chunk: 17 mols 3019 jobs 34.1s (69/210 covered mols scored)", "[gl   241.4s] chunk: 14 mols 3019 jobs 34.6s (83/210 covered mols scored)", "[gl   292.3s] chunk: 17 mols 3341 jobs 49.5s (100/210 covered mols scored)", "[gl   334.5s] chunk: 15 mols 3062 jobs 41.1s (115/210 covered mols scored)", "[gl   360.6s] chunk: 10 mols 3020 jobs 25.4s (125/210 covered mols scored)", "[gl   385.7s] chunk: 13 mols 3024 jobs 24.4s (138/210 covered mols scored)", "[gl   436.7s] chunk: 12 mols 3489 jobs 50.0s (150/210 covered mols scored)", "[gl   472.2s] chunk: 14 mols 3080 jo
+[N1 challenger] configuration: N1_COMPLEMENT=False; real [M+H]+ stays on H1
+[N1] glb_core selftest ok (proxy NH4/WL/Hcut, variants, random tie-break RR, aggregation, paired, gates, blind)
+[N1] glb_driver selftest ok (merged-CE buckets, jobs, merge == SUM_CE path, single-CE identity, coverage)
+[N1] code: glb_core f7a3b8cd8802 glb_driver e919a154b57b (= kdev_glbench_n1) | gl_runner.py 5c4f74313ac5 matches the B1/bench MANIFEST: True | arm N1A_D (tags, mode) (('NH4p', 'WLp'), 'merged') | budget 1200s
+[N1] molecules: GL/ICE input 250 | with real [M+H]+ 210 (H1 run, unchanged) | blind 40 (with NH4/WL spectra 19) | N1 molecules 19 | proxies built 57 (NH4p 55, WLp 2; empty after the cut 0)
+[glb     0.4s] site ready (marker matches): /kaggle/working/ice_site
+[glb     0.5s] stubbed (absent) modules: ['pygmtools']
+[glb    14.2s] GLACIER loaded: 15,108,154 params 
+[glb    14.2s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True)
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+[glb    86.7s] chunk: 12 mols 3135 jobs 67.8s (12/19 mols done, 3068 predictions)
+[glb   117.2s] chunk: 7 mols 2597 jobs 29.9s (19/19 mols done, 5652 predictions)
+[glb   117.2s] status ok {'n_mols': 19, 'n_mols_done': 19, 'n_spec_covered': 57, 'n_spec_merged': 13, 'n_pred': 5652, 'n_pred_fail': 0, 'pred_per_s': 58.24}
+
+[N1] driver: status ok | molecules sent 19 (real 19, synthetic 0) done 19 | spectra covered 57 (merged-CE 13, expected 13) | predictions 5652 (fail 0) | 117.21s | errors []
+[N1] GL-scored N1 molecules: 19 of 19 | health: N1 OK: 19 of 19 N1 molecules GL-scored (1754 candidates), driver ok, clashes dropped 0 | 9338s
+N1_CHALLENGER_COVERAGE {"complement": false, "eligible_molecules": 19, "proxy_covered_molecules": 19, "proxy_covered_with_finite_ice": 3, "real_h_molecules_skipped": 210, "health": "N1 OK: 19 of 19 N1 molecules GL-scored (1754 candidates), driver ok, clashes dropped 0"}
+ICE rerank stats {'molecules': 0, 'changed_top25': 0, 'changed_top1': 0, 'pc_changed': 84} 9339s
+GL rerank stats {'molecules': 0, 'changed_vs_ice_top25': 0, 'changed_vs_ice_top1': 0, 'pc_molecules': 164, 'pc_changed_vs_ice_top25': 164, 'pc_changed_vs_ice_top1': 43} 9339s
+PIPELINE CELL 41 DONE
+PIPELINE CELL 42 START
+PIPELINE CELL 42 DONE
+PIPELINE CELL 43 START
+merge/promote self-test OK
+merge stats {'untouched': 63, 'gentle': 179, 'aggressive': 4, 'no_pc': 4, 'promoted': 23}
+CANDIDATE PROMOTION: 183 eligible rows; 17 decisions changed
+CLAW STAGE HEALTH | ICE NOT RUN | GL NOT RUN
+CLAW STAGE SCORED | ice=216 gl=210
+done (250, 2) 9339s
+PIPELINE CELL 43 DONE
+PIPELINE CELL 44 START
+PIPELINE CELL 44 DONE
+PIPELINE CELL 45 START
+V1 inference complete; applying separately audited final pass next.
+PIPELINE CELL 45 DONE
+PIPELINE CELL 46 START
+PIPELINE CELL 46 DONE
+PIPELINE CELL 47 START
+PIPELINE CELL 47 DONE
+PIPELINE CELL 48 START
+{
+  "experiment": "V1.1 metric-safe tail",
+  "rdkit": "2026.03.3",
+  "hidden_rerun": true,
+  "active_molecules": 250,
+  "output_rows": 250,
+  "changed_molecules": 2,
+  "invalid_removed": 0,
+  "equivalent_duplicates_removed": 2,
+  "existing_candidates_promoted": 28,
+  "ranked_candidates_added": 2,
+  "dreams_candidates_added": 0,
+  "monotone_rank_assertions_passed": true,
+  "metric_source_sha256": "c61d163f1bb768313fd0863822952f035f343924f37e3f5e4b5883ccef7e6201",
+  "baseline_sha256": "18143312a797661affcef1325eb4e24d9e0dd723bbcefc8565e35e60ac6c11d2",
+  "submission_sha256": "9fa1272a888a19698ca754d4c7fd73621053cc4347ee27a3bc15e477b76d68ff",
+  "runtime_seconds": 9791.2,
+  "validation_note": "Visible test is a smoke check only and overlaps training; no generalization score claimed."
+}
+    molecule_id  original_count  ...  promoted_original  changed
+0      m_013795              25  ...                  0    False
+1      m_01d751              25  ...                  0    False
+2      m_033d0d              25  ...                  0    False
+3      m_05a6a9              25  ...                  0    False
+4      m_07b1ae              25  ...                  0    False
+..          ...             ...  ...                ...      ...
+245    m_f5649b              25  ...                  0    False
+246    m_f77b3c              25  ...                  0    False
+247    m_f7f493              25  ...                  0    False
+248    m_fd835c              25  ...                  0    False
+249    m_fea75f              25  ...                  0    False
+
+[250 rows x 10 columns]
+PIPELINE CELL 48 DONE
+PIPELINE CELL 49 START
+{'experiment': 'metric_identity_fusion', 'changed_molecules': 3, 'changed_top1': 0, 'reference_sha256': '9fa1272a888a19698ca754d4c7fd73621053cc4347ee27a3bc15e477b76d68ff', 'submission_sha256': '6105eb6f6dbf932f245ff4a54874cebf14f84c176b270289fafa6e3b3429bdf8', 'measured_score': None}
+PIPELINE CELL 49 DONE
+PIPELINE CELL 50 START
+Traceback (most recent call last):
+  File "/kaggle/working/p2s_code/runner.py", line 16, in <module>
+    exec(compile(''.join(c['source']),f'pipeline_cell_{i}','exec'),scope)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pipeline_cell_50", line 71, in <module>
+  File "pipeline_cell_50", line 16, in _e004_postflight
+AssertionError

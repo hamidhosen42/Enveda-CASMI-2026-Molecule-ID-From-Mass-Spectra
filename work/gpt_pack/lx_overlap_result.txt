@@ -1,0 +1,23 @@
+train structures 275810 | extlib structures 147414 | extlib not in train 142527
+                                  lib  spectra  structures  not_in_train  not_in_train_or_extlib  spectra_new
+Vaniya-Fiehn_Natural_Products_Library    41635        2620            53                      45          510
+                              ReSpect     6374        1371            18                      17           26
+  BEH_C18_2_1_mm_Natural_Products_Pos     2503         840            12                      12           29
+                             BMDMS-NP   227307        2578            85                      12          675
+                                 HMDB     3164         814            14                      11           37
+                          QiaoLab_PGN     1329         557            11                      11           20
+  BEH_C18_2_1_mm_Natural_Products_Neg     1845         609            10                      10           18
+                     Alkaloids_QE_pos      674         351             7                       7            8
+                    TOF_alkaloids_pos      565         344             6                       6           10
+                       PFP_NP_library     3524        1331             9                       6           14
+          HCD_natural_product_library     1947        1284             5                       5            6
+                         UVPD_Library     1223         873             5                       5            5
+                     Alkaloids_QE_neg      132          88             2                       2            2
+                       Polyphenol_neg      145         112             1                       1            2
+                    TOF_alkaloids_neg      150         113             1                       1            1
+                           MetaboBASE      866         258             2                       0            0
+                         Pathogen_Box      392         391             0                       0            0
+                               MSnLib    87800       46675             0                       0            0
+     RIKEN_IMS_Oxidized_Phospholipids      386         386             0                       0            0
+                             EMBL-MCF     1293         401             0                       0            0
+ALL: structures 51467 new vs train+extlib 124 spectra on new 1363

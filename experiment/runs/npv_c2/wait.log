@@ -69,3 +69,104 @@
 15:02 running
 15:04 running
 15:06 running
+15:08 running
+15:10 running
+15:12 running
+15:14 running
+15:16 running
+15:18 running
+15:20 running
+15:22 running
+15:24 running
+15:26 running
+15:28 running
+15:30 running
+15:32 running
+15:34 running
+15:36 running
+15:38 running
+15:40 running
+15:42 running
+15:44 running
+15:46 running
+15:48 running
+15:50 running
+15:52 running
+15:54 running
+15:56 running
+15:58 running
+16:00 running
+16:02 running
+16:04 running
+16:06 running
+16:08 running
+16:10 running
+16:12 running
+16:14 running
+16:16 running
+16:18 running
+16:20 complete
+downloaded 32 of 1962 files
+orking/parallax_public_provenance.py
+SUBMISSION READY: /kaggle/working/submission.csv molecules 250 provenance {'status': 'disabled in this experiment'}
+V8 MASS | mass prior {"status": "on", "molecules": 250, "candidates": 6246, "penalised": 932, "beyond_5ppm": 465, "lists_touched": 106}
+Documentation Prior: loaded 710701 pool records from pool_popularity.csv
+LOTUS Backfill: added 0 verified natural products to vacant slots.
+Final layer: outsider fills 0, old leader pinned 1, library-hit molecules 56, POP_W 0.12, NP_W 0.12
+InChIKey14 Deduplication: reclaimed 0 redundant isomer slots!
+Documentation Prior: reordered secondary ranks in 249 / 250 rows.
+SUBMISSION READY: /kaggle/working/submission.csv molecules 250 MERGE {"status": "applied", "rows": 250, "merged": 250, "leader_moves": 12, "ranks_reordered": 249, "dedup_swaps": 0, "output_equals_custom": false, "outsider_fills": 0, "old_leader_pinned": 1, "lib_hit_molecules": 56, "output_sha256": "ee60733c45413c0a849d8a91e6524ee9c8c1115175bab22812bd6aed17035622"}
+SUBMISSION READY: /kaggle/working/submission.csv molecules 250 | V8 MASS | mass lead {"status": "ran", "leader_moves": 2} | RR {"status": "off in this preset"}
+[n035net] {'version': 'L1-1.1.0', 'arm': 'D', 'lock1': True, 'lambda_value': 0.35, 'cap_s': 1800.0, 'status': 'applied', 'library': {'raw_edges': 7259, 'library_entries': {'[M+H]+': 243679, '[M-H]-': 98236}}, 'with_library_neighbours': 208, 'library_edges': 961, 'lock_moved_to_rank2': 5, 'base_top1_changed': 6, 'molecules': 250, 'with_spectra': 234, 'with_neighbours': 128, 'edges': 216, 'changed_lists': 211, 'top1_changed': 6, 'elapsed_s': 312.82655178999994}
+[apex-extlib] Loading Takumu Hata extlib from /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_meta.parquet...
+[apex-extlib] Loaded 198581 reference spectra from Source A.
+[apex-extlib] Loading MassBank harmonized from /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet...
+[apex-extlib] Total references after Source B: 322741 spectra.
+[npv] APEX references 322741 -> 314968 (held-out structures removed)
+[apex-extlib] SUCCESS: 22 library matches (TAU=0.8, K=4), 19 Rank-1 promotions applied in 37.5s.
+[fr3to25] {"status": "applied", "w": 3.0, "keep": 2, "n_models": 1, "counts": {"feature_errors": 0, "scored": 250, "changed": 250, "moved_candidates": 4289, "rank3_changed": 101, "seconds": 87.4}, "dry_counts": null, "total_s": 91.4, "exception": null}
+P5TAIL FAILED RuntimeError('p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)')
+[p5tail] {"status": "parent file kept after an error", "rdkit": "2026.03.3", "fr3to25_status": "applied", "selftest": "passed", "rerun": null, "counts": null, "selection": null, "total_s": 16.6, "exception": "RuntimeError('p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)')"}
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/3623113442.py", line 292, in <cell line: 0>
+    _p5_e1 = _p5_rerun(_p5_deadline - _P5_MERGE_S, _p5_root)
+  File "/tmp/ipykernel_23/3623113442.py", line 222, in _p5_rerun
+    raise RuntimeError(f'p5tail: Engine 1 rerun exit code {rc} (log {log})')
+RuntimeError: p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_23/3623113442.py", line 292, in <cell line: 0>
+    _p5_e1 = _p5_rerun(_p5_deadline - _P5_MERGE_S, _p5_root)
+  File "/tmp/ipykernel_23/3623113442.py", line 222, in _p5_rerun
+    raise RuntimeError(f'p5tail: Engine 1 rerun exit code {rc} (log {log})')
+RuntimeError: p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)
+                            file   n      mrr  top1  top3  top10  recall25    mtime
+         baseline_submission.csv 250 0.917519 0.868 0.968  0.984     0.992 09:12:37
+        submission_reference.csv 250 0.917519 0.868 0.968  0.984     0.992 09:16:21
+     submission_e004_control.csv 250 0.917519 0.868 0.968  0.984     0.992 09:25:40
+     submission_e006_control.csv 250 0.915868 0.864 0.968  0.988     0.992 09:36:36
+     submission_baseline0465.csv 250 0.908068 0.864 0.956  0.980     0.984 09:36:36
+       submission_public0466.csv 250 0.906183 0.860 0.956  0.984     0.984 10:00:14
+variants_check/submission_V1.csv 250 0.906183 0.860 0.956  0.984     0.984 10:00:14
+      variants/submission_V0.csv 250 0.908068 0.864 0.956  0.980     0.984 10:00:14
+      variants/submission_V1.csv 250 0.906183 0.860 0.956  0.984     0.984 10:00:14
+      variants/submission_V2.csv 250 0.904183 0.860 0.932  0.984     0.984 10:00:14
+      variants/submission_V3.csv 250 0.904183 0.860 0.932  0.984     0.984 10:00:15
+      variants/submission_V4.csv 250 0.895435 0.860 0.908  0.976     0.984 10:00:15
+  variants/submission_CUSTOM.csv 250 0.900737 0.860 0.924  0.976     0.984 10:00:15
+       submission_control_V2.csv 250 0.900737 0.860 0.924  0.976     0.984 10:00:15
+ submission_before_mass_lead.csv 250 0.890844 0.824 0.960  0.984     0.984 10:00:35
+       submission_before_rr8.csv 250 0.890844 0.824 0.960  0.984     0.984 10:00:35
+      submission_pre_n035net.csv 250 0.890844 0.824 0.960  0.984     0.984 10:05:48
+  submission_pre_apex_extlib.csv 250 0.890816 0.828 0.960  0.984     0.984 10:05:48
+                  submission.csv 250 0.851470 0.756 0.948  0.976     0.984 10:07:58
+[npv-eval] 19 answer files scored on 250 molecules in 1 s | session 3.36 h
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 923907 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 2140334 bytes to __results__.html
+

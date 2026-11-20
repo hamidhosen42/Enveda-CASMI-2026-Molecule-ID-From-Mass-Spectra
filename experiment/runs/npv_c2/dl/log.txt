@@ -1,0 +1,133 @@
+[{"stream_name":"stderr","time":6.127126458,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.127169058,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.010591852,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.010626215,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.010631803,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.010636079,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.608443328,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.608475666,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.608479105,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.608482189,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.336870229,"data":"[npv] regime c2 | held-out structures 250 | train rows 2,539,608 | rows of held structures 56,783\n"}
+,{"stream_name":"stdout","time":74.074779243,"data":"[npv] filtered train: kept 2,482,825 dropped 56,783 (64 s)\n"}
+,{"stream_name":"stdout","time":74.238107994,"data":"[npv] pseudo-test: 1183 spectra / 250 molecules (np rows 1184); adducts {'[M+H]+': 569, '[M-H]-': 275, '[M+CH2O2-H]-': 105, '[M+NH4]+': 98, '[M+Na]+': 80, '[M-H2O+H]+': 24, '[M+K]+': 16, '[M-2H2O+H]+': 8, '[M+Cl]-': 7, '[M-H2O-H]-': 1} | 65 s\n"}
+,{"stream_name":"stdout","time":74.808691459,"data":"8 modules and the pinned pipeline source ready (0.37 MB)\n"}
+,{"stream_name":"stdout","time":74.914677957,"data":"Fragment source: eeacdcf0afb1\n"}
+,{"stream_name":"stdout","time":76.614411463,"data":"BUNDLE FALLBACK candidates 1\n"}
+,{"stream_name":"stdout","time":76.619347718,"data":"в–¶ Official RDKit wheel\n"}
+,{"stream_name":"stdout","time":82.61682522,"data":"Official-metric RDKit: 2026.03.3\n"}
+,{"stream_name":"stdout","time":82.637507082,"data":"  done in 6 s\n"}
+,{"stream_name":"stdout","time":82.881822831,"data":"OURS BUNDLE READY: ['config.json', 'config_used.json', 'features.py', 'final_model.pt', 'model.py'] from /kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/casmi_spectrum_model_ours_v80\n"}
+,{"stream_name":"stdout","time":82.881852708,"data":"в–¶ Public 0.465 pipeline\n"}
+,{"stream_name":"stdout","time":91.224684661,"data":"  вњ“    0.1 min   Documentation prior table                       3 s\n"}
+,{"stream_name":"stdout","time":108.484753959,"data":"  вњ“    0.4 min   Datasets, priors and wheels                    17 s\n"}
+,{"stream_name":"stdout","time":2708.23097388,"data":"      engine lists 250 2594s\n"}
+,{"stream_name":"stdout","time":2708.232035924,"data":"      engine lists 250 2600s\n"}
+,{"stream_name":"stdout","time":2708.232936662,"data":"  вњ“   43.8 min   Engine 2 В· two rankers                     2,600 s\n"}
+,{"stream_name":"stdout","time":4909.140438299,"data":"      pubchem lists 250 4817s\n"}
+,{"stream_name":"stdout","time":4909.141467724,"data":"  вњ“   80.4 min   PubChem channel                             2,201 s\n"}
+,{"stream_name":"stdout","time":5000.17300393,"data":"  вњ“   82.0 min   Engine 1 В· library, pool, spectrum cache       91 s\n"}
+,{"stream_name":"stdout","time":5025.39818738,"data":"  вњ“   82.4 min   Engine 1 В· models and rankers                 25 s\n"}
+,{"stream_name":"stdout","time":6245.981119808,"data":"      errors 0 | popularity re-ranked lists 250\n"}
+,{"stream_name":"stdout","time":6245.98235433,"data":"  вњ“  102.7 min   Engine 1 В· candidate lists                 1,221 s\n"}
+,{"stream_name":"stdout","time":8609.291111304,"data":"  вњ“  142.1 min   GLACIER + ICEBERG forward models            2,363 s\n"}
+,{"stream_name":"stdout","time":8609.292043863,"data":"      merge stats {'untouched': 8, 'gentle': 234, 'aggressive': 4, 'no_pc': 4, 'promoted': 28}\n"}
+,{"stream_name":"stdout","time":8832.205299375,"data":"  вњ“  145.8 min   Two-engine fusion                             223 s\n"}
+,{"stream_name":"stdout","time":9056.297913299,"data":"  вњ“  149.6 min   Metric audit and safe tail                    224 s\n"}
+,{"stream_name":"stdout","time":9612.559178468,"data":"  вњ“  158.8 min   Metric-identity fusion                        556 s\n"}
+,{"stream_name":"stdout","time":9615.424645903,"data":"  вњ“  158.9 min   Fragment score gap                              3 s\n"}
+,{"stream_name":"stdout","time":10271.704543827,"data":"  вњ“  169.8 min   Window-40 overlay                             656 s\n"}
+,{"stream_name":"stdout","time":10271.723450382,"data":"      RANK2_OVERLAY {\"control_sha256\": \"c7b63295c19b70bfc8ca3c81fe6e952e5c4e9b873a2f72c7af5d41c9390da8a3\", \"rows\": 250, \"inserted\": 102, \"status\": \"ok\", \"submission_sha256\": \"48eeb590d9b\n"}
+,{"stream_name":"stdout","time":10303.15639679,"data":"  вњ“  170.3 min   Execution receipt                              31 s\n"}
+,{"stream_name":"stdout","time":10728.478123454,"data":"      EXPORTED FROZEN FINAL25 6246 candidate rows\n"}
+,{"stream_name":"stdout","time":10732.309936996,"data":"  done in 177.5 min\n"}
+,{"stream_name":"stdout","time":10732.314297543,"data":"в–¶ Neural scorer В· final lists\n"}
+,{"stream_name":"stdout","time":10979.417542806,"data":"      NEURAL input failures kept at baseline: 0\n"}
+,{"stream_name":"stdout","time":10979.418522648,"data":"      NEURAL FEATURES (6246, 20) final_model.pt\n"}
+,{"stream_name":"stdout","time":10980.115111756,"data":"  done in 4.1 min\n"}
+,{"stream_name":"stdout","time":10980.116105935,"data":"в–¶ Neural scorer В· final lists\n"}
+,{"stream_name":"stdout","time":11228.869123117,"data":"      NEURAL input failures kept at baseline: 0\n"}
+,{"stream_name":"stdout","time":11228.870153687,"data":"      NEURAL FEATURES (6246, 20) final_model.pt\n"}
+,{"stream_name":"stdout","time":11229.573271205,"data":"  done in 4.2 min\n"}
+,{"stream_name":"stdout","time":11229.923932031,"data":"ENSEMBLE neural = 0.5*z(public) + 0.5*z(ours)\n"}
+,{"stream_name":"stdout","time":11229.924800877,"data":"в–¶ Outside candidates В· collect\n"}
+,{"stream_name":"stdout","time":11484.352203542,"data":"      OUTSIDERS 4795 candidates for 249 molecules {\"fusion_overflow\": 2677, \"pubchem\": 1854, \"engine2\": 167, \"main_tail\": 97} 254s\n"}
+,{"stream_name":"stdout","time":11484.442516376,"data":"  done in 4.2 min\n"}
+,{"stream_name":"stdout","time":11484.452281446,"data":"в–¶ Neural scorer В· outside candidates\n"}
+,{"stream_name":"stdout","time":11688.290084354,"data":"      NEURAL input failures kept at baseline: 0\n"}
+,{"stream_name":"stdout","time":11688.291176899,"data":"      NEURAL FEATURES (4795, 14) final_model.pt\n"}
+,{"stream_name":"stdout","time":11688.978464155,"data":"  done in 3.4 min\n"}
+,{"stream_name":"stdout","time":11690.081467626,"data":"V1 rebuilt exactly: the new code reproduces the public 0.466 file row for row.\n"}
+,{"stream_name":"stdout","time":11690.081498778,"data":"Exact V2 control: d9577c40c865862c\n"}
+,{"stream_name":"stdout","time":11694.524193493,"data":"PARALLAX 40 / 250 elapsed 3.9 s\n"}
+,{"stream_name":"stdout","time":11696.585699552,"data":"PARALLAX 80 / 250 elapsed 6.0 s\n"}
+,{"stream_name":"stdout","time":11698.475492353,"data":"PARALLAX 120 / 250 elapsed 7.8 s\n"}
+,{"stream_name":"stdout","time":11700.22064186,"data":"PARALLAX 160 / 250 elapsed 9.6 s\n"}
+,{"stream_name":"stdout","time":11702.280544428,"data":"PARALLAX 200 / 250 elapsed 11.7 s\n"}
+,{"stream_name":"stdout","time":11703.862602866,"data":"PARALLAX 240 / 250 elapsed 13.2 s\n"}
+,{"stream_name":"stdout","time":11704.6521583,"data":"PARALLAX REPORT {\"control_sha256\": \"62ceabb98a7b21086825cac8531352599b4c0e56f862f308bff2eb45cec617f5\", \"submission_sha256\": \"084fc2cc08dbe8ef3a29058ad0747580f8b6475f18c47865a0a5baf3bbabc890\", \"rows\": 250, \"changed_rows\": 55, \"top1_changed\": 12, \"tail_changed\": 0, \"adjacent_swaps\": 81, \"time_budget_exceeded\": false, \"elapsed_seconds\": 14.02, \"outcome\": \"experimental_unvalidated\", \"baseline\": \"V2_0.468_user_reported\"}\n"}
+,{"stream_name":"stdout","time":11704.661737736,"data":"SUBMISSION READY: /kaggle/working/submission.csv rows 250 control CUSTOM\n"}
+,{"stream_name":"stdout","time":11704.661759365,"data":"EXPERIMENT: {\"control_sha256\": \"62ceabb98a7b21086825cac8531352599b4c0e56f862f308bff2eb45cec617f5\", \"submission_sha256\": \"084fc2cc08dbe8ef3a29058ad0747580f8b6475f18c47865a0a5baf3bbabc890\", \"rows\": 250, \"changed_rows\": 55, \"top1_changed\": 12, \"tail_changed\": 0, \"adjacent_swaps\": 81, \"time_budget_exceeded\": false, \"elapsed_seconds\": 14.02, \"outcome\": \"experimental_unvalidated\", \"baseline\": \"V2_0.468_user_reported\"}\n"}
+,{"stream_name":"stdout","time":11704.697257947,"data":"Public provenance-aware reranker: /kaggle/working/parallax_public_provenance.py\n"}
+,{"stream_name":"stdout","time":11704.746528328,"data":"SUBMISSION READY: /kaggle/working/submission.csv molecules 250 provenance {'status': 'disabled in this experiment'}\n"}
+,{"stream_name":"stdout","time":11705.850806495,"data":"V8 MASS | mass prior {\"status\": \"on\", \"molecules\": 250, \"candidates\": 6246, \"penalised\": 932, \"beyond_5ppm\": 465, \"lists_touched\": 106}\n"}
+,{"stream_name":"stdout","time":11710.488441607,"data":"Documentation Prior: loaded 710701 pool records from pool_popularity.csv\n"}
+,{"stream_name":"stdout","time":11710.488474597,"data":"LOTUS Backfill: added 0 verified natural products to vacant slots.\n"}
+,{"stream_name":"stdout","time":11710.48847797,"data":"Final layer: outsider fills 0, old leader pinned 1, library-hit molecules 56, POP_W 0.12, NP_W 0.12\n"}
+,{"stream_name":"stdout","time":11710.488480696,"data":"InChIKey14 Deduplication: reclaimed 0 redundant isomer slots!\n"}
+,{"stream_name":"stdout","time":11710.488483214,"data":"Documentation Prior: reordered secondary ranks in 249 / 250 rows.\n"}
+,{"stream_name":"stdout","time":11710.488486858,"data":"SUBMISSION READY: /kaggle/working/submission.csv molecules 250 MERGE {\"status\": \"applied\", \"rows\": 250, \"merged\": 250, \"leader_moves\": 12, \"ranks_reordered\": 249, \"dedup_swaps\": 0, \"output_equals_custom\": false, \"outsider_fills\": 0, \"old_leader_pinned\": 1, \"lib_hit_molecules\": 56, \"output_sha256\": \"ee60733c45413c0a849d8a91e6524ee9c8c1115175bab22812bd6aed17035622\"}\n"}
+,{"stream_name":"stdout","time":11710.604227886,"data":"SUBMISSION READY: /kaggle/working/submission.csv molecules 250 | V8 MASS | mass lead {\"status\": \"ran\", \"leader_moves\": 2} | RR {\"status\": \"off in this preset\"}\n"}
+,{"stream_name":"stdout","time":12023.587861035,"data":"[n035net] {'version': 'L1-1.1.0', 'arm': 'D', 'lock1': True, 'lambda_value': 0.35, 'cap_s': 1800.0, 'status': 'applied', 'library': {'raw_edges': 7259, 'library_entries': {'[M+H]+': 243679, '[M-H]-': 98236}}, 'with_library_neighbours': 208, 'library_edges': 961, 'lock_moved_to_rank2': 5, 'base_top1_changed': 6, 'molecules': 250, 'with_spectra': 234, 'with_neighbours': 128, 'edges': 216, 'changed_lists': 211, 'top1_changed': 6, 'elapsed_s': 312.82655178999994}\n"}
+,{"stream_name":"stdout","time":12025.217537013,"data":"[apex-extlib] Loading Takumu Hata extlib from /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_meta.parquet...\n"}
+,{"stream_name":"stdout","time":12046.158611154,"data":"[apex-extlib] Loaded 198581 reference spectra from Source A.\n"}
+,{"stream_name":"stdout","time":12046.460555897,"data":"[apex-extlib] Loading MassBank harmonized from /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet...\n"}
+,{"stream_name":"stdout","time":12048.871730101,"data":"[apex-extlib] Total references after Source B: 322741 spectra.\n"}
+,{"stream_name":"stdout","time":12057.648139123,"data":"[npv] APEX references 322741 -\u003e 314968 (held-out structures removed)\n"}
+,{"stream_name":"stdout","time":12061.540656841,"data":"[apex-extlib] SUCCESS: 22 library matches (TAU=0.8, K=4), 19 Rank-1 promotions applied in 37.5s.\n"}
+,{"stream_name":"stdout","time":12153.033118517,"data":"[fr3to25] {\"status\": \"applied\", \"w\": 3.0, \"keep\": 2, \"n_models\": 1, \"counts\": {\"feature_errors\": 0, \"scored\": 250, \"changed\": 250, \"moved_candidates\": 4289, \"rank3_changed\": 101, \"seconds\": 87.4}, \"dry_counts\": null, \"total_s\": 91.4, \"exception\": null}\n"}
+,{"stream_name":"stdout","time":12169.760880684,"data":"P5TAIL FAILED RuntimeError('p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)')\n"}
+,{"stream_name":"stdout","time":12169.76279543,"data":"[p5tail] {\"status\": \"parent file kept after an error\", \"rdkit\": \"2026.03.3\", \"fr3to25_status\": \"applied\", \"selftest\": \"passed\", \"rerun\": null, \"counts\": null, \"selection\": null, \"total_s\": 16.6, \"exception\": \"RuntimeError('p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)')\"}\n"}
+,{"stream_name":"stderr","time":12169.763791257,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":12169.763818208,"data":"  File \"/tmp/ipykernel_23/3623113442.py\", line 292, in \u003ccell line: 0\u003e\n"}
+,{"stream_name":"stderr","time":12169.763824715,"data":"    _p5_e1 = _p5_rerun(_p5_deadline - _P5_MERGE_S, _p5_root)\n"}
+,{"stream_name":"stderr","time":12169.763829511,"data":"  File \"/tmp/ipykernel_23/3623113442.py\", line 222, in _p5_rerun\n"}
+,{"stream_name":"stderr","time":12169.763834185,"data":"    raise RuntimeError(f'p5tail: Engine 1 rerun exit code {rc} (log {log})')\n"}
+,{"stream_name":"stderr","time":12169.763838605,"data":"RuntimeError: p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)\n"}
+,{"stream_name":"stderr","time":12169.763842968,"data":"\n"}
+,{"stream_name":"stderr","time":12169.763848103,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":12169.763852469,"data":"  File \"/tmp/ipykernel_23/3623113442.py\", line 292, in \u003ccell line: 0\u003e\n"}
+,{"stream_name":"stderr","time":12169.763856979,"data":"    _p5_e1 = _p5_rerun(_p5_deadline - _P5_MERGE_S, _p5_root)\n"}
+,{"stream_name":"stderr","time":12169.763861801,"data":"  File \"/tmp/ipykernel_23/3623113442.py\", line 222, in _p5_rerun\n"}
+,{"stream_name":"stderr","time":12169.763867048,"data":"    raise RuntimeError(f'p5tail: Engine 1 rerun exit code {rc} (log {log})')\n"}
+,{"stream_name":"stderr","time":12169.763871862,"data":"RuntimeError: p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)\n"}
+,{"stream_name":"stdout","time":12170.40389169,"data":"                            file   n      mrr  top1  top3  top10  recall25    mtime\n"}
+,{"stream_name":"stdout","time":12170.403918532,"data":"         baseline_submission.csv 250 0.917519 0.868 0.968  0.984     0.992 09:12:37\n"}
+,{"stream_name":"stdout","time":12170.403922828,"data":"        submission_reference.csv 250 0.917519 0.868 0.968  0.984     0.992 09:16:21\n"}
+,{"stream_name":"stdout","time":12170.403926357,"data":"     submission_e004_control.csv 250 0.917519 0.868 0.968  0.984     0.992 09:25:40\n"}
+,{"stream_name":"stdout","time":12170.403929827,"data":"     submission_e006_control.csv 250 0.915868 0.864 0.968  0.988     0.992 09:36:36\n"}
+,{"stream_name":"stdout","time":12170.403933262,"data":"     submission_baseline0465.csv 250 0.908068 0.864 0.956  0.980     0.984 09:36:36\n"}
+,{"stream_name":"stdout","time":12170.403936602,"data":"       submission_public0466.csv 250 0.906183 0.860 0.956  0.984     0.984 10:00:14\n"}
+,{"stream_name":"stdout","time":12170.40393996,"data":"variants_check/submission_V1.csv 250 0.906183 0.860 0.956  0.984     0.984 10:00:14\n"}
+,{"stream_name":"stdout","time":12170.403943333,"data":"      variants/submission_V0.csv 250 0.908068 0.864 0.956  0.980     0.984 10:00:14\n"}
+,{"stream_name":"stdout","time":12170.403946671,"data":"      variants/submission_V1.csv 250 0.906183 0.860 0.956  0.984     0.984 10:00:14\n"}
+,{"stream_name":"stdout","time":12170.403951809,"data":"      variants/submission_V2.csv 250 0.904183 0.860 0.932  0.984     0.984 10:00:14\n"}
+,{"stream_name":"stdout","time":12170.403958549,"data":"      variants/submission_V3.csv 250 0.904183 0.860 0.932  0.984     0.984 10:00:15\n"}
+,{"stream_name":"stdout","time":12170.403960918,"data":"      variants/submission_V4.csv 250 0.895435 0.860 0.908  0.976     0.984 10:00:15\n"}
+,{"stream_name":"stdout","time":12170.403963241,"data":"  variants/submission_CUSTOM.csv 250 0.900737 0.860 0.924  0.976     0.984 10:00:15\n"}
+,{"stream_name":"stdout","time":12170.403965658,"data":"       submission_control_V2.csv 250 0.900737 0.860 0.924  0.976     0.984 10:00:15\n"}
+,{"stream_name":"stdout","time":12170.403967915,"data":" submission_before_mass_lead.csv 250 0.890844 0.824 0.960  0.984     0.984 10:00:35\n"}
+,{"stream_name":"stdout","time":12170.403970158,"data":"       submission_before_rr8.csv 250 0.890844 0.824 0.960  0.984     0.984 10:00:35\n"}
+,{"stream_name":"stdout","time":12170.403972494,"data":"      submission_pre_n035net.csv 250 0.890844 0.824 0.960  0.984     0.984 10:05:48\n"}
+,{"stream_name":"stdout","time":12170.403974761,"data":"  submission_pre_apex_extlib.csv 250 0.890816 0.828 0.960  0.984     0.984 10:05:48\n"}
+,{"stream_name":"stdout","time":12170.403977218,"data":"                  submission.csv 250 0.851470 0.756 0.948  0.976     0.984 10:07:58\n"}
+,{"stream_name":"stdout","time":12170.40397982,"data":"[npv-eval] 19 answer files scored on 250 molecules in 1 s | session 3.36 h\n"}
+,{"stream_name":"stderr","time":12173.955450294,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12173.955480943,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12174.099669916,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12174.099703095,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12174.870179519,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":12174.978962538,"data":"[NbConvertApp] Writing 923907 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":12177.547284605,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12178.948160888,"data":"[NbConvertApp] Writing 2140334 bytes to __results__.html\n"}
+]

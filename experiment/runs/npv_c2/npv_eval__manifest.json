@@ -1,0 +1,11 @@
+{
+ "regime": "c2",
+ "nmax": 0,
+ "held_structures": 250,
+ "np_rows": 1184,
+ "test_spectra": 1183,
+ "test_molecules": 250,
+ "train_kept": 2482825,
+ "train_dropped": 56783,
+ "seconds": 64.7
+}

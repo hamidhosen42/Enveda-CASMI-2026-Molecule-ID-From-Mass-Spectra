@@ -1,0 +1,37 @@
+[
+ [
+  "Sources and RDKit wheel",
+  "7.687127113342285",
+  "ok"
+ ],
+ [
+  "Public 0.465 pipeline",
+  "10649.428231477737",
+  "ok"
+ ],
+ [
+  "Neural scorer \u0412\u00b7 final lists",
+  "247.80029392242432",
+  "ok"
+ ],
+ [
+  "Neural scorer \u0412\u00b7 final lists",
+  "249.456876039505",
+  "ok"
+ ],
+ [
+  "Outside candidates \u0412\u00b7 collect",
+  "254.51789927482605",
+  "ok"
+ ],
+ [
+  "Neural scorer \u0412\u00b7 outside candidates",
+  "204.52551460266113",
+  "ok"
+ ],
+ [
+  "Consensus and checks",
+  "0.017348051071166992",
+  "ok"
+ ]
+]

@@ -82,3 +82,22 @@ lines from the attached files when you point at a problem. Answer in English or 
    NPV, expected size of effect). Say plainly if you think the public 0.495 plateau cannot be beaten reliably.
 
 Please end with a short verdict: what is solid, what is doubtful, what must be fixed before trusting NPV.
+
+---
+
+## Results added 2026-11-20 (please scrutinise)
+
+- `npv_c1_inner_only.txt`: C1 run died in the frozen pipeline's E004 post-flight (it asserted the processed ids equal
+  the ids recorded before our COMP switch; fixed in `build_npv.py`). Inner 0.465-pipeline output on C1: MRR 0.942,
+  top1 0.912, recall@25 0.988.
+- `npv_c2_summary.csv`: full C2 run (all 56,783 train rows of the 250 structures removed, APEX refs of them removed).
+  Stage order by file mtime. Inner pipeline 0.918 → every later layer lowers MRR → final 0.851 (APEX promotions +
+  FR: 18 molecules rank 1 → 2). P5 tail did not run (our patch referenced `E004_PREFLIGHT`, which its runner does not
+  define; fixed). The 0.465 → 0.495 layers raised the public LB, so **NPV-C2 contradicts the LB direction**.
+- `npv_c2_pop_split.csv` + `pop_split.py`: the truth is the most popular listed candidate for 177/250; even when it is
+  not, inner MRR is 0.855.
+- Our diagnosis: removing every train row of a structure cannot make it Class-2-like, because the public pretrained
+  components (FPNet, neural scorers, FR reranker) were trained on train.parquet including these structures and these
+  exact np-example spectra; the frozen pipeline also adds an external reference cache (751 spectra / 469 train
+  structures, `external_delta.parquet`) keyed by train-structure membership, and the precomputed candidate pool marks
+  them as train structures. Please check this reasoning and say whether any train-derived bench can be made valid.

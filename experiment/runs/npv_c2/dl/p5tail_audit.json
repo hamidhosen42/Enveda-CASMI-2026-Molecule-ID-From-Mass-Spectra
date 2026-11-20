@@ -1,0 +1,15 @@
+{
+ "item": "H-A-130 s5 P5 tail fix (new generated candidates on ranks 3-25 only)",
+ "cell_version": "1.0.0",
+ "status": "parent file kept after an error",
+ "budget_s": 5400.0,
+ "rdkit": "2026.03.3",
+ "runner_sha256": "39c0d4c0271b26c199f4831ec56921c9fbe3f609deade013d631d4ab4ed81df2",
+ "fr3to25_status": "applied",
+ "selftest": "passed",
+ "molecules": 250,
+ "input_sha256": "f7ef20227c249bf3da649bf4941fab5fa105df261e39950c0ce77707b8a35648",
+ "seconds_allowed": 5400.0,
+ "exception": "RuntimeError('p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)')",
+ "total_s": 16.6
+}

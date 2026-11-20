@@ -1,0 +1,82 @@
+P5TAIL CELL 2 START
+Official-metric RDKit: 2026.03.3
+P5TAIL CELL 2 DONE 0.0
+P5TAIL CELL 3 START
+P5TAIL CELL 3 DONE 1.8
+P5TAIL CELL 4 START
+P5TAIL CELL 4 DONE 0.0
+P5TAIL CELL 5 START
+P5TAIL CELL 5 DONE 0.3
+P5TAIL CELL 6 START
+<pandas.io.formats.style.Styler at 0x7c85d9561010>
+training structures (distinct inchikey14): 275,810; test molecules: 400
+P5TAIL CELL 6 DONE 0.5
+P5TAIL CELL 9 START
+<pandas.io.formats.style.Styler at 0x7c85da225a90>
+P5TAIL CELL 9 DONE 0.2
+P5TAIL CELL 12 START
+<pandas.io.formats.style.Styler at 0x7c85da225a90>
+P5TAIL CELL 12 DONE 2.2
+P5TAIL CELL 14 START
+documentation prior alone: MRR@25 = 0.8034 (250 molecules)
+<pandas.io.formats.style.Styler at 0x7c85d95e3ed0>
+P5TAIL CELL 14 DONE 0.0
+P5TAIL CELL 16 START
+<pandas.io.formats.style.Styler at 0x7c85d95e3d90>
+<pandas.io.formats.style.Styler at 0x7c85d95e3d90>
+Prior-only ranking of the PubChem candidates with the answer formula; 250 molecules, ties averaged
+<pandas.io.formats.style.Styler at 0x7c85d95e3d90>
+<pandas.io.formats.style.Styler at 0x7c85d95e3d90>
+PubChem-channel shortlist with the documentation prior; 250 molecules
+<pandas.io.formats.style.Styler at 0x7c85d95e3d90>
+P5TAIL CELL 16 DONE 0.1
+P5TAIL CELL 18 START
+<pandas.io.formats.style.Styler at 0x7c85d95e3d90>
+<pandas.io.formats.style.Styler at 0x7c85d95e3d90>
+P5TAIL CELL 18 DONE 0.2
+P5TAIL CELL 20 START
+P5TAIL CELL 20 DONE 0.1
+P5TAIL CELL 21 START
+P5TAIL CELL 21 DONE 0.0
+P5TAIL CELL 22 START
+P5TAIL CELL 22 DONE 0.0
+P5TAIL CELL 23 START
+P5TAIL CELL 23 DONE 0.0
+P5TAIL CELL 24 START
+P5TAIL CELL 24 DONE 0.0
+P5TAIL CELL 25 START
+P5TAIL CELL 25 DONE 0.0
+P5TAIL CELL 26 START
+PubChem fold-safe model: /kaggle/input/datasets/dmitriigluzdov/casmi26-fold-safe-fpnet/fpnet_fold0.pt
+v17 popularity prior 0.15 200 /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior
+depositor-source bonus 0.5 bits 1
+natural-product bonus 1.0
+LOTUS literature prior 0.5
+PubChem synonym prior 0.5 (pc_lsynonyms.npy)
+PubChem supplements: legacy delta 36303 rows + growth 11177 rows
+rdkit wheel: ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl', '/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+ 
+rdkit 2026.03.3
+V4CODE /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v4b-models/code 
+V4MOD /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v4b-models 
+V3CODE /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v3-models/code 
+POOL /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v2-pool 
+PC /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior/casmi26-pubchem-tier 
+COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra
+64 files match MANIFEST.json; families ['derivation', 'frag2', 'analog_struct', 'model_views', 'fragnet'] 8s
+Simulator RDKit wheel: /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-wheels/rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl
+P5TAIL CELL 26 DONE 8.4
+P5TAIL CELL 27 START
+P5TAIL CELL 27 DONE 0.0
+P5TAIL CELL 29 START
+P5TAIL CELL 29 DONE 0.0
+P5TAIL CELL 30 START
+Traceback (most recent call last):
+  File "/kaggle/working/p5tail_runner.py", line 156, in <module>
+    main(sys.argv)
+    ~~~~^^^^^^^^^^
+  File "/kaggle/working/p5tail_runner.py", line 83, in main
+    exec(compile(code, f'pipeline_cell_{i}', 'exec'), scope)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pipeline_cell_30", line 9, in <module>
+NameError: name 'E004_PREFLIGHT' is not defined

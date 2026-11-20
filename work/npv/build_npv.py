@@ -63,7 +63,8 @@ f30 = replace_once(f30, anchor, anchor +
                    "if os.environ.get('NPV_COMP'):   # NPV bench: run the full pipeline on the np-examples pseudo-test\n"
                    "    COMP = os.environ['NPV_COMP']; IS_RERUN = True\n"
                    "    # E004 preflight (cell 28) ran on the official COMP; cells 50/54 assert processed ids == its input_ids\n"
-                   "    E004_PREFLIGHT['input_ids'] = sorted(set(__import__('pandas').read_parquet(\n"
+                   "    # (the p5tail runner re-executes this cell without cell 28, so E004_PREFLIGHT may be absent)\n"
+                   "    if 'E004_PREFLIGHT' in globals(): E004_PREFLIGHT['input_ids'] = sorted(set(__import__('pandas').read_parquet(\n"
                    "        os.path.join(COMP, 'test.parquet'), columns=['molecule_id']).molecule_id.astype(str)))\n",
                    'frozen cell 30')
 fz['cells'][30]['source'] = f30.splitlines(keepends=True)

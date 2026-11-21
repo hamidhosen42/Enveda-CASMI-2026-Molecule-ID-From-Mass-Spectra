@@ -42,3 +42,10 @@ Nothing was run on Kaggle; no submission; no notebook executed. Patched notebook
 - data/test.parquet: 27 molecules get a re-placed reference inside APEX's precursor window, but **0** reach cosine
   >= 0.80 with >= 4 peaks (0 even at 0.75-0.80). Upper bound of E01b list changes on this test file = 0 -> E01b rejected,
   no Kaggle run needed. (Caveat: assumes data/test.parquet is representative of the hidden rerun test.)
+
+## CORRECTION (2026-11-21, APDIAG kernel hosen42/casmi26-apdiag)
+APEX's own reference set and cosine give **0** hits >= 0.80 (12 pairs >= 0.6 in total) on the visible
+competition test.parquet (400 molecules, 1,213 spectra), although APEX demonstrably fires on the hidden test (AP4 off
+0.488 vs 0.495). The visible test file therefore does not contain the hidden spectra. The E01b and new-GNPS2 static
+counts above ("0 molecules") were measured on this file and are NOT evidence about the hidden test. Those two
+experiments are undecided, not rejected.

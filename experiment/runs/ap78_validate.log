@@ -1,0 +1,11 @@
+14:11 PUSHED https://www.kaggle.com/code/hosen42/casmi26-ap7-e01b version 1
+14:21 PUSHED https://www.kaggle.com/code/hosen42/casmi26-ap8-apex-win20 version 1
+== AP7_e01b
+
+apex-e01b] MassBank references re-placed at adduct precursor: 6593\n
+apex-extlib] SUCCESS: 0 library matches (TAU=0.8, K=4), 0 Rank-1 promotions applied in 47.4s.\n
+rows 400 unique 400 guesses min/max 25 25 empty 0
+== AP8_apex_win20
+
+apex-extlib] SUCCESS: 0 library matches (TAU=0.8, K=4), 0 Rank-1 promotions applied in 44.7s.\n
+rows 400 unique 400 guesses min/max 25 25 empty 0

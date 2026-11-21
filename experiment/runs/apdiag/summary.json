@@ -1,0 +1,17 @@
+{
+ "molecules": 400,
+ "refs": 322741,
+ "pairs": 12,
+ "base_10ppm_K4": 0,
+ "15ppm_K4": 0,
+ "15ppm_K4_new": 0,
+ "20ppm_K4": 0,
+ "20ppm_K4_new": 0,
+ "30ppm_K4": 0,
+ "30ppm_K4_new": 0,
+ "10ppm_K3": 0,
+ "10ppm_K3_new": 0,
+ "10ppm_tol0.02": 0,
+ "10ppm_tol0.02_new": 0,
+ "seconds": 53
+}

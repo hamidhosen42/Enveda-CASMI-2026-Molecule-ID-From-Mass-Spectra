@@ -1,0 +1,394 @@
+{
+ "groups": 9000,
+ "rows": 196616,
+ "fp0_top1": 0.63,
+ "SPEC_oof_top1": 0.6995555555555556,
+ "SPEC_importance": {
+  "fp0_gap": 223648.4,
+  "fp0_z": 94141.4,
+  "fr_gap": 30975.3,
+  "fr_z": 29437.3,
+  "lfrag_n": 9293.8,
+  "fp0_lrank": 9104.1,
+  "fp0": 8296.9,
+  "fr_strict": 7897.4
+ },
+ "DOC_oof_top1": 0.7175555555555555,
+ "DOC_importance": {
+  "fp0_gap": 237586.7,
+  "fp0_z": 80339.0,
+  "fr_z": 30523.3,
+  "fr_gap": 26176.3,
+  "lpop": 8664.9,
+  "fp0_lrank": 8617.8,
+  "lpop_z": 8290.4,
+  "fp0": 7184.5
+ },
+ "panels": {
+  "c2_fin": {
+   "molecules": 250,
+   "judged": 233,
+   "rank1_correct_among_judged": 177,
+   "truth_at_isomer_pos": 54,
+   "SPEC>0.0": {
+    "swaps": 190,
+    "gain": 12,
+    "loss": 141
+   },
+   "SPEC>0.5": {
+    "swaps": 113,
+    "gain": 7,
+    "loss": 81
+   },
+   "SPEC>1.0": {
+    "swaps": 60,
+    "gain": 4,
+    "loss": 44
+   },
+   "SPEC>1.5": {
+    "swaps": 40,
+    "gain": 3,
+    "loss": 29
+   },
+   "SPEC>2.0": {
+    "swaps": 26,
+    "gain": 3,
+    "loss": 18
+   },
+   "SPEC>3.0": {
+    "swaps": 15,
+    "gain": 3,
+    "loss": 9
+   },
+   "DOC>0.0": {
+    "swaps": 170,
+    "gain": 20,
+    "loss": 125
+   },
+   "DOC>0.5": {
+    "swaps": 120,
+    "gain": 14,
+    "loss": 85
+   },
+   "DOC>1.0": {
+    "swaps": 75,
+    "gain": 9,
+    "loss": 52
+   },
+   "DOC>1.5": {
+    "swaps": 44,
+    "gain": 7,
+    "loss": 28
+   },
+   "DOC>2.0": {
+    "swaps": 26,
+    "gain": 6,
+    "loss": 14
+   },
+   "DOC>3.0": {
+    "swaps": 10,
+    "gain": 1,
+    "loss": 4
+   },
+   "fp0>0.0": {
+    "swaps": 172,
+    "gain": 5,
+    "loss": 131
+   },
+   "fp0>0.5": {
+    "swaps": 171,
+    "gain": 5,
+    "loss": 130
+   },
+   "fp0>1.0": {
+    "swaps": 169,
+    "gain": 5,
+    "loss": 130
+   },
+   "fp0>2.0": {
+    "swaps": 161,
+    "gain": 5,
+    "loss": 124
+   },
+   "fp0>4.0": {
+    "swaps": 145,
+    "gain": 5,
+    "loss": 114
+   }
+  },
+  "c2_pre": {
+   "molecules": 250,
+   "judged": 233,
+   "rank1_correct_among_judged": 195,
+   "truth_at_isomer_pos": 38,
+   "SPEC>0.0": {
+    "swaps": 182,
+    "gain": 6,
+    "loss": 152
+   },
+   "SPEC>0.5": {
+    "swaps": 105,
+    "gain": 5,
+    "loss": 84
+   },
+   "SPEC>1.0": {
+    "swaps": 60,
+    "gain": 3,
+    "loss": 45
+   },
+   "SPEC>1.5": {
+    "swaps": 36,
+    "gain": 2,
+    "loss": 27
+   },
+   "SPEC>2.0": {
+    "swaps": 28,
+    "gain": 2,
+    "loss": 20
+   },
+   "SPEC>3.0": {
+    "swaps": 14,
+    "gain": 2,
+    "loss": 9
+   },
+   "DOC>0.0": {
+    "swaps": 161,
+    "gain": 15,
+    "loss": 131
+   },
+   "DOC>0.5": {
+    "swaps": 105,
+    "gain": 12,
+    "loss": 81
+   },
+   "DOC>1.0": {
+    "swaps": 68,
+    "gain": 10,
+    "loss": 50
+   },
+   "DOC>1.5": {
+    "swaps": 36,
+    "gain": 7,
+    "loss": 23
+   },
+   "DOC>2.0": {
+    "swaps": 21,
+    "gain": 6,
+    "loss": 10
+   },
+   "DOC>3.0": {
+    "swaps": 10,
+    "gain": 1,
+    "loss": 4
+   },
+   "fp0>0.0": {
+    "swaps": 177,
+    "gain": 4,
+    "loss": 147
+   },
+   "fp0>0.5": {
+    "swaps": 175,
+    "gain": 4,
+    "loss": 145
+   },
+   "fp0>1.0": {
+    "swaps": 173,
+    "gain": 4,
+    "loss": 144
+   },
+   "fp0>2.0": {
+    "swaps": 167,
+    "gain": 4,
+    "loss": 138
+   },
+   "fp0>4.0": {
+    "swaps": 151,
+    "gain": 4,
+    "loss": 124
+   }
+  },
+  "xn_fin": {
+   "molecules": 396,
+   "judged": 337,
+   "rank1_correct_among_judged": 98,
+   "truth_at_isomer_pos": 186,
+   "SPEC>0.0": {
+    "swaps": 272,
+    "gain": 37,
+    "loss": 63
+   },
+   "SPEC>0.5": {
+    "swaps": 188,
+    "gain": 23,
+    "loss": 34
+   },
+   "SPEC>1.0": {
+    "swaps": 139,
+    "gain": 14,
+    "loss": 23
+   },
+   "SPEC>1.5": {
+    "swaps": 102,
+    "gain": 9,
+    "loss": 14
+   },
+   "SPEC>2.0": {
+    "swaps": 74,
+    "gain": 3,
+    "loss": 10
+   },
+   "SPEC>3.0": {
+    "swaps": 46,
+    "gain": 1,
+    "loss": 8
+   },
+   "DOC>0.0": {
+    "swaps": 262,
+    "gain": 17,
+    "loss": 71
+   },
+   "DOC>0.5": {
+    "swaps": 219,
+    "gain": 14,
+    "loss": 62
+   },
+   "DOC>1.0": {
+    "swaps": 181,
+    "gain": 9,
+    "loss": 51
+   },
+   "DOC>1.5": {
+    "swaps": 135,
+    "gain": 6,
+    "loss": 35
+   },
+   "DOC>2.0": {
+    "swaps": 94,
+    "gain": 2,
+    "loss": 25
+   },
+   "DOC>3.0": {
+    "swaps": 51,
+    "gain": 0,
+    "loss": 10
+   },
+   "fp0>0.0": {
+    "swaps": 257,
+    "gain": 31,
+    "loss": 65
+   },
+   "fp0>0.5": {
+    "swaps": 254,
+    "gain": 31,
+    "loss": 64
+   },
+   "fp0>1.0": {
+    "swaps": 252,
+    "gain": 31,
+    "loss": 64
+   },
+   "fp0>2.0": {
+    "swaps": 241,
+    "gain": 28,
+    "loss": 60
+   },
+   "fp0>4.0": {
+    "swaps": 223,
+    "gain": 26,
+    "loss": 56
+   }
+  },
+  "xn_pre": {
+   "molecules": 396,
+   "judged": 373,
+   "rank1_correct_among_judged": 167,
+   "truth_at_isomer_pos": 154,
+   "SPEC>0.0": {
+    "swaps": 244,
+    "gain": 18,
+    "loss": 103
+   },
+   "SPEC>0.5": {
+    "swaps": 149,
+    "gain": 8,
+    "loss": 63
+   },
+   "SPEC>1.0": {
+    "swaps": 106,
+    "gain": 6,
+    "loss": 38
+   },
+   "SPEC>1.5": {
+    "swaps": 78,
+    "gain": 3,
+    "loss": 26
+   },
+   "SPEC>2.0": {
+    "swaps": 54,
+    "gain": 2,
+    "loss": 17
+   },
+   "SPEC>3.0": {
+    "swaps": 29,
+    "gain": 1,
+    "loss": 10
+   },
+   "DOC>0.0": {
+    "swaps": 265,
+    "gain": 18,
+    "loss": 125
+   },
+   "DOC>0.5": {
+    "swaps": 216,
+    "gain": 12,
+    "loss": 115
+   },
+   "DOC>1.0": {
+    "swaps": 174,
+    "gain": 10,
+    "loss": 92
+   },
+   "DOC>1.5": {
+    "swaps": 129,
+    "gain": 9,
+    "loss": 68
+   },
+   "DOC>2.0": {
+    "swaps": 93,
+    "gain": 6,
+    "loss": 47
+   },
+   "DOC>3.0": {
+    "swaps": 46,
+    "gain": 2,
+    "loss": 19
+   },
+   "fp0>0.0": {
+    "swaps": 257,
+    "gain": 17,
+    "loss": 108
+   },
+   "fp0>0.5": {
+    "swaps": 251,
+    "gain": 17,
+    "loss": 107
+   },
+   "fp0>1.0": {
+    "swaps": 244,
+    "gain": 17,
+    "loss": 106
+   },
+   "fp0>2.0": {
+    "swaps": 232,
+    "gain": 16,
+    "loss": 103
+   },
+   "fp0>4.0": {
+    "swaps": 209,
+    "gain": 15,
+    "loss": 94
+   }
+  }
+ },
+ "seconds": 1736
+}

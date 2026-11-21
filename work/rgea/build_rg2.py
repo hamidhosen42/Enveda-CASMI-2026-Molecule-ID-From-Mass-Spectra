@@ -76,7 +76,8 @@ t0 = time.time(); rep = prepare.prepare(cfg); print('prepare s', int(time.time()
 
 c3 = r'''# re-split. HELD = fold-safe 'hold' + 'np' structures, matched by the row InChIKey-14 of any spectrum OR by sanpier's
 # (tautomer-canonical) key. HELD molecules never train (not positives, not negatives: hard_pools draws train ids only).
-# validation (diagnostic only) = np-examples identities + 1000 hashed 'hold' identities; other HELD = 'excluded'.
+# validation (diagnostic only) = 1000 hashed 'hold' identities; np-examples (= T1) and other HELD = 'excluded'.
+# T1 is never evaluated during training (PREREG addendum 2 erratum).
 W = Path(cfg['work'])
 mol = pd.read_parquet(W / 'molecules.parquet'); spec = pd.read_parquet(W / 'spectra.parquet')
 sp = pd.read_parquet(SPLIT); HELD = set(sp.key.astype(str)) | set(sp.inchikey14.astype(str))
@@ -85,7 +86,8 @@ held = held_by_row | (set(mol.key) & HELD)
 npkeys = set(spec.loc[spec.original_molecule_id.eq('enveda-np-examples'), 'key'])
 assert npkeys <= held, ('np-examples not all held', len(npkeys - held))
 rest = sorted(held - npkeys, key=lambda k: hashlib.sha256((str(cfg['seed']) + k).encode()).hexdigest())
-val = npkeys | set(rest[:1000])
+val = set(rest[:1000])
+assert not (val & npkeys)
 mol['split'] = np.where(mol.key.isin(val), 'validation', np.where(mol.key.isin(held), 'excluded', 'train'))
 spec['split'] = spec.key.map(dict(zip(mol.key, mol.split)))
 mol.to_parquet(W / 'molecules.parquet', index=False); spec.to_parquet(W / 'spectra.parquet', index=False)
@@ -98,7 +100,7 @@ assert SMOKE or RESPLIT['held_mols'] > 40000, RESPLIT
 
 c4 = r'''import torch, train
 from train import Data, train_stage
-NPKEYS, MILESTONES, VAL_EVERY = npkeys, {32, 64, 96, 120}, 8
+MILESTONES, VAL_EVERY = {32, 64, 96, 120}, 8
 ST = dict(ep=0, last=None, swa=None, swa_n=0, epochs=0, swa_last=0)
 _atomic_save = train.atomic_save
 
@@ -129,11 +131,12 @@ def validate(model, data, candidates, device, cfg):
     if ST['last'] is not None and not (ep % VAL_EVERY == 0 or ep in MILESTONES or ep == cfg['epochs']):
         return ST['last']
     model.eval(); rows = []
-    lib = data.spec.original_molecule_id.values; src = data.spec.source.values
+    src = data.spec.source.values
     for i, ids in candidates.items():
-        key = data.mol.key.iloc[i]; isnp = key in NPKEYS
+        key = data.mol.key.iloc[i]
+        assert key not in npkeys, 'T1 structure in validation'
         sr = data.by_mol[i]
-        sr = sr[(lib[sr] == 'enveda-np-examples')] if isnp else sr[src[sr] == 0]
+        sr = sr[src[sr] == 0]
         if not len(sr): continue
         zsum = 0; psum = 0; n = 0
         for s0 in range(0, len(sr), cfg['batch_size']):
@@ -142,12 +145,12 @@ def validate(model, data, candidates, device, cfg):
         fp = torch.tensor(np.asarray(data.fp[ids]), device=device, dtype=torch.float32)
         sc = ((model.encode_molecules(fp) @ (zsum / n)) / cfg['temperature'] + cfg['fp_score_weight'] * (fp @ (psum / n)) / cfg['fp_bits']).cpu().numpy()
         rank = 1 + int(np.sum(sc[1:] >= sc[0]))
-        rows.append(dict(key=key, np=isnp, rank=rank, mrr25=1 / rank if rank <= 25 else 0., top1=int(rank == 1)))
-    fr = pd.DataFrame(rows); a, b = fr[~fr['np']], fr[fr['np']]
-    rec = dict(epoch=ep, hold_mrr=float(a.mrr25.mean()), hold_top1=float(a.top1.mean()), np_mrr=float(b.mrr25.mean()),
-               np_top1=float(b.top1.mean()), n_hold=len(a), n_np=len(b))
+        rows.append(dict(key=key, rank=rank, mrr25=1 / rank if rank <= 25 else 0., top1=int(rank == 1)))
+    fr = pd.DataFrame(rows, columns=['key', 'rank', 'mrr25', 'top1'])
+    assert SMOKE or len(fr) > 500, ('too few validation molecules', len(fr))
+    rec = dict(epoch=ep, hold_mrr=float(fr.mrr25.mean()), hold_top1=float(fr.top1.mean()), n_hold=len(fr))
     CURVE.append(rec); (OUT / 'curve.json').write_text(json.dumps(CURVE, indent=1)); print('CURVE', rec, flush=True)
-    ST['last'] = (rec['np_mrr'], fr.assign(same_formula_decoys=0, recall25=(fr['rank'] <= 25).astype(int)))
+    ST['last'] = (rec['hold_mrr'], fr.assign(same_formula_decoys=0, recall25=(fr['rank'] <= 25).astype(int)))
     return ST['last']
 
 train.validate = validate
@@ -221,10 +224,11 @@ def mrr(qs, col):
         r = int((sc > sc[t]).sum()) + 1; rr.append(1 / r if r <= 25 else 0.); t1.append(int(r == 1))
     return round(float(np.mean(rr)), 4), round(float(np.mean(t1)), 4)
 man = dict(resplit=RESPLIT, result=res, curve_last=CURVE[-1] if CURVE else None, invalid_fp=int((~ok).sum()))
-for s_ in ('T1', 'T2', 'TR'):
-    qs = Q[Q.set == s_]
-    if s_ == 'TR': qs = qs.sample(min(2000, len(qs)), random_state=0)
-    man[f'{s_}_b2'] = mrr(qs, 'b2'); man[f'{s_}_fp0'] = mrr(qs, 'fp0')
+# Blinding: no T1/T2 metric is computed here. T1/T2 B2 scores are stored in b2_scores.parquet without labels and
+# are evaluated only in the pre-registered evaluation step, after every RGEA choice is fixed.
+qs = Q[Q.set == 'TR'].sample(min(2000, len(Q[Q.set == 'TR'])), random_state=0)
+man['TR_b2'] = mrr(qs, 'b2'); man['TR_fp0'] = mrr(qs, 'fp0')
+man['n_scored'] = {s_: int((Q.set == s_).sum()) for s_ in ('T1', 'T2', 'TR')}
 json.dump(man, open(R / 'manifest.json', 'w'), indent=1, default=str); print('MANIFEST', json.dumps(man, default=str), flush=True)
 shutil.copy2(OUT / 'model_swa.pt', R / 'b2_model_swa.pt'); shutil.copy2(OUT / 'config_used.json', R / 'b2_config.json')
 shutil.copy2(OUT / 'curve.json', R / 'b2_curve.json'); shutil.rmtree(cfg['work'], ignore_errors=True)

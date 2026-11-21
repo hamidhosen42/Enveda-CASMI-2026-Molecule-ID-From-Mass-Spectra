@@ -1,0 +1,27 @@
+{
+ "n_queries": 24822,
+ "sets": {
+  "TR": 24000,
+  "T2": 442,
+  "T1": 380
+ },
+ "median_window": 89.0,
+ "truth_in_window": {
+  "T1": 1.0,
+  "T2": 0.997737556561086,
+  "TR": 0.9882916666666667
+ },
+ "checkpoints": [
+  "fpnet_fold0.pt",
+  "fpnet_fold1.pt",
+  "fpnet_fold2.pt",
+  "fpnet_fold3.pt",
+  "fpnet_fold4.pt"
+ ],
+ "seconds": 367,
+ "T1_mrr_fp0": 0.5268827932954127,
+ "T1_mrr_fpall": 0.5438349823844976,
+ "T2_mrr_fp0": 0.5292966747385859,
+ "T2_mrr_fpall": 0.539443264647952,
+ "TR2000_mrr_fp0": 0.7963146723512126
+}

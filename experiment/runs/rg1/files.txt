@@ -1,0 +1,8 @@
+rg1/cands.parquet
+rg1/manifest.json
+rg1/queries.parquet
+rg1/query_spectra.parquet
+rg1_run/work/spec_it.npy
+rg1_run/work/spec_meta.parquet
+rg1_run/work/spec_mz.npy
+rg1_run/work/spec_off.npy

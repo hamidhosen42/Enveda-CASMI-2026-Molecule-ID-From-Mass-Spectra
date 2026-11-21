@@ -34,3 +34,198 @@
 01:09 running
 01:11 running
 01:13 running
+01:15 running
+01:17 running
+01:19 running
+01:21 running
+01:23 running
+01:25 running
+01:27 running
+01:29 running
+01:31 running
+01:33 running
+01:35 running
+01:37 running
+01:39 running
+01:41 running
+01:43 running
+01:45 running
+01:47 running
+01:49 running
+01:51 running
+01:53 running
+01:55 running
+01:57 running
+01:59 running
+02:01 running
+02:03 running
+02:05 running
+02:07 running
+02:09 running
+02:11 running
+02:13 running
+02:15 running
+02:17 running
+02:19 running
+02:21 running
+02:23 running
+02:25 running
+02:27 running
+02:29 running
+02:31 running
+02:33 running
+02:35 running
+02:37 running
+02:39 running
+02:41 running
+02:43 running
+02:45 running
+02:47 running
+02:49 running
+02:51 running
+02:53 running
+02:55 running
+02:57 running
+02:59 running
+03:01 running
+03:03 running
+03:05 running
+03:07 running
+03:09 running
+03:11 running
+03:13 running
+03:15 running
+03:17 running
+03:19 running
+03:21 running
+03:23 running
+03:25 running
+03:27 running
+03:29 running
+03:31 running
+03:33 running
+03:35 running
+03:37 running
+03:39 running
+03:41 running
+03:43 running
+03:45 running
+03:48 running
+03:50 running
+03:52 running
+03:54 running
+03:56 running
+03:58 running
+04:00 running
+04:02 running
+04:04 running
+04:06 running
+04:08 running
+04:10 running
+04:12 running
+04:14 running
+04:16 running
+04:18 running
+04:20 running
+04:22 running
+04:24 running
+04:26 running
+04:28 running
+04:30 running
+04:32 running
+04:34 running
+04:36 running
+04:38 running
+04:40 running
+04:42 running
+04:44 running
+04:46 running
+04:48 running
+04:50 running
+04:52 running
+04:54 running
+04:56 running
+04:58 running
+05:00 running
+05:02 running
+05:04 running
+05:06 running
+05:08 running
+05:10 running
+05:12 running
+05:14 running
+05:16 running
+05:18 running
+05:20 running
+05:22 running
+05:24 running
+05:26 running
+05:28 running
+05:30 running
+05:32 running
+05:34 running
+05:36 running
+05:38 running
+05:40 running
+05:42 running
+05:44 running
+05:46 running
+05:48 running
+05:50 running
+05:52 running
+05:54 running
+05:56 running
+05:58 running
+06:00 running
+06:02 complete
+downloaded 29 of 1962 files
+ded": false, "elapsed_seconds": 8.04, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+Public provenance-aware reranker: /kaggle/working/parallax_public_provenance.py
+SUBMISSION READY: /kaggle/working/submission.csv molecules 396 provenance {'status': 'disabled in this experiment'}
+V8 MASS | mass prior {"status": "on", "molecules": 369, "candidates": 9225, "penalised": 3185, "beyond_5ppm": 1690, "lists_touched": 246}
+Documentation Prior: loaded 710701 pool records from pool_popularity.csv
+LOTUS Backfill: added 0 verified natural products to vacant slots.
+Final layer: outsider fills 0, old leader pinned 1, library-hit molecules 28, POP_W 0.12, NP_W 0.12
+InChIKey14 Deduplication: reclaimed 0 redundant isomer slots!
+Documentation Prior: reordered secondary ranks in 395 / 396 rows.
+SUBMISSION READY: /kaggle/working/submission.csv molecules 396 MERGE {"status": "applied", "rows": 396, "merged": 396, "leader_moves": 2, "ranks_reordered": 395, "dedup_swaps": 0, "output_equals_custom": false, "outsider_fills": 0, "old_leader_pinned": 1, "lib_hit_molecules": 28, "output_sha256": "c1628367f7704a86c6e19886be7530e16aba9f5a95d3cc4219d5831818f52856"}
+SUBMISSION READY: /kaggle/working/submission.csv molecules 396 | V8 MASS | mass lead {"status": "ran", "leader_moves": 15} | RR {"status": "off in this preset"}
+[n035net] {'version': 'L1-1.1.0', 'arm': 'D', 'lock1': True, 'lambda_value': 0.35, 'cap_s': 1800.0, 'status': 'applied', 'library': {'raw_edges': 5468, 'library_entries': {'[M+H]+': 243924, '[M-H]-': 98447}}, 'with_library_neighbours': 194, 'library_edges': 827, 'lock_moved_to_rank2': 6, 'base_top1_changed': 3, 'molecules': 396, 'with_spectra': 326, 'with_neighbours': 165, 'edges': 180, 'changed_lists': 232, 'top1_changed': 3, 'elapsed_s': 280.6351597069988}
+[apex-extlib] Loading Takumu Hata extlib from /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_meta.parquet...
+[apex-extlib] Loaded 198581 reference spectra from Source A.
+[apex-extlib] Loading MassBank harmonized from /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet...
+[apex-extlib] Total references after Source B: 322741 spectra.
+[npv] APEX references 322741 -> 320991 (held-out structures removed)
+[apex-extlib] SUCCESS: 214 library matches (TAU=0.8, K=4), 210 Rank-1 promotions applied in 48.5s.
+[fr3to25] {"status": "applied", "w": 3.0, "keep": 2, "n_models": 1, "counts": {"feature_errors": 0, "scored": 391, "changed": 391, "moved_candidates": 6844, "rank3_changed": 207, "skipped_few_peaks": 5, "seconds": 138.6}, "dry_counts": null, "total_s": 144.7, "exception": null}
+[p5tail] {"status": "applied", "rdkit": "2026.03.3", "fr3to25_status": "applied", "selftest": "passed", "rerun": {"molecules": 396, "new_rows": 3369, "parents_changed": 353, "n_err": 0, "is_rerun": true, "dev": "cuda", "wall_s": 2593.1, "timings": {"2": 0.0, "3": 1.8, "4": 0.0, "5": 0.2, "6": 0.6, "9": 0.2, "12": 2.1, "14": 0.0, "16": 0.1, "18": 0.2, "20": 0.1, "21": 0.0, "22": 0.0, "23": 0.0, "24": 0.0, "25": 0.0, "26": 8.7, "27": 0.2, "29": 0.0, "30": 0.0, "31": 0.0, "33": 0.0, "35": 0.0, "36": 86.1, "37": 16.1, "38": 0.0, "39": 2474.8}}, "counts": {"molecules": 396, "with_rerun": 396, "new_rows": 3369, "parents_changed": 353, "molecules_changed": 185, "inserted": 1521, "inserted_rank3": 32, "inserted_rank4_10": 424, "inserted_rank11_25": 1065, "max_inserted": 23, "identities": 6576}, "selection": null, "total_s": 3152.6, "exception": null}
+                            file   n      mrr     top1     top3    top10  recall25    mtime
+         baseline_submission.csv 396 0.571057 0.449495 0.648990 0.818182  0.888889 20:48:36
+        submission_reference.csv 396 0.571057 0.449495 0.648990 0.818182  0.888889 21:01:32
+     submission_e004_control.csv 396 0.572328 0.452020 0.648990 0.818182  0.888889 21:22:45
+     submission_e006_control.csv 396 0.572300 0.452020 0.651515 0.815657  0.888889 21:53:35
+     submission_baseline0465.csv 396 0.561746 0.452020 0.613636 0.815657  0.888889 21:53:35
+       submission_public0466.csv 396 0.559025 0.449495 0.611111 0.803030  0.888889 23:00:10
+variants_check/submission_V1.csv 396 0.559025 0.449495 0.611111 0.803030  0.888889 23:00:10
+      variants/submission_V0.csv 396 0.561746 0.452020 0.613636 0.815657  0.888889 23:00:11
+      variants/submission_V1.csv 396 0.559025 0.449495 0.611111 0.803030  0.888889 23:00:11
+      variants/submission_V2.csv 396 0.551334 0.449495 0.578283 0.785354  0.888889 23:00:11
+      variants/submission_V3.csv 396 0.550698 0.449495 0.578283 0.785354  0.873737 23:00:11
+      variants/submission_V4.csv 396 0.535230 0.449495 0.542929 0.755051  0.888889 23:00:11
+  variants/submission_CUSTOM.csv 396 0.543825 0.449495 0.565657 0.767677  0.888889 23:00:12
+       submission_control_V2.csv 396 0.543825 0.449495 0.565657 0.767677  0.888889 23:00:12
+ submission_before_mass_lead.csv 396 0.590751 0.452020 0.689394 0.863636  0.888889 23:00:31
+       submission_before_rr8.csv 396 0.595380 0.462121 0.689394 0.863636  0.888889 23:00:31
+      submission_pre_n035net.csv 396 0.595380 0.462121 0.689394 0.863636  0.888889 23:05:12
+  submission_pre_apex_extlib.csv 396 0.598633 0.464646 0.691919 0.868687  0.888889 23:05:12
+                  submission.csv 396 0.477080 0.292929 0.593434 0.825758  0.883838 00:00:59
+[npv-eval] 19 answer files scored on 396 molecules in 2 s | session 5.96 h
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 940122 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 2221200 bytes to __results__.html
+

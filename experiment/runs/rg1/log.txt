@@ -1,0 +1,54 @@
+[{"stream_name":"stderr","time":10.018398865,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.018443183,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.38230517,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.382336376,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.382347717,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.382350644,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.148383029,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.148411452,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.14843567,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.148439902,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.838982473,"data":"[rg1       1s] code /kaggle/input/casmi26-attributed-v4g-reproduction-assets/casmi26-v3-models/code | pool /kaggle/input/casmi26-attributed-v4g-reproduction-assets/casmi26-v2-pool | fold /kaggle/input/casmi26-fold-safe-fpnet | train /kaggle/input/enveda-CASMI26-molecule-id-mass-spectra/train.parquet | ext /kaggle/input/casmi26-extlib-gnps-full\n"}
+,{"stream_name":"stdout","time":45.362990621,"data":"rg 0: 131072 spectra, 8056471 peaks, total peaks 8056471, 16s\n"}
+,{"stream_name":"stdout","time":54.821828688,"data":"rg 1: 131072 spectra, 7943857 peaks, total peaks 16000328, 26s\n"}
+,{"stream_name":"stdout","time":65.756429309,"data":"rg 2: 131072 spectra, 7940932 peaks, total peaks 23941260, 37s\n"}
+,{"stream_name":"stdout","time":76.54220579,"data":"rg 3: 131072 spectra, 7902093 peaks, total peaks 31843353, 48s\n"}
+,{"stream_name":"stdout","time":87.347751157,"data":"rg 4: 131072 spectra, 7987759 peaks, total peaks 39831112, 58s\n"}
+,{"stream_name":"stdout","time":98.387280675,"data":"rg 5: 131072 spectra, 7932300 peaks, total peaks 47763412, 69s\n"}
+,{"stream_name":"stdout","time":109.011057455,"data":"rg 6: 131072 spectra, 7917009 peaks, total peaks 55680421, 80s\n"}
+,{"stream_name":"stdout","time":119.82234752,"data":"rg 7: 131072 spectra, 7907716 peaks, total peaks 63588137, 91s\n"}
+,{"stream_name":"stdout","time":130.312284466,"data":"rg 8: 131072 spectra, 8532604 peaks, total peaks 72120741, 101s\n"}
+,{"stream_name":"stdout","time":140.636542954,"data":"rg 9: 131072 spectra, 11067599 peaks, total peaks 83188340, 112s\n"}
+,{"stream_name":"stdout","time":147.094128494,"data":"rg 10: 131072 spectra, 6944108 peaks, total peaks 90132448, 118s\n"}
+,{"stream_name":"stdout","time":157.608570523,"data":"rg 11: 131072 spectra, 11047607 peaks, total peaks 101180055, 129s\n"}
+,{"stream_name":"stdout","time":161.063436317,"data":"rg 12: 131072 spectra, 4306455 peaks, total peaks 105486510, 132s\n"}
+,{"stream_name":"stdout","time":164.55909276,"data":"rg 13: 131072 spectra, 4384884 peaks, total peaks 109871394, 136s\n"}
+,{"stream_name":"stdout","time":168.104908631,"data":"rg 14: 131072 spectra, 4353287 peaks, total peaks 114224681, 139s\n"}
+,{"stream_name":"stdout","time":171.613064338,"data":"rg 15: 131072 spectra, 4390836 peaks, total peaks 118615517, 143s\n"}
+,{"stream_name":"stdout","time":174.923163006,"data":"rg 16: 131072 spectra, 3587033 peaks, total peaks 122202550, 146s\n"}
+,{"stream_name":"stdout","time":178.113906322,"data":"rg 17: 131072 spectra, 3264195 peaks, total peaks 125466745, 149s\n"}
+,{"stream_name":"stdout","time":181.290200787,"data":"rg 18: 131072 spectra, 3297555 peaks, total peaks 128764300, 152s\n"}
+,{"stream_name":"stdout","time":183.660240561,"data":"rg 19: 48056 spectra, 4310906 peaks, total peaks 133075206, 155s\n"}
+,{"stream_name":"stdout","time":184.016142594,"data":"rg 20: 1184 spectra, 152902 peaks, total peaks 133228108, 155s\n"}
+,{"stream_name":"stdout","time":186.443084248,"data":"spectra 2539608 peaks 133228108 sid\u003c0: 0 nm nan: 339\n"}
+,{"stream_name":"stdout","time":186.443138625,"data":"done 157s\n"}
+,{"stream_name":"stdout","time":186.44315642,"data":"[rg1     171s] spec cache ready\n"}
+,{"stream_name":"stdout","time":207.18910654,"data":"[Data] train spectra 1,982,405 groups 297,117 pool 710,701 nbits 10226\n"}
+,{"stream_name":"stdout","time":208.759182729,"data":"[rg1     194s] TR groups 24000 | T1 groups 380\n"}
+,{"stream_name":"stdout","time":210.420306716,"data":"[rg1     195s] T2 groups 442\n"}
+,{"stream_name":"stdout","time":210.873307276,"data":"[rg1     196s] fpnet checkpoints ['fpnet_fold0.pt', 'fpnet_fold1.pt', 'fpnet_fold2.pt', 'fpnet_fold3.pt', 'fpnet_fold4.pt']\n"}
+,{"stream_name":"stdout","time":237.989178201,"data":"[rg1     223s] scored 128 / 24822\n"}
+,{"stream_name":"stdout","time":264.786804245,"data":"[rg1     250s] scored 5248 / 24822\n"}
+,{"stream_name":"stdout","time":293.834127168,"data":"[rg1     279s] scored 10368 / 24822\n"}
+,{"stream_name":"stdout","time":325.799555893,"data":"[rg1     311s] scored 15488 / 24822\n"}
+,{"stream_name":"stdout","time":355.685617848,"data":"[rg1     341s] scored 20608 / 24822\n"}
+,{"stream_name":"stdout","time":391.641998905,"data":"[rg1     377s] {\"n_queries\": 24822, \"sets\": {\"TR\": 24000, \"T2\": 442, \"T1\": 380}, \"median_window\": 89.0, \"truth_in_window\": {\"T1\": 1.0, \"T2\": 0.997737556561086, \"TR\": 0.9882916666666667}, \"checkpoints\": [\"fpnet_fold0.pt\", \"fpnet_fold1.pt\", \"fpnet_fold2.pt\", \"fpnet_fold3.pt\", \"fpnet_fold4.pt\"], \"seconds\": 367, \"T1_mrr_fp0\": 0.5268827932954127, \"T1_mrr_fpall\": 0.5438349823844976, \"T2_mrr_fp0\": 0.5292966747385859, \"T2_mrr_fpall\": 0.539443264647952, \"TR2000_mrr_fp0\": 0.7963146723512126}\n"}
+,{"stream_name":"stderr","time":397.129724335,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":397.129756195,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":397.321692756,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":397.321717142,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":398.203515515,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":398.279784598,"data":"[NbConvertApp] Writing 31780 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":400.795228709,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":401.43341713,"data":"[NbConvertApp] Writing 425614 bytes to __results__.html\n"}
+]

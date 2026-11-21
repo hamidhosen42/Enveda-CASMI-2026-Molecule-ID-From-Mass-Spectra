@@ -1,0 +1,12 @@
+{
+ "datasetDataSources": [
+  "taeyangg4/casmi26-extlib-gnps-full",
+  "dmitriigluzdov/casmi26-fold-safe-fpnet",
+  "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets"
+ ],
+ "kernelDataSources": [],
+ "competitionDataSources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "machineShape": "NvidiaTeslaT4"
+}

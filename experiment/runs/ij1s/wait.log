@@ -1,0 +1,39 @@
+12:52 running
+12:53 running
+12:54 running
+12:55 running
+12:56 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+rdkit installed 2026.03.3
+lightgbm ok
+sklearn ok
+numba ok
+torch ok
+[ij1      1s] code /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v3-models/code | pool /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v2-pool | fold /kaggle/input/datasets/dmitriigluzdov/casmi26-fold-safe-fpnet | rg1 /kaggle/input/notebooks/hosen42/casmi26-rg1-candidates/rg1 | pop /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior/pool_popularity.csv
+[ij1      7s] pool 710701 | frag cache True
+[ij1     90s] train groups 500
+[ij1    105s] train groups 600 | rows 12783 | mean group size 21.3
+[ij1    107s] train {"groups": 600, "rows": 12783, "fp0_top1": 0.6416666666666667, "SPEC_oof_top1": 0.6783333333333333, "SPEC_importance": {"fp0_gap": 15344.8, "fp0_z": 5634.1, "fr_z": 2799.5, "fr_gap": 1757.0, "fp0": 924.6, "lfrag_n": 896.9, "fr_strict": 722.0, "fp0_lrank": 571.2}, "DOC_oof_top1": 0.68, "DOC_importance": {"fp0_gap": 16123.4, "fp0_z": 4949.2, "fr_z": 2283.1, "fr_gap": 1587.5, "fp0": 823.9, "lpop_z": 774.6, "lpop_gap": 692.0, "fp0_lrank": 675.7}}
+[ij1    126s] panel xn_pre done
+[ij1    132s] panel xn_fin done
+[ij1    150s] panel c2_pre done
+[ij1    157s] panel c2_fin done
+[ij1    157s] {"groups": 600, "rows": 12783, "fp0_top1": 0.6416666666666667, "SPEC_oof_top1": 0.6783333333333333, "SPEC_importance": {"fp0_gap": 15344.8, "fp0_z": 5634.1, "fr_z": 2799.5, "fr_gap": 1757.0, "fp0": 924.6, "lfrag_n": 896.9, "fr_strict": 722.0, "fp0_lrank": 571.2}, "DOC_oof_top1": 0.68, "DOC_importance": {"fp0_gap": 16123.4, "fp0_z": 4949.2, "fr_z": 2283.1, "fr_gap": 1587.5, "fp0": 823.9, "lpop_z": 774.6, "lpop_gap": 692.0, "fp0_lrank": 675.7}, "panels": {"c2_fin": {"molecules": 40, "judged": 39, "rank1_correct_among_judged": 26, "truth_at_isomer_pos": 13, "SPEC>0.0": {"swaps": 33, "gain": 2, "loss": 22}, "SPEC>0.5": {"swaps": 15, "gain": 2, "loss": 9}, "SPEC>1.0": {"swaps": 11, "gain": 2, "loss": 7}, "SPEC>1.5": {"swaps": 7, "gain": 2, "loss": 3}, "SPEC>2.0": {"swaps": 2, "gain": 0, "loss": 1}, "SPEC>3.0": {"swaps": 0, "gain": 0, "loss": 0}, "DOC>0.0": {"swaps": 18, "gain": 6, "loss": 8}, "DOC>0.5": {"swaps": 12, "gain": 5, "loss": 4}, "DOC>1.0": {"swaps": 7, "gain": 3, "loss": 2}, "DOC>1.5": {"swaps": 3, "gain": 2, "loss": 0}, "DOC>2.0": {"swaps": 3, "gain": 2, "loss": 0}, "DOC>3.0": {"swaps": 0, "gain": 0, "loss": 0}, "fp0>0.0": {"swaps": 28, "gain": 2, "loss": 17}, "fp0>0.5": {"swaps": 28, "gain": 2, "loss": 17}, "fp0>1.0": {"swaps": 28, "gain": 2, "loss": 17}, "fp0>2.0": {"swaps": 28, "gain": 2, "loss": 17}, "fp0>4.0": {"swaps": 25, "gain": 2, "loss": 15}}, "c2_pre": {"molecules": 40, "judged": 39, "rank1_correct_among_judged": 30, "truth_at_isomer_pos": 9, "SPEC>0.0": {"swaps": 35, "gain": 2, "loss": 26}, "SPEC>0.5": {"swaps": 20, "gain": 2, "loss": 14}, "SPEC>1.0": {"swaps": 11, "gain": 2, "loss": 6}, "SPEC>1.5": {"swaps": 5, "gain": 1, "loss": 2}, "SPEC>2.0": {"swaps": 2, "gain": 0, "loss": 1}, "SPEC>3.0": {"swaps": 0, "gain": 0, "loss": 0}, "DOC>0.0": {"swaps": 22, "gain": 3, "loss": 13}, "DOC>0.5": {"swaps": 11, "gain": 3, "loss": 5}, "DOC>1.0": {"swaps": 6, "gain": 3, "loss": 2}, "DOC>1.5": {"swaps": 4, "gain": 3, "loss": 0}, "DOC>2.0": {"swaps": 2, "gain": 1, "loss": 0}, "DOC>3.0": {"swaps": 0, "gain": 0, "loss": 0}, "fp0>0.0": {"swaps": 30, "gain": 2, "loss": 21}, "fp0>0.5": {"swaps": 30, "gain": 2, "loss": 21}, "fp0>1.0": {"swaps": 30, "gain": 2, "loss": 21}, "fp0>2.0": {"swaps": 30, "gain": 2, "loss": 21}, "fp0>4.0": {"swaps": 28, "gain": 2, "loss": 19}}, "xn_fin": {"molecules": 40, "judged": 31, "rank1_correct_among_judged": 7, "truth_at_isomer_pos": 21, "SPEC>0.0": {"swaps": 26, "gain": 4, "loss": 5}, "SPEC>0.5": {"swaps": 20, "gain": 1, "loss": 4}, "SPEC>1.0": {"swaps": 16, "gain": 1, "loss": 3}, "SPEC>1.5": {"swaps": 8, "gain": 0, "loss": 0}, "SPEC>2.0": {"swaps": 5, "gain": 0, "loss": 0}, "SPEC>3.0": {"swaps": 1, "gain": 0, "loss": 0}, "DOC>0.0": {"swaps": 23, "gain": 2, "loss": 4}, "DOC>0.5": {"swaps": 20, "gain": 2, "loss": 3}, "DOC>1.0": {"swaps": 15, "gain": 1, "loss": 2}, "DOC>1.5": {"swaps": 10, "gain": 0, "loss": 0}, "DOC>2.0": {"swaps": 6, "gain": 0, "loss": 0}, "DOC>3.0": {"swaps": 1, "gain": 0, "loss": 0}, "fp0>0.0": {"swaps": 27, "gain": 3, "loss": 7}, "fp0>0.5": {"swaps": 27, "gain": 3, "loss": 7}, "fp0>1.0": {"swaps": 27, "gain": 3, "loss": 7}, "fp0>2.0": {"swaps": 27, "gain": 3, "loss": 7}, "fp0>4.0": {"swaps": 26, "gain": 3, "loss": 6}}, "xn_pre": {"molecules": 40, "judged": 39, "rank1_correct_among_judged": 21, "truth_at_isomer_pos": 11, "SPEC>0.0": {"swaps": 28, "gain": 2, "loss": 17}, "SPEC>0.5": {"swaps": 23, "gain": 2, "loss": 12}, "SPEC>1.0": {"swaps": 14, "gain": 2, "loss": 8}, "SPEC>1.5": {"swaps": 9, "gain": 1, "loss": 6}, "SPEC>2.0": {"swaps": 4, "gain": 0, "loss": 4}, "SPEC>3.0": {"swaps": 0, "gain": 0, "loss": 0}, "DOC>0.0": {"swaps": 26, "gain": 1, "loss": 16}, "DOC>0.5": {"swaps": 21, "gain": 1, "loss": 12}, "DOC>1.0": {"swaps": 14, "gain": 1, "loss": 7}, "DOC>1.5": {"swaps": 8, "gain": 0, "loss": 4}, "DOC>2.0": {"swaps": 7, "gain": 0, "loss": 4}, "DOC>3.0": {"swaps": 0, "gain": 0, "loss": 0}, "fp0>0.0": {"swaps": 30, "gain": 2, "loss": 16}, "fp0>0.5": {"swaps": 30, "gain": 2, "loss": 16}, "fp0>1.0": {"swaps": 29, "gain": 2, "loss": 16}, "fp0>2.0": {"swaps": 29, "gain": 2, "loss": 16}, "fp0>4.0": {"swaps": 28, "gain": 2, "loss": 15}}}, "seconds": 157}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 522250 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 876089 bytes to __results__.html
+

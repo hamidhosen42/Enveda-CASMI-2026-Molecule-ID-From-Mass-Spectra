@@ -35,3 +35,10 @@ Nothing was run on Kaggle; no submission; no notebook executed. Patched notebook
 | E05 | rare; negligible |
 | E06 | hygiene, < 0.001 |
 | E07 | inert (bool column); killed |
+
+## E01b static upper bound (2026-11-21, work/casmi_0495_probes/e01b_static_count.py, read-only)
+- E01b re-places 6,593 MassBank references (1,402 structures; [M]+ 2,667, [M+Na]+ 1,135, formate 881, acetate 1,190,
+  [M+NH4]+ 337, ...); 0 [M+H]+/[M-H]- references move (as designed).
+- data/test.parquet: 27 molecules get a re-placed reference inside APEX's precursor window, but **0** reach cosine
+  >= 0.80 with >= 4 peaks (0 even at 0.75-0.80). Upper bound of E01b list changes on this test file = 0 -> E01b rejected,
+  no Kaggle run needed. (Caveat: assumes data/test.parquet is representative of the hidden rerun test.)

@@ -1,0 +1,394 @@
+{
+ "groups": 600,
+ "rows": 12783,
+ "fp0_top1": 0.6416666666666667,
+ "SPEC_oof_top1": 0.6783333333333333,
+ "SPEC_importance": {
+  "fp0_gap": 15344.8,
+  "fp0_z": 5634.1,
+  "fr_z": 2799.5,
+  "fr_gap": 1757.0,
+  "fp0": 924.6,
+  "lfrag_n": 896.9,
+  "fr_strict": 722.0,
+  "fp0_lrank": 571.2
+ },
+ "DOC_oof_top1": 0.68,
+ "DOC_importance": {
+  "fp0_gap": 16123.4,
+  "fp0_z": 4949.2,
+  "fr_z": 2283.1,
+  "fr_gap": 1587.5,
+  "fp0": 823.9,
+  "lpop_z": 774.6,
+  "lpop_gap": 692.0,
+  "fp0_lrank": 675.7
+ },
+ "panels": {
+  "c2_fin": {
+   "molecules": 40,
+   "judged": 39,
+   "rank1_correct_among_judged": 26,
+   "truth_at_isomer_pos": 13,
+   "SPEC>0.0": {
+    "swaps": 33,
+    "gain": 2,
+    "loss": 22
+   },
+   "SPEC>0.5": {
+    "swaps": 15,
+    "gain": 2,
+    "loss": 9
+   },
+   "SPEC>1.0": {
+    "swaps": 11,
+    "gain": 2,
+    "loss": 7
+   },
+   "SPEC>1.5": {
+    "swaps": 7,
+    "gain": 2,
+    "loss": 3
+   },
+   "SPEC>2.0": {
+    "swaps": 2,
+    "gain": 0,
+    "loss": 1
+   },
+   "SPEC>3.0": {
+    "swaps": 0,
+    "gain": 0,
+    "loss": 0
+   },
+   "DOC>0.0": {
+    "swaps": 18,
+    "gain": 6,
+    "loss": 8
+   },
+   "DOC>0.5": {
+    "swaps": 12,
+    "gain": 5,
+    "loss": 4
+   },
+   "DOC>1.0": {
+    "swaps": 7,
+    "gain": 3,
+    "loss": 2
+   },
+   "DOC>1.5": {
+    "swaps": 3,
+    "gain": 2,
+    "loss": 0
+   },
+   "DOC>2.0": {
+    "swaps": 3,
+    "gain": 2,
+    "loss": 0
+   },
+   "DOC>3.0": {
+    "swaps": 0,
+    "gain": 0,
+    "loss": 0
+   },
+   "fp0>0.0": {
+    "swaps": 28,
+    "gain": 2,
+    "loss": 17
+   },
+   "fp0>0.5": {
+    "swaps": 28,
+    "gain": 2,
+    "loss": 17
+   },
+   "fp0>1.0": {
+    "swaps": 28,
+    "gain": 2,
+    "loss": 17
+   },
+   "fp0>2.0": {
+    "swaps": 28,
+    "gain": 2,
+    "loss": 17
+   },
+   "fp0>4.0": {
+    "swaps": 25,
+    "gain": 2,
+    "loss": 15
+   }
+  },
+  "c2_pre": {
+   "molecules": 40,
+   "judged": 39,
+   "rank1_correct_among_judged": 30,
+   "truth_at_isomer_pos": 9,
+   "SPEC>0.0": {
+    "swaps": 35,
+    "gain": 2,
+    "loss": 26
+   },
+   "SPEC>0.5": {
+    "swaps": 20,
+    "gain": 2,
+    "loss": 14
+   },
+   "SPEC>1.0": {
+    "swaps": 11,
+    "gain": 2,
+    "loss": 6
+   },
+   "SPEC>1.5": {
+    "swaps": 5,
+    "gain": 1,
+    "loss": 2
+   },
+   "SPEC>2.0": {
+    "swaps": 2,
+    "gain": 0,
+    "loss": 1
+   },
+   "SPEC>3.0": {
+    "swaps": 0,
+    "gain": 0,
+    "loss": 0
+   },
+   "DOC>0.0": {
+    "swaps": 22,
+    "gain": 3,
+    "loss": 13
+   },
+   "DOC>0.5": {
+    "swaps": 11,
+    "gain": 3,
+    "loss": 5
+   },
+   "DOC>1.0": {
+    "swaps": 6,
+    "gain": 3,
+    "loss": 2
+   },
+   "DOC>1.5": {
+    "swaps": 4,
+    "gain": 3,
+    "loss": 0
+   },
+   "DOC>2.0": {
+    "swaps": 2,
+    "gain": 1,
+    "loss": 0
+   },
+   "DOC>3.0": {
+    "swaps": 0,
+    "gain": 0,
+    "loss": 0
+   },
+   "fp0>0.0": {
+    "swaps": 30,
+    "gain": 2,
+    "loss": 21
+   },
+   "fp0>0.5": {
+    "swaps": 30,
+    "gain": 2,
+    "loss": 21
+   },
+   "fp0>1.0": {
+    "swaps": 30,
+    "gain": 2,
+    "loss": 21
+   },
+   "fp0>2.0": {
+    "swaps": 30,
+    "gain": 2,
+    "loss": 21
+   },
+   "fp0>4.0": {
+    "swaps": 28,
+    "gain": 2,
+    "loss": 19
+   }
+  },
+  "xn_fin": {
+   "molecules": 40,
+   "judged": 31,
+   "rank1_correct_among_judged": 7,
+   "truth_at_isomer_pos": 21,
+   "SPEC>0.0": {
+    "swaps": 26,
+    "gain": 4,
+    "loss": 5
+   },
+   "SPEC>0.5": {
+    "swaps": 20,
+    "gain": 1,
+    "loss": 4
+   },
+   "SPEC>1.0": {
+    "swaps": 16,
+    "gain": 1,
+    "loss": 3
+   },
+   "SPEC>1.5": {
+    "swaps": 8,
+    "gain": 0,
+    "loss": 0
+   },
+   "SPEC>2.0": {
+    "swaps": 5,
+    "gain": 0,
+    "loss": 0
+   },
+   "SPEC>3.0": {
+    "swaps": 1,
+    "gain": 0,
+    "loss": 0
+   },
+   "DOC>0.0": {
+    "swaps": 23,
+    "gain": 2,
+    "loss": 4
+   },
+   "DOC>0.5": {
+    "swaps": 20,
+    "gain": 2,
+    "loss": 3
+   },
+   "DOC>1.0": {
+    "swaps": 15,
+    "gain": 1,
+    "loss": 2
+   },
+   "DOC>1.5": {
+    "swaps": 10,
+    "gain": 0,
+    "loss": 0
+   },
+   "DOC>2.0": {
+    "swaps": 6,
+    "gain": 0,
+    "loss": 0
+   },
+   "DOC>3.0": {
+    "swaps": 1,
+    "gain": 0,
+    "loss": 0
+   },
+   "fp0>0.0": {
+    "swaps": 27,
+    "gain": 3,
+    "loss": 7
+   },
+   "fp0>0.5": {
+    "swaps": 27,
+    "gain": 3,
+    "loss": 7
+   },
+   "fp0>1.0": {
+    "swaps": 27,
+    "gain": 3,
+    "loss": 7
+   },
+   "fp0>2.0": {
+    "swaps": 27,
+    "gain": 3,
+    "loss": 7
+   },
+   "fp0>4.0": {
+    "swaps": 26,
+    "gain": 3,
+    "loss": 6
+   }
+  },
+  "xn_pre": {
+   "molecules": 40,
+   "judged": 39,
+   "rank1_correct_among_judged": 21,
+   "truth_at_isomer_pos": 11,
+   "SPEC>0.0": {
+    "swaps": 28,
+    "gain": 2,
+    "loss": 17
+   },
+   "SPEC>0.5": {
+    "swaps": 23,
+    "gain": 2,
+    "loss": 12
+   },
+   "SPEC>1.0": {
+    "swaps": 14,
+    "gain": 2,
+    "loss": 8
+   },
+   "SPEC>1.5": {
+    "swaps": 9,
+    "gain": 1,
+    "loss": 6
+   },
+   "SPEC>2.0": {
+    "swaps": 4,
+    "gain": 0,
+    "loss": 4
+   },
+   "SPEC>3.0": {
+    "swaps": 0,
+    "gain": 0,
+    "loss": 0
+   },
+   "DOC>0.0": {
+    "swaps": 26,
+    "gain": 1,
+    "loss": 16
+   },
+   "DOC>0.5": {
+    "swaps": 21,
+    "gain": 1,
+    "loss": 12
+   },
+   "DOC>1.0": {
+    "swaps": 14,
+    "gain": 1,
+    "loss": 7
+   },
+   "DOC>1.5": {
+    "swaps": 8,
+    "gain": 0,
+    "loss": 4
+   },
+   "DOC>2.0": {
+    "swaps": 7,
+    "gain": 0,
+    "loss": 4
+   },
+   "DOC>3.0": {
+    "swaps": 0,
+    "gain": 0,
+    "loss": 0
+   },
+   "fp0>0.0": {
+    "swaps": 30,
+    "gain": 2,
+    "loss": 16
+   },
+   "fp0>0.5": {
+    "swaps": 30,
+    "gain": 2,
+    "loss": 16
+   },
+   "fp0>1.0": {
+    "swaps": 29,
+    "gain": 2,
+    "loss": 16
+   },
+   "fp0>2.0": {
+    "swaps": 29,
+    "gain": 2,
+    "loss": 16
+   },
+   "fp0>4.0": {
+    "swaps": 28,
+    "gain": 2,
+    "loss": 15
+   }
+  }
+ },
+ "seconds": 157
+}

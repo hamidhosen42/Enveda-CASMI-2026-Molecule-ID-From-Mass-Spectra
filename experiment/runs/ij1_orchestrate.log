@@ -1,0 +1,19 @@
+{'versionNumberNullable': 2, 'ref': '/code/hosen42/casmi26-ij1-smoke', 'url': 'https://www.kaggle.com/code/hosen42/casmi26-ij1-smoke', 'versionNumber': 2, 'hasVersionNumber': True, 'error': '', 'hasError': False, 'invalidTags': [], 'invalidDatasetSources': [], 'invalidCompetitionSources': [], 'invalidKernelSources': [], 'invalidModelSources': [], 'kernelId': 146353159}
+judge_DOC.txt
+judge_SPEC.txt
+log.txt
+panel_judgements.csv
+summary.json
+train_groups.parquet
+wait.log
+": 3, \"loss\": 7}, \"fp0\u003e0.5\": {\"swaps\": 27, \"gain\": 3, \"loss\": 7}, \"fp0\u003e1.0\": {\"swaps\": 27, \"gain\": 3, \"loss\": 7}, \"fp0\u003e2.0\": {\"swaps\": 27, \"gain\": 3, \"loss\": 7}, \"fp0\u003e4.0\": {\"swaps\": 26, \"gain\": 3, \"loss\": 6}}, \"xn_pre\": {\"molecules\": 40, \"judged\": 39, \"rank1_correct_among_judged\": 21, \"truth_at_isomer_pos\": 11, \"SPEC\u003e0.0\": {\"swaps\": 28, \"gain\": 2, \"loss\": 17}, \"SPEC\u003e0.5\": {\"swaps\": 23, \"gain\": 2, \"loss\": 12}, \"SPEC\u003e1.0\": {\"swaps\": 14, \"gain\": 2, \"loss\": 8}, \"SPEC\u003e1.5\": {\"swaps\": 9, \"gain\": 1, \"loss\": 6}, \"SPEC\u003e2.0\": {\"swaps\": 4, \"gain\": 0, \"loss\": 4}, \"SPEC\u003e3.0\": {\"swaps\": 0, \"gain\": 0, \"loss\": 0}, \"DOC\u003e0.0\": {\"swaps\": 26, \"gain\": 1, \"loss\": 16}, \"DOC\u003e0.5\": {\"swaps\": 21, \"gain\": 1, \"loss\": 12}, \"DOC\u003e1.0\": {\"swaps\": 14, \"gain\": 1, \"loss\": 7}, \"DOC\u003e1.5\": {\"swaps\": 8, \"gain\": 0, \"loss\": 4}, \"DOC\u003e2.0\": {\"swaps\": 7, \"gain\": 0, \"loss\": 4}, \"DOC\u003e3.0\": {\"swaps\": 0, \"gain\": 0, \"loss\": 0}, \"fp0\u003e0.0\": {\"swaps\": 30, \"gain\": 2, \"loss\": 16}, \"fp0\u003e0.5\": {\"swaps\": 30, \"gain\": 2, \"loss\": 16}, \"fp0\u003e1.0\": {\"swaps\": 29, \"gain\": 2, \"loss\": 16}, \"fp0\u003e2.0\": {\"swaps\": 29, \"gain\": 2, \"loss\": 16}, \"fp0\u003e4.0\": {\"swaps\": 28, \"gain\": 2, \"loss\": 15}}}, \"seconds\": 157}\n"}
+,{"stream_name":"stderr","time":196.066390998,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":196.066486451,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":196.285570652,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":196.285604974,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":197.224758944,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":197.330482451,"data":"[NbConvertApp] Writing 522250 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":200.763620308,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":201.557972872,"data":"[NbConvertApp] Writing 876089 bytes to __results__.html\n"}
+]SMOKE OK
+{'versionNumberNullable': 1, 'ref': '/code/hosen42/casmi26-ij1-isomer-judge', 'url': 'https://www.kaggle.com/code/hosen42/casmi26-ij1-isomer-judge', 'versionNumber': 1, 'hasVersionNumber': True, 'error': '', 'hasError': False, 'invalidTags': [], 'invalidDatasetSources': [], 'invalidCompetitionSources': [], 'invalidKernelSources': [], 'invalidModelSources': [], 'kernelId': 146354150}

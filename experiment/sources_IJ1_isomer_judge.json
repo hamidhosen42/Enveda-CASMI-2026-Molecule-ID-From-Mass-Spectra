@@ -1,0 +1,12 @@
+{
+ "datasetDataSources": [
+  "dmitriigluzdov/casmi26-fold-safe-fpnet",
+  "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+  "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+  "metric/rdkit-2026-3-3-wheel"
+ ],
+ "kernelDataSources": [
+  "hosen42/casmi26-rg1-candidates"
+ ],
+ "competitionDataSources": []
+}

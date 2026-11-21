@@ -1,0 +1,6 @@
+@@ fork 1935-1936 | nb 1935-1936
+-     TAU = 0.80          # Minimum cosine similarity for direct Rank-1 hit
++     TAU = 0.75          # Minimum cosine similarity for direct Rank-1 hit
+@@ fork 1937-1938 | nb 1937-1938
+-     LIB_TAU = 0.90      # Protect queries already strong in pipeline library
++     LIB_TAU = 0.80      # Protect queries already strong in pipeline library

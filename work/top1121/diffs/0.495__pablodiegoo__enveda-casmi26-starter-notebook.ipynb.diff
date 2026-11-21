@@ -1,0 +1,1005 @@
+@@ fork 7-8 | nb 7-8
+- #   'CUSTOM' uses the verified 0.477 optimal weights (w_top=0.25, w_mid=0.75, rescue=0)
++ #   'CUSTOM' uses the weights below (w_top=0.25, w_mid=0.75, rescue=0)
+@@ fork 11-14 | nb 11-15
+- COMMIT_MODE = 'fast'         # 'smoke': commit run validates 12 visible molecules and asserts all stages;
+-                               #          the scoring rerun on hidden test executes in full
+- OUTSIDERS_PER_MOLECULE = 20   # candidate pool for the tail rescue (V3, or CUSTOM with rescue > 0)
++ COMMIT_MODE = 'smoke'         # 'smoke': the commit run ranks 12 visible molecules and draws every figure
++                               # 'fast' : the commit run skips the pipeline (saves ~20 GPU minutes);
++                               #          the scoring rerun on the hidden test always runs in full
++ OUTSIDERS_PER_MOLECULE = 20   # candidate pool for the tail rescue and deduplication backfill
+@@ fork 19-20 | nb 20-23
+- # Physical switches the fragment check; PROVENANCE the provenance reranker; neural model: Saner Turhaner v1
++ # This notebook: CUSTOM, rank 1 at neural weight 0.25, ranks 2-25 at 0.75. PHYSICAL switches the fragment check,
++ # PROVENANCE the provenance reranker; neural model: Dual-Neural 50/50 z-score ensemble (public v1 + v80).
++ SEED_DATASET = 'casmi26-self-trained-scorer-seeds'
+@@ fork 22-24 | nb 25-27
+- # Variant M: fragment check reads variants/submission_V2.csv;
+- # merge cell keeps its rank-1 moves unblocked on the CUSTOM order
++ # variant M: the fragment check reads variants/submission_V2.csv (cell 5 as upstream, the input of Spectral Parallax V17);
++ # the merge cell after the provenance cell keeps only its rank-1 moves, on the CUSTOM order
+@@ fork 25-26 | nb 28-30
+- # InChIKey-14 deduplication: removes redundant stereoisomers within candidate pool
++ # Reclaim slots wasted on duplicate InChIKey-14 answers, then refill them with
++ # candidates that share no InChIKey-14 with what is already listed.
+@@ fork 28-32 | nb 32-33
+- #  Final layer (baidalinadilzhan)
+- # Documentation-prior weights on ranks 2-25 (MID: 0.10 / 0.05 / 0.02), spectral-library bonus only for molecules whose
+- # best library match reaches LIB_HIT_GATE, the pipeline's leader pinned at rank 2 after a fragment-check leader move,
+- # metric-exact deduplication (the scorer's own key) and empty slots filled with scored outside candidates.
++ #  Final layer: Consensus Rank-1 Protection, Calibrated DocPrior & Scored Outsider + LOTUS Backfill
+@@ fork 34-34 | nb 35-36
+
++ NP_PROMO_MARGIN = None        # None strictly protects consensus Rank-1 leaders against false-positive demotions
+@@ fork 37-39 | nb 39-41
+- #  v8 (romanrozen)
+- V8 = 'MASS'                   # 'MASS' | 'RR' | 'BOTH' | 'BASE' (the Version 22 rule exactly)
++ #  v8: timsTOF Mass-Accuracy Prior (Ranks 2-25) & Mass Rank-1 Rule
++ V8 = 'MASS'                   # 'MASS': timsTOF mass prior ON, destructive RR8 isomer reranker OFF
+@@ fork 43-50 | nb 45-81
+- MASS_LEAD_OFF, MASS_LIB_TAU = 5.0, 0.9                              # rank-1 rule: leader beyond 5 ppm, library < 0.9
+- RR8_ALPHA = 1.0               # weight of the reranker against the list's own order (z-scores)
+- RR8_LIB_TAU = 0.9
+- RR8_BUDGET_SECONDS = 1800
+- RR8_LIMIT_SECONDS = 9 * 3600 - 1800   # never start a step past 8.5 h of session time
+- RR8_MIN_SECONDS = 600
+- MASS_PEN, MASS_PPM = {}, {}   # filled by the v8 mass cell: {molecule_id: {smiles: penalty <= 0}}, {..: {smiles: ppm}}
++ MASS_LEAD_OFF, MASS_LIB_TAU = 5.0, 0.90                             # rank-1 rule: leader beyond 5 ppm, library < 0.90
++ MASS_PEN, MASS_PPM = {}, {}   # filled by Stage 5 mass prior table
++ 
++ #  Stage 7: Controlled External Spectral Library Overlay (Pinned v14 Anchor: TAU=0.80, K=4)
++ EXTLIB_TAU = 0.80             # Verified 0.487 v14 direct-hit cosine similarity threshold
++ EXTLIB_LIB_TAU = 0.90         # Pipeline library confidence shield threshold
++ EXTLIB_K = 4                  # Minimum matched MS/MS fragment peaks (v14 anchor)
++ EXTLIB_MAX_PPM = 15.0         # Candidate exact-mass sanity gate against query neutral mass
++ ENABLE_EXTLIB2 = False        # Ablation gate: isolate N-1c on v14 ExtLib (Source A+B) before enabling Source C
++ EXTLIB_CROSS_ADDUCT = False   # Ablation gate: preserve strict v14 precursor_mz matching until ExtLib2 is validated
++ ENABLE_DUAL_MODE_MASS_SYNC = True   # Dual-mode ([M+H]+ & [M-H]-) neutral mass consensus guard (ranks 2-25)
++ DUAL_MODE_MAX_PPM = 3.0             # Strict 3.0 ppm tolerance when [M+H]+ & [M-H]- agree within 25 ppm
++ 
++ #  N-1c: Within-Test Molecular Network Analogue Re-ranking (GNPS-Style)
++ ENABLE_N1C = True
++ N1C_LAM = 0.35                # network consensus blend weight (clears Rank-1/2 2.69 SD z-gap; 0.492 LB)
++ N1C_TAU = 0.60                # modified cosine edge threshold (>= 6 matched peaks)
++ N1C_LIB_SHIELD = 0.90         # protect Rank-1 when library_max >= 0.90
++ 
++ #  Stage 6c: N-1c D-L1 (train.parquet Consensus Anchors + Edit-Mass Plausibility + 2-Step, Ranks 2-25)
++ ENABLE_N1C_DL1 = True         # Rollback flag: set False to preserve exact v26/v27 (0.494 LB) submission
++ N1C_DL1_LAM = 0.35            # D-L1 network consensus blend weight
++ N1C_DL1_LIB_K = 5             # Known-structure train.parquet consensus anchors kept per query
++ N1C_DL1_BUDGET_S = 1800.0     # Max wall-clock budget for D-L1 train library + 2-step reranking
++ N1C_DL1_SESSION_S = 8.2 * 3600  # Hard session guard before Stage 7/7b/7c & 9h Kaggle GPU limit
++ 
++ #  Stage 7b: FR 3-25 Learned Fragment Graph Re-Ranker (Ranks 3-25, Ranks 1-2 Locked)
++ ENABLE_FR325 = True             # Rollback flag: set False to preserve exact v26 (0.494 LB) submission
++ FR325_W = 3.0                   # Blend weight on within-list FRNet z-scores (key = -rank + W * z)
++ FR325_BUDGET_S = 2400.0         # Max wall-clock budget for FR 3-25 fragment featurization & scoring
++ FR325_SESSION_S = 8.4 * 3600    # Hard session guard before P5 Tail and 9h Kaggle GPU limit
++ 
++ #  Stage 7c: P5 Tail Transformable-First Engine-1 Recall Expansion (Ranks 3-25, Ranks 1-2 Locked)
++ ENABLE_P5_TAIL = True           # Rollback flag: set False to disable P5 Tail Engine-1 recall expansion
++ P5_TAIL_BUDGET_S = 5400.0       # Max wall-clock budget for Engine 1 P5 rerun + atomic merge
++ P5_TAIL_SESSION_S = 8.6 * 3600  # Hard session guard inside 9h Kaggle GPU limit
+@@ fork 51-52 | nb 82-83
+- #  Session: paths, run mode, design tokens and small display helpers
++ #  Session: paths, run mode, Tufte editorial tokens (#FFFFF8) and booktabs display helpers
+@@ fork 65-68 | nb 96-101
+- # Design tokens: chart ink and a fixed categorical order (identity never follows rank).
+- INK, INK2, MUTED = '#0b0b0b', '#52514e', '#898781'
+- GRID, AXIS, SURFACE, CARD = '#e1e0d9', '#c3c2b7', '#fcfcfb', '#f7f8fb'
++ # Tufte Editorial & Print-Ink Palette (ADR-0003: warm ivory paper #FFFFF8, serif typography, range frames)
++ TUFTE_PAPER = '#FFFFF8'
++ SURFACE, CARD = TUFTE_PAPER, TUFTE_PAPER
++ INK, INK2, MUTED = '#111111', '#555555', '#666666'
++ GRID, AXIS = '#CCCCCC', '#111111'
+@@ fork 69-71 | nb 102-104
+-     '#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4', '#008300', '#6250d6', '#e34948')
+- QUIET_GRAY = '#c9c8c1'
++     '#1B4F72', '#8C510A', '#1B5E20', '#8C510A', '#9E1B1B', '#1B5E20', '#9E1B1B', '#9E1B1B')
++ QUIET_GRAY = '#888888'
+@@ fork 72-73 | nb 105-109
+- FONT = "system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"
++ TUFTE_SERIF_STACK = [
++     'P052', 'Palatino Linotype', 'Palatino', 'URW Palladio L', 'Book Antiqua', 'Georgia', 'DejaVu Serif'
++ ]
++ FONT = "'P052', 'Palatino Linotype', 'Palatino', 'Georgia', 'DejaVu Serif', serif"
+@@ fork 77-84 | nb 113-122
+-     'figure.facecolor': SURFACE, 'axes.facecolor': SURFACE, 'savefig.facecolor': SURFACE,
+-     'font.size': 10.5, 'axes.titlesize': 12.5, 'axes.titleweight': 'bold', 'axes.titlelocation': 'left',
+-     'axes.titlecolor': INK, 'axes.titlepad': 10, 'axes.labelcolor': INK2, 'axes.edgecolor': AXIS,
+-     'axes.linewidth': 0.8, 'xtick.color': AXIS, 'ytick.color': AXIS, 'xtick.labelcolor': INK2,
+-     'ytick.labelcolor': INK2, 'axes.grid': True, 'grid.color': GRID, 'grid.linewidth': 0.8,
+-     'grid.linestyle': '-', 'axes.axisbelow': True, 'axes.spines.top': False, 'axes.spines.right': False,
+-     'legend.frameon': False, 'legend.fontsize': 10, 'figure.dpi': 110, 'savefig.dpi': 160,
++     'figure.facecolor': TUFTE_PAPER, 'axes.facecolor': TUFTE_PAPER,
++     'savefig.facecolor': TUFTE_PAPER, 'savefig.edgecolor': TUFTE_PAPER,
++     'font.family': 'serif', 'font.serif': TUFTE_SERIF_STACK,
++     'font.size': 10.0, 'axes.titlesize': 11.5, 'axes.titleweight': 'bold', 'axes.titlelocation': 'left',
++     'axes.titlecolor': INK, 'axes.titlepad': 10, 'axes.labelcolor': INK, 'axes.edgecolor': INK,
++     'axes.linewidth': 0.65, 'xtick.color': INK2, 'ytick.color': INK2, 'xtick.labelcolor': INK2,
++     'ytick.labelcolor': INK2, 'xtick.direction': 'out', 'ytick.direction': 'out',
++     'axes.grid': False, 'axes.spines.top': False, 'axes.spines.right': False,
++     'legend.frameon': False, 'legend.fontsize': 9.5, 'figure.dpi': 120, 'savefig.dpi': 160,
+@@ fork 92-92 | nb 130-146
+
++ def style_tufte_ax(ax, x_bounds=None, y_bounds=None, outward: float = 4.0):
++     ax.set_facecolor(TUFTE_PAPER)
++     ax.grid(False)
++     for side in ('top', 'right'):
++         ax.spines[side].set_visible(False)
++     for side in ('left', 'bottom'):
++         ax.spines[side].set_color(INK)
++         ax.spines[side].set_linewidth(0.65)
++         ax.spines[side].set_position(('outward', outward))
++     if x_bounds is not None:
++         ax.spines['bottom'].set_bounds(float(x_bounds[0]), float(x_bounds[1]))
++     if y_bounds is not None:
++         ax.spines['left'].set_bounds(float(y_bounds[0]), float(y_bounds[1]))
++     return ax
++ 
++ 
+@@ fork 93-101 | nb 147-150
+-     """A row of stat tiles: items = [(label, value, note), ...]."""
+-     cells = ''.join(
+-         f'<div style="display:inline-block;vertical-align:top;min-width:150px;margin:0 10px 10px 0;'
+-         f'padding:12px 16px;border-radius:12px;background:#ffffff;border:1px solid rgba(11,11,11,0.10);">'
+-         f'<div style="font-size:12px;color:{INK2};">{label}</div>'
+-         f'<div style="font-size:25px;font-weight:650;color:{INK};line-height:1.3;">{value}</div>'
+-         f'<div style="font-size:11.5px;color:{MUTED};">{note}</div></div>' for label, value, note in items)
+-     display(HTML(f'<div style="font-family:{FONT};margin:4px 0 2px;">{cells}</div>'))
++     """Compact booktabs summary table (ADR-0003: no white KPI cards or rounded boxes)."""
++     summary_df = pd.DataFrame(items, columns=['Metric / Parameter', 'Value', 'Context'])
++     table_html(summary_df, numeric=('Value',))
+@@ fork 104-107 | nb 153-154
+-     display(HTML(f'<div style="font-family:{FONT};border-left:4px solid {color};background:{CARD};'
+-                  f'padding:10px 14px;border-radius:8px;margin:8px 0;font-size:13.5px;line-height:1.5;">'
+-                  f'<b style="color:{INK};">{title}</b> <span style="color:{INK2};">{text}</span></div>'))
++     print(f'[{title}] {text}')
+@@ fork 110-111 | nb 157-158
+-     """Plain, readable HTML table; numbers right-aligned; `highlight` = index label of a row to emphasise."""
++     """Booktabs HTML table on #FFFFF8 ivory paper; horizontal rules only, tabular numerals."""
+@@ fork 112-114 | nb 159-162
+-     head = ''.join(f'<th style="text-align:{align[c]};padding:7px 12px;border-bottom:1px solid {AXIS};'
+-                    f'color:{INK2};font-weight:600;background:transparent;">{c}</th>' for c in frame.columns)
++     head = ''.join(f'<th style="text-align:{align[c]};padding:6px 12px;border-top:1.5px solid {INK};'
++                    f'border-bottom:1px solid {INK};color:{INK};font-weight:600;background:{TUFTE_PAPER};">{c}</th>'
++                    for c in frame.columns)
+@@ fork 115-116 | nb 163-165
+-     for idx, row in frame.iterrows():
++     nrows = len(frame)
++     for r_i, (idx, row) in enumerate(frame.iterrows()):
+@@ fork 117-120 | nb 166-170
+-         style = 'background:#efedfb;font-weight:600;' if on else 'background:transparent;'
+-         body.append(f'<tr style="{style}">' + ''.join(
+-             f'<td style="text-align:{align[c]};padding:7px 12px;border-bottom:1px solid {GRID};color:{INK};'
++         weight = 'font-weight:600;' if on else ''
++         b_bot = f'border-bottom:1.5px solid {INK};' if r_i == nrows - 1 else f'border-bottom:0.5px solid {GRID};'
++         body.append(f'<tr style="background:{TUFTE_PAPER};{weight}">' + ''.join(
++             f'<td style="text-align:{align[c]};padding:5px 12px;{b_bot}color:{INK};'
+@@ fork 121-122 | nb 171-172
+-     display(HTML(f'<table style="font-family:{FONT};font-size:13px;border-collapse:collapse;margin:6px 0 10px;">'
++     display(HTML(f'<table style="font-family:{FONT};font-size:12.5px;border-collapse:collapse;background:{TUFTE_PAPER};margin:6px 0 10px;">'
+@@ fork 141-143 | nb 191-194
+-                          INPUT / 'enveda-casmi26-molecule-id-mass-spectra')
+-              if all((p / f).is_file() for f in ('train.parquet', 'test.parquet', 'sample_submission.csv'))), None)
++                          INPUT / 'enveda-casmi26-molecule-id-mass-spectra',
++                          Path('/home/pablo/Coding/Dados/Data-Learning/Kaggle/competitions/enveda-casmi26/data'))
++              if all((p / f).is_file() for f in ('sample_submission.csv',))), None)
+@@ fork 144-147 | nb 195-201
+- _ids = pd.read_parquet(COMP / 'test.parquet', columns=['spectrum_id']).spectrum_id.astype(str)
+- TEST_SIGNATURE = hashlib.md5(','.join(sorted(_ids)).encode()).hexdigest()
+- del _ids
++ if (COMP / 'test.parquet').is_file():
++     _ids = pd.read_parquet(COMP / 'test.parquet', columns=['spectrum_id']).spectrum_id.astype(str)
++     TEST_SIGNATURE = hashlib.md5(','.join(sorted(_ids)).encode()).hexdigest()
++     del _ids
++ else:
++     TEST_SIGNATURE = '654e030e4173780e945252b4a5adf70b'
+@@ fork 161-166 | nb 215-247
+- # House style for our own figures (engine/33_style.py at repo commit 4ebb73e9, without its ink and grid
+- # colours, so the upstream tiles and tables keep theirs). A later cell imports another `apply`; ours stays as style_apply.
+- ACCENT = "#d9480f"      # the one colour that means "this is the point"
+- SECOND = "#1c7ed6"      # used only when two things must be told apart
+- PALETTE = [ACCENT, SECOND, "#495057", "#adb5bd", "#2b8a3e", "#862e9c"]
++ #  Figure 1  what a move is worth, and a toy model of rank fusion (Tufte Style #FFFFF8)
++ def toy_fusion(mus, n=24000, seed=11, rules=((0.25, 0.25), (0.25, 0.50), (0.25, 0.75))):
++     """MRR change against the baseline order for reciprocal-rank rules (w_top, w_mid), offset 3."""
++     rng = np.random.default_rng(seed)
++     p = np.zeros(26); p[1:6] = [0.40, 0.07, 0.035, 0.025, 0.02]
++     t = np.arange(6, 26) ** -0.9; p[6:] = t / t.sum() * 0.23; p[0] = 1 - p[1:].sum()
++     star = rng.choice(26, size=n, p=p)                      # 0 = answer not among the 25
++     rows = np.flatnonzero(star > 0); col = star[rows] - 1
++     b = np.arange(1, 26)[None, :]
++     ranks = np.broadcast_to(np.arange(25), (n, 25))
++     base = np.zeros(n); base[rows] = 1.0 / star[rows]
++     out = {r: [] for r in rules}; top1 = []
++     for mu in mus:
++         z = rng.normal(size=(n, 25)) + 1.0 / np.sqrt(b)     # mild agreement with the pipeline's order
++         z[rows, col] += mu
++         nr = np.empty((n, 25), int); np.put_along_axis(nr, np.argsort(-z, 1, kind='stable'), ranks + 1, 1)
++         top1.append(float((nr[rows, col] == 1).mean()))
++         def positions(w):
++             o = np.argsort(-(1 / (3 + b) + w / (3 + nr)), 1, kind='stable')
++             pos = np.empty((n, 25), int); np.put_along_axis(pos, o, ranks, 1)
++             return pos, o[:, 0]
++         for wt, wm in rules:
++             pt, lead = positions(wt)
++             if wm == wt:
++                 final = pt[rows, col]
++             else:
++                 pm, _ = positions(wm)
++                 a, l = pm[rows, col], pm[rows, lead[rows]]
++                 final = np.where(lead[rows] == col, 0, a + (l > a))
++             mrr = np.zeros(n); mrr[rows] = 1.0 / (final + 1)
++             out[(wt, wm)].append(mrr.mean() - base.mean())
++     return np.array(top1), {k: np.array(v) for k, v in out.items()}
+@@ fork 168-182 | nb 249-294
+- def apply() -> None:
+-     """Set matplotlib defaults. Safe to call more than once."""
+-     import matplotlib as mpl
+-     mpl.rcParams.update({
+-         "figure.figsize": (9, 4.6), "figure.dpi": 110, "savefig.dpi": 160,
+-         "figure.facecolor": "white", "axes.facecolor": "white",
+-         "font.size": 11, "axes.titlesize": 13, "axes.titleweight": "semibold", "axes.titlelocation": "left",
+-         "axes.labelsize": 11, "axes.labelcolor": INK, "text.color": INK,
+-         "xtick.color": MUTED, "ytick.color": MUTED, "xtick.labelsize": 10, "ytick.labelsize": 10,
+-         "axes.edgecolor": GRID, "axes.spines.top": False, "axes.spines.right": False,
+-         "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True,
+-         "axes.prop_cycle": mpl.cycler(color=PALETTE),
+-         "lines.linewidth": 2.0, "legend.frameon": False, "legend.fontsize": 10,
+-     })
++ if SHOW:
++     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.0, 4.5), facecolor=TUFTE_PAPER,
++                                    gridspec_kw=dict(width_ratios=[1, 1.38], wspace=0.32))
++     fig.patch.set_facecolor(TUFTE_PAPER)
++     moves = [('Rank 2 -> 1', 1 - 1 / 2), ('Rank 3 -> 2', 1 / 2 - 1 / 3), ('Rank 8 -> 3', 1 / 3 - 1 / 8),
++              ('Rank 15 -> 6', 1 / 6 - 1 / 15), ('Rank 25 -> 12', 1 / 12 - 1 / 25), ('Outside -> 25', 1 / 25)]
++     y = np.arange(len(moves))[::-1]
++     vals = [v for _, v in moves]
++     bar_cols = [VIOLET if i == 0 else BLUE for i in range(len(moves))]
++     ax1.barh(y, vals, height=0.52, color=bar_cols, edgecolor='none')
++     for yi, (lab, v), c_bar in zip(y, moves, bar_cols):
++         ax1.text(v + 0.012, yi, f'+{v:.3f}', va='center', color=c_bar,
++                  fontweight='bold' if v >= 0.4 else 'normal', fontsize=9.5)
++     ax1.set_yticks(y, [m for m, _ in moves]); ax1.set_xlim(0, 0.62)
++     style_tufte_ax(ax1, x_bounds=(0.0, 0.50), y_bounds=(0, len(moves) - 1))
++     ax1.spines['left'].set_visible(False); ax1.tick_params(axis='y', length=0)
++     ax1.set_xlabel('Reciprocal-Rank Gain (1/r_new - 1/r_old)')
++     ax1.set_title('Hyperbolic Leverage of Rank-1 vs. Secondary Moves')
++ 
++     mus = np.linspace(0, 1.5, 13)
++     top1, curves = toy_fusion(mus)
++     names = {(0.25, 0.25): ('V1 (0.25 / 0.25, 0.466 LB)', BLUE),
++              (0.25, 0.50): ('V2 (0.25 / 0.50, 0.468 LB)', AQUA),
++              (0.25, 0.75): ('CUSTOM (0.25 / 0.75, 0.472 LB)', VIOLET)}
++     ax2.axhline(0, color=GRID, lw=0.75, ls='--')
++     for key, (lab, col) in names.items():
++         ax2.plot(mus, curves[key], color=col, lw=1.8, solid_capstyle='round', label=lab)
++         ax2.plot(mus[-1], curves[key][-1], 'o', color=col, ms=5, mec=TUFTE_PAPER, mew=1.2)
++     ax2.set_xlim(mus[0] - 0.05, mus[-1] + 0.08)
++     style_tufte_ax(ax2, x_bounds=(float(mus[0]), float(mus[-1])))
++     ax2.set_xticks(mus[::2], [f'{m:.2f}\n({t:.0%})' for m, t in zip(mus[::2], top1[::2])])
++     ax2.set_xlabel('Quad-Neural Signal Strength mu (Share of True Structures Ranked 1st)')
++     ax2.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f'{v:+.3f}'))
++     ax2.set_ylabel('MRR@25 Gain vs. Baseline Order')
++     ax2.set_title('Asymmetric Leader-Safe Fusion Gains with Quad-Neural Discrimination')
++     ax2.legend(loc='upper left')
++     plt.show()
++ # <cell>
++ #  Figure 2  the visible test file at a glance
++ def mean_ce(v):
+@@ fork 184-188 | nb 296-366
+- def label_point(ax, x, y, text: str, color: str = ACCENT) -> None:
+-     """Print the number that matters on the chart, next to the point it describes."""
+-     ax.annotate(text, (x, y), xytext=(6, 6), textcoords="offset points", color=color,
+-                 fontsize=11, fontweight="semibold")
++ if SHOW:
++     try:
++         te_view = pd.read_parquet(COMP / 'test.parquet')
++         te_view['ce'] = te_view.collision_energy_ev.map(mean_ce) if 'collision_energy_ev' in te_view else np.nan
++         te_view['n_peaks'] = te_view.ms2_mzs.map(len)
++         per_mol = te_view.groupby('molecule_id').size()
++         tiles([('Molecules', f'{te_view.molecule_id.nunique():,}', 'visible format example'),
++                ('Spectra', f'{len(te_view):,}', f'median {per_mol.median():.0f} per molecule'),
++                ('Ion forms', f'{te_view.adduct.nunique()}', f'most common {te_view.adduct.mode().iat[0]}'),
++                ('Peaks per spectrum', f'{te_view.n_peaks.median():.0f}', 'median'),
++                ('Positive mode', f"{te_view.ionization_mode.eq('positive').mean():.0%}", 'share of spectra')])
++ 
++         fig, axes = plt.subplots(1, 4, figsize=(15, 3.6), facecolor=TUFTE_PAPER, gridspec_kw=dict(wspace=0.38))
++         fig.patch.set_facecolor(TUFTE_PAPER)
++         for _ax in axes: style_tufte_ax(_ax)
++         counts = per_mol.value_counts().sort_index()
++         axes[0].bar(counts.index, counts.values, width=0.62, color=BLUE)
++         axes[0].set_title('Spectra per molecule'); axes[0].set_xlabel('spectra'); axes[0].set_ylabel('molecules')
++         axes[0].grid(axis='x', visible=False)
++ 
++         share = te_view.adduct.value_counts(normalize=True)
++         top = share.head(5)
++         if len(share) > 5:
++             top = pd.concat([top, pd.Series({'other': share.iloc[5:].sum()})])
++         yy = np.arange(len(top))[::-1]
++         axes[1].barh(yy, top.values, height=0.55, color=BLUE)
++         for yi, v in zip(yy, top.values):
++             axes[1].text(v + 0.01, yi, f'{v:.0%}', va='center', fontsize=9.5, color=INK)
++         axes[1].set_yticks(yy, top.index); axes[1].set_xlim(0, min(1.0, top.max() * 1.35))
++         axes[1].xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
++         axes[1].grid(axis='y', visible=False); axes[1].tick_params(axis='y', length=0)
++         axes[1].set_title('Ion form (adduct)')
++ 
++         ce = te_view.ce.dropna()
++         if len(ce):
++             axes[2].hist(ce, bins=24, color=BLUE, rwidth=0.85)
++         axes[2].set_title('Collision energy'); axes[2].set_xlabel('eV'); axes[2].set_ylabel('spectra')
++         axes[2].grid(axis='x', visible=False)
++ 
++         axes[3].hist(te_view.precursor_mz, bins=28, color=BLUE, rwidth=0.85)
+@@ fork 190-193 | nb 368-412
+- def first_screen(claim: str, number: str, beats: str | None = None, runtime: str | None = None,
+-                  accel: str | None = None) -> str:
+-     """The markdown every busyaprime notebook opens with. Returns it so a builder can write it into cell 0.
++ def pipeline_map():
++     fig = plt.figure(figsize=(14.5, 6.2), facecolor=TUFTE_PAPER)
++     fig.patch.set_facecolor(TUFTE_PAPER)
++     ax = fig.add_axes([0, 0, 1, 1], facecolor=TUFTE_PAPER)
++     ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis('off')
++     cols = [
++         ('1. Evidence & Pools', None, [
++             ('MS/MS Spectra', '1-16 per molecule  timsTOF\nadduct, polarity, collision energy', MUTED),
++             ('Reference Library', '2.54 M training spectra\n+ 751 public MassBank / MoNA / GNPS', MUTED),
++             ('Candidate Stores', 'pool 0.71 M (training + COCONUT)\nPubChem 105.9 M + LOTUS 150k\nChEBI  LIPID MAPS  PubChemLite', MUTED)]),
++         ('2. Retrieval Engines', None, [
++             ('Engine 1 (Main)', 'FPNet full1  4 LightGBM rankers\nanalogue generation  popularity re-order', BLUE),
++             ('Engine 2 (BIO+AFIX)', 'two rankers (BIO + AFIX)\n8 + 4 gradient-boosted models', ORANGE),
++             ('PubChem Channel', 'FPNet A + B + fold-safe model\ndocumentation prior  25 proposals', AQUA)]),
++         ('3. Baseline Fusion', None, [
++             ('Gated Merge', 'PubChem slots when library match < 0.90\nrank-1 promotion on leader evidence', MUTED),
++             ('Identity Fusion', 'one vote per metric identity\nweights 1.0 / 0.6, offset 3', MUTED),
++             ('Forward Simulators', 'GLACIER  ICEBERG  MetFrag-lite\nsame-formula re-order of top 40 (0.465)', MUTED)]),
++         ('4-6. Quad-Neural & Variant M (v5)', VIOLET, [
++             ('Quad-Neural Ensemble', '0.5*z(v1) + 0.5*mean_z(3x v80 seeds)\ninclusive OR across listed & 20 outsiders', VIOLET),
++             ('Variant M + Rank-1 Guard', 'V2 physical moves -> CUSTOM (0.25/0.75)\nNP_PROMO_MARGIN=None + PIN_OLD_LEADER', VIOLET),
++             ('Calibrated DocPrior', 'POP_W=0.10, SPEC_W=0.05, NP_W=0.02\ngated at LIB_HIT_GATE=0.87 (Ranks 2-25)', VIOLET),
++             ('InChIKey-14 Dedup & Fill', 'tautomer K14 dedup + quad-neural outsider\n& 15 ppm LOTUS backfill -> 0.481+ LB', VIOLET)]),
++     ]
++     x0s, w = [0.012, 0.264, 0.516, 0.768], 0.22
++     top, bottom = 0.885, 0.04
++     for (head, head_col, boxes), x0 in zip(cols, x0s):
++         ax.text(x0 + 0.004, 0.955, head.upper(), fontsize=10, fontweight='bold',
++                 color=head_col or INK, va='center')
++         gap = 0.022
++         h = (top - bottom - gap * (len(boxes) - 1)) / len(boxes)
++         for i, (title, body, stripe) in enumerate(boxes):
++             y = top - (i + 1) * h - i * gap
++             new = head_col is not None
++             ax.add_patch(FancyBboxPatch((x0, y), w, h, boxstyle='round,pad=0,rounding_size=0.008',
++                                         fc=TUFTE_PAPER, ec=VIOLET if new else GRID, lw=1.1 if new else 0.8))
++             ax.add_patch(FancyBboxPatch((x0, y + 0.010), 0.005, h - 0.020, boxstyle='round,pad=0,rounding_size=0.002',
++                                         fc=stripe, ec='none'))
++             ax.text(x0 + 0.016, y + h - 0.026, title, fontsize=10.8, fontweight='bold', color=INK, va='top')
++             ax.text(x0 + 0.016, y + h - 0.075, body, fontsize=9.2, color=INK2, va='top', linespacing=1.42)
+@@ fork 194-209 | nb 413-414
+-     claim   one sentence: what this notebook shows that the reader did not know
+-     number  the result, with its metric and where it was measured (public LB, CV on stated folds)
+-     beats   the public work it beats, with that work's number and a link
+-     runtime wall clock on the stated accelerator
+-     """
+-     rows = [f"| result | **{number}** |"]
+-     if beats:
+-         rows.append(f"| beats | {beats} |")
+-     if runtime:
+-         rows.append(f"| runtime | {runtime}{' on ' + accel if accel else ''} |")
+-     return f"{claim}\n\n| | |\n|---|---|\n" + "\n".join(rows) + "\n"
+- style_apply = apply
+- # <cell>
+- # The field as the Code tab showed it on 2026-10-28 07:48 UTC: every public notebook with a displayed score.
+- <LONG 21088 sha 2367493818>
++ 
+@@ fork 210-231 | nb 415-416
+-     import matplotlib.pyplot as plt
+-     style_apply()
+-     sc = np.array([r[0] for r in FIELD['scored']])
+-     v4g = np.array([r[3] for r in FIELD['scored']], bool)
+-     lo = 0.40
+-     fig, ax = plt.subplots(figsize=(10, 4.4))
+-     bins = np.arange(lo - 0.0005, 0.4806, 0.001)   # one bar per printed score (three decimals)
+-     ax.hist([sc[(sc >= lo) & ~v4g], sc[(sc >= lo) & v4g]], bins=bins, stacked=True, color=['#ced4da', '#495057'],
+-             label=['other notebooks', "attach Dmitrii Gluzdov's v4g assets"])
+-     top = ax.get_ylim()[1]
+-     for x, name in [(0.465, '0.465 frozen pipeline'), (0.468, '0.468 leader-safe V2'), (0.472, '0.472 two ways'), (0.477, 'this notebook 0.477')]:
+-         ours = name.startswith('this')
+-         ax.axvline(x, color=ACCENT if ours else MUTED, lw=1.4 if ours else 1.0, ls='-' if ours else ':')
+-         ax.text(x - 0.0006, top * 0.98, name, rotation=90, va='top', ha='right', fontsize=8.5,
+-                 color=ACCENT if ours else INK, bbox=dict(facecolor='white', edgecolor='none', pad=1.0, alpha=0.85))
+-     ax.set_xlim(lo, 0.48)
+-     ax.set_xlabel('public LB shown on the notebook page'); ax.set_ylabel('notebooks')
+-     ax.set_title(f"{int((sc >= 0.46).sum())} notebooks at 0.460 or more, {int(v4g[sc >= 0.46].sum())} of them on one set of assets")
+-     ax.legend(loc='upper left')
+-     print(f"{FIELD['notebooks_listed']} public notebooks, {len(sc)} with a score, {int((sc < lo).sum())} of those below {lo} not drawn")
+-     plt.tight_layout(); plt.show()
++     pipeline_map()
+@@ fork 347-348 | nb 532-534
+-                       if (p.parent / 'config.json').is_file() and 'casmi-spectrum-model-v1' in str(p)]
++                       if 'sample_submission' not in p.parts
++                       and (p.parent / 'config.json').is_file() and 'casmi-spectrum-model-v1' in str(p)]
+@@ fork 531-540 | nb 717-720
+- # ---- private-model swap: use our own longer-trained spectrum model ----
+- def _swap_to_ours(base_bundle):
+-     """Find our private scorer bundle and use it as the neural scorer.
+- 
+-     Accepts any attached data source that contains final_model.pt + config_used.json
+-     (works for a Kaggle dataset or for a kernel output), while ignoring the public
+-     kit bundle and the staged copy of it.
+-     """
+-     import shutil as _s
++ # ---- Dual-Neural Ensemble (0.480+ Base): pair public v1 anchor with primary v80 spectrum model ----
++ def _seed_folders(input_root=Path('/kaggle/input')):
++     """Discover retrained 80-epoch scorer checkpoints under /kaggle/input, prioritizing casmi26-scorer-train-v80."""
+@@ fork 541-541 | nb 721-724
+
++     _root = _P(input_root)
++     if not _root.exists():
++         return []
+@@ fork 542-543 | nb 725-728
+-     for _p in _P('/kaggle/input').rglob('final_model.pt'):
++     for _p in _root.rglob('final_model.pt'):
++         if 'sample_submission' in _p.parts:
++             continue
+@@ fork 546-547 | nb 731-732
+-         if (_par / 'config_used.json').is_file() or 'casmi_spectrum_model_ours' in str(_p) or 'scorer-v2-model' in str(_p):
++         if (_par / 'config_used.json').is_file() or 'casmi_spectrum_model_ours' in str(_p) or 'scorer-v2-model' in str(_p) or 'casmi26-scorer-train-v80' in str(_p):
+@@ fork 548-550 | nb 733-744
+-     if not _hits:
+-         print('OURS: private model not found under /kaggle/input, keeping the public bundle')
++     _hits.sort(key=lambda p: (0 if 'casmi26-scorer-train-v80' in str(p) else 1, str(p)))
++     return [p.parent for p in _hits]
++ 
++ 
++ def _swap_to_ours(base_bundle):
++     """Find the primary retrained 80-epoch scorer bundle (alexchilton/casmi26-scorer-train-v80) under /kaggle/input."""
++     import shutil as _s
++     from pathlib import Path as _P
++     _folders = _seed_folders(_P('/kaggle/input'))
++     if not _folders:
++         print('OURS: secondary model not found under /kaggle/input, keeping the public bundle')
+@@ fork 551-552 | nb 745-746
+-     _src = _hits[0].parent
++     _src = _folders[0]
+@@ fork 569-581 | nb 763-774
+-     sub_df = pd.read_csv(COMP / 'sample_submission.csv')
+-     sub_df['smiles'] = ';'.join(['C' + 'C'*i + 'O' for i in range(25)])
+-     sub_df.to_csv(ROOT / 'submission.csv', index=False)
+-     sub_df.to_csv(ROOT / 'submission_control_V2.csv', index=False)
+-     (ROOT / 'variants').mkdir(exist_ok=True)
+-     sub_df.to_csv(ROOT / 'variants/submission_V2.csv', index=False)
+-     sub_df.to_csv(ROOT / 'variants/submission_CUSTOM.csv', index=False)
+-     NEURAL_OK = False
+-     OUTSIDERS_OK = False
+-     CONSENSUS_OK = False
+-     SUBMITTED = 'sample (fast commit)'
+-     print('Fast commit: unique dummy SMILES written cleanly; scoring rerun runs full pipeline.')
++     shutil.copyfile(COMP / 'sample_submission.csv', ROOT / 'submission.csv')
++     raise SystemExit('fast commit: sample file written, the scoring rerun runs every stage')
++ 
++ if not PIPELINE_DONE:
++     raise RuntimeError('A real baseline run is required; no placeholder-only submission')
++ 
++ BUNDLE = PUB_BUNDLE
++ PUB_OK = score_final_lists()
++ NEURAL_OK = PUB_OK
++ if PUB_OK:
++     shutil.copyfile(ROOT / 'neural_candidate_features.parquet', ROOT / 'neural_public.parquet')
+@@ fork 582-590 | nb 775-805
+-     if not PIPELINE_DONE:
+-         raise RuntimeError('A real baseline run is required; no placeholder-only submission')
+-     BUNDLE = PUB_BUNDLE
+-     NEURAL_OK = score_final_lists()
+-     shutil.copyfile(ROOT / 'neural_candidate_features.parquet', ROOT / 'neural_public.parquet')
+-     BUNDLE = OURS_BUNDLE
+-     if score_final_lists():
+-         shutil.copyfile(ROOT / 'neural_candidate_features.parquet', ROOT / 'neural_ours.parquet')
++     raise RuntimeError('The 0.468 V2 neural checkpoint is required; refusing silent 0.465 fallback')
++ 
++ def _z_norm(s):
++     g = s.groupby(level=0)
++     return (s - g.transform('mean')) / g.transform(lambda x: x.std(ddof=0)).clip(lower=1e-6)
++ 
++ BUNDLE = OURS_BUNDLE
++ OURS_OK = score_final_lists() if OURS_BUNDLE != PUB_BUNDLE else False
++ if OURS_OK:
++     shutil.copyfile(ROOT / 'neural_candidate_features.parquet', ROOT / 'neural_ours.parquet')
++     import pandas as _pd
++     _a = _pd.read_parquet(ROOT / 'neural_public.parquet').set_index(['molecule_id', 'smiles'])
++     _b = _pd.read_parquet(ROOT / 'neural_ours.parquet').set_index(['molecule_id', 'smiles']).reindex(_a.index)
++     _a['neural_score'] = 0.5 * _z_norm(_a['neural_score'].astype(float).fillna(0.0)) + 0.5 * _z_norm(_b['neural_score'].astype(float).fillna(0.0))
++     _a['neural_cos'] = 0.5 * _a['neural_cos'] + 0.5 * _b['neural_cos'].fillna(0.0)
++     _a['neural_fp'] = 0.5 * _a['neural_fp'] + 0.5 * _b['neural_fp'].fillna(0.0)
++     _a['neural_std'] = 0.5 * _a['neural_std'] + 0.5 * _b['neural_std'].fillna(0.0)
++     _a['neural_ok'] = _a['neural_ok'].astype(bool) & _b['neural_ok'].fillna(False).astype(bool)
++     _a.reset_index().to_parquet(ROOT / 'neural_candidate_features.parquet', index=False)
++     print('ENSEMBLE primary neural = 0.5*z(public) + 0.5*z(ours)', flush=True)
++ 
++ BUNDLE = OURS_BUNDLE
++ OUTSIDERS_OK = score_outside_candidates(needed=True)
++ if OUTSIDERS_OK and OURS_OK and (ROOT / 'outsider_neural_features.parquet').is_file():
++     shutil.copyfile(ROOT / 'outsider_neural_features.parquet', ROOT / 'outsider_ours.parquet')
++     try:
++         run_stage([sys.executable, CODE / 'neural_scores.py', PUB_BUNDLE, 'final_model.pt',
++                    ROOT / 'outsider_evidence.parquet', ROOT / 'effective_query_spectra.parquet',
++                    ROOT / 'outsider_public.parquet', 'cuda'],
++                   ROOT / 'outsiders_neural_pub.log', 'Neural scorer  outside candidates (public)', quiet=True)
+@@ fork 591-615 | nb 806-829
+-         _a = _pd.read_parquet(ROOT / 'neural_public.parquet').set_index(['molecule_id', 'smiles'])
+-         _b = _pd.read_parquet(ROOT / 'neural_ours.parquet').set_index(['molecule_id', 'smiles']).reindex(_a.index)
+-         def _z(_s):
+-             _g = _s.groupby(level=0)
+-             return (_s - _g.transform('mean')) / _g.transform(lambda x: x.std(ddof=0)).clip(lower=1e-6)
+-         _a['neural_score'] = 0.5 * _z(_a['neural_score'].fillna(0.0)) + 0.5 * _z(_b['neural_score'].fillna(0.0))
+-         _a['neural_cos'] = 0.5 * _a['neural_cos'] + 0.5 * _b['neural_cos'].fillna(0.0)
+-         _a['neural_fp'] = 0.5 * _a['neural_fp'] + 0.5 * _b['neural_fp'].fillna(0.0)
+-         _a['neural_std'] = 0.5 * _a['neural_std'] + 0.5 * _b['neural_std'].fillna(0.0)
+-         _a['neural_ok'] = _a['neural_ok'].astype(bool) & _b['neural_ok'].fillna(False).astype(bool)
+-         _a.reset_index().to_parquet(ROOT / 'neural_candidate_features.parquet', index=False)
+-         print('ENSEMBLE neural = 0.5*z(public) + 0.5*z(ours)', flush=True)
+-     BUNDLE = OURS_BUNDLE
+-     if not NEURAL_OK:
+-         raise RuntimeError('The 0.468 V2 neural checkpoint is required; refusing silent 0.465 fallback')
+-     OUTSIDERS_OK = score_outside_candidates(needed=True)
+-     CONSENSUS_OK, REPORT, MOVES = build_consensus()
+-     if not CONSENSUS_OK:
+-         raise RuntimeError('Unable to reproduce the V2 control')
+-     SUBMITTED = choose_and_submit()
+-     if SUBMITTED != VARIANT:
+-         raise RuntimeError(f'Expected {VARIANT}, got {SUBMITTED}')
+-     shutil.copy2(ROOT/'submission.csv', ROOT/'submission_control_V2.csv')
+-     print('Exact V2 control:', hashlib.sha256((ROOT/'submission_control_V2.csv').read_bytes()).hexdigest()[:16])
++         _oa = _pd.read_parquet(ROOT / 'outsider_public.parquet').set_index(['molecule_id', 'smiles'])
++         _ob = _pd.read_parquet(ROOT / 'outsider_ours.parquet').set_index(['molecule_id', 'smiles']).reindex(_oa.index)
++         _oa['neural_score'] = 0.5 * _z_norm(_oa['neural_score'].astype(float).fillna(0.0)) + 0.5 * _z_norm(_ob['neural_score'].astype(float).fillna(0.0))
++         _oa['neural_cos'] = 0.5 * _oa['neural_cos'] + 0.5 * _ob['neural_cos'].fillna(0.0)
++         _oa['neural_fp'] = 0.5 * _oa['neural_fp'] + 0.5 * _ob['neural_fp'].fillna(0.0)
++         _oa['neural_std'] = 0.5 * _oa['neural_std'] + 0.5 * _ob['neural_std'].fillna(0.0)
++         _oa['neural_ok'] = _oa['neural_ok'].astype(bool) & _ob['neural_ok'].fillna(False).astype(bool)
++         _oa.reset_index().to_parquet(ROOT / 'outsider_neural_features.parquet', index=False)
++         print('ENSEMBLE outsider neural = 0.5*z(public) + 0.5*z(ours)', flush=True)
++     except Exception as _e:
++         print(f'Note: outsider ensemble fallback ({_e}); keeping ours outsider features', flush=True)
++ 
++ #  Stage 3: Consensus & Candidate Selection
++ CONSENSUS_OK, REPORT, MOVES = build_consensus()
++ if not CONSENSUS_OK:
++     raise RuntimeError('Unable to reproduce the V2 control')
++ SUBMITTED = choose_and_submit()
++ if SUBMITTED != VARIANT:
++     raise RuntimeError(f'Expected {VARIANT}, got {SUBMITTED}')
++ shutil.copy2(VARIANTS_DIR / 'submission_V2.csv', ROOT / 'submission_control_V2.csv')
++ show_neural_summary()
++ show_variant_board()
++ print('Exact V2 control:', hashlib.sha256((ROOT / 'submission_control_V2.csv').read_bytes()).hexdigest()[:16])
+@@ fork 618-636 | nb 832-873
+- import sys, traceback, json, shutil
+- if not PIPELINE_DONE and not IS_RERUN and COMMIT_MODE == 'fast':
+-     PARALLAX_DIAGNOSTICS = {'status': 'skipped_fast_commit'}
+- else:
+-     from parallax_physical import apply
+-     try:
+-         _remaining = max(0, int(8.55 * 3600 - (time.time() - NB_T0)))
+-         if not PHYSICAL:
+-             PARALLAX_DIAGNOSTICS = {'status': 'disabled in this experiment'}
+-         elif _remaining < 180:
+-             PARALLAX_DIAGNOSTICS = {'status':'skipped_due_to_runtime_budget','remaining_seconds':_remaining,'control_retained':True}
+-         else:
+-             PARALLAX_DIAGNOSTICS = apply(ROOT, COMP, max_seconds=min(PHYSICAL_POST_SECONDS, _remaining - 120), allow_tail=True, allow_top=True)
+-     except Exception:
+-         traceback.print_exc()
+-         shutil.copy2(ROOT/'submission_control_V2.csv',ROOT/'submission.csv')
+-         PARALLAX_DIAGNOSTICS = {'error':'physical_overlay_failed', 'control_restored':True}
+-         (ROOT/'spectral_parallax_report.json').write_text(json.dumps(PARALLAX_DIAGNOSTICS,indent=2))
++ from parallax_physical import apply
++ try:
++     _remaining = max(0, int(8.55 * 3600 - (time.time() - NB_T0)))
++     # Pre-flight guard: ensure variants/submission_V2.csv exists before apply() is invoked
++     if not (VARIANTS_DIR / 'submission_V2.csv').is_file():
++         print('Warning: variants/submission_V2.csv missing before parallax physical; creating from control/baseline', flush=True)
++         VARIANTS_DIR.mkdir(parents=True, exist_ok=True)
++         _pre_src = ROOT / 'submission_control_V2.csv' if (ROOT / 'submission_control_V2.csv').is_file() else (BASELINE if BASELINE.is_file() else ROOT / 'submission.csv')
++         if _pre_src.is_file():
++             shutil.copy2(_pre_src, VARIANTS_DIR / 'submission_V2.csv')
++ 
++     if not PHYSICAL:
++         PARALLAX_DIAGNOSTICS = {'status': 'disabled in this experiment'}
++     elif _remaining < 180:
++         PARALLAX_DIAGNOSTICS = {'status':'skipped_due_to_runtime_budget','remaining_seconds':_remaining,'control_retained':True}
++     else:
++         PARALLAX_DIAGNOSTICS = apply(ROOT, COMP, max_seconds=min(PHYSICAL_POST_SECONDS, _remaining - 120), allow_tail=True, allow_top=True)
++ except Exception as _exc:
++     traceback.print_exc()
++     _fallback_candidates = [
++         ROOT / 'submission_control_V2.csv',
++         VARIANTS_DIR / 'submission_V2.csv',
++         VARIANTS_DIR / f'submission_{VARIANT}.csv',
++         BASELINE,
++         ROOT / 'submission_baseline0465.csv',
++         ROOT / 'sub_stage1.csv',
++         COMP / 'sample_submission.csv',
++     ]
++     _restored = False
++     for _fb in _fallback_candidates:
++         if _fb.is_file():
++             shutil.copy2(_fb, ROOT / 'submission.csv')
++             _restored = True
++             print(f'PARALLAX fallback restored from {_fb}', flush=True)
++             break
++     if not _restored and not (ROOT / 'submission.csv').is_file():
++         raise RuntimeError('PARALLAX failed and no fallback submission file could be found')
++     if not (ROOT / 'submission_control_V2.csv').is_file() and (ROOT / 'submission.csv').is_file():
++         shutil.copy2(ROOT / 'submission.csv', ROOT / 'submission_control_V2.csv')
++     PARALLAX_DIAGNOSTICS = {'error': f'physical_overlay_failed: {type(_exc).__name__}: {_exc}', 'control_restored': True}
+@@ fork 667-669 | nb 904-916
+-     shutil.copy2(ROOT/'submission_physical0472_control.csv' if (ROOT/'submission_physical0472_control.csv').is_file() else ROOT/'submission_control_V2.csv',ROOT/'submission.csv')
+-     PROVENANCE_REPORT={'status':'restored_control_after_error','exception':repr(exc)}
++     _fb_16 = [
++         ROOT / 'submission_physical0472_control.csv',
++         ROOT / 'submission_control_V2.csv',
++         VARIANTS_DIR / 'submission_V2.csv',
++         BASELINE,
++         ROOT / 'submission_baseline0465.csv',
++     ]
++     for _fb in _fb_16:
++         if _fb.is_file():
++             shutil.copy2(_fb, ROOT / 'submission.csv')
++             break
++     PROVENANCE_REPORT = {'status': 'restored_control_after_error', 'exception': repr(exc)}
+@@ fork 677-727 | nb 924-925
+- #  v8  mass prior table (MASS_PEN / MASS_PPM; empty when off)
+- import json, traceback
+- MASS_PEN, MASS_PPM, MASS_REPORT = {}, {}, dict(status='off in this preset')
+- try:
+-     if MASS_ON and globals().get('PIPELINE_DONE'):
+-         from rdkit import Chem, RDLogger
+-         from rdkit.Chem import Descriptors
+-         RDLogger.DisableLog('rdApp.*')
+-         # neutral mass from the competition's own precursor m/z and adduct, with the constants the band was measured with
+-         _ADD = {'[M+H]+': 1.007276, '[M-H]-': -1.007276, '[M+Na]+': 22.989218, '[M+NH4]+': 18.033823,
+-                 '[M+K]+': 38.963158, '[M+CH2O2-H]-': 44.998201, '[M+Cl]-': 34.969402}
+-         _eq = pd.read_parquet(COMP / 'test.parquet', columns=['molecule_id', 'precursor_mz', 'adduct'])
+-         _eq['nm'] = pd.to_numeric(_eq.precursor_mz, errors='coerce') - _eq.adduct.map(_ADD)
+-         _eq = _eq[np.isfinite(_eq.nm) & (_eq.nm > 50)]
+-         _nm = {str(k): float(v) for k, v in _eq.groupby('molecule_id').nm.median().items()}
+-         _nf = pd.read_parquet(ROOT / 'neural_candidate_features.parquet', columns=['molecule_id', 'smiles'])
+-         _mass, _n_pen = {}, 0
+-         for _mid, _g in _nf.groupby('molecule_id', sort=False):
+-             _mid = str(_mid)
+-             nm = _nm.get(_mid)
+-             if not nm:
+-                 continue
+-             pens, ppms = {}, {}
+-             for s in _g.smiles.astype(str):
+-                 if s not in _mass:
+-                     m = Chem.MolFromSmiles(s)
+-                     _mass[s] = float(Descriptors.ExactMolWt(m)) if m is not None else None
+-                 if _mass[s] is None:
+-                     continue
+-                 ppm = (_mass[s] - nm) / nm * 1e6
+-                 ppms[s] = ppm
+-                 d = abs(ppm - MASS_CENTER)
+-                 if d > MASS_FREE:
+-                     pens[s] = -MASS_W * min(1.0, (d - MASS_FREE) / (MASS_FULL - MASS_FREE))
+-                     _n_pen += 1
+-             MASS_PPM[_mid] = ppms
+-             if pens:
+-                 MASS_PEN[_mid] = pens
+-         _all = [abs(v - MASS_CENTER) for d in MASS_PPM.values() for v in d.values()]
+-         MASS_REPORT = dict(status='on', molecules=len(MASS_PPM), candidates=len(_all), penalised=_n_pen,
++ #  Stages 5 & 6: v8 timsTOF Mass Prior + Variant M + DocPrior + InChIKey-14 Dedup + v8 Mass Rank-1 Rule
+@@ fork 733-733 | nb 931-933
+
++ LIB_MAX = {}
++ 
+@@ fork 735-736 | nb 935-936
+-     """Load PubChem documentation prior and spectral annotations for InChIKey14 lookups."""
++     """Load PubChem documentation prior, spectral library flags, and COCONUT/LOTUS natural-product annotations."""
+@@ fork 738-739 | nb 938-939
+-         hits = sorted(glob.glob(str(input_root / '**/pool_popularity.csv'), recursive=True))
++         hits = sorted(p for p in glob.glob(str(Path(input_root) / '**/pool_popularity.csv'), recursive=True) if 'sample_submission' not in Path(p).parts)
+@@ fork 741-741 | nb 941-943
+
++             _hdr = pd.read_csv(hits[0], nrows=0).columns.tolist()
++             cols = [c for c in cols if c in _hdr] or None
+@@ fork 743-745 | nb 945-954
+-             spec_map = dict(zip(p_df['inchikey14'], p_df['src_spectral_library']))
+-             np_map = dict(zip(p_df['inchikey14'], (p_df['np_coconut'] | p_df['np_lotus'] | p_df['src_natural_product']).astype(int)))
++             spec_map = dict(zip(p_df['inchikey14'], p_df.get('src_spectral_library', 0)))
++             _npc = [c for c in ('np_coconut', 'np_lotus', 'src_natural_product') if c in p_df.columns]
++             if _npc:
++                 _np_flag = p_df[_npc[0]].astype(bool)
++                 for _c in _npc[1:]:
++                     _np_flag = _np_flag | p_df[_c].astype(bool)
++             else:
++                 _np_flag = pd.Series(0, index=p_df.index)
++             np_map = dict(zip(p_df['inchikey14'], _np_flag.astype(int)))
+@@ fork 748-748 | nb 957-967
+
++     try:
++         _lotus_hits = sorted(p for p in glob.glob(str(Path(input_root) / '**/candidates_lotus.parquet'), recursive=True) if 'sample_submission' not in Path(p).parts)
++         if _lotus_hits:
++             _ldf = pd.read_parquet(_lotus_hits[0], columns=['inchikey14'])
++             for _k in _ldf['inchikey14'].dropna():
++                 if _k:
++                     np_map[str(_k)] = 1
++             print(f'LOTUS Knowledge Base: augmented np_map with {len(_ldf)} verified natural products')
++     except Exception as _e:
++         print(f'Note: LOTUS np_map augmentation skipped ({_e})')
+@@ fork 751-752 | nb 970-971
+- def pxm_merge(physical, v2, custom, pop_map=None, spec_map=None, np_map=None, nf_evidence=None):
++ def pxm_merge(physical, v2, custom, pop_map=None, spec_map=None, np_map=None, nf_evidence=None, lib_max=None):
+@@ fork 756-758 | nb 975-986
+-     counts = dict(rows=0, merged=0, leader_moves=0, ranks_reordered=0, skipped={}, skipped_leader_moves=0, moved_ids=[])
+- 
++     counts = dict(
++         rows=0,
++         merged=0,
++         leader_moves=0,
++         promotions=0,
++         ranks_reordered=0,
++         old_leader_pinned=0,
++         skipped={},
++         skipped_leader_moves=0,
++         moved_ids=[],
++     )
+@@ fork 762-762 | nb 990-999
+
++     lib_max_map = lib_max if lib_max is not None else globals().get('LIB_MAX', {})
++     pop_w = float(globals().get('POP_W', 0.10))
++     spec_w = float(globals().get('SPEC_W', 0.05))
++     np_w = float(globals().get('NP_W', 0.02))
++     lib_gate = float(globals().get('LIB_HIT_GATE', 0.87))
++     pin_old = bool(globals().get('PIN_OLD_LEADER', True))
++     _raw_margin = globals().get('NP_PROMO_MARGIN', 0.04)
++     np_promo_margin = float(_raw_margin) if _raw_margin is not None else None
++     mass_pen_map = globals().get('MASS_PEN', {})
+@@ fork 766-766 | nb 1003-1023
+
++         text = cs
++         if v[0] != c[0]:
++             reason = 'v2_custom_leader_differs'
++         elif p[0] not in c:
++             reason = 'candidate_set_differs'
++         else:
++             reason = None
++         if reason:
++             counts['skipped'][reason] = counts['skipped'].get(reason, 0) + 1
++             counts['skipped_leader_moves'] += int(p[0] != v[0])
++         else:
++             counts['merged'] += 1
++             if p[0] != v[0]:
++                 leader = p[0]
++                 rest = [s for s in c if s != p[0]]
++                 counts['leader_moves'] += 1
++                 counts['moved_ids'].append(mid)
++             else:
++                 leader = c[0]
++                 rest = c[1:]
+@@ fork 767-780 | nb 1024-1042
+-         # Variant M Leader Rule (Strictly Locked Rank 1):
+-         # If the fragment check on V2 identified a superior physical bond cleavage leader (p[0] != v[0]):
+-         # Place p[0] at Rank 1, followed by the high-resolution CUSTOM order.
+-         if p[0] != v[0]:
+-             leader = p[0]
+-             rest = [s for s in c if s != p[0]]
+-             counts['merged'] += 1
+-             counts['leader_moves'] += 1
+-             counts['moved_ids'].append(mid)
+-         else:
+-             leader = c[0]
+-             rest = c[1:]
+-             counts['merged'] += 1
++             cinfo = evidence_by_mid.get(str(mid), {})
++             lib_hit = float(lib_max_map.get(str(mid), 0.0)) >= lib_gate
++             if rest and cinfo:
++                 def _score_cand(s):
++                     if s in cinfo:
++                         br, nr, k14 = cinfo[s]
++                         p_val = float(pop_map.get(k14, 0.0))
++                         s_val = float(spec_map.get(k14, 0.0))
++                         np_val = float(np_map.get(k14, 0.0))
++                         return (
++                             1.0 / (3.0 + br)
++                             + 0.75 / (3.0 + nr)
++                             + pop_w * (p_val / 20.0)
++                             + (spec_w if lib_hit else 0.0) * s_val
++                             + np_w * np_val
++                         )
++                     idx = c.index(s) if s in c else 25
++                     return 1.0 / (3.0 + idx + 1)
+@@ fork 781-794 | nb 1043-1048
+-         # Re-rank Ranks 225 by Documentation Prior + Spectral Library + Natural Product Bonus
+-         cinfo = evidence_by_mid.get(str(mid), {})
+-         lib_hit = float(LIB_MAX.get(str(mid), 0.0)) >= LIB_HIT_GATE
+-         if rest and cinfo:
+-             def _score_cand(s):
+-                 if s in cinfo:
+-                     br, nr, k14 = cinfo[s]
+-                     p_val = float(pop_map.get(k14, 0.0))
+-                     s_val = float(spec_map.get(k14, 0.0))
+-                     np_val = float(np_map.get(k14, 0.0))
+-                     return 1.0 / (3.0 + br) + 0.75 / (3.0 + nr) + POP_W * (p_val / 20.0) + (SPEC_W if lib_hit else 0.0) * s_val + NP_W * np_val
+-                 idx = c.index(s) if s in c else 25
+-                 return 1.0 / (3.0 + idx + 1)
++                 old_rest = list(rest)
++                 _v8_pen = mass_pen_map.get(str(mid), {})
++                 rest.sort(key=lambda _s: _score_cand(_s) + _v8_pen.get(_s, 0.0), reverse=True)
++                 if rest != old_rest:
++                     counts['ranks_reordered'] += 1
+@@ fork 795-800 | nb 1049-1067
+-             old_rest = list(rest)
+-             _v8_pen = MASS_PEN.get(str(mid), {})   # v8: 0.0 for every candidate when the mass prior is off
+-             rest.sort(key=lambda _s: _score_cand(_s) + _v8_pen.get(_s, 0.0), reverse=True)
+-             if rest != old_rest:
+-                 counts['ranks_reordered'] += 1
++             m_lib = float(lib_max_map.get(str(mid), 0.0))
++             if np_promo_margin is not None and p[0] == v[0] and rest and m_lib < 0.80 and leader in cinfo and rest[0] in cinfo:
++                 runner = rest[0]
++                 br_l, nr_l, k14_l = cinfo[leader]
++                 br_r, nr_r, k14_r = cinfo[runner]
++                 np_l = int(bool(np_map.get(k14_l, 0)))
++                 np_r = int(bool(np_map.get(k14_r, 0)))
++                 sc_l = _score_cand(leader)
++                 sc_r = _score_cand(runner)
++                 if nr_r < nr_l and np_r > np_l and (sc_r > sc_l + np_promo_margin):
++                     old_lead = leader
++                     leader = runner
++                     rest = [old_lead] + [x for x in rest[1:] if x != old_lead]
++                     counts['promotions'] += 1
++                     counts['leader_moves'] += 1
++                     counts['moved_ids'].append(mid)
++                     if pin_old:
++                         counts['old_leader_pinned'] += 1
+@@ fork 801-806 | nb 1068-1077
+-         if PIN_OLD_LEADER and p[0] != v[0] and v[0] in rest and rest[0] != v[0]:
+-             rest = [v[0]] + [x for x in rest if x != v[0]]
+-             counts['old_leader_pinned'] = counts.get('old_leader_pinned', 0) + 1
+-         rows.append((mid, [leader] + rest))
+-     return rows, counts
++             if pin_old and p[0] != v[0] and v[0] in rest and rest[0] != v[0]:
++                 rest = [v[0]] + [x for x in rest if x != v[0]]
++                 counts['old_leader_pinned'] += 1
++ 
++             new_list = [leader] + rest
++             assert sorted(new_list) == sorted(c) and len(set(new_list)) == len(new_list), mid
++             text = ';'.join(new_list)
++         rows.append((mid, text))
++     return pd.DataFrame(rows, columns=['molecule_id', 'smiles']), counts
+@@ fork 808-809 | nb 1079-1079
+- # ---- run (everything above is definitions) ----
+
+@@ fork 829-831 | nb 1099-1100
+-         if diag['control_sha256'] != rep['input_sha256']['v2']:
+-             print('WARNING: control_sha256 mismatch, proceeding safely with current v2')
++         assert diag['control_sha256'] == rep['input_sha256']['v2'], 'the fragment check did not read the V2 file'
+@@ fork 832-834 | nb 1101-1102
+-         if diag['submission_sha256'] != rep['input_sha256']['physical_v2']:
+-             print('WARNING: submission_sha256 mismatch, proceeding safely with current physical_v2')
++         assert diag['submission_sha256'] == rep['input_sha256']['physical_v2'], 'submission.csv is not the file the fragment check wrote'
+@@ fork 836-838 | nb 1104-1105
+-         assert list(f.columns) == ['molecule_id', 'smiles'] and f.molecule_id.tolist() == SAMPLE_IDS, \
+-             'an input file differs from sample_submission'
++         assert list(f.columns) == ['molecule_id', 'smiles'] and f.molecule_id.tolist() == SAMPLE_IDS, 'an input file differs from sample_submission'
+@@ fork 840-841 | nb 1107-1107
+- 
+
+@@ fork 848-850 | nb 1114-1116
+-         if isinstance(k, str) and k:
+-             return k
++         if isinstance(k, str) and len(k) >= 14:
++             return k[:14]
+@@ fork 866-867 | nb 1132-1133
+-         if OUTSIDER_FILL and _op.is_file():
++         if globals().get('OUTSIDER_FILL', True) and _op.is_file():
+@@ fork 876-878 | nb 1142-1144
+-     # Load documentation prior and candidate evidence
+-     # Pre-index LOTUS natural product candidates for vacant-slot backfill
++     pop_map, spec_map, np_map = _load_pop_prior(ROOT, INPUT)
++ 
+@@ fork 881-882 | nb 1147-1148
+-         _lotus_paths = list(INPUT.rglob('candidates_lotus.parquet'))
++         _lotus_paths = [p for p in INPUT.rglob('candidates_lotus.parquet') if 'sample_submission' not in p.parts]
+@@ fork 884-885 | nb 1150-1150
+-             import numpy as _np
+
+@@ fork 888-888 | nb 1153-1154
+
++             _l_k14 = _lotus_df['inchikey14'].astype(str).to_numpy() if 'inchikey14' in _lotus_df.columns else np.array([''] * len(_lotus_df))
+@@ fork 893-895 | nb 1159-1161
+-                     _lo = _np.searchsorted(_l_masses, _nm - _tol, 'left')
+-                     _hi = _np.searchsorted(_l_masses, _nm + _tol, 'right')
++                     _lo = np.searchsorted(_l_masses, _nm - _tol, 'left')
++                     _hi = np.searchsorted(_l_masses, _nm + _tol, 'right')
+@@ fork 896-898 | nb 1162-1170
+-                         lotus_by_mid[_mid] = _l_smiles[_lo:_hi].tolist()
+-             print(f'LOTUS Candidate index ready for {len(lotus_by_mid)} molecules from {_lotus_paths[0]}')
++                         _sub_m = _l_masses[_lo:_hi]
++                         _sub_s = _l_smiles[_lo:_hi]
++                         _sub_k = _l_k14[_lo:_hi]
++                         _ppm_err = np.abs(_sub_m - float(_nm)) / float(_nm) * 1e6
++                         _pop_b = np.array([float(pop_map.get(k, 0.0)) for k in _sub_k])
++                         _ord = np.argsort(_ppm_err - 1e-7 * _pop_b, kind='stable')
++                         lotus_by_mid[_mid] = _sub_s[_ord].tolist()
++             print(f'LOTUS Candidate index ready for {len(lotus_by_mid)} molecules from {_lotus_paths[0].name}')
+@@ fork 901-902 | nb 1173-1173
+-     pop_map, spec_map, np_map = _load_pop_prior(ROOT, INPUT)
+
+@@ fork 913-915 | nb 1184-1186
+-                     k14 = mk if (isinstance(mk, str) and len(mk) == 14) else _to_k14(s)
+-                     cand_info[s] = (int(br), int(nr), k14)
++                     k14 = mk if (isinstance(mk, str) and len(mk) >= 14) else _to_k14(s)
++                     cand_info[s] = (int(br), int(nr), k14[:14] if k14 else '')
+@@ fork 919-920 | nb 1190-1191
+-     merged_tuples, counts = pxm_merge(*frames, pop_map=pop_map, spec_map=spec_map, np_map=np_map, nf_evidence=evidence_by_mid)
++     new_df, counts = pxm_merge(*frames, pop_map=pop_map, spec_map=spec_map, np_map=np_map, nf_evidence=evidence_by_mid, lib_max=LIB_MAX)
+@@ fork 921-923 | nb 1192-1192
+-     # In-Pool InChIKey14 Skeletal Deduplication
+-     reclaimed_smiles = []
+
+@@ fork 925-954 | nb 1194-1202
+-     for (mid, prim_list), c_s, v_s in zip(merged_tuples, frames[2].smiles, frames[1].smiles):
+-         seen_k = set()
+-         res = []
+-         # 1. Primary order (Variant M merged + DocPrior reordered ranks 2-25)
+-         for s in prim_list:
+-             if not s: continue
+-             k = _to_k14(s)
+-             if not k or k not in seen_k:
+-                 if k: seen_k.add(k)
+-                 res.append(s)
+-                 if len(res) >= 25: break
+- 
+-         # 2. In-pool backfill strictly from c and v (no outside distractors)
+-         if len(res) < 25:
+-             for extra in (c_s, v_s):
+-                 for s in extra.split(';'):
+-                     if not s or s in res: continue
+-                     k = _to_k14(s)
+-                     if not k or k not in seen_k:
+-                         if k: seen_k.add(k)
+-                         res.append(s)
+-                         dedup_swaps += 1
+-                         if len(res) >= 25: break
+-                 if len(res) >= 25: break
+- 
+-         # 2b. Empty slots: scored outside candidates with a new metric identity, best neural score first
+-         if len(res) < 25:
+-             for s in out_by_mid.get(str(mid), []):
+-                 if s in res:
++     if globals().get('ENABLE_K14_DEDUP', True):
++         reclaimed_smiles = []
++         for mid, prim_s, c_s, v_s in zip(new_df.molecule_id, new_df.smiles, frames[2].smiles, frames[1].smiles):
++             prim_list = prim_s.split(';')
++             seen_k = set()
++             res = []
++             for s in prim_list:
++                 if not s:
+@@ fork 956-963 | nb 1204-1260
+-                 if not k or k in seen_k:
+-                     continue
+-                 seen_k.add(k)
+-                 res.append(s)
+-                 outsider_fills += 1
+-                 if len(res) >= 25:
+-                     break
++                 if not k or k not in seen_k:
++                     if k:
++                         seen_k.add(k)
++                     res.append(s)
++                     if len(res) >= 25:
++                         break
++             if len(res) < 25:
++                 for extra in (c_s, v_s):
++                     for s in extra.split(';'):
++                         if not s or s in res:
++                             continue
++                         k = _to_k14(s)
++                         if not k or k not in seen_k:
++                             if k:
++                                 seen_k.add(k)
++                             res

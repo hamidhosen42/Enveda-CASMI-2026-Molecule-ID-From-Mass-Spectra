@@ -1,0 +1,102 @@
+@@ fork 160-231 | nb 160-160
+- # <cell>
+- # House style for our own figures (engine/33_style.py at repo commit 4ebb73e9, without its ink and grid
+- # colours, so the upstream tiles and tables keep theirs). A later cell imports another `apply`; ours stays as style_apply.
+- ACCENT = "#d9480f"      # the one colour that means "this is the point"
+- SECOND = "#1c7ed6"      # used only when two things must be told apart
+- PALETTE = [ACCENT, SECOND, "#495057", "#adb5bd", "#2b8a3e", "#862e9c"]
+- 
+- 
+- def apply() -> None:
+-     """Set matplotlib defaults. Safe to call more than once."""
+-     import matplotlib as mpl
+-     mpl.rcParams.update({
+-         "figure.figsize": (9, 4.6), "figure.dpi": 110, "savefig.dpi": 160,
+-         "figure.facecolor": "white", "axes.facecolor": "white",
+-         "font.size": 11, "axes.titlesize": 13, "axes.titleweight": "semibold", "axes.titlelocation": "left",
+-         "axes.labelsize": 11, "axes.labelcolor": INK, "text.color": INK,
+-         "xtick.color": MUTED, "ytick.color": MUTED, "xtick.labelsize": 10, "ytick.labelsize": 10,
+-         "axes.edgecolor": GRID, "axes.spines.top": False, "axes.spines.right": False,
+-         "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True,
+-         "axes.prop_cycle": mpl.cycler(color=PALETTE),
+-         "lines.linewidth": 2.0, "legend.frameon": False, "legend.fontsize": 10,
+-     })
+- 
+- 
+- def label_point(ax, x, y, text: str, color: str = ACCENT) -> None:
+-     """Print the number that matters on the chart, next to the point it describes."""
+-     ax.annotate(text, (x, y), xytext=(6, 6), textcoords="offset points", color=color,
+-                 fontsize=11, fontweight="semibold")
+- 
+- 
+- def first_screen(claim: str, number: str, beats: str | None = None, runtime: str | None = None,
+-                  accel: str | None = None) -> str:
+-     """The markdown every busyaprime notebook opens with. Returns it so a builder can write it into cell 0.
+- 
+-     claim   one sentence: what this notebook shows that the reader did not know
+-     number  the result, with its metric and where it was measured (public LB, CV on stated folds)
+-     beats   the public work it beats, with that work's number and a link
+-     runtime wall clock on the stated accelerator
+-     """
+-     rows = [f"| result | **{number}** |"]
+
+@@ fork 1197-1198 | nb 1126-1127
+- _NNET_LIB_K = 5          # fixed nodes kept per query
++ _NNET_LIB_K = 10         # ours (this notebook): 10 known-structure nodes per query (was 5)
+@@ fork 1935-1936 | nb 1864-1865
+-     TAU = 0.80          # Minimum cosine similarity for direct Rank-1 hit
++     TAU = 0.75          # Minimum cosine similarity for direct Rank-1 hit
+@@ fork 2015-2057 | nb 1944-1944
+- # <cell>
+- # What each layer did in this run, read from the files the stages wrote.
+- if not PIPELINE_DONE and not IS_RERUN and COMMIT_MODE == 'fast':
+-     print('Fast commit: skipping layer audit plot.')
+- elif SHOW:
+-     rep = {}
+-     for name in ('spectral_parallax_report.json', 'provenance_tournament_report.json', 'merge_report.json'):
+-         p = ROOT / name
+-         if p.is_file():
+-             try:
+-                 rep[name] = json.loads(p.read_text())
+-             except Exception as exc:  # noqa: BLE001 - a report is only shown, never used
+-                 rep[name] = {'unreadable': repr(exc)}
+-     base = pd.read_csv(BASELINE, dtype=str, keep_default_na=False) if BASELINE.is_file() else None
+-     final = pd.read_csv(ROOT / 'submission.csv', dtype=str, keep_default_na=False)
+-     layers = [('0.465 pipeline', BASELINE), ('V1, neural 0.25', VARIANTS_DIR / 'submission_V1.csv'),
+-               ('V2, ranks 2-25 at 0.50', VARIANTS_DIR / 'submission_V2.csv'),
+-               (f'{VARIANT}, ranks 2-25 at {CUSTOM["w_mid"]:.2f}', VARIANTS_DIR / f'submission_{VARIANT}.csv')]
+-     if globals().get('FRAG_ON_V2'):
+-         layers += [('submitted: CUSTOM + the fragment check\'s leader moves on the V2 order', ROOT / 'submission.csv')]
+-     elif PROVENANCE:
+-         layers += [('after the fragment check', ROOT / 'submission_physical0472_control.csv'),
+-                    ('after the provenance reranker (submitted)', ROOT / 'submission.csv')]
+-     else:
+-         layers += [('after the fragment check (submitted)' if PHYSICAL else 'submitted', ROOT / 'submission.csv')]
+-     prev, out = None, []
+-     for label, path in layers:
+-         if not path.is_file():
+-             continue
+-         f = pd.read_csv(path, dtype=str, keep_default_na=False).set_index('molecule_id').smiles
+-         if prev is not None:
+-             common = f.index.intersection(prev.index)
+-             moved = int((f[common] != prev[common]).sum())
+-             top1 = int(sum(a.split(';')[0] != b.split(';')[0] for a, b in zip(f[common], prev[common])))
+-             out.append({'layer': label, 'lists re-ordered vs previous': moved, 'rank 1 changed': top1})
+-         else:
+-             out.append({'layer': label, 'lists re-ordered vs previous': '-', 'rank 1 changed': '-'})
+-         prev = f
+-     table_html(pd.DataFrame(out).set_index('layer', drop=False), numeric=('lists re-ordered vs previous', 'rank 1 changed'))
+-     print('Commit run: the counts cover the 12 visible smoke molecules; the hidden scoring rerun is not shown to anyone.')
+
+@@ fork 2753-2753 | nb 2640-2650
+
++ # ===== run summary: every audit and report the layers wrote (prints only) =====
++ import json as _json
++ from pathlib import Path as _Path
++ for _p in sorted(_Path('/kaggle/working').glob('*.json')):
++     if any(k in _p.name for k in ('audit', 'report', 'status', 'decisions')):
++         try:
++             print(_p.name, '->', _json.dumps(_json.loads(_p.read_text()))[:400])
++         except Exception as _e:
++             print(_p.name, '-> unreadable:', repr(_e)[:120])
++ # <cell>

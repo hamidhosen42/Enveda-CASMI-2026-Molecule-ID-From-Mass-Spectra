@@ -1,0 +1,42 @@
+@@ fork 2753-2753 | nb 2753-2893
+
++ #  E230  FRIGID de-novo candidate insertion (rank 1 locked, real formula)
++ # Appended after the P5 tail cell.  The E230 pool was rebuilt for ALL 373
++ # positive-mode molecules conditioning on the RDKit formula of the pipeline's
++ # own rank 1 (E220 only fixed the 42 zero-yield ones, so 234 molecules still
++ # carried a precursor-enumerated formula that rank 1 never matches).
++ # Per molecule, insert up to E230_N candidates directly below rank 1 when
++ #   (a) cand_formula == RDKit formula of rank 1 in *this* submission,
++ #   (b) Tanimoto(candidate Morgan FP, MIST predicted FP) >= E230_TAN_MIN,
++ #   (c) its InChIKey-14 is not already in the leading E230_NOVEL_TOP rows.
++ # Rank 1 is never moved; negative-mode molecules are absent from the table;
++ # any exception restores the parent bytes.
++ import csv, glob, hashlib, json, os, traceback
++ from pathlib import Path
++ 
++ E230_N = 5
++ E230_TAN_MIN = 0.45
++ E230_NOVEL_TOP = 5
++ E230_TAG = "e230-frigid-v4"
++ 
++ 
++ def _e230_table():
++     env = os.environ.get("E230_TABLE")
++     if env and os.path.exists(env):
++         return env
++     hits = sorted(glob.glob("/kaggle/input/**/frigid_candidates*.parquet", recursive=True))
++     return hits[0] if hits else None
++ 
++ 
++ def _e230_ik(smi):
++     try:
++         m = _e230_Chem.MolFromSmiles(smi)
++         if m is None:
++             return None
++         return _e230_Chem.MolToInchiKey(m)[:14]
++     except Exception:
++         return None
++ 
++ 
++ def _e230_formula(smi):
++     try:

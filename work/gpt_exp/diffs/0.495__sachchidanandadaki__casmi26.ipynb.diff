@@ -1,0 +1,271 @@
+@@ fork 18-18 | nb 18-31
+
++ 
++ #  Variant switches added on M (2026-11-19/20)  this notebook: C  F + network coverage
++ # APEX_FRAG          APEX rank 1 also needs a precursor-free fragment cosine >= 0.70 (3+ fragments)   [F: 0.495]
++ # NNET_CONF          network keeps confident leaders (library >= 0.90, APEX hit) at rank 1           [N: 0.491 with evidence]
++ # NNET_CONF_EVIDENCE confident molecules also give full-weight evidence to neighbours (N's part 2)
++ # NNET_COVER         network edges for molecules without [M+H]+/[M-H]- spectra (other adducts, inbound only)
++ # NNET_LIBHIT        unambiguous training-library hit (cos >= 0.85, same precursor, in list) to rank 1
++ # All False = M exactly. Layer order here: network, then APEX (as in M).
++ APEX_FRAG = True
++ NNET_CONF = False
++ NNET_CONF_EVIDENCE = True
++ NNET_COVER = True
++ NNET_LIBHIT = False
+@@ fork 1206-1206 | nb 1219-1240
+
++ # 2026-11-19 confidence-aware network (NNET_CONF switch in the config cell; off = original arithmetic exactly).
++ # A molecule is CONFIDENT when its current leader is an APEX external-library hit (apex_hits.json, APEX now runs
++ # before this cell) or its pipeline library match is >= _NNET_CONF_LIB_TAU (the gate every other rank-1 layer uses).
++ # (1) a confident molecule keeps its leader at rank 1 (ranks 2-25 are still re-ordered);
++ # (2) as a neighbour, a confident molecule gives its leader as evidence with full weight instead of its top 5
++ #     at 1/rank, so library identifications propagate to spectrally similar test molecules.
++ _NNET_CONF = bool(globals().get("NNET_CONF", False))
++ _NNET_CONF_LIB_TAU = 0.90
++ # NNET_CONF_EVIDENCE = False keeps only part (1) (leader protection) of the confidence-aware network.
++ _NNET_CONF_EVIDENCE = bool(globals().get("NNET_CONF_EVIDENCE", True))
++ # 2026-11-20 NNET_COVER: molecules with no [M+H]+ / [M-H]- spectrum get neighbour edges from their other adducts
++ # (same adduct on both sides, same 6-match / 0.6 rule). Edges point INTO those molecules only, so every other
++ # molecule's evidence is exactly as before.
++ _NNET_COVER = bool(globals().get("NNET_COVER", False))
++ # 2026-11-20 NNET_LIBHIT: training-library hit at rank 1. From the D arm's library edges (test spectrum vs train
++ # consensus spectra, precursor removed): a structure at the same precursor m/z (10 ppm, min 0.01 Da) with cosine
++ # >= _NNET_LIBHIT_TAU, at least _NNET_LIBHIT_GAP above any other same-precursor structure, already in the list,
++ # moves to rank 1 when the pipeline library score is below 0.90.
++ _NNET_LIBHIT = bool(globals().get("NNET_LIBHIT", False))
++ _NNET_LIBHIT_TAU = 0.85
++ _NNET_LIBHIT_GAP = 0.05
+@@ fork 1591-1592 | nb 1625-1626
+-                        deltas=None, mass_on=False):
++                        deltas=None, mass_on=False, fixed=None):
+@@ fork 1613-1614 | nb 1647-1651
+-             top = evidence_lists.get(neighbour, [])[:5]
++             if fixed and neighbour in fixed:
++                 top = [fixed[neighbour]]          # confident neighbour: its leader, full weight
++             else:
++                 top = evidence_lists.get(neighbour, [])[:5]
+@@ fork 1638-1640 | nb 1675-1678
+- def rerank_net(lists, graph, lam=0.35, steps=1, deadline=None, lib_edges=None, structures=None, deltas=None, mass_on=False):
+-     kw = dict(lib_edges=lib_edges, structures=structures, deltas=deltas, mass_on=mass_on)
++ def rerank_net(lists, graph, lam=0.35, steps=1, deadline=None, lib_edges=None, structures=None, deltas=None, mass_on=False,
++                fixed=None):
++     kw = dict(lib_edges=lib_edges, structures=structures, deltas=deltas, mass_on=mass_on, fixed=fixed)
+@@ fork 1659-1659 | nb 1697-1855
+
++ 
++ 
++ def confident_leaders(work, lists, lib_tau=_NNET_CONF_LIB_TAU):
++     """{molecule_id: current leader} for confident molecules: APEX hit whose structure still leads, or pipeline
++     library match >= lib_tau. Missing files simply contribute nothing."""
++     import json
++     from pathlib import Path
++     fixed, info = {}, dict(conf_apex=0, conf_lib=0)
++     p = Path(work) / "apex_hits.json"
++     if p.is_file():
++         hits = json.loads(p.read_text())
++         for mid, smi in hits.items():
++             if mid in lists and lists[mid] and lists[mid][0] == smi:
++                 fixed[mid] = smi
++                 info["conf_apex"] += 1
++     else:
++         info["conf_apex_file"] = "absent"
++     ev = Path(work) / "frozen_candidate_evidence.parquet"
++     if ev.is_file():
++         import pandas as pd
++         lib = pd.read_parquet(ev, columns=["molecule_id", "library_max"])
++         lib = lib.groupby(lib["molecule_id"].astype(str)).library_max.max()
++         for mid, v in lib.items():
++             if mid in lists and lists[mid] and float(v) >= lib_tau and mid not in fixed:
++                 fixed[mid] = lists[mid][0]
++                 info["conf_lib"] += 1
++     else:
++         info["conf_lib_file"] = "absent"
++     info["confident"] = len(fixed)
++     return fixed, info
++ 
++ 
++ def protect_leaders(lists, output, fixed):
++     """Put each confident molecule's input leader back at rank 1; the rest keeps the output order."""
++     out, restored = dict(output), 0
++     for mid, lead in fixed.items():
++         if mid in out and out[mid] and out[mid][0] != lead and lead in out[mid]:
++             out[mid] = [lead] + [x for x in out[mid] if x != lead]
++             restored += 1
++     return out, restored
+@@ fork 1708-1709 | nb 1904-1918
+-             output = rerank_net(lists, graph, lam, steps, deadline, lib_edges, structures, deltas, mass_on)
++             if _NNET_COVER:
++                 extra_graph, extra_deltas, cover_info = cover_edges(test, lists, spectra, deadline)
++                 audit.update(cover_info)
++                 for u, nbrs in extra_graph.items():
++                     graph.setdefault(u, []).extend(nbrs)
++                 if deltas is not None:
++                     for k, v in extra_deltas.items():
++                         deltas.setdefault(k, v)
++             fixed = {}
++             if _NNET_CONF:
++                 fixed, conf_info = confident_leaders(work, lists)
++                 audit.update(conf_info)
++             ev_fixed = fixed if _NNET_CONF_EVIDENCE else None
++             output = rerank_net(lists, graph, lam, steps, deadline, lib_edges, structures, deltas, mass_on, fixed=ev_fixed)
+@@ fork 1710-1711 | nb 1919-1920
+-                 base_output = rerank_net(lists, graph, lam, 1, deadline)
++                 base_output = rerank_net(lists, graph, lam, 1, deadline, fixed=ev_fixed)
+@@ fork 1714-1714 | nb 1923-1929
+
++             if _NNET_LIBHIT and lib_edges:
++                 output, libhit_info = library_hits(lists, output, lib_edges, structures, work)
++                 audit.update(libhit_info)
++             if fixed:
++                 output, restored = protect_leaders(lists, output, fixed)
++                 audit.update(conf_restored=restored)
+@@ fork 1767-1767 | nb 1982-1989
+
++ # 2026-11-19 (APEX_FRAG switch, config cell): fragment-aware rank 1. A rank-1 promotion also needs a fragment-only
++ # cosine (precursor ion removed: peaks below precursor - 1.6 Da on both sides, the ms_entropy default) >= 0.70 with
++ # >= 3 matched fragments; the structure kept is the best fragment-only match. A strong full-spectrum match that fails
++ # this bar goes to rank 2 (band 2 rule), not rank 1. Changed lists are de-duplicated by the metric identity.
++ # APEX_FRAG = False keeps the original arithmetic exactly. Every run writes apex_hits.json (rank-1 hits) for the
++ # confidence-aware network (NNET_CONF).
++ # H: + neutral-mass matching across adducts (scored 0.492 alone) + band 2 at rank 2 (scored 0.492 alone)
+@@ fork 1789-1789 | nb 2011-2014
+
++     _hits_path = os.path.join(work, 'apex_hits.json')
++     if os.path.exists(_hits_path):
++         os.remove(_hits_path)
+@@ fork 1815-1815 | nb 2040-2044
+
++         _shift = {'[M+H]+': 1.007276, '[M+NH4]+': 18.033826, '[M-H2O+H]+': -17.003288, '[M-2H2O+H]+': -35.013853,
++                   '[M+Na]+': 22.989221, '[M+K]+': 38.963158, '[M-H]-': -1.007276, '[M-H2O-H]-': -19.017841,
++                   '[M+CH2O2-H]-': 44.998203, '[M+Cl]-': 34.969401}
++         _nm_exact = (prec - _shift[adduct.strip()]) if adduct.strip() in _shift else None
+@@ fork 1820-1821 | nb 2049-2053
+-         queries.setdefault(mid, []).append(dict(mz=m, it=it, prec=prec, mode=mode, nm=nm))
++         if _nm_exact is not None:
++             nm = _nm_exact
++         _fk = m < prec - 1.6
++         queries.setdefault(mid, []).append(dict(mz=m, it=it, prec=prec, mode=mode, nm=nm, fmz=m[_fk], fit=it[_fk]))
+@@ fork 1913-1913 | nb 2145-2151
+
++     # Neutral-mass index: also reaches references measured as a different adduct of the same molecule
++     # (e.g. a [M-H2O+H]+ or [M+NH4]+ query against an [M+H]+ reference). Cosine and peak bars unchanged.
++     NM_MATCH = bool(globals().get('APEX_NM_MATCH', True))
++     nm_vals = np.array([float(r[6]) if r[6] is not None and np.isfinite(float(r[6])) else -1.0 for r in sorted_refs])
++     nm_order = np.argsort(nm_vals, kind='stable')
++     nm_sorted = nm_vals[nm_order]
+@@ fork 1938-1938 | nb 2176-2224
+
++     # Band 2: a weaker external match goes to rank 2; rank 1 is never changed by this band.
++     TAU2 = float(globals().get('APEX_TAU2', 0.65))
++     # Fragment-aware rank 1 (APEX_FRAG): precursor ion removed before a second cosine.
++     FRAG_ON = bool(globals().get('APEX_FRAG', False))
++     PREC_CUT = 1.6      # Da below the precursor m/z (ms_entropy precursor-removal default)
++     FRAG_TAU = 0.70     # fragment-only cosine needed for a rank-1 promotion
++     FRAG_K = 3          # matched fragments needed (the precursor no longer counts)
++     frag_demoted = 0
++     dedup_removed = 0
++     apex_hits = {}
++     _mk = {}
++     def metric_key(smi):
++         if smi not in _mk:
++             try:
++                 from rdkit import Chem, RDLogger
++                 from rdkit.Chem.MolStandardize import rdMolStandardize
++                 if 'taut' not in _mk:
++                     RDLogger.DisableLog('rdApp.*')
++                     _mk['taut'] = rdMolStandardize.TautomerEnumerator()
++                 m = Chem.MolFromSmiles(smi)
++                 if m is None:
++                     _mk[smi] = None
++                 else:
++                     Chem.RemoveStereochemistry(m)
++                     _mk[smi] = Chem.MolToInchiKey(_mk['taut'].Canonicalize(m))[:14] or None
++             except Exception:
++                 _mk[smi] = None
++         return _mk[smi]
++     def dedupe(lst):
++         seen, out = set(), []
++         for x in lst:
++             k = metric_key(x) or ('smiles:' + x)
++             if k in seen:
++                 continue
++             seen.add(k)
++             out.append(x)
++         return out
++     _k14 = {}
++     def key14(smi):
++         if smi not in _k14:
+@@ fork 1959-1959 | nb 2245-2246
+
++             best_r1 = (-1.0, -1.0, None)  # (fragment-only cosine, full cosine, smi) of pairs passing both bars
+@@ fork 1967-1967 | nb 2254-2262
+
++                 cand_idx = list(range(idx_lo, idx_hi))
++                 if NM_MATCH:
++                     q_nm = float(q['nm'])
++                     ntol = q_nm * 10e-6 + 0.002
++                     a = np.searchsorted(nm_sorted, q_nm - ntol, 'left')
++                     b = np.searchsorted(nm_sorted, q_nm + ntol, 'right')
++                     seen_idx = set(cand_idx)
++                     cand_idx += [int(j) for j in nm_order[a:b] if int(j) not in seen_idx]
+@@ fork 1968-1969 | nb 2263-2264
+-                 for ri in range(idx_lo, idx_hi):
++                 for ri in cand_idx:
+@@ fork 1975-1975 | nb 2270-2275
+
++                     if FRAG_ON and n_matched >= K_PEAKS and cos >= TAU:
++                         _keep = ref[2] < ref[1] - PREC_CUT
++                         fcos, fn = calc_cosine(q['fmz'], q['fit'], ref[2][_keep], ref[3][_keep])
++                         if fn >= FRAG_K and fcos >= FRAG_TAU and (fcos, cos) > best_r1[:2]:
++                             best_r1 = (fcos, cos, ref[5])
+@@ fork 1977-1978 | nb 2277-2285
+-             if match_smi is not None and best_cos >= TAU:
++             _r1_ok = match_smi is not None and best_cos >= TAU
++             if FRAG_ON and _r1_ok:
++                 if best_r1[2] is not None:
++                     match_smi = best_r1[2]
++                 else:
++                     _r1_ok = False      # strong full match, weak fragments: band 2 below places it at rank 2
++                     frag_demoted += 1
++             if _r1_ok:
+@@ fork 1979-1979 | nb 2286-2287
+
++                 apex_hits[mid] = match_smi
+@@ fork 1985-1985 | nb 2293-2308
+
++             elif match_smi is not None and best_cos >= TAU2 and len(smis) >= 2:
++                 mk = key14(match_smi)
++                 keys = [key14(x) for x in smis]
++                 if mk is not None and mk not in keys[:2]:
++                     if mk in keys:
++                         rest = [x for x, k in zip(smis[1:], keys[1:]) if k != mk]
++                         new_smis = [smis[0], smis[keys.index(mk)]] + rest
++                     else:
++                         new_smis = ([smis[0], match_smi] + smis[1:])[:25]
++                     band2_count += 1
++ 
++             if FRAG_ON and new_smis != smis:
++                 _n0 = len(new_smis)
++                 new_smis = dedupe(new_smis)
++                 dedup_removed += _n0 - len(new_smis)
+@@ fork 1988-1988 | nb 2311-2312
+
++             apex_hits.pop(mid, None)
+@@ fork 2000-2000 | nb 2324-2329
+
++     _final = dict(zip(res_df['molecule_id'].astype(str), res_df['smiles'].astype(str)))
++     apex_hits = {m: s for m, s in apex_hits.items() if _final.get(m, '').split(';')[0] == s}
++     with open(_hits_path + '.tmp', 'w') as f:
++         json.dump(apex_hits, f)
++     os.replace(_hits_path + '.tmp', _hits_path)
+@@ fork 2002-2003 | nb 2331-2334
+-     audit = dict(molecules=len(sub), hits=hits_count, promoted=promoted_count, elapsed_s=elapsed)
++     audit = dict(molecules=len(sub), hits=hits_count, promoted=promoted_count, band2_rank2=band2_count, tau2=TAU2,
++                  nm_match=NM_MATCH, frag_on=FRAG_ON, frag_demoted=frag_demoted, dedup_removed=dedup_removed,
++                  hits_exported=len(apex_hits), elapsed_s=elapsed)
+@@ fork 2007-2008 | nb 2338-2341
+-           f'{promoted_count} Rank-1 promotions applied in {elapsed}s.')
++           f'{promoted_count} Rank-1 promotions, {band2_count} band-2 rank-2 placements (TAU2={TAU2}), '
++           f'neutral-mass matching {NM_MATCH}, fragment-aware {FRAG_ON} ({frag_demoted} strong matches sent to rank 2, '
++           f'{dedup_removed} duplicate identities removed), in {elapsed}s.')

@@ -1,0 +1,305 @@
+@@ fork 50-50 | nb 50-66
+
++ 
++ #  v15 additions
++ # Every v14 code cell runs byte for byte. v15 adds three fixes that only act where a guess or a promotion is provably
++ # inconsistent with the measured spectra, plus answer snapshots and a final safety net.
++ # Domain fixes (each one only touches lists where a structure is provably inconsistent with the measured spectra)
++ FULL_ADDUCT_MASS = True       # the v8 mass table also covers [M-H2O+H]+, [M-2H2O+H]+ and [M-H2O-H]- (exact shifts)
++ EXTLIB_MASS_CHECK = True      # library rank-1 promotion only when the reference structure's neutral mass fits the query
++ EXTLIB_CROSS_ADDUCT = False   # also look up non-protonated queries at their [M+H]+/[M-H]- m/z (off: more promotions lost before)
++ FINISH = True                 # lossless finishing: metric-key dedup, unparseable / mass-impossible removal, tail refill
++ V15_MASS_PPM, V15_MASS_DA = 50.0, 0.005   # "impossible" = outside 50 ppm + 5 mDa of every spectrum's neutral mass (timsTOF: ~5 ppm)
++ 
++ # Neutral-mass shifts for all ten test adducts: neutral = precursor_mz - shift (H+ 1.007276, H2O 18.010565)
++ V15_ADDUCT_SHIFT = {
++     '[M+H]+': 1.007276, '[M-H]-': -1.007276, '[M+Na]+': 22.989218, '[M+NH4]+': 18.033823, '[M+K]+': 38.963158,
++     '[M+CH2O2-H]-': 44.998201, '[M+Cl]-': 34.969402,
++     '[M-H2O+H]+': 1.007276 - 18.010565, '[M-2H2O+H]+': 1.007276 - 2 * 18.010565, '[M-H2O-H]-': -1.007276 - 18.010565}
+@@ fork 161-166 | nb 177-181
+- # House style for our own figures (engine/33_style.py at repo commit 4ebb73e9, without its ink and grid
+- # colours, so the upstream tiles and tables keep theirs). A later cell imports another `apply`; ours stays as style_apply.
+- ACCENT = "#d9480f"      # the one colour that means "this is the point"
+- SECOND = "#1c7ed6"      # used only when two things must be told apart
+- PALETTE = [ACCENT, SECOND, "#495057", "#adb5bd", "#2b8a3e", "#862e9c"]
++ #  v15  answer snapshots and an asset preflight
++ SNAP_DIR = ROOT / 'v15_snapshots'
++ SNAP_DIR.mkdir(exist_ok=True)
++ SNAPS = []      # (tag, path) in chain order; the finishing cell refills from them and the safety net falls back to them
+@@ fork 168-182 | nb 183-194
+- def apply() -> None:
+-     """Set matplotlib defaults. Safe to call more than once."""
+-     import matplotlib as mpl
+-     mpl.rcParams.update({
+-         "figure.figsize": (9, 4.6), "figure.dpi": 110, "savefig.dpi": 160,
+-         "figure.facecolor": "white", "axes.facecolor": "white",
+-         "font.size": 11, "axes.titlesize": 13, "axes.titleweight": "semibold", "axes.titlelocation": "left",
+-         "axes.labelsize": 11, "axes.labelcolor": INK, "text.color": INK,
+-         "xtick.color": MUTED, "ytick.color": MUTED, "xtick.labelsize": 10, "ytick.labelsize": 10,
+-         "axes.edgecolor": GRID, "axes.spines.top": False, "axes.spines.right": False,
+-         "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True,
+-         "axes.prop_cycle": mpl.cycler(color=PALETTE),
+-         "lines.linewidth": 2.0, "legend.frameon": False, "legend.fontsize": 10,
+-     })
++ def snap(tag):
++     """Keep a copy of the current answer file (only once the pipeline has produced a real answer)."""
++     try:
++         src = ROOT / 'submission.csv'
++         if globals().get('PIPELINE_DONE') and src.is_file():
++             dst = SNAP_DIR / f'{len(SNAPS):02d}_{tag}.csv'
++             shutil.copyfile(src, dst)
++             SNAPS.append((tag, dst))
++             print(f'[snap] {tag} at {(time.time() - NB_T0) / 3600:.2f} h', flush=True)
++     except Exception as exc:
++         print('[snap] failed:', repr(exc)[:200])
+@@ fork 184-188 | nb 196-216
+- def label_point(ax, x, y, text: str, color: str = ACCENT) -> None:
+-     """Print the number that matters on the chart, next to the point it describes."""
+-     ax.annotate(text, (x, y), xytext=(6, 6), textcoords="offset points", color=color,
+-                 fontsize=11, fontweight="semibold")
++ def _v15_preflight():
++     """Which attached assets the v14 layers will find (a missing one switches that layer off, as in v14)."""
++     need = [('base: competition test.parquet', 'test.parquet', None),
++             ('0.495 extlib: casmi26-extlib-gnps-full', 'ext_meta.parquet', None),
++             ('0.495 FR 3-25: casmi26-fr3to25-clean', 'fr_model.pt', None)]
++     wanted, found = {n for _, n, _ in need}, {}
++     for dirpath, _dirs, files in os.walk(INPUT):     # one walk over every attached input
++         for n in wanted.intersection(files):
++             found.setdefault(n, []).append(Path(dirpath) / n)
++     rows = []
++     for label, name, sibling in need:
++         hits = [p for p in found.get(name, []) if sibling is None or (p.parent / sibling).exists()]
++         rows.append((label, 'found' if hits else 'MISSING', str(hits[0].parent)[:90] if hits else ''))
++     width = max(len(r[0]) for r in rows)
++     for r in rows:
++         print(f'  {r[0]:<{width}}  {r[1]:<8} {r[2]}')
++     missing = [r[0] for r in rows if r[1] == 'MISSING']
++     if missing:
++         print('PREFLIGHT: missing assets switch these layers off ->', '; '.join(missing))
++     return missing
+@@ fork 190-231 | nb 218-219
+- def first_screen(claim: str, number: str, beats: str | None = None, runtime: str | None = None,
+-                  accel: str | None = None) -> str:
+-     """The markdown every busyaprime notebook opens with. Returns it so a builder can write it into cell 0.
+- 
+-     claim   one sentence: what this notebook shows that the reader did not know
+-     number  the result, with its metric and where it was measured (public LB, CV on stated folds)
+-     beats   the public work it beats, with that work's number and a link
+-     runtime wall clock on the stated accelerator
+-     """
+-     rows = [f"| result | **{number}** |"]
+-     if beats:
+-         rows.append(f"| beats | {beats} |")
+-     if runtime:
+-         rows.append(f"| runtime | {runtime}{' on ' + accel if accel else ''} |")
+-     return f"{claim}\n\n| | |\n|---|---|\n" + "\n".join(rows) + "\n"
+- style_apply = apply
+- # <cell>
+- # The field as the Code tab showed it on 2026-10-28 07:48 UTC: every public notebook with a displayed score.
+- <LONG 21088 sha 2367493818>
+- if SHOW:
+-     import matplotlib.pyplot as plt
+-     style_apply()
+-     sc = np.array([r[0] for r in FIELD['scored']])
+-     v4g = np.array([r[3] for r in FIELD['scored']], bool)
+-     lo = 0.40
+-     fig, ax = plt.subplots(figsize=(10, 4.4))
+-     bins = np.arange(lo - 0.0005, 0.4806, 0.001)   # one bar per printed score (three decimals)
+-     ax.hist([sc[(sc >= lo) & ~v4g], sc[(sc >= lo) & v4g]], bins=bins, stacked=True, color=['#ced4da', '#495057'],
+-             label=['other notebooks', "attach Dmitrii Gluzdov's v4g assets"])
+-     top = ax.get_ylim()[1]
+-     for x, name in [(0.465, '0.465 frozen pipeline'), (0.468, '0.468 leader-safe V2'), (0.472, '0.472 two ways'), (0.477, 'this notebook 0.477')]:
+-         ours = name.startswith('this')
+-         ax.axvline(x, color=ACCENT if ours else MUTED, lw=1.4 if ours else 1.0, ls='-' if ours else ':')
+-         ax.text(x - 0.0006, top * 0.98, name, rotation=90, va='top', ha='right', fontsize=8.5,
+-                 color=ACCENT if ours else INK, bbox=dict(facecolor='white', edgecolor='none', pad=1.0, alpha=0.85))
+-     ax.set_xlim(lo, 0.48)
+-     ax.set_xlabel('public LB shown on the notebook page'); ax.set_ylabel('notebooks')
+-     ax.set_title(f"{int((sc >= 0.46).sum())} notebooks at 0.460 or more, {int(v4g[sc >= 0.46].sum())} of them on one set of assets")
+-     ax.legend(loc='upper left')
+-     print(f"{FIELD['notebooks_listed']} public notebooks, {len(sc)} with a score, {int((sc < lo).sum())} of those below {lo} not drawn")
++ V15_MISSING = _v15_preflight()
+@@ fork 688-688 | nb 676-678
+
++         if FULL_ADDUCT_MASS:   # v15: the three water-loss adducts of the test set too (same constants for the other seven)
++             _ADD.update({k: v for k, v in V15_ADDUCT_SHIFT.items() if k not in _ADD})
+@@ fork 1167-1167 | nb 1157-1159
+
++ # <cell>
++ snap('pre_network')   # v15: answer snapshot (refill pool for the finishing step, fallback for the safety net)
+@@ fork 1767-1767 | nb 1759-1761
+
++ # v15 changes (marked 'v15' below): exact neutral masses for all ten adducts; a reference is promoted only if its
++ # structure's neutral mass fits the query (50 ppm + 5 mDa); optional cross-adduct lookup (off).
+@@ fork 1819-1819 | nb 1813-1815
+
++         if adduct in V15_ADDUCT_SHIFT:   # v15: exact neutral mass for all ten test adducts (the test file names formate [M+CH2O2-H]-)
++             nm = prec - V15_ADDUCT_SHIFT[adduct]
+@@ fork 1820-1821 | nb 1816-1817
+-         queries.setdefault(mid, []).append(dict(mz=m, it=it, prec=prec, mode=mode, nm=nm))
++         queries.setdefault(mid, []).append(dict(mz=m, it=it, prec=prec, mode=mode, nm=nm, adduct=adduct))
+@@ fork 1943-1943 | nb 1939-1973
+
++     # v15: neutral-mass consistency of a reference structure (largest fragment, isotopes cleared). Unparseable -> never
++     # promoted (the metric cannot match it); charged structures -> not checked (their ion mass is not M + adduct).
++     from rdkit import Chem as _xChem, RDLogger as _xLog
++     from rdkit.Chem import Descriptors as _xDesc
++     _xLog.DisableLog('rdApp.*')
++     _xmass = {}
++     mass_rejected = set()
++ 
++     def _v15_ref_mass(smi):
++         if smi not in _xmass:
++             v = None
++             try:
++                 mol = _xChem.MolFromSmiles(smi)
++                 if mol is not None:
++                     mol = max(_xChem.GetMolFrags(mol, asMols=True), key=lambda x: x.GetNumHeavyAtoms())
++                     if any(a.GetFormalCharge() for a in mol.GetAtoms()):
++                         v = 'charged'
++                     else:
++                         for a in mol.GetAtoms():
++                             a.SetIsotope(0)
++                         v = float(_xDesc.ExactMolWt(mol))
++             except Exception:
++                 v = None
++             _xmass[smi] = v
++         return _xmass[smi]
++ 
++     def _v15_mass_ok(smi, nm):
++         v = _v15_ref_mass(smi)
++         if v is None:
++             return False
++         if v == 'charged' or nm is None or not np.isfinite(nm) or nm <= 0:
++             return True
++         return abs(v - nm) <= nm * V15_MASS_PPM * 1e-6 + V15_MASS_DA
++ 
+@@ fork 1963-1967 | nb 1993-2002
+-                 # Precursor search window: 10 ppm + 0.002 Da
+-                 tol = q_prec * 10e-6 + 0.002
+-                 idx_lo = np.searchsorted(prec_array, q_prec - tol, 'left')
+-                 idx_hi = np.searchsorted(prec_array, q_prec + tol, 'right')
++                 # Precursor search window: 10 ppm + 0.002 Da (v15: optionally also at the protonated / deprotonated m/z of a
++                 # non-protonated query, where MassBank rows are indexed)
++                 windows = [q_prec]
++                 if EXTLIB_CROSS_ADDUCT and q.get('adduct') not in ('[M+H]+', '[M-H]-') and np.isfinite(q['nm']):
++                     windows.append(q['nm'] + 1.007276 * q_mode)
++                 for w_prec in windows:
++                     tol = w_prec * 10e-6 + 0.002
++                     idx_lo = np.searchsorted(prec_array, w_prec - tol, 'left')
++                     idx_hi = np.searchsorted(prec_array, w_prec + tol, 'right')
+@@ fork 1968-1975 | nb 2003-2014
+-                 for ri in range(idx_lo, idx_hi):
+-                     ref = sorted_refs[ri]
+-                     if ref[0] != q_mode:
+-                         continue
+-                     cos, n_matched = calc_cosine(q_mz, q_it, ref[2], ref[3])
+-                     if n_matched >= K_PEAKS and cos > best_match[0]:
+-                         best_match = (cos, n_matched, ref[5])
++                     for ri in range(idx_lo, idx_hi):
++                         ref = sorted_refs[ri]
++                         if ref[0] != q_mode:
++                             continue
++                         cos, n_matched = calc_cosine(q_mz, q_it, ref[2], ref[3])
++                         if n_matched >= K_PEAKS and cos > best_match[0]:
++                             # v15: a reference whose structure cannot have the query's neutral mass can never be the answer
++                             if EXTLIB_MASS_CHECK and not _v15_mass_ok(ref[5], q['nm']):
++                                 mass_rejected.add(mid)
++                                 continue
++                             best_match = (cos, n_matched, ref[5])
+@@ fork 2002-2003 | nb 2041-2044
+-     audit = dict(molecules=len(sub), hits=hits_count, promoted=promoted_count, elapsed_s=elapsed)
++     audit = dict(molecules=len(sub), hits=hits_count, promoted=promoted_count, elapsed_s=elapsed,
++                  mass_check=bool(EXTLIB_MASS_CHECK), cross_adduct=bool(EXTLIB_CROSS_ADDUCT),
++                  molecules_with_mass_rejected_refs=len(mass_rejected))
+@@ fork 2009-2009 | nb 2050-2051
+
++ snap('pre_extlib')
+@@ fork 2016-2057 | nb 2058-2059
+- # What each layer did in this run, read from the files the stages wrote.
+- if not PIPELINE_DONE and not IS_RERUN and COMMIT_MODE == 'fast':
+-     print('Fast commit: skipping layer audit plot.')
+- elif SHOW:
+-     rep = {}
+-     for name in ('spectral_parallax_report.json', 'provenance_tournament_report.json', 'merge_report.json'):
+-         p = ROOT / name
+-         if p.is_file():
+-             try:
+-                 rep[name] = json.loads(p.read_text())
+-             except Exception as exc:  # noqa: BLE001 - a report is only shown, never used
+-                 rep[name] = {'unreadable': repr(exc)}
+-     base = pd.read_csv(BASELINE, dtype=str, keep_default_na=False) if BASELINE.is_file() else None
+-     final = pd.read_csv(ROOT / 'submission.csv', dtype=str, keep_default_na=False)
+-     layers = [('0.465 pipeline', BASELINE), ('V1, neural 0.25', VARIANTS_DIR / 'submission_V1.csv'),
+-               ('V2, ranks 2-25 at 0.50', VARIANTS_DIR / 'submission_V2.csv'),
+-               (f'{VARIANT}, ranks 2-25 at {CUSTOM["w_mid"]:.2f}', VARIANTS_DIR / f'submission_{VARIANT}.csv')]
+-     if globals().get('FRAG_ON_V2'):
+-         layers += [('submitted: CUSTOM + the fragment check\'s leader moves on the V2 order', ROOT / 'submission.csv')]
+-     elif PROVENANCE:
+-         layers += [('after the fragment check', ROOT / 'submission_physical0472_control.csv'),
+-                    ('after the provenance reranker (submitted)', ROOT / 'submission.csv')]
+-     else:
+-         layers += [('after the fragment check (submitted)' if PHYSICAL else 'submitted', ROOT / 'submission.csv')]
+-     prev, out = None, []
+-     for label, path in layers:
+-         if not path.is_file():
+-             continue
+-         f = pd.read_csv(path, dtype=str, keep_default_na=False).set_index('molecule_id').smiles
+-         if prev is not None:
+-             common = f.index.intersection(prev.index)
+-             moved = int((f[common] != prev[common]).sum())
+-             top1 = int(sum(a.split(';')[0] != b.split(';')[0] for a, b in zip(f[common], prev[common])))
+-             out.append({'layer': label, 'lists re-ordered vs previous': moved, 'rank 1 changed': top1})
+-         else:
+-             out.append({'layer': label, 'lists re-ordered vs previous': '-', 'rank 1 changed': '-'})
+-         prev = f
+-     table_html(pd.DataFrame(out).set_index('layer', drop=False), numeric=('lists re-ordered vs previous', 'rank 1 changed'))
+-     print('Commit run: the counts cover the 12 visible smoke molecules; the hidden scoring rerun is not shown to anyone.')
+-     for k, v in rep.items():
++ snap('pre_fr')   # v15: answer snapshot
+@@ fork 2403-2403 | nb 2405-2407
+
++ # <cell>
++ snap('pre_p5')   # v15: answer snapshot
+@@ fork 2753-2753 | nb 2757-3036
+
++ # ===== v15  lossless finishing: remove what can never score, refill the freed slots =====
++ # Every rule here only removes a guess that cannot be the answer under the metric, so every guess behind it moves up:
++ #   1. unparseable SMILES, or SMILES the metric's own key (stereo removed -> RDKit tautomer canonicalisation ->
++ #      InChIKey14, official RDKit) cannot be computed for -- such a guess can never match, and it is the kind of row that
++ #      can break a scorer;
++ #   2. metric duplicates: the same (heavy-atom composition, InChIKey14) as a guess above it (the external library's
++ #      rank-1 insert compares plain SMILES strings, so a stereo or tautomer copy of the inserted structure can stay below);
++ #   3. salts (multi-fragment SMILES), only when no training label has a '.': replaced by their largest fragment;
++ #   4. mass-impossible guesses: uncharged, single-fragment structures whose exact mass (isotopes cleared) is more than
++ #      V15_MASS_PPM ppm + V15_MASS_DA Da away from the neutral mass of EVERY spectrum of the molecule (the organisers
++ #      dropped spectra inconsistent with the true structure, and timsTOF precursors sit within ~5 ppm). A list where no
++ #      guess passes is left alone (it would mean our neutral mass is wrong, not the guesses).
++ # Freed slots are refilled, in this order, with guesses that pass all four rules: earlier versions of the same list
++ # (snapshots, newest first, in their own order -- e.g. guesses pushed past rank 25 by P5 or the library insert), then the
++ # scored outside candidates (best neural score first). Nothing is ever moved up past a guess that can still be right, and
++ # rank order among kept guesses is unchanged. Any error keeps the input file.
++ def _v15_finish():
++     import json
++     import time
++     from collections import Counter
++     from functools import lru_cache
++ 
++     import numpy as np
++     import pandas as pd
++     import rdkit
++     from rdkit import Chem, RDLogger
++     from rdkit.Chem import Descriptors
++     from rdkit.Chem.MolStandardize import rdMolStandardize
++     RDLogger.DisableLog('rdApp.*')
++ 
++     t0 = time.monotonic()
++     rep = dict(rdkit=rdkit.__version__, molecules=0, unparseable=0, duplicates=0, salts_replaced=0, mass_removed=0,
++                lists_mass_touched=0, lists_mass_skipped_all_bad=0, top1_changed=0, lists_changed=0, refilled=0,
++                short_before=0, short_after=0, labels_with_dot=None, timed_out=0)
++     sub_path = ROOT / 'submission.csv'
++     sub = pd.read_csv(sub_path, dtype=str, keep_default_na=False)
++     assert list(sub.columns) == ['molecule_id', 'smiles'] and sub.molecule_id.tolist() == SAMPLE_IDS
++ 
++     taut = rdMolStandardize.TautomerEnumerator()
++     largest = rdMolStandardize.LargestFragmentChooser(preferOrganic=True)

@@ -1,0 +1,179 @@
+@@ fork 18-18 | nb 18-27
+
++ 
++ #  Variant switches added on M, 2026-11-19  this notebook: NF  confidence-aware network + fragment-aware APEX
++ # APEX_FRAG: APEX rank-1 promotions also need a precursor-free fragment cosine >= 0.70 (3+ fragments); a strong
++ #            match that fails goes to rank 2 instead. False = M's APEX arithmetic exactly.
++ # NNET_CONF: APEX runs before the network; leaders of confident molecules (APEX hit, or library match >= 0.90)
++ #            are kept at rank 1 by the network and used as full-weight evidence for their neighbours.
++ #            False = M's network arithmetic exactly. Only meaningful in the notebooks where APEX precedes the network.
++ APEX_FRAG = True
++ NNET_CONF = True
+@@ fork 1168-1168 | nb 1177-1545
+
++ # ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION =====
++ # 2026-11-19 (APEX_FRAG switch, config cell): fragment-aware rank 1. A rank-1 promotion also needs a fragment-only
++ # cosine (precursor ion removed: peaks below precursor - 1.6 Da on both sides, the ms_entropy default) >= 0.70 with
++ # >= 3 matched fragments; the structure kept is the best fragment-only match. A strong full-spectrum match that fails
++ # this bar goes to rank 2 (band 2 rule), not rank 1. Changed lists are de-duplicated by the metric identity.
++ # APEX_FRAG = False keeps the original arithmetic exactly. Every run writes apex_hits.json (rank-1 hits) for the
++ # confidence-aware network (NNET_CONF).
++ # H: + neutral-mass matching across adducts (scored 0.492 alone) + band 2 at rank 2 (scored 0.492 alone)
++ # Integrates external measured MS/MS reference libraries (Takumu Hata extlib CC0 & MassBank harmonized)
++ # and heliosli's direct-hit Rank-1 promotion rule.
++ # For any test query matching an external reference spectrum (precursor <= 10 ppm, same ion mode,
++ # sqrt-intensity cosine >= 0.85, matched peaks >= 4):
++ # The verified external structure is promoted directly to Rank 1 (Class 1 queries score 1.00 MRR).
++ # When lib_max >= LIB_TAU (pipeline already has strong match), existing ranking is protected.
++ # All operations fail safe: any exception preserves the 0.480 Variant M submission.csv untouched.
++ 
++ def _apex_extlib_overlay(work='/kaggle/working', inp='/kaggle/input'):
++     import os, sys, glob, time, json, shutil, math
++     from pathlib import Path
++     import numpy as np
++     import pandas as pd
++ 
++     t0 = time.monotonic()
++     sub_path = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sub_path):
++         print('[apex-extlib] submission.csv not found; overlay skipped')
++         return
++ 
++     sub = pd.read_csv(sub_path, dtype=str, keep_default_na=False)
++     shutil.copy(sub_path, os.path.join(work, 'submission_pre_apex_extlib.csv'))
++     _hits_path = os.path.join(work, 'apex_hits.json')
++     if os.path.exists(_hits_path):
++         os.remove(_hits_path)
++ 
++     # Locate test.parquet
++     test_paths = sorted(glob.glob(inp + '/**/test.parquet', recursive=True),
++                        key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
++     if not test_paths:
++         print('[apex-extlib] test.parquet not found; overlay skipped')
++         return
+@@ fork 1197-1198 | nb 1574-1575
+- _NNET_LIB_K = 5          # fixed nodes kept per query
++ _NNET_LIB_K = 10         # ours (this notebook): 10 known-structure nodes per query (was 5)
+@@ fork 1206-1206 | nb 1583-1591
+
++ # 2026-11-19 confidence-aware network (NNET_CONF switch in the config cell; off = original arithmetic exactly).
++ # A molecule is CONFIDENT when its current leader is an APEX external-library hit (apex_hits.json, APEX now runs
++ # before this cell) or its pipeline library match is >= _NNET_CONF_LIB_TAU (the gate every other rank-1 layer uses).
++ # (1) a confident molecule keeps its leader at rank 1 (ranks 2-25 are still re-ordered);
++ # (2) as a neighbour, a confident molecule gives its leader as evidence with full weight instead of its top 5
++ #     at 1/rank, so library identifications propagate to spectrally similar test molecules.
++ _NNET_CONF = bool(globals().get("NNET_CONF", False))
++ _NNET_CONF_LIB_TAU = 0.90
+@@ fork 1591-1592 | nb 1976-1977
+-                        deltas=None, mass_on=False):
++                        deltas=None, mass_on=False, fixed=None):
+@@ fork 1613-1614 | nb 1998-2002
+-             top = evidence_lists.get(neighbour, [])[:5]
++             if fixed and neighbour in fixed:
++                 top = [fixed[neighbour]]          # confident neighbour: its leader, full weight
++             else:
++                 top = evidence_lists.get(neighbour, [])[:5]
+@@ fork 1638-1640 | nb 2026-2029
+- def rerank_net(lists, graph, lam=0.35, steps=1, deadline=None, lib_edges=None, structures=None, deltas=None, mass_on=False):
+-     kw = dict(lib_edges=lib_edges, structures=structures, deltas=deltas, mass_on=mass_on)
++ def rerank_net(lists, graph, lam=0.35, steps=1, deadline=None, lib_edges=None, structures=None, deltas=None, mass_on=False,
++                fixed=None):
++     kw = dict(lib_edges=lib_edges, structures=structures, deltas=deltas, mass_on=mass_on, fixed=fixed)
+@@ fork 1659-1659 | nb 2048-2088
+
++ 
++ 
++ def confident_leaders(work, lists, lib_tau=_NNET_CONF_LIB_TAU):
++     """{molecule_id: current leader} for confident molecules: APEX hit whose structure still leads, or pipeline
++     library match >= lib_tau. Missing files simply contribute nothing."""
++     import json
++     from pathlib import Path
++     fixed, info = {}, dict(conf_apex=0, conf_lib=0)
++     p = Path(work) / "apex_hits.json"
++     if p.is_file():
++         hits = json.loads(p.read_text())
++         for mid, smi in hits.items():
++             if mid in lists and lists[mid] and lists[mid][0] == smi:
++                 fixed[mid] = smi
++                 info["conf_apex"] += 1
++     else:
++         info["conf_apex_file"] = "absent"
++     ev = Path(work) / "frozen_candidate_evidence.parquet"
++     if ev.is_file():
++         import pandas as pd
++         lib = pd.read_parquet(ev, columns=["molecule_id", "library_max"])
++         lib = lib.groupby(lib["molecule_id"].astype(str)).library_max.max()
++         for mid, v in lib.items():
++             if mid in lists and lists[mid] and float(v) >= lib_tau and mid not in fixed:
++                 fixed[mid] = lists[mid][0]
++                 info["conf_lib"] += 1
++     else:
++         info["conf_lib_file"] = "absent"
++     info["confident"] = len(fixed)
++     return fixed, info
++ 
++ 
++ def protect_leaders(lists, output, fixed):
++     """Put each confident molecule's input leader back at rank 1; the rest keeps the output order."""
++     out, restored = dict(output), 0
++     for mid, lead in fixed.items():
++         if mid in out and out[mid] and out[mid][0] != lead and lead in out[mid]:
++             out[mid] = [lead] + [x for x in out[mid] if x != lead]
++             restored += 1
++     return out, restored
+@@ fork 1708-1709 | nb 2137-2142
+-             output = rerank_net(lists, graph, lam, steps, deadline, lib_edges, structures, deltas, mass_on)
++             fixed = {}
++             if _NNET_CONF:
++                 fixed, conf_info = confident_leaders(work, lists)
++                 audit.update(conf_info)
++             output = rerank_net(lists, graph, lam, steps, deadline, lib_edges, structures, deltas, mass_on, fixed=fixed)
+@@ fork 1710-1711 | nb 2143-2144
+-                 base_output = rerank_net(lists, graph, lam, 1, deadline)
++                 base_output = rerank_net(lists, graph, lam, 1, deadline, fixed=fixed)
+@@ fork 1714-1714 | nb 2147-2150
+
++             if fixed:
++                 output, restored = protect_leaders(lists, output, fixed)
++                 audit.update(conf_restored=restored)
+@@ fork 1765-2015 | nb 2201-2201
+- # <cell>
+- # ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION =====
+- # Integrates external measured MS/MS reference libraries (Takumu Hata extlib CC0 & MassBank harmonized)
+- # and heliosli's direct-hit Rank-1 promotion rule.
+- # For any test query matching an external reference spectrum (precursor <= 10 ppm, same ion mode,
+- # sqrt-intensity cosine >= 0.85, matched peaks >= 4):
+- # The verified external structure is promoted directly to Rank 1 (Class 1 queries score 1.00 MRR).
+- # When lib_max >= LIB_TAU (pipeline already has strong match), existing ranking is protected.
+- # All operations fail safe: any exception preserves the 0.480 Variant M submission.csv untouched.
+- 
+- def _apex_extlib_overlay(work='/kaggle/working', inp='/kaggle/input'):
+-     import os, sys, glob, time, json, shutil, math
+-     from pathlib import Path
+-     import numpy as np
+-     import pandas as pd
+- 
+-     t0 = time.monotonic()
+-     sub_path = os.path.join(work, 'submission.csv')
+-     if not os.path.exists(sub_path):
+-         print('[apex-extlib] submission.csv not found; overlay skipped')
+-         return
+- 
+-     sub = pd.read_csv(sub_path, dtype=str, keep_default_na=False)
+-     shutil.copy(sub_path, os.path.join(work, 'submission_pre_apex_extlib.csv'))
+- 
+-     # Locate test.parquet
+-     test_paths = sorted(glob.glob(inp + '/**/test.parquet', recursive=True),
+-                        key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
+-     if not test_paths:
+-         print('[apex-extlib] test.parquet not found; overlay skipped')
+-         return
+-     te = pd.read_parquet(test_paths[0])
+- 
+-     # Pre-parse query spectra
+-     queries = {}
+-     for r in te.itertuples(index=False):
+-         mid = str(r.molecule_id)
+-         m = np.asarray(r.ms2_mzs, dtype=np.float64)
+-         it = np.asarray(r.ms2_normalized_intensities, dtype=np.float64)
+-         prec = float(r.precursor_mz)

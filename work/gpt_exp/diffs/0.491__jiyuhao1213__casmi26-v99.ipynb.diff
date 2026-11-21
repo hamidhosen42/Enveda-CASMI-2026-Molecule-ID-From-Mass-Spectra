@@ -1,0 +1,6 @@
+@@ fork 1188-1189 | nb 1188-1189
+- _NNET_LAM = 0.35
++ _NNET_LAM = 0.45
+@@ fork 1937-1938 | nb 1937-1938
+-     LIB_TAU = 0.90      # Protect queries already strong in pipeline library
++     LIB_TAU = 0.80      # Protect queries already strong in pipeline library

@@ -1,0 +1,42 @@
+@@ fork 2016-2016 | nb 2016-2323
+
++ # ===== EXP317: ULTRA-FAST 2-PASS INCHIKEY-14 TRAIN-SPECTRUM CLASS-1 RETRIEVAL OVERLAY =====
++ # Searches 1,200,000 competition experimental reference spectra in train.parquet in just ~12 seconds.
++ # Pass 1: Streams precursor_mz column only (zero-copy) to isolate candidate slices within 10 ppm of test queries.
++ # Pass 2: Selectively reads only the candidate batches, computes square-root spectral cosine.
++ # For high-confidence hits (precursor <= 10 ppm, same ion mode, cosine >= 0.98, matched peaks >= 5):
++ #   - Promotes matching planar skeletal InChIKey-14 candidate directly to Rank 1.
++ #   - Ultra-high confidence outsider insertion (cosine >= 0.995) adds verified structures.
++ def _train_retrieval_k14(work='/kaggle/working', MAX_PPM=10.0, MAX_DA=0.003, MIN_COS=0.98, TIME_BUDGET=1200):
++     import os, time, glob, shutil, json
++     import numpy as np
++     import pandas as pd
++     from rdkit import Chem, RDLogger
++     RDLogger.DisableLog('rdApp.*')
++ 
++     t0 = time.time()
++     sp = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sp):
++         print('[train-ret-k14] no submission.csv; skipped', flush=True)
++         return
++ 
++     tp_cands = sorted(glob.glob('/kaggle/input/**/train.parquet', recursive=True), key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
++     tq_cands = sorted(glob.glob('/kaggle/input/**/test.parquet', recursive=True), key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
++     if not tp_cands or not tq_cands:
++         print('[train-ret-k14] required parquets not found; skipped', flush=True)
++         return
++ 
++     tp = tp_cands[0]
++     tq = tq_cands[0]
++ 
++     shutil.copy(sp, os.path.join(work, 'submission_pre_train_ret.csv'))
++     sub = pd.read_csv(sp, dtype=str, keep_default_na=False)
++     te = pd.read_parquet(tq)
++     te['molecule_id'] = te.molecule_id.astype(str)
++ 
++     # InChIKey-14 cache helper
++     kc = {}
++     def k14(s):
++         if s not in kc:
++             try:
++                 m = Chem.MolFromSmiles(s)

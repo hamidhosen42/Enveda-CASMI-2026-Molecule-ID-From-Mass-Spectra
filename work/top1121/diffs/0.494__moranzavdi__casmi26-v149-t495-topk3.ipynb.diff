@@ -1,0 +1,3 @@
+@@ fork 1613-1614 | nb 1613-1614
+-             top = evidence_lists.get(neighbour, [])[:5]
++             top = evidence_lists.get(neighbour, [])[:3]

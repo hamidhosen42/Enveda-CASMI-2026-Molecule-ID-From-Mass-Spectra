@@ -1,0 +1,84 @@
+@@ fork 0-0 | nb 0-160
+
++ #  Figure: what this notebook adds and what we measured (matplotlib only; every number below is a real result)
++ def _casmi_headline():
++     import base64, io
++     import numpy as np
++     import matplotlib.pyplot as plt
++     from matplotlib.patches import FancyBboxPatch, Rectangle
++ 
++     SURFACE, INK, INK2, MUTED, GRID, AXIS = '#fcfcfb', '#0b0b0b', '#52514e', '#898781', '#e1e0d9', '#c3c2b7'
++     BLUE, BLUE_DARK, BLUE_TINT, GRAY, GRAY_DARK = '#2a78d6', '#1c5cab', '#dbe9fb', '#b9b8b0', '#6f6e69'
++ <LONG 35917 sha b0bc4c4520>
++     plt.rcParams.update({'font.family': 'DejaVu Sans', 'axes.titlelocation': 'left'})
++     fig = plt.figure(figsize=(16, 12.4), facecolor=SURFACE)
++ 
++     def head(x, y, title, sub=None):
++         fig.text(x, y, title, fontsize=14.5, fontweight='bold', color=INK)
++         if sub:
++             fig.text(x, y - 0.024, sub, fontsize=10.8, color=INK2, va='top', linespacing=1.4)
++ 
++     def clean(ax, keep=('bottom',)):
++         ax.set_facecolor(SURFACE)
++         for s in ('top', 'right', 'left', 'bottom'):
++             ax.spines[s].set_visible(s in keep)
++             ax.spines[s].set_color(AXIS)
++         ax.tick_params(length=0, colors=INK2, labelsize=10)
++ 
++     fig.text(0.03, 0.968, 'Enveda CASMI 2026  one structure, one molecule', fontsize=22, fontweight='bold', color=INK)
++     fig.text(0.03, 0.940, 'The public 0.495 stack plus our UNIQ overlay scores 0.495 on the public board. Below: every arm we ran on that stack, '
++              'the UNIQ rule on a real isomer pair,\nand three statistics of the hidden test that we read back through the score.',
++              fontsize=12, color=INK2, va='top', linespacing=1.45)
++ 
++     #  A: every arm on the 0.495 stack
++     head(0.03, 0.865, 'A  Every arm on the public 0.495 stack', 'public leaderboard, MRR@25  grey = public code run unchanged  blue = ours')
++     arms = [('taeyangg4 0.495 stack, run verbatim', 0.495, 0), ('+ UNIQ  (this notebook)', 0.495, 2),
++             ('+ k3rn3l v606 LOTUS final layer', 0.495, 0), ('+ LOTUS final layer + UNIQ', 0.495, 1),
++             ('+ POOL-GEN: 1 product at rank 3', 0.494, 1), ('+ POOL-GEN: 3 products at ranks 3-5', 0.492, 1),
++             ('+ POOL-GEN: rank 2 if 3+ parents, 4 more', 0.493, 1)]
++     ax = fig.add_axes([0.255, 0.53, 0.245, 0.275])
++     clean(ax)
++     y = np.arange(len(arms))[::-1].astype(float)
++     ax.axvspan(0.493, 0.497, color=GRID, alpha=0.55, lw=0, zorder=0)
+@@ fork 2753-2753 | nb 2913-3526
+
++ _UNIQ_NOTEBOOK = True
++ """UNIQ: one structure, one molecule (test-set uniqueness overlay).
++ 
++ Idea. Every molecule_id of the test set is a different structure (one InChIKey first block per molecule, as in the
++ training libraries built by the same hosts). The pipeline ranks each molecule on its own, and the neighbour network even
++ pulls similar molecules towards the same answer, so the same structure X can end up as rank 1 of several test molecules.
++ At most one of them can be right.
++ 
++ Rule. For a structure X that is rank 1 of two or more molecules ("claimants") and has reference spectra in train.parquet:
++   e(m, X) = best cosine between a spectrum of molecule m and a reference spectrum of X with the same adduct
++             (0.01 Da bins, +-1 bin, square-root intensities, one-to-one peak matching, peaks below precursor - 1.5).
++   The claimant with the highest e keeps X (the "owner") when e_owner >= TAU_OWN.
++   Every other claimant m with e_owner - e(m, X) >= DELTA moves X from rank 1 to rank 2; its old rank 2 becomes rank 1
++   (X stays at rank 2 there as a hedge).
++ Optional exclusion below rank 1 (SINK): a structure whose owner has e_owner >= TAU_SINK is moved to the end of every other
++ molecule's list where it sits at rank 2-25 and e_owner - e(m, X) >= DELTA_SINK; the candidates below it move up one place.
++ 
++ Nothing is added or dropped: every list keeps exactly its candidates. Any error, time-out or failed check keeps the input
++ bytes. Inputs: submission.csv, test.parquet, train.parquet. Outputs: submission.csv (atomic), uniq_audit.json.
++ """
++ _UNIQ_ON = True
++ _UNIQ_TAU_OWN = 0.60       # the owner's own match must reach this
++ _UNIQ_DELTA = 0.05         # owner's lead over a claimant that has to give X up
++ _UNIQ_SINK = True          # exclusion below rank 1
++ _UNIQ_TAU_SINK = 0.85      # owner match needed before X is excluded from other lists
++ _UNIQ_DELTA_SINK = 0.10
++ _UNIQ_MIN_MATCH = 4        # matched peaks needed for a cosine to count
++ _UNIQ_MAX_REFS = 48        # reference spectra kept per (structure, adduct)
++ _UNIQ_ROUNDS = 3           # a swap can create a new duplicate: repeat
++ _UNIQ_CAP_S = 900.0
++ _UNIQ_VERSION = "1.0.0"
++ 
++ 
++ def _uniq_vec(mz, it, prec):
++     import numpy as np
++     mz = np.asarray(mz, dtype=float)
++     it = np.asarray(it, dtype=float)
++     if mz.ndim != 1 or it.ndim != 1 or len(mz) != len(it) or len(mz) == 0:
++         return None
++     keep = np.isfinite(mz) & np.isfinite(it) & (it > 0) & (mz < prec - 1.5)

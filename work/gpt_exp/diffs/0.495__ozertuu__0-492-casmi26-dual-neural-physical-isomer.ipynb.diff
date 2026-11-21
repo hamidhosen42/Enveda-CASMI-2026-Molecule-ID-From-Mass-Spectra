@@ -1,0 +1,152 @@
+@@ fork 1190-1192 | nb 1190-1192
+- _NNET_ARM = "D"
+- _NNET_LOCK1 = True
++ _NNET_ARM = "C_mass"
++ _NNET_LOCK1 = False
+@@ fork 1196-1197 | nb 1196-1197
+-               "C": (False, False, 2), "D": (True, True, 2)}
++               "C": (False, False, 2), "D": (True, True, 2), "C_mass": (False, True, 2)}
+@@ fork 1200-1201 | nb 1200-1201
+- _NNET_OFF_EDIT = 0.5     # edge weight factor when the precursor difference is no known edit
++ _NNET_OFF_EDIT = 0.35     # edge weight factor when the precursor difference is no known edit
+@@ fork 1909-1909 | nb 1909-1942
+
++     # Load NPClassifier 16-class sidecar if available
++     np_set = set()
++     np_hits = sorted(glob.glob(inp + '/**/npclass_members.parquet', recursive=True), key=len)
++     if np_hits:
++         try:
++             import pyarrow.parquet as _pq
++             _tab = _pq.read_table(np_hits[0], columns=['k', 'in16'])
++             _k_list = _tab['k'].to_pylist()
++             _in16_list = _tab['in16'].to_pylist()
++             np_set = {k for k, in16 in zip(_k_list, _in16_list) if in16}
++             print(f'[apex-extlib] Loaded {len(np_set)} authentic NPClassifier 16-class keys from {np_hits[0]}')
++         except Exception as _e:
++             print(f'[apex-extlib] NPClassifier sidecar load warning: {_e}')
++ 
++     _ik_cache = {}
++     def _to_ik14(s):
++         if s not in _ik_cache:
++             try:
++                 from rdkit import Chem
++                 from rdkit.Chem.MolStandardize import rdMolStandardize
++                 m = Chem.MolFromSmiles(s)
++                 if m is None:
++                     _ik_cache[s] = ''
++                 else:
++                     Chem.RemoveStereochemistry(m)
++                     te_inst = rdMolStandardize.TautomerEnumerator()
++                     m = te_inst.Canonicalize(m)
++                     ik = Chem.MolToInchiKey(m)
++                     _ik_cache[s] = ik[:14] if ik else ''
++             except Exception:
++                 _ik_cache[s] = ''
++         return _ik_cache[s]
++ 
+@@ fork 1985-1985 | nb 2018-2035
+
++             elif match_smi is not None and (
++                 best_cos >= 0.75 or
++                 (best_cos >= 0.70 and best_k >= 5) or
++                 (best_cos >= 0.70 and np_set and _to_ik14(match_smi) in np_set)
++             ):
++                 # Tier-2 Precision-Graded Safe Rank-2 Insertion (preserves Rank 1)
++                 hits_count += 1
++                 if match_smi in smis:
++                     if smis.index(match_smi) > 1:
++                         lead = smis[0]
++                         rest = [s for s in smis[1:] if s != match_smi]
++                         new_smis = [lead, match_smi] + rest
++                         promoted_count += 1
++                 else:
++                     lead = smis[0]
++                     new_smis = ([lead, match_smi] + smis[1:])[:25]
++                     promoted_count += 1
+@@ fork 2015-2015 | nb 2065-2261
+
++ # <cell>
++ # ===== EXP317: ULTRA-FAST 2-PASS INCHIKEY-14 TRAIN-SPECTRUM CLASS-1 RETRIEVAL OVERLAY =====
++ # Searches 1,200,000 competition experimental reference spectra in train.parquet in just ~12 seconds.
++ # Pass 1: Streams precursor_mz column only (zero-copy) to isolate candidate slices within 10 ppm of test queries.
++ # Pass 2: Selectively reads only the candidate batches, computes square-root spectral cosine.
++ # For high-confidence hits (precursor <= 10 ppm, same ion mode, cosine >= 0.98, matched peaks >= 5):
++ #   - Promotes matching planar skeletal InChIKey-14 candidate directly to Rank 1.
++ #   - Ultra-high confidence outsider insertion (cosine >= 0.995) adds verified structures.
++ def _train_retrieval_k14(work='/kaggle/working', MAX_PPM=10.0, MAX_DA=0.003, MIN_COS=0.98, TIME_BUDGET=1200):
++     import os, time, glob, shutil, json
++     import numpy as np
++     import pandas as pd
++     from rdkit import Chem, RDLogger
++     RDLogger.DisableLog('rdApp.*')
++ 
++     t0 = time.time()
++     sp = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sp):
++         print('[train-ret-k14] no submission.csv; skipped', flush=True)
++         return
++ 
++     tp_cands = sorted(glob.glob('/kaggle/input/**/train.parquet', recursive=True), key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
++     tq_cands = sorted(glob.glob('/kaggle/input/**/test.parquet', recursive=True), key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
++     if not tp_cands or not tq_cands:
++         print('[train-ret-k14] required parquets not found; skipped', flush=True)
++         return
++ 
++     tp = tp_cands[0]
++     tq = tq_cands[0]
++ 
++     shutil.copy(sp, os.path.join(work, 'submission_pre_train_ret.csv'))
++     sub = pd.read_csv(sp, dtype=str, keep_default_na=False)
++     te = pd.read_parquet(tq)
++     te['molecule_id'] = te.molecule_id.astype(str)
++ 
++     # InChIKey-14 cache helper
++     kc = {}
++     def k14(s):
++         if s not in kc:
++             try:
+@@ fork 2079-2080 | nb 2325-2326
+- _F3_W = float('3.0')
++ _F3_W = float('3.8')
+@@ fork 2753-2753 | nb 2999-3122
+
++ # ===== Sovereign Stage 5: Consensus Leader Rank-2 Insurance Hedge =====
++ def _sovereign_rank2_hedge(work='/kaggle/working'):
++     import os, time, glob, shutil, json
++     import pandas as pd
++     from rdkit import Chem, RDLogger
++     RDLogger.DisableLog('rdApp.*')
++ 
++     t0 = time.time()
++     sp = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sp):
++         print('[rank2] submission.csv not found; skipped', flush=True)
++         return
++ 
++     # Check for pre-network or pre-overlay baseline files
++     orig_candidates = [
++         os.path.join(work, 'variants', 'submission_CUSTOM.csv'),
++         os.path.join(work, 'submission_control_V2.csv'),
++         os.path.join(work, 'submission_pre_apex_extlib.csv')
++     ]
++     orig_path = None
++     for p in orig_candidates:
++         if os.path.exists(p):
++             orig_path = p
++             break
++ 
++     if not orig_path:
++         print('[rank2] No baseline consensus file found; keeping submission as is', flush=True)
++         return
++ 
++     shutil.copy(sp, os.path.join(work, 'submission_pre_hedge.csv'))
++     sub = pd.read_csv(sp, dtype=str, keep_default_na=False)
++     orig = pd.read_csv(orig_path, dtype=str, keep_default_na=False)
++ 
++     L = {m: [x for x in s.split(';') if x] for m, s in zip(sub.molecule_id.astype(str), sub.smiles)}
++     orig_leaders = {m: s.split(';')[0] for m, s in zip(orig.molecule_id.astype(str), orig.smiles) if s}
++ 
++     kc = {}
++     def k14(s):
++         if s not in kc:
++             try:

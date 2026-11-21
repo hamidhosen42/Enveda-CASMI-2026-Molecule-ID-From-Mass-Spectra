@@ -1,0 +1,5 @@
+@@ fork 1197-1199 | nb 1197-1199
+- _NNET_LIB_K = 5          # fixed nodes kept per query
+- _NNET_LIB_M = 100        # exact checks per query and adduct after the prefilter
++ _NNET_LIB_K = 10         # ours (this notebook): 10 known-structure nodes per query (was 5)
++ _NNET_LIB_M = 200        # ours (this notebook): 200 exact checks per query and adduct (was 100)

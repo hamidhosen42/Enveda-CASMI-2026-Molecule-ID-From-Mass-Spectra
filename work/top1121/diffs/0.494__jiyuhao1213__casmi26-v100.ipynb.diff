@@ -1,0 +1,8 @@
+@@ fork 1190-1192 | nb 1190-1192
+- _NNET_ARM = "D"
+- _NNET_LOCK1 = True
++ _NNET_ARM = "base"
++ _NNET_LOCK1 = False
+@@ fork 1937-1938 | nb 1937-1938
+-     LIB_TAU = 0.90      # Protect queries already strong in pipeline library
++     LIB_TAU = 0.80      # Protect queries already strong in pipeline library

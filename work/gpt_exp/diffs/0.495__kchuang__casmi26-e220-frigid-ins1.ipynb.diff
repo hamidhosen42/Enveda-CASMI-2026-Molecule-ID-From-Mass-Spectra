@@ -1,0 +1,42 @@
+@@ fork 2753-2753 | nb 2753-2886
+
++ #  E220  FRIGID de-novo candidate insertion (rank 1 locked)
++ # Appended after the P5 tail cell.  Reads the ranked submission the pipeline just
++ # wrote and, per positive-mode molecule, inserts up to E220_N de-novo candidates
++ # directly below rank 1 when
++ #   (a) the candidate's RDKit formula equals rank 1's formula,
++ #   (b) Tanimoto(candidate Morgan FP, MIST predicted FP) >= E220_TAN_MIN,
++ #   (c) its InChIKey-14 is not already present in the leading E220_NOVEL_TOP rows.
++ # Rank 1 is never moved; any exception restores the parent bytes.
++ import csv, glob, hashlib, json, os, traceback
++ from pathlib import Path
++ 
++ E220_N = 2
++ E220_TAN_MIN = 0.6
++ E220_NOVEL_TOP = 5
++ E220_TAG = "e220-frigid-v1"
++ 
++ 
++ def _e220_table():
++     hits = sorted(glob.glob("/kaggle/input/**/frigid_candidates.parquet", recursive=True))
++     return hits[0] if hits else None
++ 
++ 
++ def _e220_ik(smi):
++     try:
++         m = _e220_Chem.MolFromSmiles(smi)
++         if m is None:
++             return None
++         return _e220_Chem.MolToInchiKey(m)[:14]
++     except Exception:
++         return None
++ 
++ 
++ def _e220_formula(smi):
++     try:
++         m = _e220_Chem.MolFromSmiles(smi)
++         return None if m is None else _e220_rdMol.CalcMolFormula(m)
++     except Exception:
++         return None
++ 
++ 

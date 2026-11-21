@@ -1,0 +1,678 @@
+@@ fork 0-1 | nb 0-2333
+- #  Configuration
++ # CODE CELL 01  Deep EDA
++ from pathlib import Path
++ from collections import Counter, defaultdict
++ from html import escape
++ import gc, math, re, warnings
++ import numpy as np
++ import pandas as pd
++ import plotly.express as px
++ import plotly.graph_objects as go
++ from plotly.subplots import make_subplots
++ from IPython.display import HTML, display
++ import matplotlib.pyplot as plt
++ from matplotlib.ticker import MaxNLocator
++ from math import ceil
++ 
++ try:
++     import pyarrow as pa
++     import pyarrow.parquet as pq
++ except ImportError as exc:
++     raise RuntimeError('Reading train.parquet requires pyarrow') from exc
++ 
++ SHOW_INTERACTIVE_PLOTLY = False  # Static PNG charts survive Kaggle Save Version.
++ 
++ SEED = 26
++ RNG = np.random.default_rng(SEED)
++ META_SAMPLE_PER_ROW_GROUP = 1100     # sampled per row group; not a probability-weighted estimate of the full population
++ SPECTRAL_ROW_GROUPS = 5             # diagnostic sample containing complete peak arrays
++ SPECTRAL_RANDOM_PER_GROUP = 450
++ SPECTRAL_HEAD_PER_GROUP = 140
++ MAX_MOLS_FOR_RDKIT = 3000
++ MZ_TOL_DA = 0.02                     # illustrative absolute mass tolerance; not a universally valid threshold
++ 
++ INK, MUTED, TEAL, BLUE, CORAL, GOLD = '#EAF4FF','#AFC2D8','#57D8C9','#80B5F9','#FF9C8F','#F6CE8F'
++ px.defaults.template = 'plotly_dark'
++ px.defaults.color_discrete_sequence = [TEAL,BLUE,CORAL,GOLD,'#8C6BC0','#47A3B4','#99A3AC']
++ 
++ def style(fig,title,subtitle='',height=435):
++     fig.update_layout(title={'text':title + (f'<br><sup>{subtitle}</sup>' if subtitle else ''), 'x':0.02},
++         font=dict(family='Arial, sans-serif',color=INK,size=13),paper_bgcolor='#0F192C',plot_bgcolor='#13233B',
++         height=height,margin=dict(l=62,r=25,t=90,b=66),hoverlabel=dict(bgcolor='#182A44',font=dict(color='#EDF8FF')),legend_title_text='')
+@@ fork 2-8 | nb 2334-2334
+- #   V0  baseline 0.465 answers, no neural term
+- #   V1  public 0.466 recipe: neural reciprocal-rank fusion, weight 0.25 everywhere
+- #   V2  leader-safe consensus: rank 1 as V1, ranks 2-25 at neural weight 0.50   (upstream default)
+- #   V3  V2 + tail rescue: outside candidates may take the last 3 places by neural score
+- #   V4  bold consensus: rank 1 as V1, ranks 2-25 at neural weight 1.00
+- #   'CUSTOM' uses the verified 0.477 optimal weights (w_top=0.25, w_mid=0.75, rescue=0)
+
+@@ fork 10-16 | nb 2336-2342
+- RRF_OFFSET = 3.0              # k in 1/(k + rank), as in the public recipe
+- COMMIT_MODE = 'fast'         # 'smoke': commit run validates 12 visible molecules and asserts all stages;
+-                               #          the scoring rerun on hidden test executes in full
+- OUTSIDERS_PER_MOLECULE = 20   # candidate pool for the tail rescue (V3, or CUSTOM with rescue > 0)
+- TIME_GUARD_HOURS = 7.5        # optional stages are skipped once the session has run this long
+- QUIET_LOGS = True             # one line per pipeline stage here; full logs stay in /kaggle/working/*.log
++ RRF_OFFSET = 3.0
++ COMMIT_MODE = 'fast'
++ 
++ OUTSIDERS_PER_MOLECULE = 20
++ TIME_GUARD_HOURS = 7.5
++ QUIET_LOGS = True
+@@ fork 19-20 | nb 2345-2345
+- # Physical switches the fragment check; PROVENANCE the provenance reranker; neural model: Saner Turhaner v1
+
+@@ fork 22-24 | nb 2347-2347
+- # Variant M: fragment check reads variants/submission_V2.csv;
+- # merge cell keeps its rank-1 moves unblocked on the CUSTOM order
+
+@@ fork 25-26 | nb 2348-2348
+- # InChIKey-14 deduplication: removes redundant stereoisomers within candidate pool
+
+@@ fork 28-32 | nb 2350-2350
+- #  Final layer (baidalinadilzhan)
+- # Documentation-prior weights on ranks 2-25 (MID: 0.10 / 0.05 / 0.02), spectral-library bonus only for molecules whose
+- # best library match reaches LIB_HIT_GATE, the pipeline's leader pinned at rank 2 after a fragment-check leader move,
+- # metric-exact deduplication (the scorer's own key) and empty slots filled with scored outside candidates.
+
+@@ fork 37-39 | nb 2355-2356
+- #  v8 (romanrozen)
+- V8 = 'MASS'                   # 'MASS' | 'RR' | 'BOTH' | 'BASE' (the Version 22 rule exactly)
++ V8 = 'MASS'
+@@ fork 40-40 | nb 2357-2358
+
++ 
+@@ fork 42-45 | nb 2360-2365
+- MASS_CENTER, MASS_FREE, MASS_FULL, MASS_W = -1.5, 3.0, 8.0, 0.15   # ppm of (exact - neutral)/neutral; above NP_W 0.12
+- MASS_LEAD_OFF, MASS_LIB_TAU = 5.0, 0.9                              # rank-1 rule: leader beyond 5 ppm, library < 0.9
+- RR8_ALPHA = 1.0               # weight of the reranker against the list's own order (z-scores)
++ 
++ MASS_CENTER, MASS_FREE, MASS_FULL, MASS_W = -1.5, 3.0, 8.0, 0.15
++ MASS_LEAD_OFF, MASS_LIB_TAU = 5.0, 0.9
++ 
++ RR8_ALPHA = 1.0
+@@ fork 47-48 | nb 2367-2368
+- RR8_LIMIT_SECONDS = 9 * 3600 - 1800   # never start a step past 8.5 h of session time
++ RR8_LIMIT_SECONDS = 9 * 3600 - 1800
+@@ fork 49-50 | nb 2369-2371
+- MASS_PEN, MASS_PPM = {}, {}   # filled by the v8 mass cell: {molecule_id: {smiles: penalty <= 0}}, {..: {smiles: ppm}}
++ 
++ MASS_PEN, MASS_PPM = {}, {}
+@@ fork 51-52 | nb 2372-2374
+- #  Session: paths, run mode, design tokens and small display helpers
++ # CODE CELL 02  Molecular ranking
++ 
+@@ fork 65-66 | nb 2387-2388
+- # Design tokens: chart ink and a fixed categorical order (identity never follows rank).
++ 
+@@ fork 138-139 | nb 2460-2461
+- # Run mode: the commit run sees the visible format example; the scoring rerun sees the hidden test.
++ 
+@@ fork 149-150 | nb 2471-2472
+- SHOW = not IS_RERUN                      # figures are drawn for readers; the scoring rerun skips them
++ SHOW = not IS_RERUN
+@@ fork 161-166 | nb 2483-2484
+- # House style for our own figures (engine/33_style.py at repo commit 4ebb73e9, without its ink and grid
+- # colours, so the upstream tiles and tables keep theirs). A later cell imports another `apply`; ours stays as style_apply.
+- ACCENT = "#d9480f"      # the one colour that means "this is the point"
+- SECOND = "#1c7ed6"      # used only when two things must be told apart
+- PALETTE = [ACCENT, SECOND, "#495057", "#adb5bd", "#2b8a3e", "#862e9c"]
++ # CODE CELL 03  Molecular ranking
+@@ fork 168-182 | nb 2486-2486
+- def apply() -> None:
+-     """Set matplotlib defaults. Safe to call more than once."""
+-     import matplotlib as mpl
+-     mpl.rcParams.update({
+-         "figure.figsize": (9, 4.6), "figure.dpi": 110, "savefig.dpi": 160,
+-         "figure.facecolor": "white", "axes.facecolor": "white",
+-         "font.size": 11, "axes.titlesize": 13, "axes.titleweight": "semibold", "axes.titlelocation": "left",
+-         "axes.labelsize": 11, "axes.labelcolor": INK, "text.color": INK,
+-         "xtick.color": MUTED, "ytick.color": MUTED, "xtick.labelsize": 10, "ytick.labelsize": 10,
+-         "axes.edgecolor": GRID, "axes.spines.top": False, "axes.spines.right": False,
+-         "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True,
+-         "axes.prop_cycle": mpl.cycler(color=PALETTE),
+-         "lines.linewidth": 2.0, "legend.frameon": False, "legend.fontsize": 10,
+-     })
+
+@@ fork 183-235 | nb 2487-2487
+- 
+- def label_point(ax, x, y, text: str, color: str = ACCENT) -> None:
+-     """Print the number that matters on the chart, next to the point it describes."""
+-     ax.annotate(text, (x, y), xytext=(6, 6), textcoords="offset points", color=color,
+-                 fontsize=11, fontweight="semibold")
+- 
+- 
+- def first_screen(claim: str, number: str, beats: str | None = None, runtime: str | None = None,
+-                  accel: str | None = None) -> str:
+-     """The markdown every busyaprime notebook opens with. Returns it so a builder can write it into cell 0.
+- 
+-     claim   one sentence: what this notebook shows that the reader did not know
+-     number  the result, with its metric and where it was measured (public LB, CV on stated folds)
+-     beats   the public work it beats, with that work's number and a link
+-     runtime wall clock on the stated accelerator
+-     """
+-     rows = [f"| result | **{number}** |"]
+-     if beats:
+-         rows.append(f"| beats | {beats} |")
+-     if runtime:
+-         rows.append(f"| runtime | {runtime}{' on ' + accel if accel else ''} |")
+-     return f"{claim}\n\n| | |\n|---|---|\n" + "\n".join(rows) + "\n"
+- style_apply = apply
+- # <cell>
+- # The field as the Code tab showed it on 2026-10-28 07:48 UTC: every public notebook with a displayed score.
+- <LONG 21088 sha 2367493818>
+- if SHOW:
+-     import matplotlib.pyplot as plt
+-     style_apply()
+-     sc = np.array([r[0] for r in FIELD['scored']])
+-     v4g = np.array([r[3] for r in FIELD['scored']], bool)
+-     lo = 0.40
+-     fig, ax = plt.subplots(figsize=(10, 4.4))
+-     bins = np.arange(lo - 0.0005, 0.4806, 0.001)   # one bar per printed score (three decimals)
+-     ax.hist([sc[(sc >= lo) & ~v4g], sc[(sc >= lo) & v4g]], bins=bins, stacked=True, color=['#ced4da', '#495057'],
+-             label=['other notebooks', "attach Dmitrii Gluzdov's v4g assets"])
+-     top = ax.get_ylim()[1]
+-     for x, name in [(0.465, '0.465 frozen pipeline'), (0.468, '0.468 leader-safe V2'), (0.472, '0.472 two ways'), (0.477, 'this notebook 0.477')]:
+-         ours = name.startswith('this')
+-         ax.axvline(x, color=ACCENT if ours else MUTED, lw=1.4 if ours else 1.0, ls='-' if ours else ':')
+
+@@ fork 261-262 | nb 2513-3779
+- <LONG 498323 sha a849f7296c>
++ import base64, zlib
++ 
++ FROZEN_ZLIB_B64 = (
++     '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'
+@@ fork 264-265 | nb 3781-3783
+- #  Stage machinery: process runner, compact trace, and the four stage functions
++ # CODE CELL 04  Molecular ranking
++ 
+@@ fork 267-269 | nb 3785-3787
+- STAGES = []           # (stage, seconds, status) for the run summary
+- STAGE_MARKS = {}      # stage -> [(frozen cell, START/DONE, seconds since stage start)]
++ STAGES = []
++ STAGE_MARKS = {}
+@@ fork 436-437 | nb 3954-3955
+-         with contextlib.redirect_stdout(io.StringIO()):      # the public helper prints its own report
++         with contextlib.redirect_stdout(io.StringIO()):
+@@ fork 520-520 | nb 4038-4039
+
++ # CODE CELL 05  Molecular ranking
+@@ fork 529-529 | nb 4048-4049
+
++ # CODE CELL 06  Molecular ranking
+@@ fork 531-532 | nb 4051-4052
+- # ---- private-model swap: use our own longer-trained spectrum model ----
++ 
+@@ fork 616-616 | nb 4136-4137
+
++ # CODE CELL 07  Molecular ranking
+@@ fork 644-644 | nb 4165-4166
+
++ # CODE CELL 08  Molecular ranking
+@@ fork 652-652 | nb 4174-4175
+
++ # CODE CELL 09  Molecular ranking
+@@ fork 677-678 | nb 4200-4202
+- #  v8  mass prior table (MASS_PEN / MASS_PPM; empty when off)
++ # CODE CELL 10  Molecular ranking
++ 
+@@ fork 685-686 | nb 4209-4210
+-         # neutral mass from the competition's own precursor m/z and adduct, with the constants the band was measured with
++ 
+@@ fork 725-725 | nb 4249-4250
+
++ # CODE CELL 11  Molecular ranking
+@@ fork 726-727 | nb 4251-4252
+- #  Variant M: rank 1 from fragment check on V2, ranks 2-25 from CUSTOM + DocPrior + In-Pool Dedup
++ 
+@@ fork 767-770 | nb 4292-4295
+-         # Variant M Leader Rule (Strictly Locked Rank 1):
+-         # If the fragment check on V2 identified a superior physical bond cleavage leader (p[0] != v[0]):
+-         # Place p[0] at Rank 1, followed by the high-resolution CUSTOM order.
++ 
++ 
++ 
+@@ fork 781-782 | nb 4306-4307
+-         # Re-rank Ranks 225 by Documentation Prior + Spectral Library + Natural Product Bonus
++ 
+@@ fork 796-797 | nb 4321-4322
+-             _v8_pen = MASS_PEN.get(str(mid), {})   # v8: 0.0 for every candidate when the mass prior is off
++             _v8_pen = MASS_PEN.get(str(mid), {})
+@@ fork 808-809 | nb 4333-4334
+- # ---- run (everything above is definitions) ----
++ 
+@@ fork 876-878 | nb 4401-4403
+-     # Load documentation prior and candidate evidence
+-     # Pre-index LOTUS natural product candidates for vacant-slot backfill
++ 
++ 
+@@ fork 921-922 | nb 4446-4447
+-     # In-Pool InChIKey14 Skeletal Deduplication
++ 
+@@ fork 928-929 | nb 4453-4454
+-         # 1. Primary order (Variant M merged + DocPrior reordered ranks 2-25)
++ 
+@@ fork 937-938 | nb 4462-4463
+-         # 2. In-pool backfill strictly from c and v (no outside distractors)
++ 
+@@ fork 950-951 | nb 4475-4476
+-         # 2b. Empty slots: scored outside candidates with a new metric identity, best neural score first
++ 
+@@ fork 964-965 | nb 4489-4490
+-         # 2c. LOTUS Natural Product Backfill: fill vacant slots from mass-matched natural products
++ 
+@@ fork 978-979 | nb 4503-4504
+-         # 3. Fallback fill if still < 25
++ 
+@@ fork 1046-1047 | nb 4571-4573
+- #  v8  mass rank-1 rule + learned isomer reranker (romanrozen), guarded and checked
++ # CODE CELL 12  Molecular ranking
++ 
+@@ fork 1077-1078 | nb 4603-4604
+- # 1) mass rank-1 rule
++ 
+@@ fork 1108-1109 | nb 4634-4635
+- # 2) learned isomer reranker
++ 
+@@ fork 1168-1206 | nb 4694-4873
+- _NNET_NOTEBOOK = True
+- """N-1c lambda 0.35 neighbour network with structure switches and a rank-1 lock (H-A-152 s2).
+- Purpose: rerank candidates with molecular-network neighbour evidence; optional switches
+-   lib  (A) fixed known-structure nodes from competition train.parquet,
+-   mass (B) mass-difference (edit) plausibility weight on edges,
+-   steps(C) two-step propagation (neighbours' step-1 reranked top-5 as evidence),
+-   lock1    keep the plain N-1c (all switches off) leader at rank 1; the arm only reorders ranks 2-25
+-            (an arm leader that differs goes to rank 2, the rest shift down).
+- With every switch off the arithmetic is the n1c035_cell_v1 cell's (base gate). Copy of n035net_cell_v1.py 1.0.0
+- plus lock_rank1 and the lock1 argument of run() (= n035netL1_cell_v1.py L1-1.0.0, evaluated in H-A-152 s2), and here
+- (kernel version) a batched load_library (two passes, groups reduced as soon as their rows are read; same library arrays as
+- the one-shot 1.0.0 loader, peak RAM about 46 GB -> a few GB), a memory guard (_NNET_MIN_FREE_GB available RAM) in the
+- library stage and a 1800 s budget. Ranking functions are unchanged.
+- Usage: import definitions for CPU replays; notebook calls run() after PIPELINE_DONE.
+- Inputs: submission.csv; competition test.parquet (+ train.parquet when lib is on).
+- Outputs: atomic submission.csv when changed; n035net_audit.json; pre-change copy. Any error, timeout or memory guard keeps
+- the input bytes.
+- Version: L1-1.1.0 (2026-11-17)
+- """
+- _NNET_ON = True
+- _NNET_LAM = 0.35
+- _NNET_CAP_S = 1800.0
+- _NNET_ARM = "D"
+- _NNET_LOCK1 = True
+- _NNET_VERSION = "L1-1.1.0"
+- _NNET_LIB_BATCH = 65536  # parquet rows per peak batch of the library build
+- _NNET_MIN_FREE_GB = 2.0  # memory guard: the library stage stops (input bytes kept) below this much available RAM
+- _NNET_ARMS = {"base": (False, False, 1), "A": (True, False, 1), "B": (False, True, 1),
+-               "C": (False, False, 2), "D": (True, True, 2)}
+- _NNET_LIB_K = 5          # fixed nodes kept per query
+- _NNET_LIB_M = 100        # exact checks per query and adduct after the prefilter
+- _NNET_LIB_ROWS = 8       # train rows merged per (inchikey14, adduct)
+- _NNET_OFF_EDIT = 0.5     # edge weight factor when the precursor difference is no known edit
+- # H-A-135 s1 edit masses (v4b transforms + common natural-product edits), Da
+- _NNET_EDITS = (2.01565, 14.01565, 15.0109, 15.99491, 18.01056, 28.0313, 30.01056, 31.98983, 33.96103,
+-                42.01056, 43.98983, 68.0626, 79.95681, 86.00039, 104.02621, 132.04226, 146.03678,
+-                146.05791, 152.01096, 162.03169, 162.05282, 176.03209, 176.04734)
+- _NNET_ADDUCTS = ("[M+H]+", "[M-H]-")
++ 
++ # CODE CELL 12A  Molecular network N-1c
++ # Test-spectrum molecular network reranking, before APEX overlay.
++ 
++ def _n1c(work='/kaggle/working', inp='/kaggle/input', LAM=0.25, TAU=0.6):
++     import glob, os, shutil, time, numpy as np, pandas as pd
++ 
++     t0 = time.time()
++     sp = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sp):
++         print('[n1c] no submission.csv')
++         return
++ 
++     shutil.copy(sp, os.path.join(work, 'submission_pre_n1c.csv'))
++     tp = sorted(
++         glob.glob(inp + '/**/test.parquet', recursive=True),
++         key=lambda p: ('mass-spectra' not in p.lower(), len(p))
++     )
++     te = pd.read_parquet(tp[0])
++     sub = pd.read_csv(sp, dtype=str, keep_default_na=False)
++ 
++     L = {
++         m: [x for x in s.split(';') if x]
++         for m, s in zip(sub.molecule_id.astype(str), sub.smiles)
++     }
++ 
++     from rdkit import Chem, DataStructs
++     from rdkit.Chem import rdFingerprintGenerator
++ 
++     gen = rdFingerprintGenerator.GetMorganGenerator(
++         radius=2, fpSize=2048
++     )
++     fpc = {}
++ 
++     def fp(s):
++         if s not in fpc:
++             m = Chem.MolFromSmiles(s)
++             fpc[s] = gen.GetFingerprint(m) if m is not None else None
++         return fpc[s]
++ 
+@@ fork 1208-1765 | nb 4875-4881
+- def _nnet_timecheck(deadline):
+-     import time
+-     if deadline is not None and time.monotonic() >= deadline:
+-         raise TimeoutError("NNET time budget exhausted")
+- 
+- 
+- def _nnet_memcheck(where):
+-     try:
+-         import psutil
+-         free = psutil.virtual_memory().available / 2 ** 30
+-     except Exception:
+-         return
+-     if free < _NNET_MIN_FREE_GB:
+-         raise MemoryError("NNET memory guard: %.2f GB available at %s" % (free, where))
+- 
+- 
+- # ---- unchanged N-1c pieces (same arithmetic as n1c035_cell_v1) ----
+- def build_spectra(test, allowed, deadline=None):
+-     import numpy as np
+-     import pandas as pd
+-     required = {"molecule_id", "adduct", "precursor_mz", "ms2_mzs", "ms2_normalized_intensities"}
+-     if not required.issubset(test.columns):
+-         raise ValueError("missing spectrum columns")
+-     table = test.copy()
+-     table["_n035_id"] = table["molecule_id"].astype(str)
+-     spectra = {}
+-     for (mid, adduct), group in table.groupby(["_n035_id", "adduct"]):
+-         _nnet_timecheck(deadline)
+-         if mid not in allowed or str(adduct) not in ("[M+H]+", "[M-H]-"):
+-             continue
+-         prec = float(np.median(pd.to_numeric(group["precursor_mz"], errors="coerce")))
+-         if not np.isfinite(prec):
+-             raise ValueError("invalid precursor")
+-         mass_rows, intensity_rows = [], []
+-         for masses, weights in zip(group["ms2_mzs"], group["ms2_normalized_intensities"]):
+-             masses, weights = np.asarray(masses, dtype=float), np.asarray(weights, dtype=float)
+-             if masses.ndim != 1 or weights.ndim != 1 or len(masses) != len(weights):
+-                 raise ValueError("invalid peak dimensions")
+-             if not np.all(np.isfinite(masses)) or not np.all(np.isfinite(weights)) or np.any(weights < 0):
+-                 raise ValueError("invalid peak values")
++ try:
++     _n1c(LAM=0.35, TAU=0.6)
++ except Exception:
++     import traceback
++     traceback.print_exc()
++     print('[n1c] FAILED -> submission unchanged')
+@@ fork 1766-1774 | nb 4882-4883
+- # ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION =====
+- # Integrates external measured MS/MS reference libraries (Takumu Hata extlib CC0 & MassBank harmonized)
+- # and heliosli's direct-hit Rank-1 promotion rule.
+- # For any test query matching an external reference spectrum (precursor <= 10 ppm, same ion mode,
+- # sqrt-intensity cosine >= 0.85, matched peaks >= 4):
+- # The verified external structure is promoted directly to Rank 1 (Class 1 queries score 1.00 MRR).
+- # When lib_max >= LIB_TAU (pipeline already has strong match), existing ranking is protected.
+- # All operations fail safe: any exception preserves the 0.480 Variant M submission.csv untouched.
++ # CODE CELL 13  Molecular ranking
+@@ fork 1790-1791 | nb 4899-4900
+-     # Locate test.parquet
++ 
+@@ fork 1798-1799 | nb 4907-4908
+-     # Pre-parse query spectra
++ 
+@@ fork 1813-1814 | nb 4922-4923
+-         # Calculate approximate neutral mass
++ 
+@@ fork 1822-1823 | nb 4931-4932
+-     # Read existing pipeline library confidence
++ 
+@@ fork 1832-1834 | nb 4941-4941
+-     # Find external library sources
+-     refs = []  # list of tuples: (mode, prec, mz_arr, it_arr, key, smiles, neutral_mass)
+
+@@ fork 1835-1836 | nb 4942-4945
+-     # Check Source A: Takumu Hata extlib (ext_meta.parquet + ext_mz.npy / ext_in.npy)
++     refs = []
++ 
++ 
+@@ fork 1849-1850 | nb 4958-4959
+-             # Filter non-empty masses if available
++ 
+@@ fork 1876-1877 | nb 4985-4986
+-     # Check Source B: MassBank harmonized spectra.parquet
++ 
+@@ fork 1909-1910 | nb 5018-5019
+-     # Sort references by precursor mass for fast binary search
++ 
+@@ fork 1935-1938 | nb 5044-5047
+-     TAU = 0.80          # Minimum cosine similarity for direct Rank-1 hit
+-     K_PEAKS = 4         # Minimum matching peaks
+-     LIB_TAU = 0.90      # Protect queries already strong in pipeline library
++     TAU = 0.80
++     K_PEAKS = 4
++     LIB_TAU = 0.90
+@@ fork 1948-1949 | nb 5057-5058
+-             # If the pipeline already matched this molecule with high confidence, protect it
++ 
+@@ fork 1958-1959 | nb 5067-5068
+-             best_match = (0.0, 0, None)  # (cosine, n_peaks, smi)
++             best_match = (0.0, 0, None)
+@@ fork 1963-1964 | nb 5072-5073
+-                 # Precursor search window: 10 ppm + 0.002 Da
++ 
+@@ fork 1996-1997 | nb 5105-5106
+-     # Atomically save updated submission
++ 
+@@ fork 2015-2015 | nb 5124-5129
+
++ 
++ 
++ 
++ 
++ 
+@@ fork 2016-2017 | nb 5130-5132
+- # What each layer did in this run, read from the files the stages wrote.
++ # CODE CELL 14  Molecular ranking
++ 
+@@ fork 2026-2027 | nb 5141-5142
+-             except Exception as exc:  # noqa: BLE001 - a report is only shown, never used
++             except Exception as exc:
+@@ fork 2058-2077 | nb 5173-5174
+- #  H-A-111 s2c follow-up: FR 3-25 rerank, own weights (W = 3.0): learned fragment re-ranker on ranks 3-25 only, ranks 1-2 locked
+- # Appended after the parent's last cell by scripts/build_fr325_clean_v1.py (cell template fr3to25_cell_clean_v1.py 1.0.0).
+- # Same scoring as scripts/fr2to25_cell_v3.py 3.0.0 (the W 3.0 FR 2-25 kernel casmi26-487-fr2to25own-w300): FRNet fragment
+- # re-ranker (architecture model.py and features fragfeat.py of the public FR code, unchanged) with weight files trained by
+- # our own code (fr_train_clean_v1.py, shipped with the weights) on the competition train set (spectra and true structures;
+- # negatives also from public structure databases); every file is SHA-256 pinned. Features once per list, every model scores the same batch (one model: raw
+- # logits). The only change from the v3 cell: ranks 1 AND 2 are locked; per list the score is z-scored over the WHOLE list
+- # (ranks 1..n, as in v3) and ranks 3..n are re-ordered by key = -rank + W * z (stable, unscored -> z 0); no slot rule is
+- # needed because rank 3 is the best rank a moved candidate can reach. No candidate is added or dropped, and any problem
+- # keeps the parent's list: per molecule on a scoring error, for the whole file on a load/self-test/check failure. CPU
+- # fp32. In a fast commit (no pipeline answer) the cell only loads, self-tests and times a short dry run; submission.csv is
+- # left byte-identical. Names use the prefix _f3_ so the cell never collides with a FR 2-25 cell.
+- import csv as _f3_csv, glob as _f3_glob, hashlib as _f3_hashlib, importlib.util as _f3_ilu, json as _f3_json
+- import math as _f3_math, os as _f3_os, shutil as _f3_shutil, sys as _f3_sys, tempfile as _f3_tempfile, time as _f3_time
+- import traceback as _f3_tb
+- from collections import Counter as _F3_Counter
+- from pathlib import Path as _F3_Path
+- import numpy as _f3_np
+- import pandas as _f3_pd
++ # CODE CELL 15  Molecular ranking
+@@ fork 2078-2201 | nb 5175-5192
+- _F3_VERSION = '1.0.0'
+- _F3_W = float('3.0')
+- _F3_MAX_W = max(1.0, _F3_W)     # W is used as given (H-A-111 s2c measured W above the author's 1.0 clamp locally)
+- _F3_KEEP = 2                    # parent ranks 1 and 2 never move
+- _F3_MIN_PEAKS = 3               # merged peaks needed before FR may reorder
+- _F3_MAX_CAND = 25
+- _F3_BUDGET_S = 2400.0           # scoring stops after this many seconds; later molecules keep the parent list
+- _F3_DATASET_SLUG = 'casmi26-fr3to25-clean'
+- _F3_PIN = {'fragfeat.py': '7b54023d89617fafebbd052e500dba30a7825d8e6893e8bf6567fe11ab7f8ecf',
+-            'model.py': 'b6276a285903181455df40bfe1215788f31f3ed6466066152efa68d2f21f596d'}
+- _F3_MODELS = (('fr_model.pt', '4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df'),)
+- 
+- 
+- def _f3_sha(path):
+-     h = _f3_hashlib.sha256()
+-     with open(path, 'rb') as f:
+-         for b in iter(lambda: f.read(8 << 20), b''):
+-             h.update(b)
+-     return h.hexdigest()
+- 
+- 
+- def _f3_find_assets(inp):
+-     """Folder under /kaggle/input holding the pinned code files and every pinned model file (our private dataset)."""
+-     inp = _F3_Path(inp)
+-     first = _F3_MODELS[0][0]
+-     fixed = [inp / 'datasets/taeyangg4' / _F3_DATASET_SLUG, inp / _F3_DATASET_SLUG]
+-     cands = [p for p in fixed if (p / first).is_file()]
+-     cands += sorted(_F3_Path(p).parent for p in _f3_glob.glob(str(inp / '**' / first), recursive=True))
+-     need = list(_F3_PIN.items()) + [tuple(x) for x in _F3_MODELS]
+-     for d in cands:
+-         if all((d / n).is_file() and _f3_sha(d / n) == s for n, s in need):
+-             return d
+-     raise FileNotFoundError('fr3to25: no input folder with the pinned fragfeat.py, model.py and model files')
+- 
+- 
+- def _f3_load(asset_dir, device='cpu'):
+-     """Import the pinned modules from a private temp copy (numba cache stays out of /kaggle/working) and load every
+-     pinned checkpoint with torch.load(weights_only=True)."""
+-     import torch
+-     code = _F3_Path(_f3_tempfile.mkdtemp(prefix='fr3to25_code_'))
++ from pathlib import Path as _DV_Path
++ import pandas as _DV_pd
++ import json as _DV_json
++ _DV_sub = _DV_Path('/kaggle/working/submission.csv')
++ assert _DV_sub.is_file(), 'submission.csv not found; run Part II first'
++ _DV_df = _DV_pd.read_csv(_DV_sub, dtype=str, keep_default_na=False)
++ assert list(_DV_df.columns)==['molecule_id','smiles'], list(_DV_df.columns)
++ assert _DV_df.molecule_id.is_unique
++ assert _DV_df.molecule_id.tolist()==SAMPLE_IDS, 'Unexpected molecule order in sample_submission'
++ _DV_lists=_DV_df.smiles.str.split(';')
++ assert _DV_lists.map(lambda a: 1<=len(a)<=25 and all(a) and len(set(a))==len(a)).all()
++ print('OK: submission.csv; molecules:', len(_DV_df),
++       '; rank list min/median/max:', _DV_lists.map(len).min(),
++       int(_DV_lists.map(len).median()), _DV_lists.map(len).max())
++ for _DV_name in ['merge_report.json','v8_report.json','apex_extlib_audit.json']:
++     _DV_p = _DV_sub.parent / _DV_name
++     if _DV_p.is_file():
+@@ fork 2202-2403 | nb 5193-5197
+-             feats.append(ff.featurize(spec, qtab, s) if isinstance(s, str) and s else None)
+-         except Exception:
+-             feats.append(None)
+-             errs += 1
+-     pos = [i for i, f in enumerate(feats) if f is not None]
+-     if not pos:
+-         return out, npk, errs
+-     with torch.no_grad():
+-         b = _f3_batch(feats, device)
+-         for k, net in enumerate(nets):
+-             logits = net(b).float().cpu().numpy()
+-             for i, v in zip(pos, logits):
+-                 out[k][i] = float(v) if _f3_math.isfinite(float(v)) else float('nan')
+-     return out, npk, errs
+- 
+- 
+- def _f3_z(scores):
+-     """Within-list z of the finite scores (population std; std < 1e-8 -> 0); NaN stays NaN."""
+-     sc = _f3_np.array([float(s) for s in scores], dtype=_f3_np.float64)
+-     ok = ~_f3_np.isnan(sc)
+-     z = _f3_np.full_like(sc, _f3_np.nan)
+-     if ok.any():
+-         v = sc[ok]
+-         mu, sd = float(_f3_np.mean(v)), float(_f3_np.std(v))
+-         z[ok] = 0.0 if sd < 1e-8 else (v - mu) / sd
+-     return z
+- 
+- 
+- def _f3_ens(per_model):
+-     """Ensemble score per candidate: one model -> its raw logits (identical to the single-model cell); several models ->
+-     mean of the finite per-model within-list z values (NaN if no model scored the candidate)."""
+-     if len(per_model) == 1:
+-         return [float(x) for x in per_model[0]]
+-     zs = _f3_np.vstack([_f3_z(s) for s in per_model])
+-     ok = ~_f3_np.isnan(zs)
+-     cnt = ok.sum(0)
+-     tot = _f3_np.where(ok, zs, 0.0).sum(0)
+-     return [float(t / c) if c > 0 else float('nan') for t, c in zip(tot, cnt)]
+- 
+- 
++             _DV_r = _DV_json.loads(_DV_p.read_text())
++             print(_DV_name, _DV_json.dumps(_DV_r, ensure_ascii=False)[:600])
++         except Exception as _DV_exc:
++             print(_DV_name, 'could not read:',repr(_DV_exc))
+@@ fork 2404-2752 | nb 5198-5198
+- #  H-A-130 s5: P5 tail fix - Engine 1 parents "transformable first", new generated candidates on ranks 3-25 only
+- # Appended after the parent's last cell (FR 3-25 re-ranking) by scripts/build_p5tail_v1.py (cell version 1.0.0).
+- # The parent pipeline above runs unchanged; its final submission.csv is the parent list, and ranks 1-2 stay byte for byte.
+- # This cell reruns Engine 1 alone in its own process (scripts/p5tail_runner_v1.py, embedded below: the pinned frozen pipeline
+- # cells 2-38 without Engine 2 / PubChem / the read-only observer, then the unchanged cell 39) with one change: the analog list
+- # given to the generate step puts first the analogs whose mass gap to the query has a transform combination (H-A-130 s4 arm
+- # P5; 6 parents and the cap of 150 unchanged; the analog features are not reordered). Engine 1 rows generated from a parent
+- # outside the parent run's own six parents ("new") are inserted into the parent's final list at their tail rank = 2 + their
+- # position among the Engine 1 rows whose metric identity is not one of the final top 2 (the H-A-130 s4 tail-only rule, with
+- # the Engine 1 position used as the final position), only when that rank is <= 25 and the identity is computable and not yet
+- # in the list. The parent's guesses keep their order; the list is cut at 25.
+- # Safety: per-molecule checks (ranks 1-2 = parent bytes, parent order kept, inserted = new P5 rows, no duplicate identity), a
+- # time budget (the rerun's process group is killed at its deadline; the clock is checked again right before the file replace)
+- # and a session guard; any exception or failed check keeps the parent's submission.csv byte-identical and prints
+- # 'P5TAIL FAILED'. Fast commit (no pipeline answer): self-test, then the Engine 1 rerun on the pipeline's own 12-molecule smoke
+- # subset and a dry-run selection against the placeholder; submission.csv unchanged. Audit /kaggle/working/p5tail_audit.json.
+- # Names use the prefix _p5_.
+- import csv as _p5_csv, hashlib as _p5_hashlib, json as _p5_json, os as _p5_os, shutil as _p5_shutil, signal as _p5_signal
+- import subprocess as _p5_sp, sys as _p5_sys, time as _p5_time, traceback as _p5_tb
+- from pathlib import Path as _P5_Path
+- 
+- _P5_VERSION = '1.0.0'
+- _P5_RDKIT = '2026.03.3'         # the metric's pinned RDKit (solution key); any other version keeps the parent file
+- _P5_BUDGET_S = 5400.0           # whole step in the scoring run (rerun + merge); past it the parent file is kept
+- _P5_FAST_BUDGET_S = 1800.0      # fast commit: rerun on the smoke subset
+- _P5_SESSION_S = 8.6 * 3600      # session guard (seconds after NB_T0)
+- _P5_MERGE_S = 900.0             # kept free after the rerun's deadline for the merge and the write
+- _P5_CAP = 25
+- <LONG 8059 sha b6fbe6771c>
+- _P5_RUNNER_SHA256 = '39c0d4c0271b26c199f4831ec56921c9fbe3f609deade013d631d4ab4ed81df2'
+- _p5_ids = {}                    # stripped guess -> metric identity or None (cache)
+- 
+- 
+- def _p5_rdkit():
+-     import rdkit
+-     from rdkit import Chem, RDLogger
+-     from rdkit.Chem.MolStandardize import rdMolStandardize
+-     RDLogger.DisableLog('rdApp.*')
+-     if rdkit.__version__ != _P5_RDKIT:
+-         raise RuntimeError(f'p5tail: RDKit {rdkit.__version__} is not the metric version {_P5_RDKIT}')

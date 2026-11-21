@@ -1,0 +1,470 @@
+@@ fork 1168-1206 | nb 1168-1177
+- _NNET_NOTEBOOK = True
+- """N-1c lambda 0.35 neighbour network with structure switches and a rank-1 lock (H-A-152 s2).
+- Purpose: rerank candidates with molecular-network neighbour evidence; optional switches
+-   lib  (A) fixed known-structure nodes from competition train.parquet,
+-   mass (B) mass-difference (edit) plausibility weight on edges,
+-   steps(C) two-step propagation (neighbours' step-1 reranked top-5 as evidence),
+-   lock1    keep the plain N-1c (all switches off) leader at rank 1; the arm only reorders ranks 2-25
+-            (an arm leader that differs goes to rank 2, the rest shift down).
+- With every switch off the arithmetic is the n1c035_cell_v1 cell's (base gate). Copy of n035net_cell_v1.py 1.0.0
+- plus lock_rank1 and the lock1 argument of run() (= n035netL1_cell_v1.py L1-1.0.0, evaluated in H-A-152 s2), and here
+- (kernel version) a batched load_library (two passes, groups reduced as soon as their rows are read; same library arrays as
+- the one-shot 1.0.0 loader, peak RAM about 46 GB -> a few GB), a memory guard (_NNET_MIN_FREE_GB available RAM) in the
+- library stage and a 1800 s budget. Ranking functions are unchanged.
+- Usage: import definitions for CPU replays; notebook calls run() after PIPELINE_DONE.
+- Inputs: submission.csv; competition test.parquet (+ train.parquet when lib is on).
+- Outputs: atomic submission.csv when changed; n035net_audit.json; pre-change copy. Any error, timeout or memory guard keeps
+- the input bytes.
+- Version: L1-1.1.0 (2026-11-17)
+- """
+- _NNET_ON = True
+- _NNET_LAM = 0.35
+- _NNET_CAP_S = 1800.0
+- _NNET_ARM = "D"
+- _NNET_LOCK1 = True
+- _NNET_VERSION = "L1-1.1.0"
+- _NNET_LIB_BATCH = 65536  # parquet rows per peak batch of the library build
+- _NNET_MIN_FREE_GB = 2.0  # memory guard: the library stage stops (input bytes kept) below this much available RAM
+- _NNET_ARMS = {"base": (False, False, 1), "A": (True, False, 1), "B": (False, True, 1),
+-               "C": (False, False, 2), "D": (True, True, 2)}
+- _NNET_LIB_K = 5          # fixed nodes kept per query
+- _NNET_LIB_M = 100        # exact checks per query and adduct after the prefilter
+- _NNET_LIB_ROWS = 8       # train rows merged per (inchikey14, adduct)
+- _NNET_OFF_EDIT = 0.5     # edge weight factor when the precursor difference is no known edit
+- # H-A-135 s1 edit masses (v4b transforms + common natural-product edits), Da
+- _NNET_EDITS = (2.01565, 14.01565, 15.0109, 15.99491, 18.01056, 28.0313, 30.01056, 31.98983, 33.96103,
+-                42.01056, 43.98983, 68.0626, 79.95681, 86.00039, 104.02621, 132.04226, 146.03678,
+-                146.05791, 152.01096, 162.03169, 162.05282, 176.03209, 176.04734)
+- _NNET_ADDUCTS = ("[M+H]+", "[M-H]-")
++ # ===== Pure Protonated Multi-Hop Degree-Gated Congener Network (ROUNDS=2, LAM1=0.35, LAM2=0.20, Top-3 High Purity) =====
++ def _multihop_congener_network(work='/kaggle/working', inp='/kaggle/input', LAM1=0.35, LAM2=0.20, TAU=0.6):
++     import glob, os, shutil, time, numpy as np, pandas as pd
++     t0 = time.time()
++     sp = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sp):
++         print('[multihop-net] no submission.csv; skipped')
++         return
++     shutil.copy(sp, os.path.join(work, 'submission_pre_n1c.csv'))
+@@ fork 1207-1207 | nb 1178-1183
+
++     tp = sorted(glob.glob(inp + '/**/test.parquet', recursive=True),
++                key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
++     te = pd.read_parquet(tp[0])
++     sub = pd.read_csv(sp, dtype=str, keep_default_na=False)
++     L_orig = {m: [x for x in s.split(';') if x] for m, s in zip(sub.molecule_id.astype(str), sub.smiles)}
+@@ fork 1208-1212 | nb 1184-1193
+- def _nnet_timecheck(deadline):
+-     import time
+-     if deadline is not None and time.monotonic() >= deadline:
+-         raise TimeoutError("NNET time budget exhausted")
++     # Read pipeline library confidence
++     lib_max = {}
++     ev_path = os.path.join(work, 'frozen_candidate_evidence.parquet')
++     if os.path.exists(ev_path):
++         try:
++             ev = pd.read_parquet(ev_path, columns=['molecule_id', 'library_max'])
++             lib_max = {str(m): float(v) for m, v in ev.groupby('molecule_id', sort=False).library_max.max().items()}
++         except Exception:
++             pass
+@@ fork 1213-1593 | nb 1194-1194
+- 
+- def _nnet_memcheck(where):
+-     try:
+-         import psutil
+-         free = psutil.virtual_memory().available / 2 ** 30
+-     except Exception:
+-         return
+-     if free < _NNET_MIN_FREE_GB:
+-         raise MemoryError("NNET memory guard: %.2f GB available at %s" % (free, where))
+- 
+- 
+- # ---- unchanged N-1c pieces (same arithmetic as n1c035_cell_v1) ----
+- def build_spectra(test, allowed, deadline=None):
+-     import numpy as np
+-     import pandas as pd
+-     required = {"molecule_id", "adduct", "precursor_mz", "ms2_mzs", "ms2_normalized_intensities"}
+-     if not required.issubset(test.columns):
+-         raise ValueError("missing spectrum columns")
+-     table = test.copy()
+-     table["_n035_id"] = table["molecule_id"].astype(str)
+-     spectra = {}
+-     for (mid, adduct), group in table.groupby(["_n035_id", "adduct"]):
+-         _nnet_timecheck(deadline)
+-         if mid not in allowed or str(adduct) not in ("[M+H]+", "[M-H]-"):
+-             continue
+-         prec = float(np.median(pd.to_numeric(group["precursor_mz"], errors="coerce")))
+-         if not np.isfinite(prec):
+-             raise ValueError("invalid precursor")
+-         mass_rows, intensity_rows = [], []
+-         for masses, weights in zip(group["ms2_mzs"], group["ms2_normalized_intensities"]):
+-             masses, weights = np.asarray(masses, dtype=float), np.asarray(weights, dtype=float)
+-             if masses.ndim != 1 or weights.ndim != 1 or len(masses) != len(weights):
+-                 raise ValueError("invalid peak dimensions")
+-             if not np.all(np.isfinite(masses)) or not np.all(np.isfinite(weights)) or np.any(weights < 0):
+-                 raise ValueError("invalid peak values")
+-             mass_rows.append(masses)
+-             intensity_rows.append(weights / max(float(weights.max()) if len(weights) else 1.0, 1e-9))
+-         masses = np.concatenate(mass_rows)
+-         weights = np.concatenate(intensity_rows)
+-         keep = masses < prec - 1.5
+
+@@ fork 1595-1599 | nb 1196-1203
+-     generator = rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048)
+-     fingerprints = {}
+-     evidence_lists = lists if evidence_lists is None else evidence_lists
+-     lib_edges = lib_edges or {}
++     gen = rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048)
++     fpc = {}
++     def fp(s):
++         if s not in fpc:
++             m = Chem.MolFromSmiles(s)
++             fpc[s] = gen.GetFingerprint(m) if m is not None else None
++         return fpc[s]
+@@ fork 1600-1609 | nb 1204-1208
+-     def fingerprint(smiles):
+-         if smiles not in fingerprints:
+-             molecule = Chem.MolFromSmiles(smiles)
+-             fingerprints[smiles] = generator.GetFingerprint(molecule) if molecule is not None else None
+-         return fingerprints[smiles]
+-     result = {}
+-     for mid, candidates in lists.items():
+-         _nnet_timecheck(deadline)
+-         if (not graph.get(mid) and not lib_edges.get(mid)) or len(candidates) < 2:
++     # STRICTLY standard protonated/deprotonated adducts to preserve authentic CID fragmentation physics
++     SP = {}
++     for (m, ad), g in te.assign(_m=te.molecule_id.astype(str)).groupby(['_m', 'adduct']):
++         if str(ad) not in ('[M+H]+', '[M-H]-') or m not in L_orig:
+@@ fork 1610-1636 | nb 1209-1224
+-         scores = np.zeros(len(candidates), dtype=float)
+-         terms = []
+-         for neighbour, cosine in graph.get(mid, []):
+-             top = evidence_lists.get(neighbour, [])[:5]
+-             reciprocal = 1.0 / np.arange(1, len(top) + 1)
+-             if len(top):
+-                 reciprocal /= reciprocal.sum()
+-             weight = cosine ** 4
+-             if mass_on:
+-                 delta, pa, pb = deltas[(min(mid, neighbour), max(mid, neighbour))]
+-                 weight = weight * (1.0 if edit_plausible(delta, pa, pb) else _NNET_OFF_EDIT)
+-             terms.append((weight, [(fingerprint(smiles), w) for smiles, w in zip(top, reciprocal)]))
+-         for ik, cosine, delta, qprec, lprec in lib_edges.get(mid, []):
+-             weight = cosine ** 4
+-             if mass_on:
+-                 weight = weight * (1.0 if edit_plausible(delta, qprec, lprec) else _NNET_OFF_EDIT)
+-             terms.append((weight, [(fingerprint(structures[ik]), 1.0)]))
+-         for weight, evidence in terms:
+-             for i, smiles in enumerate(candidates):
+-                 _nnet_timecheck(deadline)
+-                 candidate = fingerprint(smiles)
+-                 if candidate is not None:
+-                     scores[i] += weight * sum(w * DataStructs.TanimotoSimilarity(candidate, other)
+-                                               for other, w in evidence if other is not None)
+-         result[mid] = scores
+-     return result
++         pr = float(np.median(pd.to_numeric(g.precursor_mz, errors='coerce')))
++         mz = np.concatenate([np.asarray(x, float) for x in g.ms2_mzs])
++         it = np.concatenate([np.asarray(x, float) / max(float(np.max(x)) if len(x) else 1.0, 1e-9) for x in g.ms2_normalized_intensities])
++         k = mz < pr - 1.5
++         mz, it = mz[k], it[k]
++         if not len(mz):
++             continue
++         kb = np.round(mz, 2)
++         u, inv = np.unique(kb, return_inverse=True)
++         w = np.zeros(len(u))
++         np.maximum.at(w, inv, it)
++         o = np.argsort(-w)[:120]
++         u, w = u[o], np.sqrt(w[o])
++         oo = np.argsort(u)
++         SP.setdefault(m, {})[str(ad)] = (u[oo], (w / max(np.linalg.norm(w), 1e-12))[oo], pr)
+@@ fork 1637-1637 | nb 1225-1242
+
++     def mcos(a, b):
++         (ma, ia_, pa), (mb, ib, pb) = a, b
++         sh = pa - pb
++         cand = []
++         for i in range(len(ma)):
++             for off in (0.0, sh):
++                 lo = np.searchsorted(mb, ma[i] - off - 0.0101)
++                 hi = np.searchsorted(mb, ma[i] - off + 0.0101, 'right')
++                 for j in range(lo, hi):
++                     cand.append((ia_[i] * ib[j], i, j))
++         cand.sort(reverse=True)
++         ui, uj, s, n = set(), set(), 0.0, 0
++         for v, i, j in cand:
++             if i in ui or j in uj:
++                 continue
++             ui.add(i); uj.add(j); s += v; n += 1
++         return s, n
+@@ fork 1638-1646 | nb 1243-1255
+- def rerank_net(lists, graph, lam=0.35, steps=1, deadline=None, lib_edges=None, structures=None, deltas=None, mass_on=False):
+-     kw = dict(lib_edges=lib_edges, structures=structures, deltas=deltas, mass_on=mass_on)
+-     scores = network_scores_net(lists, graph, deadline, None, **kw)
+-     output = rerank_lists(lists, scores, lam)
+-     for _ in range(int(steps) - 1):
+-         scores = network_scores_net(lists, graph, deadline, output, **kw)
+-         output = rerank_lists(lists, scores, lam)
+-     return output
++     K = sorted(SP)
++     E = {}
++     for x in range(len(K)):
++         for y in range(x + 1, len(K)):
++             best = None
++             for ad in set(SP[K[x]]) & set(SP[K[y]]):
++                 s, n = mcos(SP[K[x]][ad], SP[K[y]][ad])
++                 if n >= 6 and s >= TAU and (best is None or s > best):
++                     best = s
++             if best is not None:
++                 E.setdefault(K[x], []).append((K[y], best))
++                 E.setdefault(K[y], []).append((K[x], best))
+@@ fork 1647-1647 | nb 1256-1257
+
++     z = lambda v: (v - v.mean()) / (v.std() + 1e-9)
+@@ fork 1648-1659 | nb 1258-1280
+- def lock_rank1(base, arm_lists):
+-     """Keep base[mid][0] at rank 1; the arm order fills ranks 2-25 (its own leader drops to rank 2 when it differs)."""
+-     output = {}
+-     for mid, candidates in arm_lists.items():
+-         candidates = list(candidates)
+-         if sorted(base[mid]) != sorted(candidates):
+-             raise ValueError("lock: base and arm lists are not permutations")
+-         lead = base[mid][0]
+-         at = candidates.index(lead)
+-         output[mid] = [lead] + candidates[:at] + candidates[at + 1:]
+-     return output
++     # Round 1: Diffuse initial congener evidence across top-3 neighbor candidates
++     L_r1 = {}
++     for m in L_orig:
++         lst = L_orig[m][:25]
++         nb_ = E.get(m, [])
++         if nb_ and len(lst) > 1 and lib_max.get(m, 0.0) < 0.90:
++             base = -np.log(np.arange(1, len(lst) + 1))
++             N = np.zeros(len(lst))
++             for b, w in nb_:
++                 lb = L_orig.get(b, [])[:3]
++                 p = 1 / np.arange(1, len(lb) + 1)
++                 p = p / p.sum() if len(lb) else p
++                 jf = [(fp(j), pp) for j, pp in zip(lb, p)]
++                 for i, c in enumerate(lst):
++                     fi = fp(c)
++                     if fi is None:
++                         continue
++                     N[i] += (w ** 4) * sum(pp * DataStructs.TanimotoSimilarity(fi, fj) for fj, pp in jf if fj is not None)
++             o = np.argsort(-(z(base) + LAM1 * z(N)), kind='stable')
++             L_r1[m] = [lst[i] for i in o]
++         else:
++             L_r1[m] = list(lst)
+@@ fork 1660-1660 | nb 1281-1291
+
++     # Round 2: Iterative Relaxation with refined neighbor consensus & Degree Gating
++     out = []
++     nch = nt1 = gated_sovereign = 0
++     for m, s in zip(sub.molecule_id.astype(str), sub.smiles):
++         lst = L_r1[m][:25]
++         nb_ = E.get(m, [])
++         # Inviolable Class-1 Shield: Protect Rank 1 if pipeline library is highly confident
++         if lib_max.get(m, 0.0) >= 0.90:
++             out.append(';'.join(L_orig[m][:25]))
++             continue
+@@ fork 1661-1672 | nb 1292-1306
+- def library_stage(spectra, inp, deadline=None):
+-     from pathlib import Path
+-     files = sorted(Path(inp).rglob("train.parquet"),
+-                    key=lambda path: ("mass-spectra" not in str(path).lower(), len(str(path))))
+-     if not files:
+-         raise FileNotFoundError("train.parquet absent")
+-     library, structures = load_library(files[0], deadline)
+-     _nnet_memcheck("library edges")
+-     raw = library_raw_edges(spectra, library, deadline)
+-     lib_edges = select_library_edges(raw)
+-     return lib_edges, structures, dict(raw_edges=len(raw), library_entries={a: int(len(library[a]["prec"])) for a in library})
++         if nb_ and len(lst) > 1:
++             base = -np.log(np.arange(1, len(lst) + 1))
++             N2 = np.zeros(len(lst))
++             w_sum = sum(w ** 4 for _, w in nb_)
++             for b, w in nb_:
++                 lb = L_r1.get(b, [])[:3]
++                 p = 1 / np.arange(1, len(lb) + 1)
++                 p = p / p.sum() if len(lb) else p
++                 jf = [(fp(j), pp) for j, pp in zip(lb, p)]
++                 for i, c in enumerate(lst):
++                     fi = fp(c)
++                     if fi is None:
++                         continue
++                     N2[i] += (w ** 4) * sum(pp * DataStructs.TanimotoSimilarity(fi, fj) for fj, pp in jf if fj is not None)
+@@ fork 1673-1673 | nb 1307-1309
+
++             fused = z(base) + LAM2 * z(N2)
++             o = np.argsort(-fused, kind='stable')
+@@ fork 1674-1687 | nb 1310-1322
+- def run(work="/kaggle/working", inp="/kaggle/input", pipeline_done=False, enabled=True,
+-         cap_s=600.0, lam=0.35, arm="base", lock1=True):
+-     import csv, io, json, os, time, uuid
+-     from pathlib import Path
+-     started = time.monotonic()
+-     audit = dict(version=_NNET_VERSION, arm=arm, lock1=bool(lock1), lambda_value=lam, cap_s=cap_s, status="started")
+-     target = Path(work) / "submission.csv"
+-     try:
+-         lib_on, mass_on, steps = _NNET_ARMS[arm]
+-         if not enabled or lam == 0:
+-             audit["status"] = "disabled"
+-         elif not pipeline_done:
+-             audit["status"] = "fast commit: original bytes kept"
++             # Degree & Sovereign Gating:
++             # If a node has only 1 neighbor or weak consensus weight, protect Rank 1 from bedrock
++             if len(nb_) < 2 or w_sum < 0.20:
++                 o_tail = 1 + np.argsort(-fused[1:], kind='stable')
++                 o = np.concatenate([[0], o_tail])
++                 gated_sovereign += 1
++ 
++             nl = [lst[i] for i in o]
++             if nl != L_orig[m][:25]:
++                 nch += 1
++                 nt1 += int(nl[0] != L_orig[m][0])
++             out.append(';'.join(nl))
+@@ fork 1688-1756 | nb 1323-1324
+-             deadline = started + float(cap_s)
+-             _nnet_timecheck(deadline)
+-             before = target.read_bytes()
+-             lists = _nnet_parse_submission(before)
+-             files = sorted(Path(inp).rglob("test.parquet"),
+-                            key=lambda path: ("mass-spectra" not in str(path).lower(), len(str(path))))
+-             if not files:
+-                 raise FileNotFoundError("test.parquet absent")
+-             import pandas as pd
+-             test = pd.read_parquet(files[0])
+-             if not set(lists).issubset(set(test["molecule_id"].astype(str))):
+-                 raise ValueError("spectrum molecule ids missing")
+-             spectra = build_spectra(test, set(lists), deadline)
+-             graph = build_graph(spectra, deadline)
+-             lib_edges, structures = {}, {}
+-             if lib_on:
+-                 lib_edges, structures, info = library_stage(spectra, inp, deadline)
+-                 audit.update(library=info, with_library_neighbours=len(lib_edges),
+-                              library_edges=sum(map(len, lib_edges.values())))
+-             deltas = edge_deltas(spectra, graph, deadline) if mass_on else None
+-             output = rerank_net(lists, graph, lam, steps, deadline, lib_edges, structures, deltas, mass_on)
+-             if lock1:
+-                 base_output = rerank_net(lists, graph, lam, 1, deadline)
+-                 audit.update(lock_moved_to_rank2=sum(output[mid][0] != base_output[mid][0] for mid in lists),
+-                              base_top1_changed=sum(base_output[mid][0] != lists[mid][0] for mid in lists))
+-                 output = lock_rank1(base_output, output)
+-             changed = sum(output[mid] != lists[mid] for mid in lists)
+-             audit.update(molecules=len(lists), with_spectra=len(spectra), with_neighbours=len(graph),
+-                          edges=sum(map(len, graph.values())) // 2, changed_lists=changed,
+-                          top1_changed=sum(output[mid][0] != lists[mid][0] for mid in lists))
+-             _nnet_timecheck(deadline)
+-             if changed:
+-                 stream = io.StringIO(newline="")
+-                 writer = csv.writer(stream, lineterminator="\n")
+-                 writer.writerow(["molecule_id", "smiles"])
+-                 writer.writerows((mid, ";".join(output[mid])) for mid in lists)
+-                 after = stream.getvalue().encode("utf-8")
+-                 verified = _nnet_parse_submission(after)
+-                 if list(verified) != list(lists) or any(sorted(verified[m]) != sorted(lists[m]) for m in lists):
+-                     raise ValueError("candidate permutation check failed")
++             out.append(s)
+@@ fork 1757-1757 | nb 1325-1330
+
++     sub['smiles'] = out
++     sub.to_csv(sp, index=False)
++     print(f'[multihop-net] SUCCESS: {len(L_orig)} molecules, {len(K)} with spectra, {len(E)} with neighbors, '
++           f'{sum(len(v) for v in E.values()) // 2} edges. Lists changed={nch}, Rank-1 changed={nt1}, '
++           f'Sovereign Rank-1 protected={gated_sovereign} in {time.time() - t0:.1f}s', flush=True)
+@@ fork 1758-1765 | nb 1331-1337
+- # ---- notebook entry: imports expose functions without running this block ----
+- if globals().get("_NNET_NOTEBOOK", False):
+-     _nnet_audit = run(work=str(globals().get("ROOT", "/kaggle/working")),
+-                       inp=str(globals().get("INPUT", "/kaggle/input")),
+-                       pipeline_done=bool(globals().get("PIPELINE_DONE")),
+-                       enabled=_NNET_ON, cap_s=_NNET_CAP_S, lam=_NNET_LAM, arm=_NNET_ARM, lock1=_NNET_LOCK1)
+-     print("[n035net]", _nnet_audit, flush=True)
++ try:
++     _multihop_congener_network(LAM1=0.35, LAM2=0.20, TAU=0.6)
++ except Exception:
++     import traceback
++     traceback.print_exc()
++     print('[multihop-net] FAILED -> submission unchanged', flush=True)
+@@ fork 2016-2016 | nb 1588-1700
+
++ # ===== Consensus Leader Rank-2 Insurance Hedge =====
++ # Evaluates whether the original undisputed Variant M consensus leader was displaced from Rank 1.
++ # If displaced to Rank 3+ or absent from top 2, pins it directly to Rank 2!
++ # Rank 1 is 100% untouched. Guarantees that any analogue or false positive preserves 0.500 MRR on authentic structure.
++ def _rank2_hedge(work='/kaggle/working'):
++     import os, time, glob, shutil, json
++     import pandas as pd
++     from rdkit import Chem, RDLogger
++     RDLogger.DisableLog('rdApp.*')
++ 
++     t0 = time.time()
++     sp = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sp):
++         print('[rank2] submission.csv not found; skipped', flush=True)
++         return
++ 
++     orig_candidates = [
++         os.path.join(work, 'submission_before_mass_lead.csv'),
++         os.path.join(work, 'submission_pre_n1c.csv'),
++         os.path.join(work, 'variants', 'submission_CUSTOM.csv')
++     ]
++     orig_path = None
++     for p in orig_candidates:
++         if os.path.exists(p):
++             orig_path = p
++             break
++ 
++     if not orig_path:
++         print('[rank2] No baseline consensus file found; skipped', flush=True)
++         return
++ 
++     shutil.copy(sp, os.path.join(work, 'submission_pre_rank2.csv'))
++     sub = pd.read_csv(sp, dtype=str, keep_default_na=False)
++     orig = pd.read_csv(orig_path, dtype=str, keep_default_na=False)
++ 
++     L = {m: [x for x in s.split(';') if x] for m, s in zip(sub.molecule_id.astype(str), sub.smiles)}
++     orig_leaders = {m: s.split(';')[0] for m, s in zip(orig.molecule_id.astype(str), orig.smiles) if s}
++ 
++     kc = {}
++     def k14(s):
+@@ fork 2058-2753 | nb 1742-1742
+- #  H-A-111 s2c follow-up: FR 3-25 rerank, own weights (W = 3.0): learned fragment re-ranker on ranks 3-25 only, ranks 1-2 locked
+- # Appended after the parent's last cell by scripts/build_fr325_clean_v1.py (cell template fr3to25_cell_clean_v1.py 1.0.0).
+- # Same scoring as scripts/fr2to25_cell_v3.py 3.0.0 (the W 3.0 FR 2-25 kernel casmi26-487-fr2to25own-w300): FRNet fragment
+- # re-ranker (architecture model.py and features fragfeat.py of the public FR code, unchanged) with weight files trained by
+- # our own code (fr_train_clean_v1.py, shipped with the weights) on the competition train set (spectra and true structures;
+- # negatives also from public structure databases); every file is SHA-256 pinned. Features once per list, every model scores the same batch (one model: raw
+- # logits). The only change from the v3 cell: ranks 1 AND 2 are locked; per list the score is z-scored over the WHOLE list
+- # (ranks 1..n, as in v3) and ranks 3..n are re-ordered by key = -rank + W * z (stable, unscored -> z 0); no slot rule is
+- # needed because rank 3 is the best rank a moved candidate can reach. No candidate is added or dropped, and any problem
+- # keeps the parent's list: per molecule on a scoring error, for the whole file on a load/self-test/check failure. CPU
+- # fp32. In a fast commit (no pipeline answer) the cell only loads, self-tests and times a short dry run; submission.csv is
+- # left byte-identical. Names use the prefix _f3_ so the cell never collides with a FR 2-25 cell.
+- import csv as _f3_csv, glob as _f3_glob, hashlib as _f3_hashlib, importlib.util as _f3_ilu, json as _f3_json
+- import math as _f3_math, os as _f3_os, shutil as _f3_shutil, sys as _f3_sys, tempfile as _f3_tempfile, time as _f3_time
+- import traceback as _f3_tb
+- from collections import Counter as _F3_Counter
+- from pathlib import Path as _F3_Path
+- import numpy as _f3_np
+- import pandas as _f3_pd
+- 
+- _F3_VERSION = '1.0.0'
+- _F3_W = float('3.0')
+- _F3_MAX_W = max(1.0, _F3_W)     # W is used as given (H-A-111 s2c measured W above the author's 1.0 clamp locally)
+- _F3_KEEP = 2                    # parent ranks 1 and 2 never move
+- _F3_MIN_PEAKS = 3               # merged peaks needed before FR may reorder
+- _F3_MAX_CAND = 25
+- _F3_BUDGET_S = 2400.0           # scoring stops after this many seconds; later molecules keep the parent list
+- _F3_DATASET_SLUG = 'casmi26-fr3to25-clean'
+- _F3_PIN = {'fragfeat.py': '7b54023d89617fafebbd052e500dba30a7825d8e6893e8bf6567fe11ab7f8ecf',
+-            'model.py': 'b6276a285903181455df40bfe1215788f31f3ed6466066152efa68d2f21f596d'}
+- _F3_MODELS = (('fr_model.pt', '4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df'),)
+- 
+- 
+- def _f3_sha(path):
+-     h = _f3_hashlib.sha256()
+-     with open(path, 'rb') as f:
+-         for b in iter(lambda: f.read(8 << 20), b''):
+-             h.update(b)
+-     return h.hexdigest()
+- 

@@ -1,0 +1,3 @@
+@@ fork 147-148 | nb 147-148
+- IS_RERUN = bool(os.getenv('KAGGLE_IS_COMPETITION_RERUN')) or TEST_SIGNATURE != '654e030e4173780e945252b4a5adf70b'
++ IS_RERUN = True  # forced: fork ownership breaks the original rerun-detection heuristic

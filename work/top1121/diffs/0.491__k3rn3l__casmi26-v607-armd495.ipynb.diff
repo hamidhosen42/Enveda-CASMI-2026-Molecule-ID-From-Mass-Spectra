@@ -1,0 +1,139 @@
+@@ fork 0-0 | nb 0-15
+
++ # Picture: the public score at each network weight (no data loaded)
++ try:   # a drawing error must never stop the run
++     import matplotlib.pyplot as plt
++     lam = [0.0, 0.15, 0.25, 0.35, 0.50]; lb = [0.487, 0.487, 0.488, 0.492, 0.484]
++     fig, ax = plt.subplots(figsize=(6.5, 3.2))
++     ax.plot(lam, lb, marker='o', color='#4C78A8')
++     ax.scatter([0.35], [0.492], s=120, color='#F58518', zorder=3, label='this notebook')
++     for x, y in zip(lam, lb):
++         ax.annotate(f'{y:.3f}', (x, y), textcoords='offset points', xytext=(0, 7), ha='center', fontsize=9)
++     ax.set_xlabel('network weight LAM'); ax.set_ylabel('public MRR@25'); ax.set_ylim(0.480, 0.496)
++     ax.set_title('Test-set network rerank: how much weight?', fontsize=11); ax.legend(loc='lower left', fontsize=8)
++     ax.spines[['top', 'right']].set_visible(False); plt.tight_layout(); plt.show()
++ except Exception as e:
++     print('picture skipped:', e)
++ # <cell>
+@@ fork 748-748 | nb 763-775
+
++ 
++     # Augment np_map with LOTUS knowledge base (150,000+ verified natural products)
++     try:
++         _lotus_hits = sorted(glob.glob(str(input_root / '**/candidates_lotus.parquet'), recursive=True))
++         if _lotus_hits:
++             _ldf = pd.read_parquet(_lotus_hits[0], columns=['inchikey14'])
++             for _k in _ldf['inchikey14'].dropna():
++                 if _k: np_map[str(_k)] = 1
++             print(f'LOTUS Knowledge Base: augmented np_map with {len(_ldf)} verified natural products from {Path(_lotus_hits[0]).name}')
++     except Exception as _e:
++         print(f'Note: LOTUS np_map augmentation skipped ({_e})')
++ 
+@@ fork 800-800 | nb 827-861
+
++ 
++         # 1. MSI Level-1 Library Leader Promotion (0.484 Proven Mechanism)
++         lib_promoted = False
++         if p[0] == v[0] and lib_hit and rest and (rest[0] in cinfo):
++             lead_k14 = cinfo.get(leader, (0, 0, ''))[2] if leader in cinfo else ''
++             cand_br, cand_nr, cand_k14 = cinfo[rest[0]]
++             if (float(spec_map.get(lead_k14, 0.0)) == 0.0 and
++                 float(spec_map.get(cand_k14, 0.0)) == 1.0 and
++                 cand_br <= 3 and cand_nr <= 3):
++                 old_lead = leader
++                 leader = rest[0]
++                 rest = [old_lead] + rest[1:]
++                 lib_promoted = True
++                 counts['lib_leader_promotions'] = counts.get('lib_leader_promotions', 0) + 1
++                 counts['moved_ids'].append(mid)
++ 
++         # 2. Calibrated High-Confidence Natural-Product Promotion (0.484 Proven Mechanism)
++         m_lib = float(LIB_MAX.get(str(mid), 0.0))
++         if p[0] == v[0] and not lib_promoted and rest and m_lib < 0.80 and cinfo:
++             runner = rest[0]
++             if runner in cinfo and leader in cinfo:
++                 br_r, nr_r, k_r = cinfo[runner]
++                 br_l, nr_l, k_l = cinfo[leader]
++                 sc_r = _score_cand(runner)
++                 sc_l = _score_cand(leader)
++                 np_r = int(np_map.get(k_r, 0))
++                 np_l = int(np_map.get(k_l, 0))
++                 _np_margin = globals().get('NP_PROMO_MARGIN', 0.048)
++                 if nr_r < nr_l and np_r == 1 and np_l == 0 and (sc_r > sc_l + _np_margin):
++                     old_leader = leader
++                     leader = runner
++                     rest = [old_leader] + [x for x in rest if x != runner]
++                     counts['promotions'] = counts.get('promotions', 0) + 1
++                     counts['old_leader_pinned'] = counts.get('old_leader_pinned', 0) + 1
+@@ fork 1045-1045 | nb 1106-1107
+
++ 
+@@ fork 1977-1985 | nb 2039-2058
+-             if match_smi is not None and best_cos >= TAU:
+-                 hits_count += 1
+-                 if match_smi in smis:
+-                     new_smis = [match_smi] + [s for s in smis if s != match_smi]
+-                     promoted_count += int(smis[0] != match_smi)
+-                 else:
+-                     new_smis = ([match_smi] + smis)[:25]
+-                     promoted_count += 1
++             if match_smi is not None:
++                 if best_cos >= TAU:
++                     hits_count += 1
++                     if match_smi in smis:
++                         new_smis = [match_smi] + [s for s in smis if s != match_smi]
++                         promoted_count += int(smis[0] != match_smi)
++                     else:
++                         new_smis = ([match_smi] + smis)[:25]
++                         promoted_count += 1
++                 elif best_cos >= 0.72 and best_k >= 3:
++                     # Safe Tier 2 promotion: Rank 2 placement, Rank 1 left 100% untouched
++                     hits_count += 1
++                     if len(smis) > 0:
++                         r1 = smis[0]
++                         rem = [s for s in smis[1:] if s != match_smi]
++                         new_smis = ([r1, match_smi] + rem)[:25]
++                         promoted_count += 1
++                     else:
++                         new_smis = [match_smi]
+@@ fork 2058-2753 | nb 2131-2131
+- #  H-A-111 s2c follow-up: FR 3-25 rerank, own weights (W = 3.0): learned fragment re-ranker on ranks 3-25 only, ranks 1-2 locked
+- # Appended after the parent's last cell by scripts/build_fr325_clean_v1.py (cell template fr3to25_cell_clean_v1.py 1.0.0).
+- # Same scoring as scripts/fr2to25_cell_v3.py 3.0.0 (the W 3.0 FR 2-25 kernel casmi26-487-fr2to25own-w300): FRNet fragment
+- # re-ranker (architecture model.py and features fragfeat.py of the public FR code, unchanged) with weight files trained by
+- # our own code (fr_train_clean_v1.py, shipped with the weights) on the competition train set (spectra and true structures;
+- # negatives also from public structure databases); every file is SHA-256 pinned. Features once per list, every model scores the same batch (one model: raw
+- # logits). The only change from the v3 cell: ranks 1 AND 2 are locked; per list the score is z-scored over the WHOLE list
+- # (ranks 1..n, as in v3) and ranks 3..n are re-ordered by key = -rank + W * z (stable, unscored -> z 0); no slot rule is
+- # needed because rank 3 is the best rank a moved candidate can reach. No candidate is added or dropped, and any problem
+- # keeps the parent's list: per molecule on a scoring error, for the whole file on a load/self-test/check failure. CPU
+- # fp32. In a fast commit (no pipeline answer) the cell only loads, self-tests and times a short dry run; submission.csv is
+- # left byte-identical. Names use the prefix _f3_ so the cell never collides with a FR 2-25 cell.
+- import csv as _f3_csv, glob as _f3_glob, hashlib as _f3_hashlib, importlib.util as _f3_ilu, json as _f3_json
+- import math as _f3_math, os as _f3_os, shutil as _f3_shutil, sys as _f3_sys, tempfile as _f3_tempfile, time as _f3_time
+- import traceback as _f3_tb
+- from collections import Counter as _F3_Counter
+- from pathlib import Path as _F3_Path
+- import numpy as _f3_np
+- import pandas as _f3_pd
+- 
+- _F3_VERSION = '1.0.0'
+- _F3_W = float('3.0')
+- _F3_MAX_W = max(1.0, _F3_W)     # W is used as given (H-A-111 s2c measured W above the author's 1.0 clamp locally)
+- _F3_KEEP = 2                    # parent ranks 1 and 2 never move
+- _F3_MIN_PEAKS = 3               # merged peaks needed before FR may reorder
+- _F3_MAX_CAND = 25
+- _F3_BUDGET_S = 2400.0           # scoring stops after this many seconds; later molecules keep the parent list
+- _F3_DATASET_SLUG = 'casmi26-fr3to25-clean'
+- _F3_PIN = {'fragfeat.py': '7b54023d89617fafebbd052e500dba30a7825d8e6893e8bf6567fe11ab7f8ecf',
+-            'model.py': 'b6276a285903181455df40bfe1215788f31f3ed6466066152efa68d2f21f596d'}
+- _F3_MODELS = (('fr_model.pt', '4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df'),)
+- 
+- 
+- def _f3_sha(path):
+-     h = _f3_hashlib.sha256()
+-     with open(path, 'rb') as f:
+-         for b in iter(lambda: f.read(8 << 20), b''):
+-             h.update(b)
+-     return h.hexdigest()
+- 

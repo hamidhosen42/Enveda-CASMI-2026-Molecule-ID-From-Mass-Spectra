@@ -1,0 +1,42 @@
+@@ fork 2753-2753 | nb 2753-2928
+
++ # ===== APEX-2 OVERLAY: Enveda-180 (timsTOF) DIRECT-HIT RANK-1 PROMOTION =====
++ # Source C for the APEX family: the Enveda-180 library (Zenodo 21346580, CC BY 4.0),
++ # restricted to structures absent from the CASMI26 train set
++ # (dataset mraz1006/casmi26-enveda180-absent: 14,341 spectra / 3,717 structures,
++ # measured on Bruker timsTOF Pro 2 -- the hidden test's instrument family).
++ # Same rule as the APEX overlay above (heliosli): precursor <= 10 ppm + 0.002 Da,
++ # same ion mode, sqrt-intensity cosine >= 0.80, matched peaks >= 4 -> promote the
++ # matched structure to Rank 1. Queries whose pipeline library confidence already
++ # reaches LIB_TAU are protected. Local validation of this exact rule
++ # (2026-11-20): 0/400 false promotions on train queries (truth absent from the
++ # library by construction); leave-one-spectrum-out inside the library promoted
++ # 244/400 held-out spectra, 224 with the correct structure.
++ # Fail safe: any exception preserves the existing submission.csv untouched.
++ 
++ def _apex2_e180_overlay(work='/kaggle/working', inp='/kaggle/input'):
++     import os, glob, time, json, shutil
++     import numpy as np
++     import pandas as pd
++ 
++     t0 = time.monotonic()
++     sub_path = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sub_path):
++         print('[apex2-e180] submission.csv not found; overlay skipped')
++         return
++     sub = pd.read_csv(sub_path, dtype=str, keep_default_na=False)
++     shutil.copy(sub_path, os.path.join(work, 'submission_pre_apex2_e180.csv'))
++ 
++     # Locate the Enveda-180 library (queries.parquet in our dataset)
++     q_hits = sorted(glob.glob(inp + '/**/queries.parquet', recursive=True),
++                     key=lambda p: ('enveda180' not in p.lower(), len(p)))
++     if not q_hits:
++         print('[apex2-e180] queries.parquet not found; overlay skipped')
++         return
++ 
++     # Locate test.parquet (same preference rule as the APEX overlay)
++     test_paths = sorted(glob.glob(inp + '/**/test.parquet', recursive=True),
++                         key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
++     if not test_paths:
++         print('[apex2-e180] test.parquet not found; overlay skipped')
++         return

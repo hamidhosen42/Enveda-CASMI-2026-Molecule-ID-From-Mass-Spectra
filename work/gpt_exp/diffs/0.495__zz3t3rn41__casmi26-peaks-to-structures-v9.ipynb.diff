@@ -1,0 +1,68 @@
+@@ fork 1190-1192 | nb 1190-1192
+- _NNET_ARM = "D"
+- _NNET_LOCK1 = True
++ _NNET_ARM = "C_mass"
++ _NNET_LOCK1 = False
+@@ fork 1196-1197 | nb 1196-1197
+-               "C": (False, False, 2), "D": (True, True, 2)}
++               "C": (False, False, 2), "D": (True, True, 2), "C_mass": (False, True, 2)}
+@@ fork 1985-1985 | nb 1985-1998
+
++             elif match_smi is not None and best_cos >= 0.72:
++                 # Tier-2 Safe Rank-2 Insertion (preserves Rank 1)
++                 hits_count += 1
++                 if match_smi in smis:
++                     if smis.index(match_smi) > 1:
++                         lead = smis[0]
++                         rest = [s for s in smis[1:] if s != match_smi]
++                         new_smis = [lead, match_smi] + rest
++                         promoted_count += 1
++                 else:
++                     lead = smis[0]
++                     new_smis = ([lead, match_smi] + smis[1:])[:25]
++                     promoted_count += 1
+@@ fork 2079-2080 | nb 2092-2093
+- _F3_W = float('3.0')
++ _F3_W = float('3.5')
+@@ fork 2753-2753 | nb 2766-2889
+
++ # ===== Sovereign Stage 5: Consensus Leader Rank-2 Insurance Hedge =====
++ def _sovereign_rank2_hedge(work='/kaggle/working'):
++     import os, time, glob, shutil, json
++     import pandas as pd
++     from rdkit import Chem, RDLogger
++     RDLogger.DisableLog('rdApp.*')
++ 
++     t0 = time.time()
++     sp = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sp):
++         print('[rank2] submission.csv not found; skipped', flush=True)
++         return
++ 
++     # Check for pre-network or pre-overlay baseline files
++     orig_candidates = [
++         os.path.join(work, 'submission_pre_apex_extlib.csv'),
++         os.path.join(work, 'variants', 'submission_CUSTOM.csv'),
++         os.path.join(work, 'submission_control_V2.csv')
++     ]
++     orig_path = None
++     for p in orig_candidates:
++         if os.path.exists(p):
++             orig_path = p
++             break
++ 
++     if not orig_path:
++         print('[rank2] No baseline consensus file found; keeping submission as is', flush=True)
++         return
++ 
++     shutil.copy(sp, os.path.join(work, 'submission_pre_hedge.csv'))
++     sub = pd.read_csv(sp, dtype=str, keep_default_na=False)
++     orig = pd.read_csv(orig_path, dtype=str, keep_default_na=False)
++ 
++     L = {m: [x for x in s.split(';') if x] for m, s in zip(sub.molecule_id.astype(str), sub.smiles)}
++     orig_leaders = {m: s.split(';')[0] for m, s in zip(orig.molecule_id.astype(str), orig.smiles) if s}
++ 
++     kc = {}
++     def k14(s):
++         if s not in kc:
++             try:

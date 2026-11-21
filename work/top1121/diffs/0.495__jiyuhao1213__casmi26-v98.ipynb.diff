@@ -1,0 +1,6 @@
+@@ fork 1197-1198 | nb 1197-1198
+- _NNET_LIB_K = 5          # fixed nodes kept per query
++ _NNET_LIB_K = 10          # fixed nodes kept per query
+@@ fork 1937-1938 | nb 1937-1938
+-     LIB_TAU = 0.90      # Protect queries already strong in pipeline library
++     LIB_TAU = 0.80      # Protect queries already strong in pipeline library

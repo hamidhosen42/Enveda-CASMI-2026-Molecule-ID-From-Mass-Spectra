@@ -1,0 +1,1100 @@
+@@ fork 7-8 | nb 7-8
+- #   'CUSTOM' uses the verified 0.477 optimal weights (w_top=0.25, w_mid=0.75, rescue=0)
++ #   'CUSTOM' uses the weights below (w_top=0 keeps the pipeline's own rank 1)
+@@ fork 11-13 | nb 11-14
+- COMMIT_MODE = 'fast'         # 'smoke': commit run validates 12 visible molecules and asserts all stages;
+-                               #          the scoring rerun on hidden test executes in full
++ COMMIT_MODE = 'smoke'         # 'smoke': the commit run ranks 12 visible molecules and draws every figure
++                               # 'fast' : the commit run skips the pipeline (saves ~30 GPU minutes);
++                               #          the scoring rerun on the hidden test always runs in full
+@@ fork 19-20 | nb 20-22
+- # Physical switches the fragment check; PROVENANCE the provenance reranker; neural model: Saner Turhaner v1
++ # This notebook: CUSTOM, rank 1 at neural weight 0.25, ranks 2-25 at 0.75. PHYSICAL switches the fragment check,
++ # PROVENANCE the provenance reranker; neural model: Saner Turhaner v1.
+@@ fork 22-50 | nb 24-27
+- # Variant M: fragment check reads variants/submission_V2.csv;
+- # merge cell keeps its rank-1 moves unblocked on the CUSTOM order
+- FRAG_ON_V2 = True
+- # InChIKey-14 deduplication: removes redundant stereoisomers within candidate pool
+- ENABLE_K14_DEDUP = True
+- 
+- #  Final layer (baidalinadilzhan)
+- # Documentation-prior weights on ranks 2-25 (MID: 0.10 / 0.05 / 0.02), spectral-library bonus only for molecules whose
+- # best library match reaches LIB_HIT_GATE, the pipeline's leader pinned at rank 2 after a fragment-check leader move,
+- # metric-exact deduplication (the scorer's own key) and empty slots filled with scored outside candidates.
+- POP_W, SPEC_W, NP_W = 0.12, 0.12, 0.12
+- LIB_HIT_GATE = 0.78
+- PIN_OLD_LEADER = True
+- OUTSIDER_FILL = True
+- 
+- #  v8 (romanrozen)
+- V8 = 'MASS'                   # 'MASS' | 'RR' | 'BOTH' | 'BASE' (the Version 22 rule exactly)
+- assert V8 in ('MASS', 'RR', 'BOTH', 'BASE'), V8
+- MASS_ON = V8 in ('MASS', 'BOTH')
+- RR8 = V8 in ('RR', 'BOTH')
+- MASS_CENTER, MASS_FREE, MASS_FULL, MASS_W = -1.5, 3.0, 8.0, 0.15   # ppm of (exact - neutral)/neutral; above NP_W 0.12
+- MASS_LEAD_OFF, MASS_LIB_TAU = 5.0, 0.9                              # rank-1 rule: leader beyond 5 ppm, library < 0.9
+- RR8_ALPHA = 1.0               # weight of the reranker against the list's own order (z-scores)
+- RR8_LIB_TAU = 0.9
+- RR8_BUDGET_SECONDS = 1800
+- RR8_LIMIT_SECONDS = 9 * 3600 - 1800   # never start a step past 8.5 h of session time
+- RR8_MIN_SECONDS = 600
+- MASS_PEN, MASS_PPM = {}, {}   # filled by the v8 mass cell: {molecule_id: {smiles: penalty <= 0}}, {..: {smiles: ppm}}
++ # variant M: the fragment check reads variants/submission_V2.csv (cell 5 as upstream, the input of Spectral Parallax V17);
++ # the merge cell after the provenance cell keeps only its rank-1 moves, on the CUSTOM order
++ FRAG_ON_V2 = True   # False leaves submission.csv as the fragment check wrote it (V2 order)
+@@ fork 161-162 | nb 138-139
+- # House style for our own figures (engine/33_style.py at repo commit 4ebb73e9, without its ink and grid
++ # House style for our own figures (engine/33_style.py at repo commit 30b76796, without its ink and grid
+@@ fork 341-352 | nb 318-319
+-     from pathlib import Path as _BPath
+-     def _find_bundle_safe():
+-         try:
+-             return find_bundle(str(INPUT), ROOT, MODEL_PINS)
+-         except AssertionError:
+-             _cands = [p.parent for p in _BPath('/kaggle/input').rglob('final_model.pt')
+-                       if (p.parent / 'config.json').is_file() and 'casmi-spectrum-model-v1' in str(p)]
+-             print('BUNDLE FALLBACK candidates', len(_cands), flush=True)
+-             assert _cands, 'public model bundle not found'
+-             return str(sorted(_cands, key=lambda p: len(str(p)))[0])
+-     bundle = _find_bundle_safe()
++     bundle = find_bundle(str(INPUT), ROOT, MODEL_PINS)
+@@ fork 529-529 | nb 496-576
+
++ # ===== heliosli: FRIGID + E1 on the second T4 (reports/c3_design_v0.md 11.20) =====
++ # Background only; the base below runs exactly as before on the first GPU. A watcher waits for the pinned pipeline's
++ # export (execution_receipt.json + submission.csv), takes each ranked molecule's rank-1 formula and runs frigid_runner.py
++ # with CUDA_VISIBLE_DEVICES=1 until FRIGID_DEADLINE: E1 fingerprint (mean over the molecule's positive spectra) ->
++ # FRIGID-base generation with the formula filter, one JSON line per molecule in frigid_e1.jsonl. The merge cell at the end
++ # reads whatever is finished. FRIGID's Python dependencies come as wheels in the dataset and go into their own site;
++ # torch, numpy, pandas and RDKit are the session's.
++ import subprocess, tarfile, textwrap
++ # The dataset's mount path depends on the image (v1: /kaggle/input/<slug>; this one mounts the competition under
++ # /kaggle/input/competitions/...), so it is found by its runner file, as the base finds its own files with rglob.
++ # Folders uploaded in tar mode may arrive as <name>.tar: those are unpacked into the working directory.
++ FRIGID_DS = ROOT / 'frigid_assets'
++ FRIGID_SITE = ROOT / 'frigid_site'
++ FRIGID_OUT = ROOT / 'frigid_e1.jsonl'
++ FRIGID_LOG = ROOT / 'frigid_e1.log'
++ FRIGID_DEADLINE = NB_T0 + (8.2 if IS_RERUN else 0.4) * 3600   # the visible (commit) run is a smoke test: FRIGID stops at 0.4 h (0.75 h until 11-05; cut to save the weekly GPU quota) so the version can be submitted about 1 h after the push; the hidden rerun keeps 8.2 h as in the 0.489 version
++ FRIGID_PROC = None
++ try:
++     _src = next(p.parent for p in Path('/kaggle/input').rglob('frigid_runner.py') if (p.parent / 'DLM.ckpt').exists())
++     FRIGID_DS.mkdir(exist_ok=True)
++     for _f in _src.iterdir():
++         _dst = FRIGID_DS / _f.name
++         if _f.suffix == '.tar' and _f.stem in ('wheels313', 'frigid_src', 'safes', 'patches'):
++             with tarfile.open(_f) as _t:
++                 _t.extractall(FRIGID_DS)
++         elif not _dst.exists():
++             _dst.symlink_to(_f)
++     print('[frigid] dataset at', _src, '->', sorted(p.name for p in FRIGID_DS.iterdir()))
++     _whl = sorted(str(p) for p in (FRIGID_DS / 'wheels313').glob('*.whl'))
++     assert _whl, 'no wheels in ' + str(FRIGID_DS / 'wheels313')
++     subprocess.run([sys.executable, '-m', 'pip', 'install', '--no-index', '--no-deps', '--quiet', '--target',
++                     str(FRIGID_SITE)] + _whl, check=True)
++     shutil.copy2(FRIGID_DS / 'patches/safe__init__.py', FRIGID_SITE / 'safe/__init__.py')
++     shutil.copytree(FRIGID_DS / 'safes', ROOT / 'frigid_safes', dirs_exist_ok=True)   # the HF cache must be writable
++     # Kaggle stores the cache's snapshot symlinks as 0-byte files (v2 died on an empty tokenizer.json): restore each one
++     # from the blob it pointed to in the bundle.
++     _hf = ROOT / 'frigid_safes/models--datamol-io--safe-gpt'
++     for _n, _b in (('config.json', '5ddeb0c57ef8aefeeb6891293106c1ab0849113e'),
++                    ('generation_config.json', 'de09b1521f1d2e98b57d8c1e1fa9f2587aaf5ef5'),
++                    ('tokenizer.json', 'a7e35ca3822494f507c15f135dbaaf9f4be2a386')):
+@@ fork 530-567 | nb 577-577
+- 
+- # ---- private-model swap: use our own longer-trained spectrum model ----
+- def _swap_to_ours(base_bundle):
+-     """Find our private scorer bundle and use it as the neural scorer.
+- 
+-     Accepts any attached data source that contains final_model.pt + config_used.json
+-     (works for a Kaggle dataset or for a kernel output), while ignoring the public
+-     kit bundle and the staged copy of it.
+-     """
+-     import shutil as _s
+-     from pathlib import Path as _P
+-     _hits = []
+-     for _p in _P('/kaggle/input').rglob('final_model.pt'):
+-         _par = _p.parent
+-         if 'casmi-spectrum-model-v1' in str(_p) or 'kit_staged' in str(_p):
+-             continue
+-         if (_par / 'config_used.json').is_file() or 'casmi_spectrum_model_ours' in str(_p) or 'scorer-v2-model' in str(_p):
+-             _hits.append(_p)
+-     if not _hits:
+-         print('OURS: private model not found under /kaggle/input, keeping the public bundle')
+-         return base_bundle
+-     _src = _hits[0].parent
+-     _dst = _P('/kaggle/working/ours_bundle'); _dst.mkdir(parents=True, exist_ok=True)
+-     _s.copy2(_P(base_bundle) / 'model.py', _dst / 'model.py')
+-     _s.copy2(_P(base_bundle) / 'features.py', _dst / 'features.py')
+-     _cfg = _src / 'config_used.json'
+-     if _cfg.is_file():
+-         _s.copy2(_cfg, _dst / 'config_used.json')
+-     _s.copy2(_P(base_bundle) / 'config.json', _dst / 'config.json')
+-     _s.copy2(_src / 'final_model.pt', _dst / 'final_model.pt')
+-     print('OURS BUNDLE READY:', sorted(p.name for p in _dst.iterdir()), 'from', _src)
+-     return str(_dst)
+- 
+- 
+- PUB_BUNDLE = BUNDLE
+- OURS_BUNDLE = _swap_to_ours(PUB_BUNDLE)
+- BUNDLE = OURS_BUNDLE
+
+@@ fork 569-615 | nb 579-595
+-     sub_df = pd.read_csv(COMP / 'sample_submission.csv')
+-     sub_df['smiles'] = ';'.join(['C' + 'C'*i + 'O' for i in range(25)])
+-     sub_df.to_csv(ROOT / 'submission.csv', index=False)
+-     sub_df.to_csv(ROOT / 'submission_control_V2.csv', index=False)
+-     (ROOT / 'variants').mkdir(exist_ok=True)
+-     sub_df.to_csv(ROOT / 'variants/submission_V2.csv', index=False)
+-     sub_df.to_csv(ROOT / 'variants/submission_CUSTOM.csv', index=False)
+-     NEURAL_OK = False
+-     OUTSIDERS_OK = False
+-     CONSENSUS_OK = False
+-     SUBMITTED = 'sample (fast commit)'
+-     print('Fast commit: unique dummy SMILES written cleanly; scoring rerun runs full pipeline.')
+- else:
+-     if not PIPELINE_DONE:
+-         raise RuntimeError('A real baseline run is required; no placeholder-only submission')
+-     BUNDLE = PUB_BUNDLE
+-     NEURAL_OK = score_final_lists()
+-     shutil.copyfile(ROOT / 'neural_candidate_features.parquet', ROOT / 'neural_public.parquet')
+-     BUNDLE = OURS_BUNDLE
+-     if score_final_lists():
+-         shutil.copyfile(ROOT / 'neural_candidate_features.parquet', ROOT / 'neural_ours.parquet')
+-         import pandas as _pd
+-         _a = _pd.read_parquet(ROOT / 'neural_public.parquet').set_index(['molecule_id', 'smiles'])
+-         _b = _pd.read_parquet(ROOT / 'neural_ours.parquet').set_index(['molecule_id', 'smiles']).reindex(_a.index)
+-         def _z(_s):
+-             _g = _s.groupby(level=0)
+-             return (_s - _g.transform('mean')) / _g.transform(lambda x: x.std(ddof=0)).clip(lower=1e-6)
+-         _a['neural_score'] = 0.5 * _z(_a['neural_score'].fillna(0.0)) + 0.5 * _z(_b['neural_score'].fillna(0.0))
+-         _a['neural_cos'] = 0.5 * _a['neural_cos'] + 0.5 * _b['neural_cos'].fillna(0.0)
+-         _a['neural_fp'] = 0.5 * _a['neural_fp'] + 0.5 * _b['neural_fp'].fillna(0.0)
+-         _a['neural_std'] = 0.5 * _a['neural_std'] + 0.5 * _b['neural_std'].fillna(0.0)
+-         _a['neural_ok'] = _a['neural_ok'].astype(bool) & _b['neural_ok'].fillna(False).astype(bool)
+-         _a.reset_index().to_parquet(ROOT / 'neural_candidate_features.parquet', index=False)
+-         print('ENSEMBLE neural = 0.5*z(public) + 0.5*z(ours)', flush=True)
+-     BUNDLE = OURS_BUNDLE
+-     if not NEURAL_OK:
+-         raise RuntimeError('The 0.468 V2 neural checkpoint is required; refusing silent 0.465 fallback')
+-     OUTSIDERS_OK = score_outside_candidates(needed=True)
+-     CONSENSUS_OK, REPORT, MOVES = build_consensus()
+-     if not CONSENSUS_OK:
++     shutil.copyfile(COMP / 'sample_submission.csv', ROOT / 'submission.csv')
++     raise SystemExit('fast commit: sample file written, the scoring rerun runs every stage')
++ if not PIPELINE_DONE:
++     raise RuntimeError('A real baseline run is required; no placeholder-only submission')
++ NEURAL_OK = score_final_lists()
++ if not NEURAL_OK:
++     raise RuntimeError('The 0.468 V2 neural checkpoint is required; refusing silent 0.465 fallback')
++ OUTSIDERS_OK = score_outside_candidates(needed=True)
++ CONSENSUS_OK, REPORT, MOVES = build_consensus()
++ if not CONSENSUS_OK:
++     raise RuntimeError('Unable to reproduce the V2 control')
++ SUBMITTED = choose_and_submit()
++ if SUBMITTED != VARIANT:
++     raise RuntimeError(f'Expected {VARIANT}, got {SUBMITTED}')
++ shutil.copy2(ROOT/'submission.csv', ROOT/'submission_control_V2.csv')
++ print('Exact V2 control:', hashlib.sha256((ROOT/'submission_control_V2.csv').read_bytes()).hexdigest()[:16])
+@@ fork 618-636 | nb 598-612
+- import sys, traceback, json, shutil
+- if not PIPELINE_DONE and not IS_RERUN and COMMIT_MODE == 'fast':
+-     PARALLAX_DIAGNOSTICS = {'status': 'skipped_fast_commit'}
+- else:
+-     from parallax_physical import apply
+-     try:
+-         _remaining = max(0, int(8.55 * 3600 - (time.time() - NB_T0)))
+-         if not PHYSICAL:
+-             PARALLAX_DIAGNOSTICS = {'status': 'disabled in this experiment'}
+-         elif _remaining < 180:
+-             PARALLAX_DIAGNOSTICS = {'status':'skipped_due_to_runtime_budget','remaining_seconds':_remaining,'control_retained':True}
+-         else:
+-             PARALLAX_DIAGNOSTICS = apply(ROOT, COMP, max_seconds=min(PHYSICAL_POST_SECONDS, _remaining - 120), allow_tail=True, allow_top=True)
+-     except Exception:
+-         traceback.print_exc()
+-         shutil.copy2(ROOT/'submission_control_V2.csv',ROOT/'submission.csv')
+-         PARALLAX_DIAGNOSTICS = {'error':'physical_overlay_failed', 'control_restored':True}
+-         (ROOT/'spectral_parallax_report.json').write_text(json.dumps(PARALLAX_DIAGNOSTICS,indent=2))
++ from parallax_physical import apply
++ try:
++     _remaining = max(0, int(8.55 * 3600 - (time.time() - NB_T0)))
++     if not PHYSICAL:
++         PARALLAX_DIAGNOSTICS = {'status': 'disabled in this experiment'}
++     elif _remaining < 180:
++         PARALLAX_DIAGNOSTICS = {'status':'skipped_due_to_runtime_budget','remaining_seconds':_remaining,'control_retained':True}
++     else:
++         PARALLAX_DIAGNOSTICS = apply(ROOT, COMP, max_seconds=min(PHYSICAL_POST_SECONDS, _remaining - 120), allow_tail=True, allow_top=True)
++ except Exception:
++     traceback.print_exc()
++     shutil.copy2(ROOT/'submission_control_V2.csv',ROOT/'submission.csv')
++     PARALLAX_DIAGNOSTICS = {'error':'physical_overlay_failed', 'control_restored':True}
++     (ROOT/'spectral_parallax_report.json').write_text(json.dumps(PARALLAX_DIAGNOSTICS,indent=2))
+@@ fork 677-730 | nb 653-663
+- #  v8  mass prior table (MASS_PEN / MASS_PPM; empty when off)
+- import json, traceback
+- MASS_PEN, MASS_PPM, MASS_REPORT = {}, {}, dict(status='off in this preset')
+- try:
+-     if MASS_ON and globals().get('PIPELINE_DONE'):
+-         from rdkit import Chem, RDLogger
+-         from rdkit.Chem import Descriptors
+-         RDLogger.DisableLog('rdApp.*')
+-         # neutral mass from the competition's own precursor m/z and adduct, with the constants the band was measured with
+-         _ADD = {'[M+H]+': 1.007276, '[M-H]-': -1.007276, '[M+Na]+': 22.989218, '[M+NH4]+': 18.033823,
+-                 '[M+K]+': 38.963158, '[M+CH2O2-H]-': 44.998201, '[M+Cl]-': 34.969402}
+-         _eq = pd.read_parquet(COMP / 'test.parquet', columns=['molecule_id', 'precursor_mz', 'adduct'])
+-         _eq['nm'] = pd.to_numeric(_eq.precursor_mz, errors='coerce') - _eq.adduct.map(_ADD)
+-         _eq = _eq[np.isfinite(_eq.nm) & (_eq.nm > 50)]
+-         _nm = {str(k): float(v) for k, v in _eq.groupby('molecule_id').nm.median().items()}
+-         _nf = pd.read_parquet(ROOT / 'neural_candidate_features.parquet', columns=['molecule_id', 'smiles'])
+-         _mass, _n_pen = {}, 0
+-         for _mid, _g in _nf.groupby('molecule_id', sort=False):
+-             _mid = str(_mid)
+-             nm = _nm.get(_mid)
+-             if not nm:
+-                 continue
+-             pens, ppms = {}, {}
+-             for s in _g.smiles.astype(str):
+-                 if s not in _mass:
+-                     m = Chem.MolFromSmiles(s)
+-                     _mass[s] = float(Descriptors.ExactMolWt(m)) if m is not None else None
+-                 if _mass[s] is None:
+-                     continue
+-                 ppm = (_mass[s] - nm) / nm * 1e6
+-                 ppms[s] = ppm
+-                 d = abs(ppm - MASS_CENTER)
+-                 if d > MASS_FREE:
+-                     pens[s] = -MASS_W * min(1.0, (d - MASS_FREE) / (MASS_FULL - MASS_FREE))
+-                     _n_pen += 1
+-             MASS_PPM[_mid] = ppms
+-             if pens:
+-                 MASS_PEN[_mid] = pens
+-         _all = [abs(v - MASS_CENTER) for d in MASS_PPM.values() for v in d.values()]
+-         MASS_REPORT = dict(status='on', molecules=len(MASS_PPM), candidates=len(_all), penalised=_n_pen,
++ #  Variant M: rank 1 from the fragment check on the V2 order, ranks 2-25 from CUSTOM (busyaprime experiment)
++ # Fragment check: Roman Tamrazov's Spectral Parallax, https://www.kaggle.com/code/romantamrazov/casmi-2026-spectral-parallax
++ # (cell 5 here is his, unpatched: it reads variants/submission_V2.csv, the input of his V17, the version with 0.472).
++ # CUSTOM 0.25/0.75: alex chilton, https://www.kaggle.com/code/alexchilton/casmi26-lb-0-472-leader-safe-ranks-2-25-at-0-75
++ # Rule, per molecule: P = submission.csv as the fragment check wrote it (V2 + physical), V = the V2 file, C = the CUSTOM
++ # file. A list is merged only when V[0] == C[0] and P holds the same candidates as C. If the check moved the leader
++ # (P[0] != V[0]), the answer is [P[0], V[0]] + the rest of C in C's order; otherwise it is C exactly. The check's
++ # adjacent swaps and lists it changed in any other way are dropped. On any error the CUSTOM file is restored.
++ # Merge rule from the judge panel of workflow wf_9745b485 (busyaprime, 2026-10-28).
++ import os, json, shutil, hashlib, traceback
+@@ fork 731-732 | nb 664-664
+- import numpy as np
+
+@@ fork 734-752 | nb 666-667
+- def _load_pop_prior(root, input_root):
+-     """Load PubChem documentation prior and spectral annotations for InChIKey14 lookups."""
+-     pop_map, spec_map, np_map = {}, {}, {}
+-     try:
+-         hits = sorted(glob.glob(str(input_root / '**/pool_popularity.csv'), recursive=True))
+-         if hits:
+-             cols = ['inchikey14', 'pop', 'src_spectral_library', 'np_coconut', 'np_lotus', 'src_natural_product']
+-             p_df = pd.read_csv(hits[0], usecols=cols)
+-             pop_map = dict(zip(p_df['inchikey14'], p_df['pop']))
+-             spec_map = dict(zip(p_df['inchikey14'], p_df['src_spectral_library']))
+-             np_map = dict(zip(p_df['inchikey14'], (p_df['np_coconut'] | p_df['np_lotus'] | p_df['src_natural_product']).astype(int)))
+-             print(f'Documentation Prior: loaded {len(p_df)} pool records from {Path(hits[0]).name}')
+-     except Exception as e:
+-         print(f'Note: pool_popularity lookup exception ({e}); proceeding with neutral prior.')
+-     return pop_map, spec_map, np_map
+- 
+- 
+- def pxm_merge(physical, v2, custom, pop_map=None, spec_map=None, np_map=None, nf_evidence=None):
++ def pxm_merge(physical, v2, custom):
+@@ fork 756-763 | nb 671-672
+-     counts = dict(rows=0, merged=0, leader_moves=0, ranks_reordered=0, skipped={}, skipped_leader_moves=0, moved_ids=[])
+- 
+-     pop_map = pop_map or {}
+-     spec_map = spec_map or {}
+-     np_map = np_map or {}
+-     evidence_by_mid = nf_evidence or {}
+- 
++     counts = dict(rows=0, merged=0, leader_moves=0, skipped={}, skipped_leader_moves=0, moved_ids=[])
+@@ fork 766-773 | nb 675-686
+- 
+-         # Variant M Leader Rule (Strictly Locked Rank 1):
+-         # If the fragment check on V2 identified a superior physical bond cleavage leader (p[0] != v[0]):
+-         # Place p[0] at Rank 1, followed by the high-resolution CUSTOM order.
+-         if p[0] != v[0]:
+-             leader = p[0]
+-             rest = [s for s in c if s != p[0]]
++         text = cs
++         if v[0] != c[0]:
++             reason = 'v2_custom_leader_differs'
++         elif sorted(p) != sorted(c):
++             reason = 'candidate_set_differs'
++         else:
++             reason = None
++         if reason:
++             counts['skipped'][reason] = counts['skipped'].get(reason, 0) + 1
++             counts['skipped_leader_moves'] += int(p[0] != v[0])
++         else:
+@@ fork 774-806 | nb 687-695
+-             counts['leader_moves'] += 1
+-             counts['moved_ids'].append(mid)
+-         else:
+-             leader = c[0]
+-             rest = c[1:]
+-             counts['merged'] += 1
+- 
+-         # Re-rank Ranks 225 by Documentation Prior + Spectral Library + Natural Product Bonus
+-         cinfo = evidence_by_mid.get(str(mid), {})
+-         lib_hit = float(LIB_MAX.get(str(mid), 0.0)) >= LIB_HIT_GATE
+-         if rest and cinfo:
+-             def _score_cand(s):
+-                 if s in cinfo:
+-                     br, nr, k14 = cinfo[s]
+-                     p_val = float(pop_map.get(k14, 0.0))
+-                     s_val = float(spec_map.get(k14, 0.0))
+-                     np_val = float(np_map.get(k14, 0.0))
+-                     return 1.0 / (3.0 + br) + 0.75 / (3.0 + nr) + POP_W * (p_val / 20.0) + (SPEC_W if lib_hit else 0.0) * s_val + NP_W * np_val
+-                 idx = c.index(s) if s in c else 25
+-                 return 1.0 / (3.0 + idx + 1)
+- 
+-             old_rest = list(rest)
+-             _v8_pen = MASS_PEN.get(str(mid), {})   # v8: 0.0 for every candidate when the mass prior is off
+-             rest.sort(key=lambda _s: _score_cand(_s) + _v8_pen.get(_s, 0.0), reverse=True)
+-             if rest != old_rest:
+-                 counts['ranks_reordered'] += 1
+- 
+-         if PIN_OLD_LEADER and p[0] != v[0] and v[0] in rest and rest[0] != v[0]:
+-             rest = [v[0]] + [x for x in rest if x != v[0]]
+-             counts['old_leader_pinned'] = counts.get('old_leader_pinned', 0) + 1
+-         rows.append((mid, [leader] + rest))
+-     return rows, counts
++             if p[0] != v[0]:
++                 new = [p[0], v[0]] + [s for s in c if s not in (p[0], v[0])]
++                 assert sorted(new) == sorted(c) and len(set(new)) == len(new), mid
++                 text = ';'.join(new)
++                 counts['leader_moves'] += 1
++                 counts['moved_ids'].append(mid)
++         rows.append((mid, text))
++     return pd.DataFrame(rows, columns=['molecule_id', 'smiles']), counts
+@@ fork 829-831 | nb 718-719
+-         if diag['control_sha256'] != rep['input_sha256']['v2']:
+-             print('WARNING: control_sha256 mismatch, proceeding safely with current v2')
++         assert diag['control_sha256'] == rep['input_sha256']['v2'], 'the fragment check did not read the V2 file'
+@@ fork 832-834 | nb 720-722
+-         if diag['submission_sha256'] != rep['input_sha256']['physical_v2']:
+-             print('WARNING: submission_sha256 mismatch, proceeding safely with current physical_v2')
++         assert diag['submission_sha256'] == rep['input_sha256']['physical_v2'], \
++             'submission.csv is not the file the fragment check wrote'
+@@ fork 838-1001 | nb 726-727
+- 
+-     from rdkit import Chem
+- 
+-     from rdkit.Chem.MolStandardize import rdMolStandardize
+-     _TAUT = rdMolStandardize.TautomerEnumerator()
+-     _IDMAP = identity_map()
+- 
+-     @lru_cache(maxsize=100000)
+-     def _to_k14(s):
+-         k = _IDMAP.get(s)
+-         if isinstance(k, str) and k:
+-             return k
+-         try:
+-             m = Chem.MolFromSmiles(str(s))
+-             if m is None:
+-                 return ''
+-             Chem.RemoveStereochemistry(m)
+-             return Chem.MolToInchiKey(_TAUT.Canonicalize(m))[:14]
+-         except Exception:
+-             return ''
+- 
+-     global LIB_MAX
+-     LIB_MAX = {}
+-     out_by_mid = {}
+-     try:
+-         _nf = pd.read_parquet(ROOT / 'neural_candidate_features.parquet', columns=['molecule_id', 'library_max'])
+-         LIB_MAX = {str(m): float(v) for m, v in _nf.groupby('molecule_id', sort=False).library_max.max().items()}
+-         _op = ROOT / 'outsider_neural_features.parquet'
+-         if OUTSIDER_FILL and _op.is_file():
+-             _of = pd.read_parquet(_op)
+-             _sc = pd.to_numeric(_of.neural_score, errors='coerce')
+-             _of = _of[_of.neural_ok.astype(bool) & np.isfinite(_sc)].assign(_s=_sc)
+-             for _m, _g in _of.groupby('molecule_id', sort=False):
+-                 out_by_mid[str(_m)] = _g.sort_values('_s', ascending=False, kind='stable').smiles.astype(str).tolist()
+-     except Exception as e:
+-         print(f'Note: final-layer inputs exception ({e}); gate off, no outsider fill')
+-     rep['lib_hit_molecules'] = int(sum(v >= LIB_HIT_GATE for v in LIB_MAX.values()))
+- 
+-     # Load documentation prior and candidate evidence
+-     # Pre-index LOTUS natural product candidates for vacant-slot backfill
++     new, counts = pxm_merge(*frames)
+@@ fork 1005-1006 | nb 731-735
+-     new.to_csv(tmp, index=False)
++     if new.smiles.tolist() == frames[2].smiles.tolist():
++         shutil.copyfile(c_path, tmp)              # final = C exactly: the CUSTOM bytes, not a re-serialisation
++     else:
++         new.to_csv(tmp, index=False)
+@@ fork 1014-1018 | nb 743-744
+-     if not PIPELINE_DONE and not IS_RERUN and COMMIT_MODE == 'fast':
+-         MERGE_REPORT = {'status': 'skipped_fast_commit'}
+-     else:
+-         MERGE_REPORT = _pxm_main()
++     MERGE_REPORT = _pxm_main()
+@@ fork 1042-1044 | nb 768-770
+-     {k: MERGE_REPORT.get(k) for k in ('status', 'rows', 'merged', 'leader_moves', 'ranks_reordered', 'dedup_swaps',
+-                                       'output_equals_custom', 'outsider_fills', 'old_leader_pinned', 'lib_hit_molecules', 'output_sha256', 'exception') if k in MERGE_REPORT},
++     {k: MERGE_REPORT.get(k) for k in ('status', 'rows', 'merged', 'leader_moves', 'skipped', 'skipped_leader_moves',
++                                       'output_equals_custom', 'output_sha256', 'exception') if k in MERGE_REPORT},
+@@ fork 1046-2016 | nb 772-772
+- #  v8  mass rank-1 rule + learned isomer reranker (romanrozen), guarded and checked
+- import base64, zlib, hashlib, json, shutil, sys, time, traceback
+- <LONG 9918 sha 925354ec91>
+- <LONG 5864 sha 5da27aacac>
+- <LONG 87393 sha 31e0728cd0>
+- assert hashlib.sha256(_RR8_FEATURES.encode()).hexdigest() == 'aec9012e72324095308af81c1408aa36f6a44cb00f6d4389e87529a68329d176'
+- assert hashlib.sha256(_RR8_OVERLAY.encode()).hexdigest() == 'e83b7986c46d0ef02bc6cfde17e891c9e7ee66a0eed8c716f5e3474e5663ccf7'
+- 
+- 
+- def _v8_lists(path):
+-     f = pd.read_csv(path, dtype=str, keep_default_na=False)
+-     return f, [s.split(';') for s in f.smiles.astype(str)]
+- 
+- 
+- def _v8_check(before, after):
+-     return (after.molecule_id.astype(str).tolist() == before.molecule_id.astype(str).tolist() == SAMPLE_IDS
+-             and all(set(x) == set(y) and len(x) == len(y) == len(set(y)) and all(y)
+-                     for x, y in zip(before.smiles.str.split(';'), after.smiles.str.split(';'))))
+- 
+- 
+- def _v8_write(frame):
+-     frame.to_csv(ROOT / 'submission.tmp.csv', index=False)
+-     os.replace(ROOT / 'submission.tmp.csv', ROOT / 'submission.csv')
+- 
+- 
+- try:
+-     _v8_ev = pd.read_parquet(ROOT / 'frozen_candidate_evidence.parquet', columns=['molecule_id', 'library_max'])
+-     V8_LIB = {str(m): float(v) for m, v in _v8_ev.groupby('molecule_id').library_max.max().items()}
+- except Exception:
+-     V8_LIB = {}
+- 
+- # 1) mass rank-1 rule
+- MASS_LEAD_REPORT = dict(status='off in this preset')
+- try:
+-     if MASS_ON and MASS_PPM:
+-         shutil.copyfile(ROOT / 'submission.csv', ROOT / 'submission_before_mass_lead.csv')
+-         _f, _lists = _v8_lists(ROOT / 'submission.csv')
+-         _rows, _moves = [], 0
+-         for _mid, _l in zip(_f.molecule_id.astype(str), _lists):
+-             ppm = MASS_PPM.get(_mid, {})
+
+@@ fork 2017-2020 | nb 773-774
+- if not PIPELINE_DONE and not IS_RERUN and COMMIT_MODE == 'fast':
+-     print('Fast commit: skipping layer audit plot.')
+- elif SHOW:
++ if SHOW:
+@@ fork 2058-2077 | nb 812-817
+- #  H-A-111 s2c follow-up: FR 3-25 rerank, own weights (W = 3.0): learned fragment re-ranker on ranks 3-25 only, ranks 1-2 locked
+- # Appended after the parent's last cell by scripts/build_fr325_clean_v1.py (cell template fr3to25_cell_clean_v1.py 1.0.0).
+- # Same scoring as scripts/fr2to25_cell_v3.py 3.0.0 (the W 3.0 FR 2-25 kernel casmi26-487-fr2to25own-w300): FRNet fragment
+- # re-ranker (architecture model.py and features fragfeat.py of the public FR code, unchanged) with weight files trained by
+- # our own code (fr_train_clean_v1.py, shipped with the weights) on the competition train set (spectra and true structures;
+- # negatives also from public structure databases); every file is SHA-256 pinned. Features once per list, every model scores the same batch (one model: raw
+- # logits). The only change from the v3 cell: ranks 1 AND 2 are locked; per list the score is z-scored over the WHOLE list
+- # (ranks 1..n, as in v3) and ranks 3..n are re-ordered by key = -rank + W * z (stable, unscored -> z 0); no slot rule is
+- # needed because rank 3 is the best rank a moved candidate can reach. No candidate is added or dropped, and any problem
+- # keeps the parent's list: per molecule on a scoring error, for the whole file on a load/self-test/check failure. CPU
+- # fp32. In a fast commit (no pipeline answer) the cell only loads, self-tests and times a short dry run; submission.csv is
+- # left byte-identical. Names use the prefix _f3_ so the cell never collides with a FR 2-25 cell.
+- import csv as _f3_csv, glob as _f3_glob, hashlib as _f3_hashlib, importlib.util as _f3_ilu, json as _f3_json
+- import math as _f3_math, os as _f3_os, shutil as _f3_shutil, sys as _f3_sys, tempfile as _f3_tempfile, time as _f3_time
+- import traceback as _f3_tb
+- from collections import Counter as _F3_Counter
+- from pathlib import Path as _F3_Path
+- import numpy as _f3_np
+- import pandas as _f3_pd
++ # ===== heliosli: time guard for the FREEZE cell on the 0.477 base =====
++ # This base stops its own optional stages at 8.55-8.65 h after NB_T0 (its cell 1). The FREEZE cell checks budget_s
++ # before each list and leaves the remaining lists in the base's order once it runs out; here budget_s = what is left
++ # until 8.75 h after NB_T0, at most the package's 2,400 s.
++ import time as _rr3_t
+@@ fork 2078-2089 | nb 818-977
+- _F3_VERSION = '1.0.0'
+- _F3_W = float('3.0')
+- _F3_MAX_W = max(1.0, _F3_W)     # W is used as given (H-A-111 s2c measured W above the author's 1.0 clamp locally)
+- _F3_KEEP = 2                    # parent ranks 1 and 2 never move
+- _F3_MIN_PEAKS = 3               # merged peaks needed before FR may reorder
+- _F3_MAX_CAND = 25
+- _F3_BUDGET_S = 2400.0           # scoring stops after this many seconds; later molecules keep the parent list
+- _F3_DATASET_SLUG = 'casmi26-fr3to25-clean'
+- _F3_PIN = {'fragfeat.py': '7b54023d89617fafebbd052e500dba30a7825d8e6893e8bf6567fe11ab7f8ecf',
+-            'model.py': 'b6276a285903181455df40bfe1215788f31f3ed6466066152efa68d2f21f596d'}
+- _F3_MODELS = (('fr_model.pt', '4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df'),)
++ _rr3_left = 8.75 * 3600 - (_rr3_t.time() - globals().get('NB_T0', _rr3_t.time()))
++ RR3_OVERRIDE = dict(budget_s=float(max(0.0, min(2400.0, _rr3_left))))
++ print('[guard] FREEZE budget_s %.0f (session %.2f h)' % (RR3_OVERRIDE['budget_s'], (8.75 * 3600 - _rr3_left) / 3600))
++ # <cell>
++ # ===== heliosli overlay v3 on the 0.468 notebook: same-formula isomer reranker with the training-structure correction =====
++ # Criteria reports/rr3_on468_criteria.md (v16 version: reports/reranker_criteria_v3.md). The reranker (peaks matched to
++ # each candidate's 1-2-cut fragments, graph network + transformer) scores training-set structures about 0.34 SD below
++ # the other candidates of the same list; FREEZE (rr3_config.json: mode / alpha / delta, see rr_v3.py) keeps every
++ # training-set candidate in its slot and reorders only the others. Lists with a strong library match (lib_max >=
++ # LIB_TAU) are untouched. A self-test on three bench molecules must reproduce the offline scores (correlation >= 0.999)
++ # or the overlay is skipped. Any error leaves the submission unchanged.
++ # Differences from the v16 cell (same rule, same model): this notebook runs the pinned pipeline in a subprocess, so the
++ # pipeline's globals are not here. lib_max comes from the pipeline's export frozen_candidate_evidence.parquet
++ # (library_max = BASE[mid][2] of the pipeline), and the casmi code from the pipeline's work copy of the v4b code
++ # (/kaggle/working/v43_v4code = the pipeline's V4CODE).
++ def _rr3_overlay(work='/kaggle/working', inp='/kaggle/input'):
++     import glob
++     import json
++     import math
++     import os
++     import shutil
++     import sys
++     import time
++ 
++     import numpy as np
++     import pandas as pd
++     import torch
++ 
++     t0 = time.monotonic()
++ 
++     def find(pattern):
++         hits = sorted(glob.glob(inp + "/**/" + pattern, recursive=True), key=len)
++         return hits[0] if hits else None
++ 
++     cfg_file = find("rr3_config.json")
++     if cfg_file is None:
++         print("[rr3] skipped: dataset with rr3_config.json not attached")
++         return
++     pkg = os.path.dirname(cfg_file)
++     cfg = json.load(open(cfg_file))
+@@ fork 2091-2097 | nb 979-992
+- def _f3_sha(path):
+-     h = _f3_hashlib.sha256()
+-     with open(path, 'rb') as f:
+-         for b in iter(lambda: f.read(8 << 20), b''):
+-             h.update(b)
+-     return h.hexdigest()
++ try:
++     _rr3_overlay(**globals().get("RR3_DRYRUN_ARGS", {}))
++ except Exception:
++     import traceback
++ 
++     traceback.print_exc()
++     print("[rr3] overlay failed; the public submission is unchanged")
++ # <cell>
++ # ===== heliosli: p1 for the CV-JOINT gate (reports/c3_design_v0.md 48) =====
++ # The gp1 probe's p1 (L2 logistic over the notebook's own views of each list; on the board its lowest-30% lists hold a
++ # correct rank 1 22% of the time, the rest about 56%), computed at the same place as in gp1 and left in P1_LOW / P1_OF.
++ # Nothing in the submission changes here. Any failure leaves P1_LOW empty, so CV-JOINT changes no rank 1.
++ <LONG 12258 sha 2bcddffa0e>
+@@ fork 2099-2111 | nb 994-1206
+- def _f3_find_assets(inp):
+-     """Folder under /kaggle/input holding the pinned code files and every pinned model file (our private dataset)."""
+-     inp = _F3_Path(inp)
+-     first = _F3_MODELS[0][0]
+-     fixed = [inp / 'datasets/taeyangg4' / _F3_DATASET_SLUG, inp / _F3_DATASET_SLUG]
+-     cands = [p for p in fixed if (p / first).is_file()]
+-     cands += sorted(_F3_Path(p).parent for p in _f3_glob.glob(str(inp / '**' / first), recursive=True))
+-     need = list(_F3_PIN.items()) + [tuple(x) for x in _F3_MODELS]
+-     for d in cands:
+-         if all((d / n).is_file() and _f3_sha(d / n) == s for n, s in need):
+-             return d
+-     raise FileNotFoundError('fr3to25: no input folder with the pinned fragfeat.py, model.py and model files')
++ def _p1gate(work='/kaggle/working', inp='/kaggle/input'):
++     import glob
++     import json
++     import math
++     import os
++     import pickle
++     import shutil
++     import sys
++     import time
++ 
++     import numpy as np
++     import pandas as pd
++     import torch
++ 
++     t0 = time.monotonic()
++     cfgz = json.loads(GP1_CFG)
++     views, names = cfgz["views"], cfgz["feats"]
++     mu, sd = np.asarray(cfgz["mu"], np.float64), np.asarray(cfgz["sd"], np.float64)
++     coef, icpt = np.asarray(cfgz["coef"], np.float64), float(cfgz["intercept"])
++     frac, decoy = float(cfgz["frac"]), cfgz["decoy"]
++     budget = float(globals().get("GP1_BUDGET_S", 1500.0))
++     if "NB_T0" in globals():
++         budget = max(0.0, min(budget, 8.80 * 3600 - (time.time() - float(globals()["NB_T0"]))))
++ 
++     def find(pattern):
++         hits = sorted(glob.glob(inp + "/**/" + pattern, recursive=True), key=len)
++         return hits[0] if hits else None
++ 
++     def fin(s):
++         s = np.asarray(s, float)
++         return np.where(np.isfinite(s), s, -np.inf)
++ 
++     def p1_of(V, n, train1, lib):
++         f = {}
++         agree = 0
++         for v in views:
++             x = fin(np.asarray(V[v], float)[:n])
++             best_other = np.max(x[1:]) if n > 1 else -np.inf
++             top = bool(np.isfinite(x[0]) and x[0] >= best_other)
++             agree += top
+@@ fork 2113-2144 | nb 1208-1236
+- def _f3_load(asset_dir, device='cpu'):
+-     """Import the pinned modules from a private temp copy (numba cache stays out of /kaggle/working) and load every
+-     pinned checkpoint with torch.load(weights_only=True)."""
+-     import torch
+-     code = _F3_Path(_f3_tempfile.mkdtemp(prefix='fr3to25_code_'))
+-     mods = {}
+-     for n in ('fragfeat.py', 'model.py'):
+-         _f3_shutil.copyfile(_F3_Path(asset_dir) / n, code / n)
+-         assert _f3_sha(code / n) == _F3_PIN[n], n
+-         name = 'fr3to25_' + n[:-3]
+-         spec = _f3_ilu.spec_from_file_location(name, code / n)
+-         m = _f3_ilu.module_from_spec(spec)
+-         _f3_sys.modules[name] = m
+-         spec.loader.exec_module(m)
+-         mods[n[:-3]] = m
+-     ff, md = mods['fragfeat'], mods['model']
+-     if not ff.HAVE_NUMBA:
+-         raise RuntimeError('fr3to25: numba unavailable (pure-Python fragment enumeration is too slow)')
+-     nets, info = [], []
+-     for n, s in _F3_MODELS:
+-         p = _F3_Path(asset_dir) / n
+-         assert _f3_sha(p) == s, n
+-         ck = torch.load(p, map_location='cpu', weights_only=True)
+-         a = ck.get('args', {})
+-         net = md.FRNet(d=int(a.get('d', 128)), layers=int(a.get('layers', 5)), no_frag=bool(a.get('no_frag', False)))
+-         net.load_state_dict(ck['state'])
+-         net.to(device).eval()
+-         nets.append(net)
+-         info.append(dict(file=n, seed=a.get('seed'), epoch=ck.get('ep'), params=int(sum(q.numel() for q in net.parameters()))))
+-     assert ff.warmup(), 'fr3to25: fragfeat warmup failed'
+-     return ff, nets, dict(models=info, n_models=len(nets), code_dir=str(code))
++ try:
++     globals()["P1_LOW"], globals()["P1_OF"] = set(), {}
++     _p1gate(**globals().get("GP1_DRYRUN_ARGS", {}))
++ except Exception:
++     import traceback
++ 
++     traceback.print_exc()
++     print("[p1gate] failed; P1_LOW stays empty, CV-JOINT changes no rank 1")
++ # <cell>
++ # ===== heliosli overlay cvjoint after FREEZE: a joint ranker over the pipeline's own evidence and ours re-judges rank 1 (reports/c3_design_v0.md 36) =====
++ # For every molecule, all PubChem-tier isomers of the rank-1 formula plus the natural-product table and the list's own
++ # members are scored by (1) FPNet -- the fold-safe model 0 of dmitriigluzdov/casmi26-fold-safe-fpnet, which like the
++ # public FPNet has never seen a hidden molecule -- (2) the pipeline's channel score z(FPNet) + 0.25 x documentation,
++ # (3) RT (heliosli/casmi26-rt-np) and natural-product membership; a LightGBM ranker (heliosli/casmi26-joint-ranker) fitted
++ # on structures neither RT nor FPNet model 0 had seen orders them (in-domain top 1 0.461 against 0.324 for the channel
++ # score), and PX v2 re-scores its 20 best (joint + 1.0 x z; 0.678 in-domain).
++ # Where its best differs from the list's rank 1: comb margin >= 2.66 -> it becomes rank 1 and the old rank 1 rank 2 (in-domain, such disagreements:
++ # joint right 91%%, channel score 0.8%%); margin >= 0.58 -> it is placed at rank 2.
++ # The list stays at 25; rank 1 with a spectral-library match (library_max >= 0.9) is never moved. Time guard 7.9 h after
++ # NB_T0 (at most 4,500 s). Any failure leaves the submission unchanged.
++ <LONG 15797 sha 0236f5ddd9>
++ 
++ CVJ_K1, CVJ_TOPK, CVJ_B_PX = 120, 20, 1.0                # stage 1 = 120 best by the channel score U 120 best by RT + 0.1 NP; PX on the joint top 20
++ CVJ_SWAP, CVJ_INS, CVJ_LIB_TAU = 1e9, 1e9, 0.90   # 11-12 layer-off test: CV-JOINT moves nothing (was 2.66, 0.58; ruler v3 layer estimate -0.0131 on the hidden blocks)
++ CVJ_MODE = "swap"                                          # "swap": rank-1 swap above CVJ_SWAP, rank-2 insert above CVJ_INS; "insert": rank 2 only
++ CVDEEP_RT_FILE = "rt_best.pt"
++ CVJ_RAW_CHECK = ("CC(=O)Oc1ccccc1C(=O)O", 16551, 431)    # casmi.chem.raw_fingerprint on aspirin, as the offline build saw it
++ _CVJ_BITS = None
+@@ fork 2146-2157 | nb 1238-1260
+- def _f3_spectra(test_df):
+-     """molecule_id -> list of spectrum dicts in fragfeat.merge_spectra's format (base peak = 1 in the competition data)."""
+-     out = {}
+-     for r in test_df.itertuples(index=False):
+-         add = str(r.adduct)
+-         ion = str(getattr(r, 'ionization_mode', '') or '').lower()
+-         mode = 1 if ion.startswith('pos') else (-1 if ion.startswith('neg') else (1 if add.endswith('+') else -1))
+-         out.setdefault(str(r.molecule_id), []).append(dict(
+-             mz=_f3_np.asarray(r.ms2_mzs, _f3_np.float64), it=_f3_np.asarray(r.ms2_normalized_intensities, _f3_np.float64),
+-             adduct=add, mode=mode, prec=float(r.precursor_mz)))
+-     return out
++ def _cvj_fps(job):
++     """(smiles, formula) -> (Morgan count r2 2048 uint8, packed FPNet bits) when the SMILES parses to that formula."""
++     import numpy as np
++     from rdkit import Chem, RDLogger
++     from rdkit.Chem import rdFingerprintGenerator
++     from rdkit.Chem.rdMolDescriptors import CalcMolFormula
++     from casmi import chem
++     RDLogger.DisableLog("rdApp.*")
++     smi, f0 = job
++     m = Chem.MolFromSmiles(smi) if smi else None
++     if m is None:
++         return None
++     try:
++         if CalcMolFormula(m) != f0:
++             return None
++         mc = rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048).GetCountFingerprintAsNumPy(m).clip(0, 255).astype(np.uint8)
++         raw = chem.raw_fingerprint(smi)
++         if raw is None:
++             return None
++         return mc, np.packbits(raw[_CVJ_BITS].astype(np.uint8))
++     except Exception:
++         return None
+@@ fork 2159-2187 | nb 1262-1268
+- def _f3_batch(feats, device='cpu'):
+-     """agentili FRNetScorer._build_batch, unchanged in effect (graphs of the featurised candidates packed in order)."""
+-     import torch
+-     fs = [f for f in feats if f is not None]
+-     nn_ = _f3_np.array([f['node_cat'].shape[0] for f in fs], dtype=_f3_np.int32)
+-     ne = _f3_np.array([f['edge'].shape[0] for f in fs], dtype=_f3_np.int32)
+-     npk = _f3_np.array([f['peak_x'].shape[0] for f in fs], dtype=_f3_np.int32)
+-     node_shift = _f3_np.concatenate([[0], _f3_np.cumsum(nn_)[:-1]])
+-     edge = _f3_np.concatenate([f['edge'] for f in fs], axis=0).astype(_f3_np.int64)
+-     edge = edge + _f3_np.repeat(node_shift, ne)[:, None]
+-     P = int(npk.max())
+-     peak_x = _f3_np.zeros((len(fs), P, 7), dtype=_f3_np.float32)
+-     peak_mask = _f3_np.zeros((len(fs), P), dtype=bool)
+-     rr = _f3_np.repeat(_f3_np.arange(len(fs)), npk)
+-     cc = _f3_np.arange(int(npk.sum())) - _f3_np.repeat(_f3_np.concatenate([[0], _f3_np.cumsum(npk[:-1])]), npk)
+-     peak_x[rr, cc] = _f3_np.concatenate([f['peak_x'] for f in fs], axis=0)
+-     peak_mask[rr, cc] = True
+- 
+-     def t(a, dt=torch.float32):
+-         return torch.as_tensor(_f3_np.ascontiguousarray(a)).to(device, dt)
+-     return dict(node_cat=t(_f3_np.concatenate([f['node_cat'] for f in fs]).astype(_f3_np.int64), torch.long),
+-                 node_x=t(_f3_np.concatenate([f['node_x'] for f in fs]).astype(_f3_np.float32)),
+-                 edge=t(edge, torch.long),
+-                 edge_cat=t(_f3_np.concatenate([f['edge_cat'] for f in fs]).astype(_f3_np.int64), torch.long),
+-                 edge_x=t(_f3_np.concatenate([f['edge_x'] for f in fs]).astype(_f3_np.float32)),
+-                 peak_x=t(peak_x), peak_mask=t(peak_mask, torch.bool),
+-                 glob_x=t(_f3_np.stack([f['glob_x'] for f in fs]).astype(_f3_np.float32)),
+-                 graph=t(_f3_np.repeat(_f3_np.arange(len(fs)), nn_).astype(_f3_np.int64), torch.long), n_graphs=len(fs))
++ def _cvdeep_entry(smi):
++     import px_deploy as X
++     try:
++         return X.graph_entry(smi)
++     except Exception:
++         return None
+@@ fork 2189-2216 | nb 1270-1275
+- def _f3_score_list(ff, nets, spectra, smiles_list, device='cpu'):
+-     """Per-model FR logits aligned with smiles_list (NaN = not scored), features computed once:
+-     ([scores of model 1, ...], n_peaks, n_feat_errors)."""
+-     import torch
+-     out = [[float('nan')] * len(smiles_list) for _ in nets]
+-     spec = ff.merge_spectra(spectra) if spectra else None
+-     npk = 0 if spec is None else int(len(spec['mz']))
+-     if spec is None or npk < _F3_MIN_PEAKS:
+-         return out, npk, 0
+-     qtab = ff.query_table(spec)
+-     feats, errs = [], 0
+-     for s in smiles_list:
+-         try:
+-             feats.append(ff.featurize(spec, qtab, s) if isinstance(s, str) and s else None)
+-         except Exception:
+-             feats.append(None)
+-             errs += 1
+-     pos = [i for i, f in enumerate(feats) if f is not None]
+-     if not pos:
+-         return out, npk, errs
+-     with torch.no_grad():
+-         b = _f3_batch(feats, device)
+-         for k, net in enumerate(nets):
+-             logits = net(b).float().cpu().numpy()
+-             for i, v in zip(pos, logits):
+-                 out[k][i] = float(v) if _f3_math.isfinite(float(v)) else float('nan')
+-     return out, npk, errs
++ 
++ import sys as _cvj_sys                                     # pool workers look the functions up on __main__
++ if _cvj_sys.modules.get('__main__') is not None:
++     setattr(_cvj_sys.modules['__main__'], '_cvj_fps', _cvj_fps)
++     setattr(_cvj_sys.modules['__main__'], '_cvdeep_entry', _cvdeep_entry)
+@@ fork 2218-2228 | nb 1277-1739
+- def _f3_z(scores):
+-     """Within-list z of the finite scores (population std; std < 1e-8 -> 0); NaN stays NaN."""
+-     sc = _f3_np.array([float(s) for s in scores], dtype=_f3_np.float64)
+-     ok = ~_f3_np.isnan(sc)
+-     z = _f3_np.full_like(sc, _f3_np.nan)
+-     if ok.any():
+-         v = sc[ok]
+-         mu, sd = float(_f3_np.mean(v)), float(_f3_np.std(v))
+-         z[ok] = 0.0 if sd < 1e-8 else (v - mu) / sd
+-     return z
++ def _cvjoint_overlay(work='/kaggle/working', inp='/kaggle/input'):
++     import glob
++     import json
++     import math
++     import os
++     import pickle
++     import shutil
++     import sys
++     import time
++     from multiprocessing import Pool
++ 
++     import numpy as np
++     import pandas as pd
++     import torch
++     import torch.nn as nn
++     import torch.nn.functional as F
++ 
++     t0 = time.monotonic()
++     budget = 4500.0
++     if "NB_T0" in globals():
++         budget = max(0.0, min(budget, 7.9 * 3600 - (time.time() - float(globals()["NB_T0"]))))
++ 
++     def find(pattern):
++         hits = sorted(glob.glob(inp + "/**/" + pattern, recursive=True), key=len)
++         return hits[0] if hits else None
++ 
++     ck_path = os.environ.get("RTNP_CKPT") or find(CVDEEP_RT_FILE)
++     rk_path = os.environ.get("CVDEEP_RANKER") or find("deep_ranker.txt")
++     db_path = os.environ.get("RTNP_DB") or find("npdb_np.parquet")
++     ad_path = os.environ.get("RTNP_ADDUCTS") or find("rt_adducts.json")
++     emu = os.environ.get("CVDEEP_EMU")
++     pop_hit = find("pc_lsid.npy")                 # every tier array from one dataset root, so rows stay aligned
++     pop_tier = os.path.join(os.path.dirname(pop_hit), "casmi26-pubchem-tier", "pc_mass.npy") if pop_hit else None
++     tier = None if emu else (pop_tier if pop_tier and os.path.exists(pop_tier) else find("pc_mass.npy"))
++     hit = find("px_deploy.py")
++     ds = os.environ.get("PXR_DS") or (os.path.dirname(hit) if hit else None)
++     rrcfg = find("rr3_config.json")
++     v4 = os.environ.get("PXR_V4") or globals().get("V4CODE")
++     if not v4:
++         if os.path.isdir(os.path.join(work, "v43_v4code", "casmi")):
+@@ fork 2230-2240 | nb 1741-1763
+- def _f3_ens(per_model):
+-     """Ensemble score per candidate: one model -> its raw logits (identical to the single-model cell); several models ->
+-     mean of the finite per-model within-list z values (NaN if no model scored the candidate)."""
+-     if len(per_model) == 1:
+-         return [float(x) for x in per_model[0]]
+-     zs = _f3_np.vstack([_f3_z(s) for s in per_model])
+-     ok = ~_f3_np.isnan(zs)
+-     cnt = ok.sum(0)
+-     tot = _f3_np.where(ok, zs, 0.0).sum(0)
+-     return [float(t / c) if c > 0 else float('nan') for t, c in zip(tot, cnt)]
++ try:
++     _cvjoint_overlay(**globals().get("CVJ_DRYRUN_ARGS", {}))
++ except Exception:
++     import traceback
++ 
++     traceback.print_exc()
++     print("[cvjoint] overlay failed; the submission is unchanged")
++ # <cell>
++ # ===== heliosli M5 part A (after CV-JOINT, before the FRIGID merge): in-list isomer judgement by M2 + ICE-T + M3 (reports/c3_design_v0.md 11-07 10:15, 18:07, 19:31) =====
++ # Each list in priority order (P1_LOW by ascending p1, then the other p1-scored lists, then lists without a p1): rank 1
++ # against each candidate at ranks 2..K. Structure records (MAGMa depth 4 + 1-2 bond cuts) are built in a 3-process pool
++ # under ICEBERG's RDKit 2025.03 and ICE-T fullT predicts every candidate at every test spectrum on the first T4, both in
++ # subprocesses while this process scores the lists whose records and views are ready: M2 (heliosli/casmi26-m5) ->
++ # evidence units -> the five M3 fold models -> z(c) = M3's preference for c over rank 1 (m3_bench.py's computation).
++ # Mode (M5_MODE): reorder = ranks 2..K by z, rank 1 kept; swap = max z > tau[stratum] -> that candidate to rank 1, the
++ # old rank 1 to rank 2; m5d1 = the lists swap would change are recorded, part B (after the merge) puts methane at their
++ # rank 1. Budget = min(package budget, END_H - session time); a list not reached keeps its order; any failure leaves
++ # submission.csv unchanged. FRIGID guard (frigid_guard 'core'): one physical core is left to FRIGID, part A's threads and
++ # workers use the rest (workers at nice 19, builder processes = A CPUs - 1), restored at the end; MemAvailable < 3 GB
++ # stops before the next list (a deadline stop). Status -> m5_status.json (part B reads it), m5_a_audit.json, m5_decisions.json.
++ M5_MODE = "swap"
++ M5_CFG_OVERRIDE = {"tau": {"low": 3.376455144882207, "conf": 3.376455144882207, "nop1": None, "np": 5.0}, "duel_min_z": 5.0, "duel_strata": ["np"]}   # 11-10 S1: 0.495 + NP5D rule only on NP lists in P1_LOW (line 129); K by the package rule
+@@ fork 2242-2260 | nb 1765-1998
+- def _f3_blend(lst, scores, w, clamp=True):
+-     """Ranks 1-2 locked; ranks 3..n re-ordered by key = -rank + W * z, stable (ties keep the parent order). z = within-list
+-     z of the finite scores over the WHOLE list (ranks 1..n; population std; std < 1e-8 -> 0; unscored -> 0), computed
+-     exactly as in the v3 cell's _fr_blend. Returns the new order (same items)."""
+-     w = float(max(0.0, min(_F3_MAX_W, w))) if clamp else float(w)
+-     if len(lst) <= _F3_KEEP + 1:
+-         return list(lst)
+-     sc = _f3_np.array([float(s) for s in scores[:len(lst)]], dtype=_f3_np.float64)
+-     ok = ~_f3_np.isnan(sc)
+-     if not ok.any():
+-         return list(lst)
+-     z = _f3_np.zeros_like(sc)
+-     v = sc[ok]
+-     mu, sd = float(_f3_np.mean(v)), float(_f3_np.std(v))
+-     z[ok] = 0.0 if sd < 1e-8 else (v - mu) / sd
+-     tail = [(-float(j + 1) + w * float(z[j]), j) for j in range(_F3_KEEP, len(lst))]
+-     tail.sort(key=lambda x: x[0], reverse=True)
+-     return list(lst[:_F3_KEEP]) + [lst[j] for _k, j in tail]
++ def _m5_a(work="/kaggle/working", inp="/kaggle/input", pkg_dir=None, test_path=None, z_override=None):
++     import glob
++     import json
++     import os
++     import shutil
++     import sys
++     import tarfile
++     import time
++     import traceback
++ 
++     import pandas as pd
++ 
++     t0 = time.monotonic()
++     st_path = os.path.join(work, "m5_status.json")
++     status = dict(mode=M5_MODE, finished=False, exception=None, stage="start", deadline_stop=False, lists=0, actionable=0,
++                   processed=0, selected=0, changed=0, written=False, session_h_at_start=None, K=None, budget_s=None)
++     audit, decisions = dict(mode=M5_MODE), []
++ 
++     def save(path, obj):
++         tmp = path + ".tmp"
++         with open(tmp, "w") as f:
++             json.dump(obj, f, indent=1, default=str)
++         os.replace(tmp, path)
++ 
++     def log(*a):
++         print("[m5a %6.0fs]" % (time.monotonic() - t0), *a, flush=True)
++ 
++     if "NB_T0" in globals():
++         status["session_h_at_start"] = round((time.time() - float(globals()["NB_T0"])) / 3600, 3)
++     save(st_path, status)
++     guard = None
++     try:
++         assert M5_MODE in ("reorder", "swap", "m5d1"), M5_MODE
++         # ---- package: heliosli/casmi26-m5 (m5_manifest.json next to isomer.tar, src.tar, fullT.tar and the weights)
++         status["stage"] = "package"
++         if pkg_dir is None:
++             man = sorted(glob.glob(inp + "/**/m5_manifest.json", recursive=True), key=len)
++             assert man, "casmi26-m5 dataset not attached (no m5_manifest.json)"
++             pkg_dir = os.path.dirname(man[0])
++         manifest = json.load(open(os.path.join(pkg_dir, "m5_manifest.json")))
+@@ fork 2262-2265 | nb 2000-2068
+- def _f3_same(old, new):
+-     return (len(new) == len(old) and new[:_F3_KEEP] == old[:_F3_KEEP] and _F3_Counter(new) == _F3_Counter(old)
+-             and len(new) <= _F3_MAX_CAND)
++ try:
++     _m5_a(**globals().get("M5_DRYRUN_ARGS", {}))
++ except Exception:
++     import traceback
++ 
++     traceback.print_exc()
++     print("[m5a] failed; the submission is unchanged")
++ # <cell>
++ # ===== heliosli: merge the FRIGID + E1 candidates (reports/c3_design_v0.md 11.20) =====
++ # Waits for the watcher at most until FRIGID_DEADLINE, then applies the pre-registered rule ins2p of B1 (reports 10.8):
++ # FRIGID's first candidate goes to rank 2 when its similarity to the predicted fingerprint is >= 0.7 and the formula has
++ # <= 30 heavy atoms; inserted when absent from the list (the last entry drops out), moved up when it sits below rank 2.
++ # Rank 1 is never changed. Identity = InChIKey first block.
++ import time as _fr_t
++ try:
++     from rdkit import Chem as _fr_Chem
++     if FRIGID_PROC is not None:
++         while FRIGID_PROC.poll() is None and _fr_t.time() < FRIGID_DEADLINE + 300:
++             _fr_t.sleep(15)
++     _fr_k = {}
++     def _fr_key(s):
++         if s not in _fr_k:
++             m = _fr_Chem.MolFromSmiles(s)
++             _fr_k[s] = _fr_Chem.MolToInchiKey(m)[:14] if m is not None else None
++         return _fr_k[s]
++     _fr = {}
++     if FRIGID_OUT.exists():
++         for _l in FRIGID_OUT.read_text().splitlines():
++             _r = json.loads(_l)
++             if _r.get('preds'):
++                 _fr[_r['molecule_id']] = _r
++     _sub = pd.read_csv(ROOT / 'submission.csv')
++     _stat = dict(frigid_molecules=len(_fr), inserted=0, moved=0, kept=0)
++     _new = []
++     for _m, _s in zip(_sub.molecule_id, _sub.smiles):
++         _lst = str(_s).split(';')
++         _r = _fr.get(_m)
++         if _r and len(_lst) > 1:
++             _f1, _sim = _r['preds'][0][0], float(_r['preds'][0][2])
++             _ha = _fr_Chem.MolFromSmiles(_f1).GetNumHeavyAtoms() if _fr_Chem.MolFromSmiles(_f1) is not None else 99
+@@ fork 2267-2274 | nb 2070-2171
+- def _f3_read(path):
+-     with open(path, newline='', encoding='utf-8') as f:
+-         rows = list(_f3_csv.DictReader(f))
+-     assert rows and list(rows[0]) == ['molecule_id', 'smiles'], 'fr3to25: unexpected submission columns'
+-     ids = [r['molecule_id'] for r in rows]
+-     assert len(ids) == len(set(ids)), 'fr3to25: duplicate molecule_id'
+-     return ids, {r['molecule_id']: r['smiles'] for r in rows}
++ def _m5_b(work="/kaggle/working"):
++     import json
++     import os
++     import time
++ 
++     import pandas as pd
++ 
++     t0 = time.monotonic()
++     sub_path = os.path.join(work, "submission.csv")
++     sub = pd.read_csv(sub_path, dtype=str, keep_default_na=False)
++     mids = sub["molecule_id"].astype(str).tolist()
++     cur = [str(x) for x in sub["smiles"]]
++ 
++     def load(name):
++         p = os.path.join(work, name)
++         try:
++             return json.load(open(p)) if os.path.exists(p) else None
++         except Exception:
++             return None
++     status, decisions = load("m5_status.json"), load("m5_decisions.json")
++     audit = dict(mode=M5_MODE_B, status_found=status is not None, decisions_found=decisions is not None, action="none")
++ 
++     def check(smiles):
++         parts = [s.split(";") for s in smiles]
++         assert len(smiles) == len(mids)
++         if "SAMPLE_IDS" in globals():
++             assert mids == list(globals()["SAMPLE_IDS"])
++         assert max((len(p) for p in parts), default=0) <= 25
++         assert all(len(set(p)) == len(p) for p in parts)
++         assert all(all(t.strip() for t in p) for p in parts)
++ 
++     def write(smiles):
++         check(smiles)
++         res = sub.copy()
++         res["smiles"] = smiles
++         assert list(res["molecule_id"].astype(str)) == mids
++         res.to_csv(os.path.join(work, "submission.m5b.csv"), index=False)
++         os.replace(os.path.join(work, "submission.m5b.csv"), sub_path)
++ 
++     if M5_MODE_B == "m5d1":
+@@ fork 2276-2284 | nb 2173-2177
+- def _f3_write(path, ids, lists):
+-     tmp = str(path) + '.fr'
+-     with open(tmp, 'w', newline='', encoding='utf-8') as f:
+-         wr = _f3_csv.writer(f, lineterminator='\n')
+-         wr.writerow(['molecule_id', 'smiles'])
+-         for m in ids:
+-             wr.writerow([m, lists[m]])
+-     _f3_os.replace(tmp, path)
++ try:
++     _m5_b(**globals().get("M5B_DRYRUN_ARGS", {}))
++ except Exception:
++     import traceback
+@@ fork 2285-2403 | nb 2178-2180
+- 
+- def _f3_rerank(ids, raw, spectra, ff, nets, w, budget_s=_F3_BUDGET_S, device='cpu', score_store=None):
+-     """New semicolon lists for every molecule (parent list where FR did not run); audit counters."""
+-     t0 = _f3_time.monotonic()
+-     out, n = {}, _F3_Counter()
+-     for m in ids:
+-         lst = raw[m].split(';')
+-         out[m] = raw[m]
+-         if _f3_time.monotonic() - t0 > budget_s:
+-             n['skipped_budget'] += 1
+-             continue
+-         if len(lst) <= _F3_KEEP + 1 or not all(lst):
+-             n['skipped_short_or_empty'] += 1
+-             continue
+-         try:
+-             per, npk, errs = _f3_score_list(ff, nets, spectra.get(m), lst, device)
+-             n['feature_errors'] += errs
+-             if score_store is not None:
+-                 score_store[m] = per
+-             sc = _f3_ens(per)
+-             if not any(_f3_math.isfinite(x) for x in sc):
+-                 n['skipped_no_scores' if npk >= _F3_MIN_PEAKS else 'skipped_few_peaks'] += 1
+-                 continue
+-             new = _f3_blend(lst, sc, w)
+-             if not _f3_same(lst, new):
+-                 n['check_failed'] += 1
+-                 continue
+-             n['scored'] += 1
+-             if new != lst:
+-                 n['changed'] += 1
+-                 n['moved_candidates'] += sum(a != b for a, b in zip(lst, new))
+-                 n['rank3_changed'] += int(new[_F3_KEEP] != lst[_F3_KEEP])
+-                 out[m] = ';'.join(new)
+-         except Exception:
+-             n['molecule_errors'] += 1
+-     n['seconds'] = round(_f3_time.monotonic() - t0, 1)
+-     return out, dict(n)
+- 
+- 
+- def _f3_selftest(ff=None, nets=None):
++     traceback.print_exc()
++     print("[m5b] failed")
+@@ fork 2404-2753 | nb 2181-2181
+- #  H-A-130 s5: P5 tail fix - Engine 1 parents "transformable first", new generated candidates on ranks 3-25 only
+- # Appended after the parent's last cell (FR 3-25 re-ranking) by scripts/build_p5tail_v1.py (cell version 1.0.0).
+- # The parent pipeline above runs unchanged; its final submission.csv is the parent list, and ranks 1-2 stay byte for byte.
+- # This cell reruns Engine 1 alone in its own process (scripts/p5tail_runner_v1.py, embedded below: the pinned frozen pipeline
+- # cells 2-38 without Engine 2 / PubChem / the read-only observer, then the unchanged cell 39) with one change: the analog list
+- # given to the generate step puts first the analogs whose mass gap to the query has a transform combinatio

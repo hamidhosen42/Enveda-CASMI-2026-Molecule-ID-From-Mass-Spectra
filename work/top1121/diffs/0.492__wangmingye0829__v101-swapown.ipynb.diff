@@ -1,0 +1,3 @@
+@@ fork 1197-1198 | nb 1197-1198
+- _NNET_LIB_K = 5          # fixed nodes kept per query
++ _NNET_LIB_K = 20         # ours: 20 known-structure nodes per query (was 5; 10 scored 0.495)

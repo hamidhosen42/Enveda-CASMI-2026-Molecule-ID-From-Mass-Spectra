@@ -1,0 +1,103 @@
+@@ fork 0-0 | nb 0-2241
+
++ from pathlib import Path
++ from collections import Counter, defaultdict
++ from html import escape
++ import gc, math, re, warnings
++ import numpy as np
++ import pandas as pd
++ import plotly.express as px
++ import plotly.graph_objects as go
++ from plotly.subplots import make_subplots
++ from IPython.display import HTML, display
++ import matplotlib.pyplot as plt
++ from matplotlib.ticker import MaxNLocator
++ from math import ceil
++ 
++ try:
++     import pyarrow as pa
++     import pyarrow.parquet as pq
++ except ImportError as exc:
++     raise RuntimeError('Reading train.parquet requires pyarrow') from exc
++ 
++ SHOW_INTERACTIVE_PLOTLY = False  # Static PNG charts survive Kaggle Save Version.
++ 
++ SEED = 26
++ RNG = np.random.default_rng(SEED)
++ META_SAMPLE_PER_ROW_GROUP = 1100     # sampled per row group; not a probability-weighted estimate of the full population
++ SPECTRAL_ROW_GROUPS = 5             # diagnostic sample containing complete peak arrays
++ SPECTRAL_RANDOM_PER_GROUP = 450
++ SPECTRAL_HEAD_PER_GROUP = 140
++ MAX_MOLS_FOR_RDKIT = 3000
++ MZ_TOL_DA = 0.02                     # illustrative absolute mass tolerance; not a universally valid threshold
++ 
++ INK, MUTED, TEAL, BLUE, CORAL, GOLD = '#EAF4FF','#AFC2D8','#57D8C9','#80B5F9','#FF9C8F','#F6CE8F'
++ px.defaults.template = 'plotly_dark'
++ px.defaults.color_discrete_sequence = [TEAL,BLUE,CORAL,GOLD,'#8C6BC0','#47A3B4','#99A3AC']
++ 
++ def style(fig,title,subtitle='',height=435):
++     fig.update_layout(title={'text':title + (f'<br><sup>{subtitle}</sup>' if subtitle else ''), 'x':0.02},
++         font=dict(family='Arial, sans-serif',color=INK,size=13),paper_bgcolor='#0F192C',plot_bgcolor='#13233B',
++         height=height,margin=dict(l=62,r=25,t=90,b=66),hoverlabel=dict(bgcolor='#182A44',font=dict(color='#EDF8FF')),legend_title_text='')
++     fig.update_xaxes(gridcolor='#2D435D',zeroline=False)
+@@ fork 161-232 | nb 2402-2402
+- # House style for our own figures (engine/33_style.py at repo commit 4ebb73e9, without its ink and grid
+- # colours, so the upstream tiles and tables keep theirs). A later cell imports another `apply`; ours stays as style_apply.
+- ACCENT = "#d9480f"      # the one colour that means "this is the point"
+- SECOND = "#1c7ed6"      # used only when two things must be told apart
+- PALETTE = [ACCENT, SECOND, "#495057", "#adb5bd", "#2b8a3e", "#862e9c"]
+- 
+- 
+- def apply() -> None:
+-     """Set matplotlib defaults. Safe to call more than once."""
+-     import matplotlib as mpl
+-     mpl.rcParams.update({
+-         "figure.figsize": (9, 4.6), "figure.dpi": 110, "savefig.dpi": 160,
+-         "figure.facecolor": "white", "axes.facecolor": "white",
+-         "font.size": 11, "axes.titlesize": 13, "axes.titleweight": "semibold", "axes.titlelocation": "left",
+-         "axes.labelsize": 11, "axes.labelcolor": INK, "text.color": INK,
+-         "xtick.color": MUTED, "ytick.color": MUTED, "xtick.labelsize": 10, "ytick.labelsize": 10,
+-         "axes.edgecolor": GRID, "axes.spines.top": False, "axes.spines.right": False,
+-         "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True,
+-         "axes.prop_cycle": mpl.cycler(color=PALETTE),
+-         "lines.linewidth": 2.0, "legend.frameon": False, "legend.fontsize": 10,
+-     })
+- 
+- 
+- def label_point(ax, x, y, text: str, color: str = ACCENT) -> None:
+-     """Print the number that matters on the chart, next to the point it describes."""
+-     ax.annotate(text, (x, y), xytext=(6, 6), textcoords="offset points", color=color,
+-                 fontsize=11, fontweight="semibold")
+- 
+- 
+- def first_screen(claim: str, number: str, beats: str | None = None, runtime: str | None = None,
+-                  accel: str | None = None) -> str:
+-     """The markdown every busyaprime notebook opens with. Returns it so a builder can write it into cell 0.
+- 
+-     claim   one sentence: what this notebook shows that the reader did not know
+-     number  the result, with its metric and where it was measured (public LB, CV on stated folds)
+-     beats   the public work it beats, with that work's number and a link
+-     runtime wall clock on the stated accelerator
+-     """
+-     rows = [f"| result | **{number}** |"]
+-     if beats:
+
+@@ fork 261-262 | nb 2431-2434
+- <LONG 498323 sha a849f7296c>
++ # Compact, lossless copy of the SHA-pinned frozen source notebook (not model weights).
++ import base64 as _casmi_b64, zlib as _casmi_zlib
++ <LONG 141059 sha 4c9e098cdb>
+@@ fork 2596-2599 | nb 4768-4775
+-     code, out, log = root / 'p5tail_runner.py', root / 'p5tail_e1.json', root / 'p5tail_runner.log'
+-     work = _P5_Path('/tmp') / f'p5tail_e1_{_p5_os.getpid()}_{int(_p5_time.time())}'
+-     assert not out.exists() and not work.exists(), 'p5tail: Engine 1 output or work folder exists already'
++     # Each invocation gets fresh paths, even if a previous Kaggle run left p5tail_e1.json behind.
++     _p5_run_id = f'{_p5_os.getpid()}_{_p5_time.time_ns()}_{_p5_os.urandom(8).hex()}'
++     code = root / f'p5tail_runner_{_p5_run_id}.py'
++     out = root / f'p5tail_e1_{_p5_run_id}.json'
++     log = root / f'p5tail_runner_{_p5_run_id}.log'
++     work = _P5_Path('/tmp') / f'p5tail_e1_{_p5_run_id}'
++     assert not any(p.exists() for p in (code, out, log, work)), 'p5tail: unique run path collision'
+@@ fork 2753-2753 | nb 4929-4930
+
++ # <cell>

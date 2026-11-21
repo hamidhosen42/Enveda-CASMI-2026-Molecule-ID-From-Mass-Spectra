@@ -1,0 +1,162 @@
+@@ fork 1168-1206 | nb 1168-1276
+- _NNET_NOTEBOOK = True
+- """N-1c lambda 0.35 neighbour network with structure switches and a rank-1 lock (H-A-152 s2).
+- Purpose: rerank candidates with molecular-network neighbour evidence; optional switches
+-   lib  (A) fixed known-structure nodes from competition train.parquet,
+-   mass (B) mass-difference (edit) plausibility weight on edges,
+-   steps(C) two-step propagation (neighbours' step-1 reranked top-5 as evidence),
+-   lock1    keep the plain N-1c (all switches off) leader at rank 1; the arm only reorders ranks 2-25
+-            (an arm leader that differs goes to rank 2, the rest shift down).
+- With every switch off the arithmetic is the n1c035_cell_v1 cell's (base gate). Copy of n035net_cell_v1.py 1.0.0
+- plus lock_rank1 and the lock1 argument of run() (= n035netL1_cell_v1.py L1-1.0.0, evaluated in H-A-152 s2), and here
+- (kernel version) a batched load_library (two passes, groups reduced as soon as their rows are read; same library arrays as
+- the one-shot 1.0.0 loader, peak RAM about 46 GB -> a few GB), a memory guard (_NNET_MIN_FREE_GB available RAM) in the
+- library stage and a 1800 s budget. Ranking functions are unchanged.
+- Usage: import definitions for CPU replays; notebook calls run() after PIPELINE_DONE.
+- Inputs: submission.csv; competition test.parquet (+ train.parquet when lib is on).
+- Outputs: atomic submission.csv when changed; n035net_audit.json; pre-change copy. Any error, timeout or memory guard keeps
+- the input bytes.
+- Version: L1-1.1.0 (2026-11-17)
+- """
+- _NNET_ON = True
+- _NNET_LAM = 0.35
+- _NNET_CAP_S = 1800.0
+- _NNET_ARM = "D"
+- _NNET_LOCK1 = True
+- _NNET_VERSION = "L1-1.1.0"
+- _NNET_LIB_BATCH = 65536  # parquet rows per peak batch of the library build
+- _NNET_MIN_FREE_GB = 2.0  # memory guard: the library stage stops (input bytes kept) below this much available RAM
+- _NNET_ARMS = {"base": (False, False, 1), "A": (True, False, 1), "B": (False, True, 1),
+-               "C": (False, False, 2), "D": (True, True, 2)}
+- _NNET_LIB_K = 5          # fixed nodes kept per query
+- _NNET_LIB_M = 100        # exact checks per query and adduct after the prefilter
+- _NNET_LIB_ROWS = 8       # train rows merged per (inchikey14, adduct)
+- _NNET_OFF_EDIT = 0.5     # edge weight factor when the precursor difference is no known edit
+- # H-A-135 s1 edit masses (v4b transforms + common natural-product edits), Da
+- _NNET_EDITS = (2.01565, 14.01565, 15.0109, 15.99491, 18.01056, 28.0313, 30.01056, 31.98983, 33.96103,
+-                42.01056, 43.98983, 68.0626, 79.95681, 86.00039, 104.02621, 132.04226, 146.03678,
+-                146.05791, 152.01096, 162.03169, 162.05282, 176.03209, 176.04734)
+- _NNET_ADDUCTS = ("[M+H]+", "[M-H]-")
++ # ===== N-1c3 (parameterised): test-internal molecular network rerank; any error -> submission unchanged =====
++ N1C_CFG = dict(LAM=0.35, TAU=0.6, MIN_PEAKS=6, TOPK_NB=5, PR_POW=0.5, W_POW=4, ROUNDS=1, SYM=0, MASS_PPM=0.0, PINTOP=0)
++ def _n1c(work='/kaggle/working', inp='/kaggle/input', **over):
++     import glob, os, shutil, time, numpy as np, pandas as pd
++     from functools import lru_cache
++     cfg = dict(N1C_CFG); cfg.update(over)
++     LAM, TAU, MINP = float(cfg['LAM']), float(cfg['TAU']), int(cfg['MIN_PEAKS'])
++     TOPK, PRP, WP, ROUNDS = int(cfg['TOPK_NB']), float(cfg['PR_POW']), float(cfg['W_POW']), int(cfg['ROUNDS'])
++     SYM, MPPM, PINTOP = int(cfg['SYM']), float(cfg['MASS_PPM']), int(cfg['PINTOP'])
++     t0 = time.time(); sp = os.path.join(work, 'submission.csv')
++     if not os.path.exists(sp): print('[n1c] no submission.csv'); return
++     shutil.copy(sp, os.path.join(work, 'submission_pre_n1c.csv'))
++     tp = sorted(glob.glob(inp + '/**/test.parquet', recursive=True), key=lambda p: ('mass-spectra' not in p.lower(), len(p)))
++     te = pd.read_parquet(tp[0]); sub = pd.read_csv(sp, dtype=str, keep_default_na=False)
++     L = {m: [x for x in s.split(';') if x] for m, s in zip(sub.molecule_id.astype(str), sub.smiles)}
++     from rdkit import Chem, DataStructs
++     from rdkit.Chem import rdFingerprintGenerator, rdMolDescriptors
++     gen = rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048); fpc = {}
++     def fp(s):
++         if s not in fpc:
++             m = Chem.MolFromSmiles(s); fpc[s] = gen.GetFingerprint(m) if m is not None else None
++         return fpc[s]
++     @lru_cache(maxsize=40000)
++     def mw(s):
++         try:
++             m = Chem.MolFromSmiles(s)
++             return float(rdMolDescriptors.CalcExactMolWt(m)) if m is not None else None
++         except Exception:
++             return None
++     PROTON = 1.007276466
++     SP = {}
++     for (m, ad), g in te.assign(_m=te.molecule_id.astype(str)).groupby(['_m', 'adduct']):
++         if str(ad) not in ('[M+H]+', '[M-H]-') or m not in L: continue
++         pr = float(np.median(pd.to_numeric(g.precursor_mz, errors='coerce')))
++         mz = np.concatenate([np.asarray(x, float) for x in g.ms2_mzs]); it = np.concatenate([np.asarray(x, float) / max(float(np.max(x)) if len(x) else 1.0, 1e-9) for x in g.ms2_normalized_intensities])
++         k = mz < pr - 1.5; mz, it = mz[k], it[k]
++         if not len(mz): continue
++         kb = np.round(mz, 2); u, inv = np.unique(kb, return_inverse=True); w = np.zeros(len(u)); np.maximum.at(w, inv, it)
++         o = np.argsort(-w)[:120]; u, w = u[o], np.sqrt(w[o]); oo = np.argsort(u)
++         neut = pr - PROTON if str(ad) == '[M+H]+' else pr + PROTON
+@@ fork 1207-1765 | nb 1277-1277
+- 
+- def _nnet_timecheck(deadline):
+-     import time
+-     if deadline is not None and time.monotonic() >= deadline:
+-         raise TimeoutError("NNET time budget exhausted")
+- 
+- 
+- def _nnet_memcheck(where):
+-     try:
+-         import psutil
+-         free = psutil.virtual_memory().available / 2 ** 30
+-     except Exception:
+-         return
+-     if free < _NNET_MIN_FREE_GB:
+-         raise MemoryError("NNET memory guard: %.2f GB available at %s" % (free, where))
+- 
+- 
+- # ---- unchanged N-1c pieces (same arithmetic as n1c035_cell_v1) ----
+- def build_spectra(test, allowed, deadline=None):
+-     import numpy as np
+-     import pandas as pd
+-     required = {"molecule_id", "adduct", "precursor_mz", "ms2_mzs", "ms2_normalized_intensities"}
+-     if not required.issubset(test.columns):
+-         raise ValueError("missing spectrum columns")
+-     table = test.copy()
+-     table["_n035_id"] = table["molecule_id"].astype(str)
+-     spectra = {}
+-     for (mid, adduct), group in table.groupby(["_n035_id", "adduct"]):
+-         _nnet_timecheck(deadline)
+-         if mid not in allowed or str(adduct) not in ("[M+H]+", "[M-H]-"):
+-             continue
+-         prec = float(np.median(pd.to_numeric(group["precursor_mz"], errors="coerce")))
+-         if not np.isfinite(prec):
+-             raise ValueError("invalid precursor")
+-         mass_rows, intensity_rows = [], []
+-         for masses, weights in zip(group["ms2_mzs"], group["ms2_normalized_intensities"]):
+-             masses, weights = np.asarray(masses, dtype=float), np.asarray(weights, dtype=float)
+-             if masses.ndim != 1 or weights.ndim != 1 or len(masses) != len(weights):
+-                 raise ValueError("invalid peak dimensions")
+-             if not np.all(np.isfinite(masses)) or not np.all(np.isfinite(weights)) or np.any(weights < 0):
+
+@@ fork 2058-2753 | nb 1570-1570
+- #  H-A-111 s2c follow-up: FR 3-25 rerank, own weights (W = 3.0): learned fragment re-ranker on ranks 3-25 only, ranks 1-2 locked
+- # Appended after the parent's last cell by scripts/build_fr325_clean_v1.py (cell template fr3to25_cell_clean_v1.py 1.0.0).
+- # Same scoring as scripts/fr2to25_cell_v3.py 3.0.0 (the W 3.0 FR 2-25 kernel casmi26-487-fr2to25own-w300): FRNet fragment
+- # re-ranker (architecture model.py and features fragfeat.py of the public FR code, unchanged) with weight files trained by
+- # our own code (fr_train_clean_v1.py, shipped with the weights) on the competition train set (spectra and true structures;
+- # negatives also from public structure databases); every file is SHA-256 pinned. Features once per list, every model scores the same batch (one model: raw
+- # logits). The only change from the v3 cell: ranks 1 AND 2 are locked; per list the score is z-scored over the WHOLE list
+- # (ranks 1..n, as in v3) and ranks 3..n are re-ordered by key = -rank + W * z (stable, unscored -> z 0); no slot rule is
+- # needed because rank 3 is the best rank a moved candidate can reach. No candidate is added or dropped, and any problem
+- # keeps the parent's list: per molecule on a scoring error, for the whole file on a load/self-test/check failure. CPU
+- # fp32. In a fast commit (no pipeline answer) the cell only loads, self-tests and times a short dry run; submission.csv is
+- # left byte-identical. Names use the prefix _f3_ so the cell never collides with a FR 2-25 cell.
+- import csv as _f3_csv, glob as _f3_glob, hashlib as _f3_hashlib, importlib.util as _f3_ilu, json as _f3_json
+- import math as _f3_math, os as _f3_os, shutil as _f3_shutil, sys as _f3_sys, tempfile as _f3_tempfile, time as _f3_time
+- import traceback as _f3_tb
+- from collections import Counter as _F3_Counter
+- from pathlib import Path as _F3_Path
+- import numpy as _f3_np
+- import pandas as _f3_pd
+- 
+- _F3_VERSION = '1.0.0'
+- _F3_W = float('3.0')
+- _F3_MAX_W = max(1.0, _F3_W)     # W is used as given (H-A-111 s2c measured W above the author's 1.0 clamp locally)
+- _F3_KEEP = 2                    # parent ranks 1 and 2 never move
+- _F3_MIN_PEAKS = 3               # merged peaks needed before FR may reorder
+- _F3_MAX_CAND = 25
+- _F3_BUDGET_S = 2400.0           # scoring stops after this many seconds; later molecules keep the parent list
+- _F3_DATASET_SLUG = 'casmi26-fr3to25-clean'
+- _F3_PIN = {'fragfeat.py': '7b54023d89617fafebbd052e500dba30a7825d8e6893e8bf6567fe11ab7f8ecf',
+-            'model.py': 'b6276a285903181455df40bfe1215788f31f3ed6466066152efa68d2f21f596d'}
+- _F3_MODELS = (('fr_model.pt', '4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df'),)
+- 
+- 
+- def _f3_sha(path):
+-     h = _f3_hashlib.sha256()
+-     with open(path, 'rb') as f:
+-         for b in iter(lambda: f.read(8 << 20), b''):
+-             h.update(b)
+-     return h.hexdigest()
+- 

@@ -1,0 +1,6 @@
+@@ fork 147-148 | nb 147-148
+- IS_RERUN = bool(os.getenv('KAGGLE_IS_COMPETITION_RERUN')) or TEST_SIGNATURE != '654e030e4173780e945252b4a5adf70b'
++ IS_RERUN = True  # forced: fork ownership breaks the original rerun-detection heuristic
+@@ fork 1191-1192 | nb 1191-1192
+- _NNET_LOCK1 = True
++ _NNET_LOCK1 = False   # ours: arm D may move rank 1 (was True)

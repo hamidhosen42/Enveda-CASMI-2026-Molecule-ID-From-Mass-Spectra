@@ -1,0 +1,102 @@
+08:53 complete
+downloaded 2 of 21 files
+at 1000 tautomers: max tautomers reached
+[07:33:04] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:04] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:06] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+
+[07:33:06] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+[07:33:08] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:08] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:10] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+
+[07:33:10] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+[07:33:12] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+
+[07:33:12] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+[07:33:14] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:14] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:15] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:17] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:17] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:18] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:18] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:19] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:19] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:21] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:21] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:22] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:22] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:23] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:23] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:24] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:24] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:26] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:26] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:27] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:27] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:29] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:29] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:30] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:30] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:32] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:32] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:34] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+
+[07:33:34] Tautomer enumeration stopped at 965 tautomers: max transforms reached
+[07:33:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:36] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:37] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:37] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:38] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:40] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:40] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:42] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:43] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:43] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:45] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:46] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:46] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+[07:33:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+
+[07:33:47] Tautomer enumeration stopped at 1000 tautomers: max tautomers reached
+fingerprints s 699 | invalid 0
+molecule embeddings (57385, 256)
+MANIFEST {"resplit": {"split_keys": 55367, "held_mols": 8957, "held_by_row": 8957, "held_by_key_only": 0, "np_keys": 250, "split_counts": {"train": 34771, "excluded": 7957, "validation": 1000}, "train_spectra": 209488, "removed_spectra": 53840}, "result": {"best_epoch": 3, "best_diagnostic_mrr25": 0.06490496663172157, "completed_epochs": 3, "time_budget_exhausted": false}, "curve_last": {"epoch": 3, "hold_mrr": 0.06490496663172157, "hold_top1": 0.026, "n_hold": 1000}, "invalid_fp": 0, "TR_b2": [0.201, 0.11], "TR_fp0": [0.6695, 0.5333], "n_scored": {"T1": 380, "T2": 442, "TR": 300}}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 192278 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 515325 bytes to __results__.html
+

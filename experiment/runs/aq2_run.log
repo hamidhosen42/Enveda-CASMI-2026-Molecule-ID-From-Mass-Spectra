@@ -1,0 +1,7 @@
+00:59 PUSHED https://www.kaggle.com/code/hosen42/casmi26-aq2-aprior-nouniq version 2
+
+apex-extlib] SUCCESS: 0 library matches (TAU=0.8, K=4), 0 Rank-1 promotions applied in 44.4s. tier2 hits 0, moved 0, mass rejected 0.\n
+[aprior] commit dry run ok: {\
+[uniq] commit dry run ok: self-test passed | queries 400 | references for 292 of 300 keys | 100 pairs scored | 30.0 s\n
+[uniq] fingerprint runner dry run ok: {'molecules': 6, 'no_logits': 0, 'no_window': 0, 'seconds': 6.2, 'models': 3, 'wall_s': 9.8}\n
+rows 400 unique 400 guesses min/max 25 25 empty 0

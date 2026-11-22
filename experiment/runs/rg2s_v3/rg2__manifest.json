@@ -1,0 +1,42 @@
+{
+ "resplit": {
+  "split_keys": 55367,
+  "held_mols": 8957,
+  "held_by_row": 8957,
+  "held_by_key_only": 0,
+  "np_keys": 250,
+  "split_counts": {
+   "train": 34771,
+   "excluded": 7957,
+   "validation": 1000
+  },
+  "train_spectra": 209488,
+  "removed_spectra": 53840
+ },
+ "result": {
+  "best_epoch": 3,
+  "best_diagnostic_mrr25": 0.06490496663172157,
+  "completed_epochs": 3,
+  "time_budget_exhausted": false
+ },
+ "curve_last": {
+  "epoch": 3,
+  "hold_mrr": 0.06490496663172157,
+  "hold_top1": 0.026,
+  "n_hold": 1000
+ },
+ "invalid_fp": 0,
+ "TR_b2": [
+  0.201,
+  0.11
+ ],
+ "TR_fp0": [
+  0.6695,
+  0.5333
+ ],
+ "n_scored": {
+  "T1": 380,
+  "T2": 442,
+  "TR": 300
+ }
+}

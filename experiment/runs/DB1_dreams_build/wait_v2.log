@@ -1,0 +1,63 @@
+17:15 running
+17:17 error
+downloaded 1 of 72 files
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[db1      2s] pip download -q --no-deps -d /kaggle/working/db1/wheels pytorch-lightning==2.4.0 lightning -> rc 0 
+[db1      4s] pip install -q --no-deps /kaggle/working/db1/wheels/*.whl -> rc 0 
+[db1      7s] git clone -q --depth 1 https://github.com/pluskal-lab/DreaMS /kaggle/working/db1/DreaMS_sr -> rc 0 
+[db1      7s] cd /kaggle/working/db1/DreaMS_src && git rev-parse HEAD > ../dreams_commit.txt && rm -rf . -> rc 0 
+[db1     16s] wget -q -O /kaggle/temp/ssl_model.ckpt https://huggingface.co/roman-bushuiev/DreaMS/resolv -> rc 0 
+[db1     16s] ckpt bytes 1392710212
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys;import papermill as pm;pm.execute_notebook("__notebook__.ipynb","__notebook__.ipynb",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)
+                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 131, in execute_notebook
+    raise_for_execution_errors(nb, output_path)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+    raise error
+papermill.exceptions.PapermillExecutionError: 
+---------------------------------------------------------------------------
+Exception encountered at "In [2]":
+---------------------------------------------------------------------------
+ModuleNotFoundError                       Traceback (most recent call last)
+/tmp/ipykernel_23/2825438229.py in <cell line: 0>()
+     33 sys.path.insert(0, '/kaggle/working/db1/DreaMS_src')
+     34 import numpy as np, pandas as pd, torch
+---> 35 from dreams.models.dreams.dreams import DreaMS as DreaMSModel
+     36 import dreams.utils.data as du, dreams.utils.dformats as dformats
+     37 
+
+/kaggle/working/db1/DreaMS_src/dreams/models/dreams/dreams.py in <module>
+     11 from dreams.models.layers.fourier_features import FourierFeatures
+     12 from dreams.models.layers.feed_forward import FeedForward
+---> 13 import dreams.utils.spectra as su
+     14 import dreams.utils.data as du
+     15 from dreams.definitions import NIST20, MONA
+
+/kaggle/working/db1/DreaMS_src/dreams/utils/spectra.py in <module>
+      6 import matplotlib.pyplot as plt
+      7 import matplotlib.ticker as ticker
+----> 8 import rdkit.Chem.Descriptors as rdkitDescriptors
+      9 from matchms import Spectrum
+     10 from matchms.similarity import ModifiedCosine
+
+ModuleNotFoundError: No module named 'rdkit'
+
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 29409 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 395491 bytes to __results__.html
+

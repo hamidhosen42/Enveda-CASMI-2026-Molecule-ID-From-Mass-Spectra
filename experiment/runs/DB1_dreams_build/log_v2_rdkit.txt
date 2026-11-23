@@ -1,0 +1,60 @@
+[{"stream_name":"stderr","time":6.8918799360000005,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.8919348320000005,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.891938991,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.891941625,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.464983467,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.465012117,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.465016782,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.465020195,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.205666848,"data":"[db1      2s] pip download -q --no-deps -d /kaggle/working/db1/wheels pytorch-lightning==2.4.0 lightning -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":12.463418773,"data":"[db1      4s] pip install -q --no-deps /kaggle/working/db1/wheels/*.whl -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":15.295652799,"data":"[db1      7s] git clone -q --depth 1 https://github.com/pluskal-lab/DreaMS /kaggle/working/db1/DreaMS_sr -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":15.320742358,"data":"[db1      7s] cd /kaggle/working/db1/DreaMS_src \u0026\u0026 git rev-parse HEAD \u003e ../dreams_commit.txt \u0026\u0026 rm -rf . -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":24.062058248,"data":"[db1     16s] wget -q -O /kaggle/temp/ssl_model.ckpt https://huggingface.co/roman-bushuiev/DreaMS/resolv -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":24.062852856,"data":"[db1     16s] ckpt bytes 1392710212\n"}
+,{"stream_name":"stderr","time":58.054355254,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":58.055021275,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":58.055057101,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":58.055065967,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":58.055072189,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":58.055077145,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":58.055081605,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":58.05508596,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":58.055090543,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":58.055096921,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":58.055105513,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":58.055108709,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":58.055111753,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":58.055123437,"data":"ModuleNotFoundError                       Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":58.05512611,"data":"/tmp/ipykernel_23/2825438229.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":58.055128681,"data":"     33 sys.path.insert(0, '/kaggle/working/db1/DreaMS_src')\n"}
+,{"stream_name":"stderr","time":58.055131066,"data":"     34 import numpy as np, pandas as pd, torch\n"}
+,{"stream_name":"stderr","time":58.055133543,"data":"---\u003e 35 from dreams.models.dreams.dreams import DreaMS as DreaMSModel\n"}
+,{"stream_name":"stderr","time":58.055136035,"data":"     36 import dreams.utils.data as du, dreams.utils.dformats as dformats\n"}
+,{"stream_name":"stderr","time":58.055138479,"data":"     37 \n"}
+,{"stream_name":"stderr","time":58.055140787,"data":"\n"}
+,{"stream_name":"stderr","time":58.055143129,"data":"/kaggle/working/db1/DreaMS_src/dreams/models/dreams/dreams.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":58.055145701,"data":"     11 from dreams.models.layers.fourier_features import FourierFeatures\n"}
+,{"stream_name":"stderr","time":58.05514813,"data":"     12 from dreams.models.layers.feed_forward import FeedForward\n"}
+,{"stream_name":"stderr","time":58.055150627,"data":"---\u003e 13 import dreams.utils.spectra as su\n"}
+,{"stream_name":"stderr","time":58.055153104,"data":"     14 import dreams.utils.data as du\n"}
+,{"stream_name":"stderr","time":58.055155694,"data":"     15 from dreams.definitions import NIST20, MONA\n"}
+,{"stream_name":"stderr","time":58.055158109,"data":"\n"}
+,{"stream_name":"stderr","time":58.055160355,"data":"/kaggle/working/db1/DreaMS_src/dreams/utils/spectra.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":58.055163062,"data":"      6 import matplotlib.pyplot as plt\n"}
+,{"stream_name":"stderr","time":58.055165574,"data":"      7 import matplotlib.ticker as ticker\n"}
+,{"stream_name":"stderr","time":58.055167913,"data":"----\u003e 8 import rdkit.Chem.Descriptors as rdkitDescriptors\n"}
+,{"stream_name":"stderr","time":58.055170335,"data":"      9 from matchms import Spectrum\n"}
+,{"stream_name":"stderr","time":58.055173355,"data":"     10 from matchms.similarity import ModifiedCosine\n"}
+,{"stream_name":"stderr","time":58.055175775,"data":"\n"}
+,{"stream_name":"stderr","time":58.055178023,"data":"ModuleNotFoundError: No module named 'rdkit'\n"}
+,{"stream_name":"stderr","time":58.055180392,"data":"\n"}
+,{"stream_name":"stderr","time":60.359490136,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":60.359520176,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":60.504347493,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":60.504372367,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":62.13082477,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":62.205734726,"data":"[NbConvertApp] Writing 29409 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":64.957521115,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":65.549868286,"data":"[NbConvertApp] Writing 395491 bytes to __results__.html\n"}
+]

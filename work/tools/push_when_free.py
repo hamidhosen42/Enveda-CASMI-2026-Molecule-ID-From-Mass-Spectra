@@ -8,7 +8,7 @@ else:
     u, s = src_ref.split('/')
     m = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.kaggle.com/api/v1/kernels/pull?userName={u}&kernelSlug={s}", headers=H)))['metadata']
 body = {"slug": slug, "newTitle": title, "text": open(nb_path).read(), "language": "python", "kernelType": "notebook", "isPrivate": True,
-        "enableGpu": True, "enableTpu": False, "enableInternet": False, "datasetDataSources": m['datasetDataSources'],
+        "enableGpu": True, "enableTpu": False, "enableInternet": bool(m.get("enableInternet", False)), "datasetDataSources": m['datasetDataSources'],
         "competitionDataSources": m['competitionDataSources'], "kernelDataSources": m.get("kernelDataSources") or [], "modelDataSources": [], "categoryIds": [],
         "machineShape": m.get('machineShape') or "NvidiaTeslaT4"}
 for i in range(60):

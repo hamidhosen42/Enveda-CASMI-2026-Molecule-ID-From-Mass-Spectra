@@ -1,0 +1,10 @@
+09:13 PUSHED https://www.kaggle.com/code/hosen42/casmi26-aq7-nistclean-npx-e180x version 2
+
+apex-extlib] compliance: excluded_rows=117\n
+apex-extlib] SUCCESS: 0 library matches (TAU=0.8, K=4), 0 Rank-1 promotions applied in 44.0s. tier2 hits 0, moved 0, mass rejected 0.\n
+[aprior] commit dry run ok: {\
+[uniq] commit dry run ok: self-test passed | queries 400 | references for 292 of 300 keys | 100 pairs scored | 28.4 s\n
+[uniq] fingerprint runner dry run ok: {'molecules': 6, 'no_logits': 0, 'no_window': 0, 'seconds': 5.4, 'models': 3, 'wall_s': 8.8}\n
+[npx] commit dry run ok: {\
+[e180x] commit dry run ok: {\
+rows 400 unique 400 guesses min/max 25 25 empty 0

@@ -1,0 +1,11 @@
+{
+ "datasetDataSources": [
+  "taeyangg4/casmi26-extlib-gnps-full"
+ ],
+ "kernelDataSources": [],
+ "competitionDataSources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "machineShape": "NvidiaTeslaT4",
+ "enableInternet": true
+}

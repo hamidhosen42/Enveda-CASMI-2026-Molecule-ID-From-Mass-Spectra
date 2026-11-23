@@ -1,0 +1,65 @@
+13:49 queued
+13:51 running
+13:53 running
+13:55 running
+13:57 running
+13:59 running
+14:01 running
+14:03 running
+14:05 running
+14:07 running
+14:09 running
+14:11 running
+14:13 running
+14:16 running
+14:18 running
+14:20 running
+14:22 complete
+downloaded 7 of 23101 files
+": "applied", "rows": 400, "merged": 400, "leader_moves": 0, "skipped": {}, "skipped_leader_moves": 0, "output_equals_custom": true, "output_sha256": "39309f6c46d25e9c934dad8871d211ad8afebda07f4441c596714cbe7b6fd9b2"}
+Commit run: the counts cover the 12 visible smoke molecules; the hidden scoring rerun is not shown to anyone.
+spectral_parallax_report.json {"control_sha256": "c63d6d339f40cead07e62616e6bfc7fd62c8d7566368b1a47fa6bdff5166ed41", "submission_sha256": "ee3274589dfc4d3068519b7a7f1d74cc5356c5354d3ff4d4b857fdd7343736b5", "rows": 400, "changed_rows": 5, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 6, "time_budget_exceeded": false, "elapsed_seconds": 2.41, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+merge_report.json {"status": "applied", "input_sha256": {"physical_v2": "ee3274589dfc4d3068519b7a7f1d74cc5356c5354d3ff4d4b857fdd7343736b5", "v2": "c63d6d339f40cead07e62616e6bfc7fd62c8d7566368b1a47fa6bdff5166ed41", "custom": "39309f6c46d25e9c934dad8871d211ad8afebda07f4441c596714cbe7b6fd9b2"}, "overlay": {"control_sha256": "c63d6d339f40cead07e62616e6bfc7fd62c8d7566368b1a47fa6bdff5166ed41", "submission_sha256": "ee3274589dfc4d3068519b7a7f1d74cc5356c5354d3ff4d4b857fdd7343736b5", "changed_rows": 5, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 6}, "rows": 400, "merged": 400, "leader_moves": 0, "skipped": {
+[guard] FREEZE budget_s 2400 (session 0.35 h)
+[rr3] mode freeze, alpha 1.00, delta 0.00, lib_tau 0.90, device cuda, BASE 400 molecules, casmi code /kaggle/working/v43_v4code
+[rr3] self-test xc_AEMJDNJKSCBKRL: correlation with the offline scores 0.99985
+[rr3] self-test xc_AHKUFTRUMQKIPH: correlation with the offline scores 0.99998
+[rr3] self-test xc_ANZXOIAKUNOVQU: correlation with the offline scores 0.99998
+[rr3] done: {"molecules": 400, "reranked": 0, "changed": 0, "top1_changed": 0, "top1_train_lists": 0, "skipped_library": 12, "skipped_short": 388, "no_spectra": 0, "failed": 0, "timed_out": 0, "mode": "freeze", "alpha": 1.0, "delta": 0.0, "lib_known": 400, "seconds": 14.0}
+[p1gate] p1 self-test xb_ABAIOHPURNHXKB: 0.158126 vs 0.158126 same
+[p1gate] p1 self-test xb_ABTFXPJNHWGWLK: 0.086928 vs 0.086928 same
+[p1gate] p1 self-test xb_ADNMXQSCHOROTR: 0.934729 vs 0.934729 same
+[p1gate] RR-A self-test xc_AEMJDNJKSCBKRL: correlation with the offline scores 0.99986
+[p1gate] RR-A self-test xc_AHKUFTRUMQKIPH: correlation with the offline scores 0.99998
+[p1gate] RR-A self-test xc_ANZXOIAKUNOVQU: correlation with the offline scores 0.99997
+[p1gate] done: {"molecules": 400, "scored": 0, "decoyed": 0, "skipped_library": 12, "skipped_short": 388, "no_spectra": 0, "no_evidence": 0, "rra_missing": 0, "failed": 0, "timed_out": 0, "decoy_in_list": 0, "budget_s": 1500.0, "low": 0, "seconds": 1.7}
+[cvjoint] PX self-test failed (max |dz| 9.2203): overlay skipped
+[m5a     10s] FRIGID guard: {"mode": "core", "status": "applied", "cpus": [0, 1, 2, 3], "groups": [[0, 2], [1, 3]], "topology_ok": true, "reserved": [1, 3], "a_set": [0, 2], "how": "one physical core", "tids_pinned": 40, "cgroup_cpu_max": "400000 100000", "kernel_nice": 0, "builder_procs": 1, "worker_nice": 19}
+[m5a     11s] mode swap | lists 400 | actionable 0 | K 25 | budget 9000 s | strata {'low': 0, 'conf': 0, 'nop1': 400, 'np': 0}
+[m5a     14s] ice_runner site: rc 0, 2.8 s, marker True
+[m5a     14s] builder started: 0 structures, 1 processes
+[m5a     14s] ICE-T worker started: 0 jobs
+[m5a     14s] done: {"mode": "swap", "finished": true, "exception": null, "deadline_stop": false, "actionable": 0, "processed": 0, "selected": 0, "changed": 0, "written": false, "K": 25, "budget_s": 9000.0, "seconds": 14.4}
+[frigid] merge {"frigid_molecules": 2, "inserted": 0, "moved": 0, "kept": 2}
+[m5b] done: {"mode": "swap", "status_found": true, "decisions_found": true, "action": "none", "checks": "ok", "seconds": 0.0}
+[apex-extlib] Loading Takumu Hata extlib from /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_meta.parquet...
+[apex-extlib] Loaded 198581 reference spectra from Source A.
+[apex-extlib] Loading MassBank harmonized from /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet...
+[apex-extlib] Total references after Source B: 322741 spectra.
+[apex-extlib] SUCCESS: 0 library matches (TAU=0.8, K=4), 0 Rank-1 promotions applied in 47.4s. tier2 hits 0, moved 0, mass rejected 0.
+[n035net] {'status': 'commit_dry_run_ok', 'lock_selftest': 'passed', 'dry_molecules': 24, 'dry_graph_nodes': 0, 'elapsed_s': 0.37}
+[fr3to25] {"status": "fast commit: dry run only, submission.csv unchanged", "w": 3.0, "keep": 2, "n_models": 1, "counts": null, "dry_counts": {"feature_errors": 0, "scored": 12, "changed": 12, "moved_candidates": 164, "rank3_changed": 6, "skipped_short_or_empty": 8, "seconds": 3.0}, "total_s": 8.2, "exception": null}
+[aprior] commit dry run ok: {"status": "commit_dry_run_ok", "info": {"train_molecules": 3000, "label_rates": [0.925, 0.377, 0.059, 0.057], "engine": "lightgbm", "train_s": 6.3}, "dry_scored": 20, "elapsed_s": 6.7}
+[uniq] commit dry run ok: self-test passed | queries 400 | references for 292 of 300 keys | 100 pairs scored | 26.9 s
+[uniq] fingerprint runner dry run ok: {'molecules': 6, 'no_logits': 0, 'no_window': 0, 'seconds': 3.5, 'models': 3, 'wall_s': 6.2}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 1121153 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 2475971 bytes to __results__.html
+

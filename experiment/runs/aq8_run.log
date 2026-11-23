@@ -1,0 +1,23 @@
+13:49 PUSHED https://www.kaggle.com/code/hosen42/casmi26-aq8-helio508-demo version 1
+
+[frigid] dataset at /kaggle/input/datasets/heliosli/casmi26-frigid-e1 -\u003e ['DLM.ckpt', 'README_PUBLIC_DEMO.md', 'e1.ckpt', 'frigid_runner.py', 'frigid_src', 'patches', 'public_demo_manifest.json', 'safes
+[frigid] watcher started, pid 77 | deadline at 0.40 h\n
+[rr3] mode freeze, alpha 1.00, delta 0.00, lib_tau 0.90, device cuda, BASE 400 molecules, casmi code /kaggle/working/v43_v4code\n
+[rr3] self-test xc_AEMJDNJKSCBKRL: correlation with the offline scores 0.99985\n
+[rr3] self-test xc_AHKUFTRUMQKIPH: correlation with the offline scores 0.99998\n
+[rr3] self-test xc_ANZXOIAKUNOVQU: correlation with the offline scores 0.99998\n
+[rr3] done: {\
+[cvjoint] PX self-test failed (max |dz| 9.2203): overlay skipped\n
+[m5a     10s] FRIGID guard: {\
+[m5a     11s] mode swap | lists 400 | actionable 0 | K 25 | budget 9000 s | strata {'low': 0, 'conf': 0, 'nop1': 400, 'np': 0}\n
+[m5a     14s] ice_runner site: rc 0, 2.8 s, marker True\n
+[m5a     14s] builder started: 0 structures, 1 processes\n
+[m5a     14s] ICE-T worker started: 0 jobs\n
+[m5a     14s] done: {\
+[frigid] merge {\
+[m5b] done: {\
+apex-extlib] SUCCESS: 0 library matches (TAU=0.8, K=4), 0 Rank-1 promotions applied in 47.4s. tier2 hits 0, moved 0, mass rejected 0.\n
+[aprior] commit dry run ok: {\
+[uniq] commit dry run ok: self-test passed | queries 400 | references for 292 of 300 keys | 100 pairs scored | 26.9 s\n
+[uniq] fingerprint runner dry run ok: {'molecules': 6, 'no_logits': 0, 'no_window': 0, 'seconds': 3.5, 'models': 3, 'wall_s': 6.2}\n
+rows 400 unique 400 guesses min/max 1 25 empty 0

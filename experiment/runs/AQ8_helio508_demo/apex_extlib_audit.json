@@ -1,0 +1,13 @@
+{
+  "status": "commit_dry_run_ok_submission_untouched",
+  "is_rerun": false,
+  "refs_loaded": 322741,
+  "r2_protected": 0,
+  "molecules": 400,
+  "hits": 0,
+  "promoted": 0,
+  "tier2_hits": 0,
+  "tier2_moved": 0,
+  "mass_rejected": 0,
+  "elapsed_s": 47.4
+}

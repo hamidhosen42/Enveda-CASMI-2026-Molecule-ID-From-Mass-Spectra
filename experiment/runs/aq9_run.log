@@ -1,0 +1,10 @@
+05:22 PUSHED https://www.kaggle.com/code/hosen42/casmi26-aq9-pablo-starter-0506 version 2
+
+[dual-sync] consensus molecules=84, adjusted=0, demoted=0 in 0.3s\n
+apex-extlib] compliance (rule 750330): excluded_rows=117 matched_rows_from_excluded=0\n
+apex-extlib] SUCCESS: 0 library matches (TAU=0.8, TIER2=0.72, K=4, mass_rejected=0), 0 Rank-1 promotions, 0/0 Tier-2 Rank-2 hedges applied in 48.0s.\n
+[aprior] {\
+[uniq] {\
+[npx] {\
+[e180x] {\
+rows 400 unique 400 guesses min/max 1 25 empty 0

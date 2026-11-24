@@ -3,6 +3,9 @@
 import os, sys, time, json, glob, types, subprocess, importlib, importlib.abc, importlib.machinery, re, gc, math
 from pathlib import Path
 T0 = time.time()
+import threading
+threading.Thread(target=lambda: (time.sleep(5.5 * 3600), print('[db1] watchdog: 5.5 h, exiting', flush=True), os._exit(3)),
+                 daemon=True).start()
 OUT = Path('/kaggle/working/db1'); OUT.mkdir(parents=True, exist_ok=True)
 TMP = Path('/kaggle/temp'); TMP.mkdir(parents=True, exist_ok=True)
 def log(*a):
@@ -26,17 +29,25 @@ log('ckpt bytes', CKPT.stat().st_size)
 # %% [model] load the backbone with the repo's own class; unused optional deps are stubbed
 STUB_ROOTS = {'ase', 'igraph', 'matchms', 'pandarallel', 'pynndescent', 'pyopenms', 'pyteomics', 'umap', 'wandb',
               'molplotly', 'fire', 'click'}
+FORCE_STUB = {'umap', 'wandb', 'pynndescent'}   # real umap imports torchvision -> torch inspect walk crashed (v3)
+def _stub_attr(n):
+    if n.startswith('__') and n.endswith('__'):
+        raise AttributeError(n)
+    return _Any()
 
 class _Any:
     def __init__(self, *a, **k): pass
     def __call__(self, *a, **k): return _Any()
-    def __getattr__(self, n): return _Any()
+    def __getattr__(self, n):
+        if n.startswith('__') and n.endswith('__'):
+            raise AttributeError(n)      # inspect/IPython read __file__ etc.; a fake value broke tracebacks (DB1 v3 hang)
+        return _Any()
     def __iter__(self): return iter(())
     def __mro_entries__(self, bases): return (object,)
 
 class _StubLoader(importlib.abc.Loader):
     def create_module(self, spec):
-        m = types.ModuleType(spec.name); m.__path__ = []; m.__getattr__ = lambda n: _Any(); return m
+        m = types.ModuleType(spec.name); m.__path__ = []; m.__file__ = None; m.__getattr__ = _stub_attr; return m
     def exec_module(self, module): pass
 
 class _StubFinder(importlib.abc.MetaPathFinder):
@@ -44,6 +55,8 @@ class _StubFinder(importlib.abc.MetaPathFinder):
         root = name.split('.')[0]
         if root not in STUB_ROOTS:
             return None
+        if root in FORCE_STUB:
+            return importlib.machinery.ModuleSpec(name, _StubLoader(), is_package=True)
         for f in sys.meta_path:
             if f is self: continue
             try:

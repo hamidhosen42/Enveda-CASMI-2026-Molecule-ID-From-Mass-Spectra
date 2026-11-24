@@ -1,0 +1,630 @@
+[{"stream_name":"stderr","time":8.387245119,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.387307989,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.387314622,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.387319414,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.999780455,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.999847622,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.999855915,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.999860776,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.867363611,"data":"[db1      2s] pip download -q --no-deps -d /kaggle/working/db1/wheels pytorch-lightning==2.4.0 lightning -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":14.294747954,"data":"[db1      4s] pip install -q --no-deps /kaggle/working/db1/wheels/*.whl -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":19.142634277,"data":"[db1      9s] pip install -q rdkit -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":21.793713387,"data":"[db1     12s] git clone -q --depth 1 https://github.com/pluskal-lab/DreaMS /kaggle/working/db1/DreaMS_sr -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":21.816084699,"data":"[db1     12s] cd /kaggle/working/db1/DreaMS_src \u0026\u0026 git rev-parse HEAD \u003e ../dreams_commit.txt \u0026\u0026 rm -rf . -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":31.888311371,"data":"[db1     22s] wget -q -O /kaggle/temp/ssl_model.ckpt https://huggingface.co/roman-bushuiev/DreaMS/resolv -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":31.88903018,"data":"[db1     22s] ckpt bytes 1392710212\n"}
+,{"stream_name":"stderr","time":99.895597451,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":99.895651131,"data":"I0000 00:00:1795432771.809091      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":100.100843171,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":100.100871093,"data":"I0000 00:00:1795432771.809091      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":100.100877561,"data":"\n"}
+,{"stream_name":"stderr","time":100.100882071,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":100.100886565,"data":"I0000 00:00:1795432771.809091      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":102.140782404,"data":"ERROR:root:Internal Python error in the inspect module.\n"}
+,{"stream_name":"stderr","time":102.140856594,"data":"Below is the traceback from this internal error.\n"}
+,{"stream_name":"stderr","time":102.140863478,"data":"\n"}
+,{"stream_name":"stderr","time":102.140868503,"data":"\n"}
+,{"stream_name":"stderr","time":102.140873623,"data":"ERROR:root:Internal Python error in the inspect module.\n"}
+,{"stream_name":"stderr","time":102.140884112,"data":"Below is the traceback from this internal error.\n"}
+,{"stream_name":"stderr","time":102.140889574,"data":"\n"}
+,{"stream_name":"stderr","time":102.159048056,"data":"ERROR:root:Internal Python error in the inspect module.\n"}
+,{"stream_name":"stderr","time":102.159071598,"data":"Below is the traceback from this internal error.\n"}
+,{"stream_name":"stderr","time":102.159075934,"data":"\n"}
+,{"stream_name":"stderr","time":102.159079412,"data":"\n"}
+,{"stream_name":"stderr","time":102.159087607,"data":"ERROR:root:Internal Python error in the inspect module.\n"}
+,{"stream_name":"stderr","time":102.159090389,"data":"Below is the traceback from this internal error.\n"}
+,{"stream_name":"stderr","time":102.159092794,"data":"\n"}
+,{"stream_name":"stderr","time":102.179246504,"data":"ERROR:root:Internal Python error in the inspect module.\n"}
+,{"stream_name":"stderr","time":102.179266727,"data":"Below is the traceback from this internal error.\n"}
+,{"stream_name":"stderr","time":102.179271758,"data":"\n"}
+,{"stream_name":"stderr","time":102.179275932,"data":"\n"}
+,{"stream_name":"stderr","time":102.179279413,"data":"ERROR:root:Internal Python error in the inspect module.\n"}
+,{"stream_name":"stderr","time":102.179283246,"data":"Below is the traceback from this internal error.\n"}
+,{"stream_name":"stderr","time":102.179286885,"data":"\n"}
+,{"stream_name":"stderr","time":102.190055218,"data":"[ColabKernelApp] ERROR | Exception in message handler:\n"}
+,{"stream_name":"stderr","time":102.190076325,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":102.19008233,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3553, in run_code\n"}
+,{"stream_name":"stderr","time":102.19008709,"data":"    exec(code_obj, self.user_global_ns, self.user_ns)\n"}
+,{"stream_name":"stderr","time":102.190091194,"data":"    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190095361,"data":"  File \"/tmp/ipykernel_24/3506745127.py\", line 37, in \u003ccell line: 0\u003e\n"}
+,{"stream_name":"stderr","time":102.19010008,"data":"    from dreams.models.dreams.dreams import DreaMS as DreaMSModel\n"}
+,{"stream_name":"stderr","time":102.190104322,"data":"  File \"/kaggle/working/db1/DreaMS_src/dreams/models/dreams/dreams.py\", line 14, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":102.190115735,"data":"    import dreams.utils.data as du\n"}
+,{"stream_name":"stderr","time":102.19011879,"data":"  File \"/kaggle/working/db1/DreaMS_src/dreams/utils/data.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":102.190121795,"data":"    import umap\n"}
+,{"stream_name":"stderr","time":102.190124431,"data":"  File \"/usr/local/lib/python3.13/dist-packages/umap/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":102.190127427,"data":"    from .parametric_umap import ParametricUMAP, load_ParametricUMAP\n"}
+,{"stream_name":"stderr","time":102.190135572,"data":"  File \"/usr/local/lib/python3.13/dist-packages/umap/parametric_umap.py\", line 39, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":102.190138525,"data":"    import torchvision\n"}
+,{"stream_name":"stderr","time":102.190141139,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":102.190143999,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":102.190146804,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190149763,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":102.190165109,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":102.19016817,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.19017087,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1087, in register\n"}
+,{"stream_name":"stderr","time":102.190173762,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":102.190176401,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":102.190179231,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":102.19018203,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190184844,"data":"    )\n"}
+,{"stream_name":"stderr","time":102.190187449,"data":"    ^\n"}
+,{"stream_name":"stderr","time":102.19018999,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 183, in _register_fake\n"}
+,{"stream_name":"stderr","time":102.190193268,"data":"    source = torch._library.utils.get_source(_stacklevel + 1)\n"}
+,{"stream_name":"stderr","time":102.190196181,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/utils.py\", line 45, in get_source\n"}
+,{"stream_name":"stderr","time":102.190199873,"data":"    frame = inspect.getframeinfo(sys._getframe(stacklevel))\n"}
+,{"stream_name":"stderr","time":102.190202759,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1707, in getframeinfo\n"}
+,{"stream_name":"stderr","time":102.19020561,"data":"    lines, lnum = findsource(frame)\n"}
+,{"stream_name":"stderr","time":102.190208387,"data":"                  ~~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190211027,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1083, in findsource\n"}
+,{"stream_name":"stderr","time":102.19021382,"data":"    module = getmodule(object, file)\n"}
+,{"stream_name":"stderr","time":102.190216559,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1037, in getmodule\n"}
+,{"stream_name":"stderr","time":102.19021935,"data":"    f = getabsfile(module)\n"}
+,{"stream_name":"stderr","time":102.190221976,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1005, in getabsfile\n"}
+,{"stream_name":"stderr","time":102.190224748,"data":"    _filename = getsourcefile(object) or getfile(object)\n"}
+,{"stream_name":"stderr","time":102.190227456,"data":"                ~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190230115,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 978, in getsourcefile\n"}
+,{"stream_name":"stderr","time":102.190232953,"data":"    filename = (os.path.splitext(filename)[0] +\n"}
+,{"stream_name":"stderr","time":102.190235653,"data":"                ~~~~~~~~~~~~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190238317,"data":"  File \"\u003cfrozen posixpath\u003e\", line 118, in splitext\n"}
+,{"stream_name":"stderr","time":102.190241758,"data":"TypeError: expected str, bytes or os.PathLike object, not _Any\n"}
+,{"stream_name":"stderr","time":102.190245825,"data":"\n"}
+,{"stream_name":"stderr","time":102.190249268,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":102.190251943,"data":"\n"}
+,{"stream_name":"stderr","time":102.190254437,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":102.190257049,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stderr","time":102.190265858,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stderr","time":102.190268648,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190271299,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stderr","time":102.190274043,"data":"\n"}
+,{"stream_name":"stderr","time":102.190276562,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":102.190279265,"data":"\n"}
+,{"stream_name":"stderr","time":102.190281755,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":102.190284587,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3473, in run_ast_nodes\n"}
+,{"stream_name":"stderr","time":102.190287378,"data":"    if (await self.run_code(code, result,  async_=asy)):\n"}
+,{"stream_name":"stderr","time":102.190290053,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190292729,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3575, in run_code\n"}
+,{"stream_name":"stderr","time":102.190295519,"data":"    self.showtraceback(running_compiled_code=True)\n"}
+,{"stream_name":"stderr","time":102.190298145,"data":"    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190300848,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2101, in showtraceback\n"}
+,{"stream_name":"stderr","time":102.190303635,"data":"    stb = self.InteractiveTB.structured_traceback(etype,\n"}
+,{"stream_name":"stderr","time":102.190306292,"data":"                        value, tb, tb_offset=tb_offset)\n"}
+,{"stream_name":"stderr","time":102.190308962,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1367, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.190312196,"data":"    return FormattedTB.structured_traceback(\n"}
+,{"stream_name":"stderr","time":102.190314865,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":102.190317504,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context)\n"}
+,{"stream_name":"stderr","time":102.190320309,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190323085,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1267, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.190325884,"data":"    return VerboseTB.structured_traceback(\n"}
+,{"stream_name":"stderr","time":102.190328505,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":102.190331155,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context\n"}
+,{"stream_name":"stderr","time":102.190333963,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190336654,"data":"    )\n"}
+,{"stream_name":"stderr","time":102.190339194,"data":"    ^\n"}
+,{"stream_name":"stderr","time":102.19034174,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1124, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.190344599,"data":"    formatted_exception = self.format_exception_as_a_whole(etype, evalue, etb, number_of_lines_of_context,\n"}
+,{"stream_name":"stderr","time":102.190347421,"data":"                                                           tb_offset)\n"}
+,{"stream_name":"stderr","time":102.190355307,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1082, in format_exception_as_a_whole\n"}
+,{"stream_name":"stderr","time":102.190358309,"data":"    last_unique, recursion_repeat = find_recursion(orig_etype, evalue, records)\n"}
+,{"stream_name":"stderr","time":102.19036101,"data":"                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.19036371,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 382, in find_recursion\n"}
+,{"stream_name":"stderr","time":102.190366504,"data":"    return len(records), 0\n"}
+,{"stream_name":"stderr","time":102.190369113,"data":"           ~~~^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190371698,"data":"TypeError: object of type 'NoneType' has no len()\n"}
+,{"stream_name":"stderr","time":102.190374437,"data":"\n"}
+,{"stream_name":"stderr","time":102.190376989,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":102.190379664,"data":"\n"}
+,{"stream_name":"stderr","time":102.190382348,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":102.190385009,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stderr","time":102.190387809,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stderr","time":102.190390457,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190393058,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stderr","time":102.190395742,"data":"\n"}
+,{"stream_name":"stderr","time":102.190398212,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":102.190400877,"data":"\n"}
+,{"stream_name":"stderr","time":102.190403363,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":102.19040598,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3030, in _run_cell\n"}
+,{"stream_name":"stderr","time":102.190408794,"data":"    return runner(coro)\n"}
+,{"stream_name":"stderr","time":102.190411453,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/async_helpers.py\", line 78, in _pseudo_sync_runner\n"}
+,{"stream_name":"stderr","time":102.190414656,"data":"    coro.send(None)\n"}
+,{"stream_name":"stderr","time":102.190417283,"data":"    ~~~~~~~~~^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190419854,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3257, in run_cell_async\n"}
+,{"stream_name":"stderr","time":102.190422696,"data":"    has_raised = await self.run_ast_nodes(code_ast.body, cell_name,\n"}
+,{"stream_name":"stderr","time":102.19042534,"data":"                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190427981,"data":"           interactivity=interactivity, compiler=compiler, result=result)\n"}
+,{"stream_name":"stderr","time":102.190430677,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190433371,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3492, in run_ast_nodes\n"}
+,{"stream_name":"stderr","time":102.190436214,"data":"    self.showtraceback()\n"}
+,{"stream_name":"stderr","time":102.190438825,"data":"    ~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":102.190441405,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2101, in showtraceback\n"}
+,{"stream_name":"stderr","time":102.190449546,"data":"    stb = self.InteractiveTB.structured_traceback(etype,\n"}
+,{"stream_name":"stderr","time":102.190452458,"data":"                        value, tb, tb_offset=tb_offset)\n"}
+,{"stream_name":"stderr","time":102.190455164,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1367, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.190457989,"data":"    return FormattedTB.structured_traceback(\n"}
+,{"stream_name":"stderr","time":102.190460613,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":102.190463262,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context)\n"}
+,{"stream_name":"stderr","time":102.190465982,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190468662,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1267, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.190471458,"data":"    return VerboseTB.structured_traceback(\n"}
+,{"stream_name":"stderr","time":102.190474107,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":102.190476747,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context\n"}
+,{"stream_name":"stderr","time":102.190479557,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190482242,"data":"    )\n"}
+,{"stream_name":"stderr","time":102.190484782,"data":"    ^\n"}
+,{"stream_name":"stderr","time":102.190487317,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1142, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.190490158,"data":"    formatted_exceptions += self.format_exception_as_a_whole(etype, evalue, etb, lines_of_context,\n"}
+,{"stream_name":"stderr","time":102.190492967,"data":"                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190495738,"data":"                                                             chained_exceptions_tb_offset)\n"}
+,{"stream_name":"stderr","time":102.190498461,"data":"                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190501501,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1082, in format_exception_as_a_whole\n"}
+,{"stream_name":"stderr","time":102.190504347,"data":"    last_unique, recursion_repeat = find_recursion(orig_etype, evalue, records)\n"}
+,{"stream_name":"stderr","time":102.190507029,"data":"                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190509711,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 382, in find_recursion\n"}
+,{"stream_name":"stderr","time":102.190512513,"data":"    return len(records), 0\n"}
+,{"stream_name":"stderr","time":102.190515108,"data":"           ~~~^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190517683,"data":"TypeError: object of type 'NoneType' has no len()\n"}
+,{"stream_name":"stderr","time":102.190520335,"data":"\n"}
+,{"stream_name":"stderr","time":102.19052283,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":102.190525535,"data":"\n"}
+,{"stream_name":"stderr","time":102.190528023,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":102.19053574,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stderr","time":102.190538684,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stderr","time":102.19054134,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190543959,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stderr","time":102.190546698,"data":"\n"}
+,{"stream_name":"stderr","time":102.190552852,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":102.190555609,"data":"\n"}
+,{"stream_name":"stderr","time":102.190558116,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":102.190560744,"data":"  File \"/usr/local/lib/python3.13/dist-packages/ipykernel/kernelbase.py\", line 406, in dispatch_shell\n"}
+,{"stream_name":"stderr","time":102.190563509,"data":"    await result\n"}
+,{"stream_name":"stderr","time":102.190566165,"data":"  File \"/usr/local/lib/python3.13/dist-packages/ipykernel/kernelbase.py\", line 730, in execute_request\n"}
+,{"stream_name":"stderr","time":102.19056897,"data":"    reply_content = await reply_content\n"}
+,{"stream_name":"stderr","time":102.190571611,"data":"                    ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190574218,"data":"  File \"/usr/local/lib/python3.13/dist-packages/ipykernel/ipkernel.py\", line 383, in do_execute\n"}
+,{"stream_name":"stderr","time":102.19057702,"data":"    res = shell.run_cell(\n"}
+,{"stream_name":"stderr","time":102.190579641,"data":"        code,\n"}
+,{"stream_name":"stderr","time":102.190582349,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":102.190585042,"data":"        cell_id=cell_id,\n"}
+,{"stream_name":"stderr","time":102.190587641,"data":"    )\n"}
+,{"stream_name":"stderr","time":102.190590169,"data":"  File \"/usr/local/lib/python3.13/dist-packages/ipykernel/zmqshell.py\", line 528, in run_cell\n"}
+,{"stream_name":"stderr","time":102.190592953,"data":"    return super().run_cell(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":102.190595588,"data":"           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190598218,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2975, in run_cell\n"}
+,{"stream_name":"stderr","time":102.190601041,"data":"    result = self._run_cell(\n"}
+,{"stream_name":"stderr","time":102.190603669,"data":"        raw_cell, store_history, silent, shell_futures, cell_id\n"}
+,{"stream_name":"stderr","time":102.19060636,"data":"    )\n"}
+,{"stream_name":"stderr","time":102.190608884,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3037, in _run_cell\n"}
+,{"stream_name":"stderr","time":102.190611711,"data":"    self.showtraceback(running_compiled_code=True)\n"}
+,{"stream_name":"stderr","time":102.19061434,"data":"    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190617363,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2101, in showtraceback\n"}
+,{"stream_name":"stderr","time":102.190620213,"data":"    stb = self.InteractiveTB.structured_traceback(etype,\n"}
+,{"stream_name":"stderr","time":102.190622856,"data":"                        value, tb, tb_offset=tb_offset)\n"}
+,{"stream_name":"stderr","time":102.190625538,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1367, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.190633514,"data":"    return FormattedTB.structured_traceback(\n"}
+,{"stream_name":"stderr","time":102.190636323,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":102.190638987,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context)\n"}
+,{"stream_name":"stderr","time":102.190641682,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.19064438,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1267, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.19064712,"data":"    return VerboseTB.structured_traceback(\n"}
+,{"stream_name":"stderr","time":102.190649833,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":102.19065245,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context\n"}
+,{"stream_name":"stderr","time":102.190655136,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190657805,"data":"    )\n"}
+,{"stream_name":"stderr","time":102.190660334,"data":"    ^\n"}
+,{"stream_name":"stderr","time":102.190662877,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1142, in structured_traceback\n"}
+,{"stream_name":"stderr","time":102.190665737,"data":"    formatted_exceptions += self.format_exception_as_a_whole(etype, evalue, etb, lines_of_context,\n"}
+,{"stream_name":"stderr","time":102.190668549,"data":"                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190671474,"data":"                                                             chained_exceptions_tb_offset)\n"}
+,{"stream_name":"stderr","time":102.190692591,"data":"                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190697128,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1082, in format_exception_as_a_whole\n"}
+,{"stream_name":"stderr","time":102.190701726,"data":"    last_unique, recursion_repeat = find_recursion(orig_etype, evalue, records)\n"}
+,{"stream_name":"stderr","time":102.190706249,"data":"                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190710871,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 382, in find_recursion\n"}
+,{"stream_name":"stderr","time":102.1907151,"data":"    return len(records), 0\n"}
+,{"stream_name":"stderr","time":102.190718914,"data":"           ~~~^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":102.190722731,"data":"TypeError: object of type 'NoneType' has no len()\n"}
+,{"stream_name":"stdout","time":102.194059937,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194079013,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3553, in run_code\n"}
+,{"stream_name":"stdout","time":102.194084021,"data":"    exec(code_obj, self.user_global_ns, self.user_ns)\n"}
+,{"stream_name":"stdout","time":102.194087777,"data":"    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194091083,"data":"  File \"/tmp/ipykernel_24/3506745127.py\", line 37, in \u003ccell line: 0\u003e\n"}
+,{"stream_name":"stdout","time":102.194095164,"data":"    from dreams.models.dreams.dreams import DreaMS as DreaMSModel\n"}
+,{"stream_name":"stdout","time":102.194098508,"data":"  File \"/kaggle/working/db1/DreaMS_src/dreams/models/dreams/dreams.py\", line 14, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194114574,"data":"    import dreams.utils.data as du\n"}
+,{"stream_name":"stdout","time":102.194118496,"data":"  File \"/kaggle/working/db1/DreaMS_src/dreams/utils/data.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194122353,"data":"    import umap\n"}
+,{"stream_name":"stdout","time":102.194125558,"data":"  File \"/usr/local/lib/python3.13/dist-packages/umap/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194129011,"data":"    from .parametric_umap import ParametricUMAP, load_ParametricUMAP\n"}
+,{"stream_name":"stdout","time":102.194132277,"data":"  File \"/usr/local/lib/python3.13/dist-packages/umap/parametric_umap.py\", line 39, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194135822,"data":"    import torchvision\n"}
+,{"stream_name":"stdout","time":102.194139171,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.19414314,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stdout","time":102.194146678,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194150303,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194153686,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stdout","time":102.194157341,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194160782,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1087, in register\n"}
+,{"stream_name":"stdout","time":102.194164403,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stdout","time":102.194167541,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.194170744,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stdout","time":102.194174008,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.19417719,"data":"    )\n"}
+,{"stream_name":"stdout","time":102.194180263,"data":"    ^\n"}
+,{"stream_name":"stdout","time":102.194183433,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 183, in _register_fake\n"}
+,{"stream_name":"stdout","time":102.194187215,"data":"    source = torch._library.utils.get_source(_stacklevel + 1)\n"}
+,{"stream_name":"stdout","time":102.194190848,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/utils.py\", line 45, in get_source\n"}
+,{"stream_name":"stdout","time":102.194194673,"data":"    frame = inspect.getframeinfo(sys._getframe(stacklevel))\n"}
+,{"stream_name":"stdout","time":102.194199155,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1707, in getframeinfo\n"}
+,{"stream_name":"stdout","time":102.194202507,"data":"    lines, lnum = findsource(frame)\n"}
+,{"stream_name":"stdout","time":102.194205821,"data":"                  ~~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.19420895,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1083, in findsource\n"}
+,{"stream_name":"stdout","time":102.194212425,"data":"    module = getmodule(object, file)\n"}
+,{"stream_name":"stdout","time":102.194215656,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1037, in getmodule\n"}
+,{"stream_name":"stdout","time":102.194228452,"data":"    f = getabsfile(module)\n"}
+,{"stream_name":"stdout","time":102.194232185,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1005, in getabsfile\n"}
+,{"stream_name":"stdout","time":102.194235938,"data":"    _filename = getsourcefile(object) or getfile(object)\n"}
+,{"stream_name":"stdout","time":102.194239445,"data":"                ~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194242887,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 978, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.194246472,"data":"    filename = (os.path.splitext(filename)[0] +\n"}
+,{"stream_name":"stdout","time":102.194249968,"data":"                ~~~~~~~~~~~~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194253316,"data":"  File \"\u003cfrozen posixpath\u003e\", line 118, in splitext\n"}
+,{"stream_name":"stdout","time":102.194256998,"data":"TypeError: expected str, bytes or os.PathLike object, not _Any\n"}
+,{"stream_name":"stdout","time":102.194260871,"data":"\n"}
+,{"stream_name":"stdout","time":102.194264411,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.194267851,"data":"\n"}
+,{"stream_name":"stdout","time":102.194270876,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194274026,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.194277567,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stdout","time":102.194280831,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.19428402,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stdout","time":102.194287558,"data":"\n"}
+,{"stream_name":"stdout","time":102.19429078,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.194294191,"data":"\n"}
+,{"stream_name":"stdout","time":102.194297444,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194300818,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1101, in get_records\n"}
+,{"stream_name":"stdout","time":102.194304595,"data":"    return _fixed_getinnerframes(etb, number_of_lines_of_context, tb_offset)\n"}
+,{"stream_name":"stdout","time":102.194307928,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 248, in wrapped\n"}
+,{"stream_name":"stdout","time":102.194311471,"data":"    return f(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":102.1943147,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 281, in _fixed_getinnerframes\n"}
+,{"stream_name":"stdout","time":102.194318423,"data":"    records = fix_frame_records_filenames(inspect.getinnerframes(etb, context))\n"}
+,{"stream_name":"stdout","time":102.194321918,"data":"                                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194325033,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1758, in getinnerframes\n"}
+,{"stream_name":"stdout","time":102.194328417,"data":"    traceback_info = getframeinfo(tb, context)\n"}
+,{"stream_name":"stdout","time":102.194331843,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1703, in getframeinfo\n"}
+,{"stream_name":"stdout","time":102.194335348,"data":"    filename = getsourcefile(frame) or getfile(frame)\n"}
+,{"stream_name":"stdout","time":102.194339117,"data":"               ~~~~~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194354176,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 993, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.194358175,"data":"    module = getmodule(object, filename)\n"}
+,{"stream_name":"stdout","time":102.194361326,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1037, in getmodule\n"}
+,{"stream_name":"stdout","time":102.194364635,"data":"    f = getabsfile(module)\n"}
+,{"stream_name":"stdout","time":102.194367593,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1005, in getabsfile\n"}
+,{"stream_name":"stdout","time":102.19437113,"data":"    _filename = getsourcefile(object) or getfile(object)\n"}
+,{"stream_name":"stdout","time":102.194374701,"data":"                ~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.19437803,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 978, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.194381409,"data":"    filename = (os.path.splitext(filename)[0] +\n"}
+,{"stream_name":"stdout","time":102.19438476,"data":"                ~~~~~~~~~~~~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194388053,"data":"  File \"\u003cfrozen posixpath\u003e\", line 118, in splitext\n"}
+,{"stream_name":"stdout","time":102.194391789,"data":"TypeError: expected str, bytes or os.PathLike object, not _Any\n"}
+,{"stream_name":"stdout","time":102.194395274,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194398658,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3553, in run_code\n"}
+,{"stream_name":"stdout","time":102.1944021,"data":"    exec(code_obj, self.user_global_ns, self.user_ns)\n"}
+,{"stream_name":"stdout","time":102.194405563,"data":"    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194408905,"data":"  File \"/tmp/ipykernel_24/3506745127.py\", line 37, in \u003ccell line: 0\u003e\n"}
+,{"stream_name":"stdout","time":102.194412666,"data":"    from dreams.models.dreams.dreams import DreaMS as DreaMSModel\n"}
+,{"stream_name":"stdout","time":102.19441603,"data":"  File \"/kaggle/working/db1/DreaMS_src/dreams/models/dreams/dreams.py\", line 14, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194419853,"data":"    import dreams.utils.data as du\n"}
+,{"stream_name":"stdout","time":102.194423211,"data":"  File \"/kaggle/working/db1/DreaMS_src/dreams/utils/data.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194426993,"data":"    import umap\n"}
+,{"stream_name":"stdout","time":102.194430408,"data":"  File \"/usr/local/lib/python3.13/dist-packages/umap/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194434107,"data":"    from .parametric_umap import ParametricUMAP, load_ParametricUMAP\n"}
+,{"stream_name":"stdout","time":102.194437671,"data":"  File \"/usr/local/lib/python3.13/dist-packages/umap/parametric_umap.py\", line 39, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194441434,"data":"    import torchvision\n"}
+,{"stream_name":"stdout","time":102.194444831,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194448551,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stdout","time":102.194452233,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194455888,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194467265,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stdout","time":102.194471083,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194475508,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1087, in register\n"}
+,{"stream_name":"stdout","time":102.194479289,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stdout","time":102.194482585,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.19448579,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stdout","time":102.194489221,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194492745,"data":"    )\n"}
+,{"stream_name":"stdout","time":102.194496053,"data":"    ^\n"}
+,{"stream_name":"stdout","time":102.194499149,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 183, in _register_fake\n"}
+,{"stream_name":"stdout","time":102.194502948,"data":"    source = torch._library.utils.get_source(_stacklevel + 1)\n"}
+,{"stream_name":"stdout","time":102.194506622,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/utils.py\", line 45, in get_source\n"}
+,{"stream_name":"stdout","time":102.194510237,"data":"    frame = inspect.getframeinfo(sys._getframe(stacklevel))\n"}
+,{"stream_name":"stdout","time":102.194513767,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1707, in getframeinfo\n"}
+,{"stream_name":"stdout","time":102.194517256,"data":"    lines, lnum = findsource(frame)\n"}
+,{"stream_name":"stdout","time":102.194520585,"data":"                  ~~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194523903,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1083, in findsource\n"}
+,{"stream_name":"stdout","time":102.194527484,"data":"    module = getmodule(object, file)\n"}
+,{"stream_name":"stdout","time":102.194530841,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1037, in getmodule\n"}
+,{"stream_name":"stdout","time":102.194534537,"data":"    f = getabsfile(module)\n"}
+,{"stream_name":"stdout","time":102.194537865,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1005, in getabsfile\n"}
+,{"stream_name":"stdout","time":102.194541537,"data":"    _filename = getsourcefile(object) or getfile(object)\n"}
+,{"stream_name":"stdout","time":102.194544872,"data":"                ~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194548014,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 978, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.194551484,"data":"    filename = (os.path.splitext(filename)[0] +\n"}
+,{"stream_name":"stdout","time":102.194554831,"data":"                ~~~~~~~~~~~~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194558126,"data":"  File \"\u003cfrozen posixpath\u003e\", line 118, in splitext\n"}
+,{"stream_name":"stdout","time":102.194561672,"data":"TypeError: expected str, bytes or os.PathLike object, not _Any\n"}
+,{"stream_name":"stdout","time":102.194565093,"data":"\n"}
+,{"stream_name":"stdout","time":102.194568289,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.194571711,"data":"\n"}
+,{"stream_name":"stdout","time":102.194574916,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194578167,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.194589978,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stdout","time":102.194593311,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194596536,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stdout","time":102.194599608,"data":"\n"}
+,{"stream_name":"stdout","time":102.194602647,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.194605918,"data":"\n"}
+,{"stream_name":"stdout","time":102.19460903,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194612382,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3473, in run_ast_nodes\n"}
+,{"stream_name":"stdout","time":102.194615748,"data":"    if (await self.run_code(code, result,  async_=asy)):\n"}
+,{"stream_name":"stdout","time":102.194619519,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194623231,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3575, in run_code\n"}
+,{"stream_name":"stdout","time":102.19462686,"data":"    self.showtraceback(running_compiled_code=True)\n"}
+,{"stream_name":"stdout","time":102.19463038,"data":"    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194634139,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2101, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.194637569,"data":"    stb = self.InteractiveTB.structured_traceback(etype,\n"}
+,{"stream_name":"stdout","time":102.194640942,"data":"                        value, tb, tb_offset=tb_offset)\n"}
+,{"stream_name":"stdout","time":102.194644288,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1367, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.194647774,"data":"    return FormattedTB.structured_traceback(\n"}
+,{"stream_name":"stdout","time":102.194650992,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.194654241,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context)\n"}
+,{"stream_name":"stdout","time":102.194657725,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194660914,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1267, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.194664274,"data":"    return VerboseTB.structured_traceback(\n"}
+,{"stream_name":"stdout","time":102.194669089,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.194677416,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context\n"}
+,{"stream_name":"stdout","time":102.194680002,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194682362,"data":"    )\n"}
+,{"stream_name":"stdout","time":102.19468451,"data":"    ^\n"}
+,{"stream_name":"stdout","time":102.194686637,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1124, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.194689062,"data":"    formatted_exception = self.format_exception_as_a_whole(etype, evalue, etb, number_of_lines_of_context,\n"}
+,{"stream_name":"stdout","time":102.194691467,"data":"                                                           tb_offset)\n"}
+,{"stream_name":"stdout","time":102.194700539,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1082, in format_exception_as_a_whole\n"}
+,{"stream_name":"stdout","time":102.194703032,"data":"    last_unique, recursion_repeat = find_recursion(orig_etype, evalue, records)\n"}
+,{"stream_name":"stdout","time":102.194705332,"data":"                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194707622,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 382, in find_recursion\n"}
+,{"stream_name":"stdout","time":102.194710006,"data":"    return len(records), 0\n"}
+,{"stream_name":"stdout","time":102.194712309,"data":"           ~~~^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194714526,"data":"TypeError: object of type 'NoneType' has no len()\n"}
+,{"stream_name":"stdout","time":102.194719299,"data":"\n"}
+,{"stream_name":"stdout","time":102.194721561,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.194723963,"data":"\n"}
+,{"stream_name":"stdout","time":102.194726167,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194728912,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.194731406,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stdout","time":102.194733726,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194736011,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stdout","time":102.19473835,"data":"\n"}
+,{"stream_name":"stdout","time":102.194740804,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.194743939,"data":"\n"}
+,{"stream_name":"stdout","time":102.194746201,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194748477,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1101, in get_records\n"}
+,{"stream_name":"stdout","time":102.194751126,"data":"    return _fixed_getinnerframes(etb, number_of_lines_of_context, tb_offset)\n"}
+,{"stream_name":"stdout","time":102.194753526,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 248, in wrapped\n"}
+,{"stream_name":"stdout","time":102.194755963,"data":"    return f(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":102.194758246,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 281, in _fixed_getinnerframes\n"}
+,{"stream_name":"stdout","time":102.194760594,"data":"    records = fix_frame_records_filenames(inspect.getinnerframes(etb, context))\n"}
+,{"stream_name":"stdout","time":102.194763063,"data":"                                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194766572,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1758, in getinnerframes\n"}
+,{"stream_name":"stdout","time":102.194768894,"data":"    traceback_info = getframeinfo(tb, context)\n"}
+,{"stream_name":"stdout","time":102.194771536,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1703, in getframeinfo\n"}
+,{"stream_name":"stdout","time":102.194773831,"data":"    filename = getsourcefile(frame) or getfile(frame)\n"}
+,{"stream_name":"stdout","time":102.194776149,"data":"               ~~~~~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194778414,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 993, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.19478518,"data":"    module = getmodule(object, filename)\n"}
+,{"stream_name":"stdout","time":102.194787529,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1037, in getmodule\n"}
+,{"stream_name":"stdout","time":102.19478993,"data":"    f = getabsfile(module)\n"}
+,{"stream_name":"stdout","time":102.194792101,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1005, in getabsfile\n"}
+,{"stream_name":"stdout","time":102.194794486,"data":"    _filename = getsourcefile(object) or getfile(object)\n"}
+,{"stream_name":"stdout","time":102.194796741,"data":"                ~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194798936,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 978, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.194801227,"data":"    filename = (os.path.splitext(filename)[0] +\n"}
+,{"stream_name":"stdout","time":102.194850249,"data":"                ~~~~~~~~~~~~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194854149,"data":"  File \"\u003cfrozen posixpath\u003e\", line 118, in splitext\n"}
+,{"stream_name":"stdout","time":102.194857714,"data":"TypeError: expected str, bytes or os.PathLike object, not _Any\n"}
+,{"stream_name":"stdout","time":102.194861067,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.194864358,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3553, in run_code\n"}
+,{"stream_name":"stdout","time":102.194868876,"data":"    exec(code_obj, self.user_global_ns, self.user_ns)\n"}
+,{"stream_name":"stdout","time":102.194873151,"data":"    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194876465,"data":"  File \"/tmp/ipykernel_24/3506745127.py\", line 37, in \u003ccell line: 0\u003e\n"}
+,{"stream_name":"stdout","time":102.194879996,"data":"    from dreams.models.dreams.dreams import DreaMS as DreaMSModel\n"}
+,{"stream_name":"stdout","time":102.194883436,"data":"  File \"/kaggle/working/db1/DreaMS_src/dreams/models/dreams/dreams.py\", line 14, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194887139,"data":"    import dreams.utils.data as du\n"}
+,{"stream_name":"stdout","time":102.194890506,"data":"  File \"/kaggle/working/db1/DreaMS_src/dreams/utils/data.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194895829,"data":"    import umap\n"}
+,{"stream_name":"stdout","time":102.194904233,"data":"  File \"/usr/local/lib/python3.13/dist-packages/umap/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194907011,"data":"    from .parametric_umap import ParametricUMAP, load_ParametricUMAP\n"}
+,{"stream_name":"stdout","time":102.194909408,"data":"  File \"/usr/local/lib/python3.13/dist-packages/umap/parametric_umap.py\", line 39, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194911861,"data":"    import torchvision\n"}
+,{"stream_name":"stdout","time":102.194914139,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194916589,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stdout","time":102.194918989,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194921372,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":102.194923819,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stdout","time":102.194932408,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194934872,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1087, in register\n"}
+,{"stream_name":"stdout","time":102.194937258,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stdout","time":102.194939467,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.194941674,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stdout","time":102.194944002,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194946319,"data":"    )\n"}
+,{"stream_name":"stdout","time":102.194948505,"data":"    ^\n"}
+,{"stream_name":"stdout","time":102.194950656,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 183, in _register_fake\n"}
+,{"stream_name":"stdout","time":102.194953029,"data":"    source = torch._library.utils.get_source(_stacklevel + 1)\n"}
+,{"stream_name":"stdout","time":102.194955305,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/utils.py\", line 45, in get_source\n"}
+,{"stream_name":"stdout","time":102.194957665,"data":"    frame = inspect.getframeinfo(sys._getframe(stacklevel))\n"}
+,{"stream_name":"stdout","time":102.194959923,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1707, in getframeinfo\n"}
+,{"stream_name":"stdout","time":102.194962236,"data":"    lines, lnum = findsource(frame)\n"}
+,{"stream_name":"stdout","time":102.194964469,"data":"                  ~~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194966696,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1083, in findsource\n"}
+,{"stream_name":"stdout","time":102.194969022,"data":"    module = getmodule(object, file)\n"}
+,{"stream_name":"stdout","time":102.194972417,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1037, in getmodule\n"}
+,{"stream_name":"stdout","time":102.194974759,"data":"    f = getabsfile(module)\n"}
+,{"stream_name":"stdout","time":102.194976965,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1005, in getabsfile\n"}
+,{"stream_name":"stdout","time":102.194979309,"data":"    _filename = getsourcefile(object) or getfile(object)\n"}
+,{"stream_name":"stdout","time":102.194981593,"data":"                ~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194983817,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 978, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.194986302,"data":"    filename = (os.path.splitext(filename)[0] +\n"}
+,{"stream_name":"stdout","time":102.194988553,"data":"                ~~~~~~~~~~~~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.194990787,"data":"  File \"\u003cfrozen posixpath\u003e\", line 118, in splitext\n"}
+,{"stream_name":"stdout","time":102.194993106,"data":"TypeError: expected str, bytes or os.PathLike object, not _Any\n"}
+,{"stream_name":"stdout","time":102.194995391,"data":"\n"}
+,{"stream_name":"stdout","time":102.194997515,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.194999803,"data":"\n"}
+,{"stream_name":"stdout","time":102.19500192,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.195004184,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.195006599,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stdout","time":102.195013219,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195015584,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stdout","time":102.195017951,"data":"\n"}
+,{"stream_name":"stdout","time":102.195020081,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.195022403,"data":"\n"}
+,{"stream_name":"stdout","time":102.195024523,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.195026753,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3473, in run_ast_nodes\n"}
+,{"stream_name":"stdout","time":102.195029157,"data":"    if (await self.run_code(code, result,  async_=asy)):\n"}
+,{"stream_name":"stdout","time":102.195031407,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195033699,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3575, in run_code\n"}
+,{"stream_name":"stdout","time":102.195036062,"data":"    self.showtraceback(running_compiled_code=True)\n"}
+,{"stream_name":"stdout","time":102.195038292,"data":"    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195040567,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2101, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.195042952,"data":"    stb = self.InteractiveTB.structured_traceback(etype,\n"}
+,{"stream_name":"stdout","time":102.195045207,"data":"                        value, tb, tb_offset=tb_offset)\n"}
+,{"stream_name":"stdout","time":102.1950475,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1367, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.195049963,"data":"    return FormattedTB.structured_traceback(\n"}
+,{"stream_name":"stdout","time":102.195052192,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.195054447,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context)\n"}
+,{"stream_name":"stdout","time":102.195056761,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195059449,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1267, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.195061924,"data":"    return VerboseTB.structured_traceback(\n"}
+,{"stream_name":"stdout","time":102.195064369,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.195066619,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context\n"}
+,{"stream_name":"stdout","time":102.195068917,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.19507122,"data":"    )\n"}
+,{"stream_name":"stdout","time":102.195073463,"data":"    ^\n"}
+,{"stream_name":"stdout","time":102.195075634,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1124, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.195078059,"data":"    formatted_exception = self.format_exception_as_a_whole(etype, evalue, etb, number_of_lines_of_context,\n"}
+,{"stream_name":"stdout","time":102.195080438,"data":"                                                           tb_offset)\n"}
+,{"stream_name":"stdout","time":102.195082819,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1082, in format_exception_as_a_whole\n"}
+,{"stream_name":"stdout","time":102.195089384,"data":"    last_unique, recursion_repeat = find_recursion(orig_etype, evalue, records)\n"}
+,{"stream_name":"stdout","time":102.195091826,"data":"                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195094142,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 382, in find_recursion\n"}
+,{"stream_name":"stdout","time":102.195096536,"data":"    return len(records), 0\n"}
+,{"stream_name":"stdout","time":102.195098737,"data":"           ~~~^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195100944,"data":"TypeError: object of type 'NoneType' has no len()\n"}
+,{"stream_name":"stdout","time":102.195103226,"data":"\n"}
+,{"stream_name":"stdout","time":102.195105339,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.195107638,"data":"\n"}
+,{"stream_name":"stdout","time":102.195109764,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.195111991,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.195114384,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stdout","time":102.195116638,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195118832,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stdout","time":102.195121144,"data":"\n"}
+,{"stream_name":"stdout","time":102.195123269,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.195125538,"data":"\n"}
+,{"stream_name":"stdout","time":102.195127678,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.195129875,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3030, in _run_cell\n"}
+,{"stream_name":"stdout","time":102.195132276,"data":"    return runner(coro)\n"}
+,{"stream_name":"stdout","time":102.19513448,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/async_helpers.py\", line 78, in _pseudo_sync_runner\n"}
+,{"stream_name":"stdout","time":102.195136905,"data":"    coro.send(None)\n"}
+,{"stream_name":"stdout","time":102.195139115,"data":"    ~~~~~~~~~^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195141502,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3257, in run_cell_async\n"}
+,{"stream_name":"stdout","time":102.195143906,"data":"    has_raised = await self.run_ast_nodes(code_ast.body, cell_name,\n"}
+,{"stream_name":"stdout","time":102.195146205,"data":"                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195149035,"data":"           interactivity=interactivity, compiler=compiler, result=result)\n"}
+,{"stream_name":"stdout","time":102.195151393,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.19515369,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 3492, in run_ast_nodes\n"}
+,{"stream_name":"stdout","time":102.195156076,"data":"    self.showtraceback()\n"}
+,{"stream_name":"stdout","time":102.195158292,"data":"    ~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stdout","time":102.1951605,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2101, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.195162963,"data":"    stb = self.InteractiveTB.structured_traceback(etype,\n"}
+,{"stream_name":"stdout","time":102.195170148,"data":"                        value, tb, tb_offset=tb_offset)\n"}
+,{"stream_name":"stdout","time":102.19517253,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1367, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.195174962,"data":"    return FormattedTB.structured_traceback(\n"}
+,{"stream_name":"stdout","time":102.195177202,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.195179407,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context)\n"}
+,{"stream_name":"stdout","time":102.195181702,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195184006,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1267, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.195186392,"data":"    return VerboseTB.structured_traceback(\n"}
+,{"stream_name":"stdout","time":102.195188634,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stdout","time":102.195190851,"data":"        self, etype, value, tb, tb_offset, number_of_lines_of_context\n"}
+,{"stream_name":"stdout","time":102.195193127,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195195413,"data":"    )\n"}
+,{"stream_name":"stdout","time":102.195197564,"data":"    ^\n"}
+,{"stream_name":"stdout","time":102.195199715,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1142, in structured_traceback\n"}
+,{"stream_name":"stdout","time":102.195202103,"data":"    formatted_exceptions += self.format_exception_as_a_whole(etype, evalue, etb, lines_of_context,\n"}
+,{"stream_name":"stdout","time":102.195204463,"data":"                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195206843,"data":"                                                             chained_exceptions_tb_offset)\n"}
+,{"stream_name":"stdout","time":102.195209154,"data":"                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195211486,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1082, in format_exception_as_a_whole\n"}
+,{"stream_name":"stdout","time":102.195213953,"data":"    last_unique, recursion_repeat = find_recursion(orig_etype, evalue, records)\n"}
+,{"stream_name":"stdout","time":102.195216715,"data":"                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.1952195,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 382, in find_recursion\n"}
+,{"stream_name":"stdout","time":102.195221928,"data":"    return len(records), 0\n"}
+,{"stream_name":"stdout","time":102.195224413,"data":"           ~~~^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195226621,"data":"TypeError: object of type 'NoneType' has no len()\n"}
+,{"stream_name":"stdout","time":102.195228876,"data":"\n"}
+,{"stream_name":"stdout","time":102.195231062,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.195233355,"data":"\n"}
+,{"stream_name":"stdout","time":102.195235478,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.195237698,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py\", line 2099, in showtraceback\n"}
+,{"stream_name":"stdout","time":102.195244273,"data":"    stb = value._render_traceback_()\n"}
+,{"stream_name":"stdout","time":102.195246644,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195248891,"data":"AttributeError: 'TypeError' object has no attribute '_render_traceback_'\n"}
+,{"stream_name":"stdout","time":102.195251187,"data":"\n"}
+,{"stream_name":"stdout","time":102.19525329,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":102.195255569,"data":"\n"}
+,{"stream_name":"stdout","time":102.19525769,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":102.195259903,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 1101, in get_records\n"}
+,{"stream_name":"stdout","time":102.195262277,"data":"    return _fixed_getinnerframes(etb, number_of_lines_of_context, tb_offset)\n"}
+,{"stream_name":"stdout","time":102.195264577,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 248, in wrapped\n"}
+,{"stream_name":"stdout","time":102.195266924,"data":"    return f(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":102.195269172,"data":"  File \"/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py\", line 281, in _fixed_getinnerframes\n"}
+,{"stream_name":"stdout","time":102.19527156,"data":"    records = fix_frame_records_filenames(inspect.getinnerframes(etb, context))\n"}
+,{"stream_name":"stdout","time":102.195273833,"data":"                                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195276111,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1758, in getinnerframes\n"}
+,{"stream_name":"stdout","time":102.195278443,"data":"    traceback_info = getframeinfo(tb, context)\n"}
+,{"stream_name":"stdout","time":102.195280667,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1703, in getframeinfo\n"}
+,{"stream_name":"stdout","time":102.195282975,"data":"    filename = getsourcefile(frame) or getfile(frame)\n"}
+,{"stream_name":"stdout","time":102.195285231,"data":"               ~~~~~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195287446,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 993, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.195289753,"data":"    module = getmodule(object, filename)\n"}
+,{"stream_name":"stdout","time":102.195291987,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1037, in getmodule\n"}
+,{"stream_name":"stdout","time":102.195294312,"data":"    f = getabsfile(module)\n"}
+,{"stream_name":"stdout","time":102.1952965,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 1005, in getabsfile\n"}
+,{"stream_name":"stdout","time":102.195298972,"data":"    _filename = getsourcefile(object) or getfile(object)\n"}
+,{"stream_name":"stdout","time":102.195301253,"data":"                ~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.195303463,"data":"  File \"/usr/lib/python3.13/inspect.py\", line 978, in getsourcefile\n"}
+,{"stream_name":"stdout","time":102.195305778,"data":"    filename = (os.path.splitext(filename)[0] +\n"}
+,{"stream_name":"stdout","time":102.195308016,"data":"                ~~~~~~~~~~~~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":102.19531024,"data":"  File \"\u003cfrozen posixpath\u003e\", line 118, in splitext\n"}
+,{"stream_name":"stdout","time":102.19531291,"data":"TypeError: expected str, bytes or os.PathLike object, not _Any\n"}
+]

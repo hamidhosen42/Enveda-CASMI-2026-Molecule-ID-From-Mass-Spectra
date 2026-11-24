@@ -1,7 +1,7 @@
 # CASMI26 experiment tracker (from 2026-11-21)
 
 Official public LB only in the "Public LB" column. Everything else is labelled as local / proxy / pending.
-Best measured: **AQ7 = 0.505** (`experiment/AQ7_nistclean_npx_e180x.ipynb`, ref 58755879, NIST-clean).
+Best measured: **U509 = 0.509** (user-submitted public notebook "CASMI26 | LB 0.509 | 47.7M Virtual Natural Product", ref 58817669, 11-24; NIST compliance not yet checked); AQ9 = 0.506 (pablodiegoo starter fork, NIST-clean); AQ7 = 0.505 (`experiment/AQ7_nistclean_npx_e180x.ipynb`, ref 58755879, NIST-clean).
 
 | ID | Method (one change vs base) | Base | Public LB | Δ | Compute | Status |
 |---|---|---|---|---|---|---|
@@ -12,8 +12,9 @@ Best measured: **AQ7 = 0.505** (`experiment/AQ7_nistclean_npx_e180x.ipynb`, ref 
 | AQ6 | AQ4 − NIST rows in APEX extlib | 0.500 | 0.500 | 0 | 1 GPU run | done (compliance) |
 | AQ7 | AQ6 + NPX + E180X (kozykappa) | 0.500 | **0.505** | +0.005 | 1 GPU run | **best** |
 | AQ8 | heliosli 0.508 verbatim, demo weights | – | not submitted | – | 1 GPU run | commit ok; not reproducible (private weights) |
-| AQ9 | pablodiegoo starter (0.506): dual-neural v1+v80, dual-mode mass sync | 0.505 | pending | – | 1 GPU run | queued after DB1 |
-| DB1 | DreaMS ssl (host-allowed) + own contrastive head; retrieval eval on 250 NP examples | – | n/a (offline) | – | 1 GPU run (internet) | running |
+| AQ9 | pablodiegoo starter (0.506): dual-neural v1+v80, dual-mode mass sync | 0.505 | **0.506** | +0.001 | 1 GPU run, 2 subs | done (ref 58801605; duplicate sub 58801620 from a second live chain) - top public number, below +0.004 gate |
+| U509 | public notebook "CASMI26 \| LB 0.509 \| 47.7M Virtual Natural Product" (submitted by user from editor) | – | **0.509** | +0.003 vs AQ9 | 1 user run + 1 sub | done (ref 58817669); code not yet reviewed here (NIST-row exclusion unknown) |
+| DB1 | DreaMS ssl (host-allowed) + own contrastive head; retrieval eval on 250 NP examples | – | n/a (offline) | – | 1 GPU run (internet) | v3 FAILED at 102 s (stub module returned a fake `__file__`; real `umap` -> torchvision -> `inspect` crash; IPython traceback crashed too, kernel hung to the 12 h limit, no outputs). v4 fix ready (dunder attrs raise, umap force-stubbed, 5.5 h watchdog); needs GPU permission |
 | DBX | AQ7/AQ9 + DreaMS identity evidence on ranks 2–25 (`work/db/dbx_cell.py`, LAM 4, TAU 0.5) | best | – | – | 1 GPU run + 1 sub | code ready, waits DB1 |
 
 ## Gates

@@ -56,3 +56,326 @@
 21:55 running
 21:57 running
 21:59 running
+22:01 running
+22:03 running
+22:05 running
+22:07 running
+22:09 running
+22:11 running
+22:13 running
+22:15 running
+22:17 running
+22:19 running
+22:21 running
+22:23 running
+22:25 running
+22:27 running
+22:29 running
+22:32 running
+22:34 running
+22:36 running
+22:38 running
+22:40 running
+22:42 running
+22:44 running
+22:46 running
+22:48 running
+22:50 running
+22:52 running
+22:54 running
+22:56 running
+22:58 running
+23:00 running
+23:02 running
+23:04 running
+23:06 running
+23:08 running
+23:10 running
+23:12 running
+23:14 running
+23:16 running
+23:18 running
+23:20 running
+23:22 running
+23:24 running
+23:26 running
+23:28 running
+23:30 running
+23:32 running
+23:34 running
+23:36 running
+23:38 running
+23:40 running
+23:42 running
+23:44 running
+23:46 running
+23:48 running
+23:50 running
+23:52 running
+23:54 running
+23:56 running
+23:58 running
+00:00 running
+00:02 running
+00:04 running
+00:06 running
+00:08 running
+00:10 running
+00:12 running
+00:14 running
+00:16 running
+00:18 running
+00:20 running
+00:22 running
+00:24 running
+00:26 running
+00:28 running
+00:30 running
+00:32 running
+00:34 running
+00:36 running
+00:38 running
+00:40 running
+00:42 running
+00:44 running
+00:46 running
+00:48 running
+00:50 running
+00:52 running
+00:54 running
+00:56 running
+00:58 running
+01:00 running
+01:02 running
+01:04 running
+01:06 running
+01:08 running
+01:10 running
+01:12 running
+01:14 running
+01:16 running
+01:18 running
+01:20 running
+01:22 running
+01:24 running
+01:26 running
+01:28 running
+01:30 running
+01:32 running
+01:34 running
+01:36 running
+01:38 running
+01:40 running
+01:42 running
+01:44 running
+01:46 running
+01:48 running
+01:50 running
+01:52 running
+01:54 running
+01:57 running
+01:59 running
+02:01 running
+02:03 running
+02:05 running
+02:07 running
+02:09 running
+02:11 running
+02:13 running
+02:15 running
+02:17 running
+02:19 running
+02:21 running
+02:23 running
+02:25 running
+02:27 running
+02:29 running
+02:31 running
+02:33 running
+02:35 running
+02:37 running
+02:39 running
+02:41 running
+02:43 running
+02:45 running
+02:47 running
+02:49 running
+02:51 running
+02:53 running
+02:55 running
+02:57 running
+02:59 running
+03:01 running
+03:03 running
+03:05 running
+03:07 running
+03:09 running
+03:11 running
+03:13 running
+03:15 running
+03:17 running
+03:19 running
+03:21 running
+03:23 running
+03:25 running
+03:27 running
+03:29 running
+03:31 running
+03:33 running
+03:35 running
+03:37 running
+03:39 running
+03:41 running
+03:43 running
+03:45 running
+03:47 running
+03:49 running
+03:51 running
+03:53 running
+03:55 running
+03:57 running
+03:59 running
+04:01 running
+04:03 running
+04:05 running
+04:07 running
+04:09 running
+04:11 running
+04:13 running
+04:15 running
+04:17 running
+04:19 running
+04:21 running
+04:23 running
+04:25 running
+04:27 running
+04:29 running
+04:31 running
+04:33 running
+04:35 running
+04:37 running
+04:39 running
+04:41 running
+04:43 running
+04:45 running
+04:47 running
+04:49 running
+04:51 running
+04:53 running
+04:55 running
+04:57 running
+04:59 running
+05:01 running
+05:03 running
+05:05 running
+05:07 running
+05:09 running
+05:11 running
+05:13 running
+05:15 running
+05:17 running
+05:20 cancelAcknowledged
+downloaded 1 of 75 files
+_of_lines_of_context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 1124, in structured_traceback
+    formatted_exception = self.format_exception_as_a_whole(etype, evalue, etb, number_of_lines_of_context,
+                                                           tb_offset)
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 1082, in format_exception_as_a_whole
+    last_unique, recursion_repeat = find_recursion(orig_etype, evalue, records)
+                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 382, in find_recursion
+    return len(records), 0
+           ~~~^^^^^^^^^
+TypeError: object of type 'NoneType' has no len()
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py", line 2099, in showtraceback
+    stb = value._render_traceback_()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TypeError' object has no attribute '_render_traceback_'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py", line 3030, in _run_cell
+    return runner(coro)
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/async_helpers.py", line 78, in _pseudo_sync_runner
+    coro.send(None)
+    ~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py", line 3257, in run_cell_async
+    has_raised = await self.run_ast_nodes(code_ast.body, cell_name,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           interactivity=interactivity, compiler=compiler, result=result)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py", line 3492, in run_ast_nodes
+    self.showtraceback()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py", line 2101, in showtraceback
+    stb = self.InteractiveTB.structured_traceback(etype,
+                        value, tb, tb_offset=tb_offset)
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 1367, in structured_traceback
+    return FormattedTB.structured_traceback(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, etype, value, tb, tb_offset, number_of_lines_of_context)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 1267, in structured_traceback
+    return VerboseTB.structured_traceback(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, etype, value, tb, tb_offset, number_of_lines_of_context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 1142, in structured_traceback
+    formatted_exceptions += self.format_exception_as_a_whole(etype, evalue, etb, lines_of_context,
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                             chained_exceptions_tb_offset)
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 1082, in format_exception_as_a_whole
+    last_unique, recursion_repeat = find_recursion(orig_etype, evalue, records)
+                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 382, in find_recursion
+    return len(records), 0
+           ~~~^^^^^^^^^
+TypeError: object of type 'NoneType' has no len()
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py", line 2099, in showtraceback
+    stb = value._render_traceback_()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TypeError' object has no attribute '_render_traceback_'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 1101, in get_records
+    return _fixed_getinnerframes(etb, number_of_lines_of_context, tb_offset)
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 248, in wrapped
+    return f(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/IPython/core/ultratb.py", line 281, in _fixed_getinnerframes
+    records = fix_frame_records_filenames(inspect.getinnerframes(etb, context))
+                                          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/inspect.py", line 1758, in getinnerframes
+    traceback_info = getframeinfo(tb, context)
+  File "/usr/lib/python3.13/inspect.py", line 1703, in getframeinfo
+    filename = getsourcefile(frame) or getfile(frame)
+               ~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.13/inspect.py", line 993, in getsourcefile
+    module = getmodule(object, filename)
+  File "/usr/lib/python3.13/inspect.py", line 1037, in getmodule
+    f = getabsfile(module)
+  File "/usr/lib/python3.13/inspect.py", line 1005, in getabsfile
+    _filename = getsourcefile(object) or getfile(object)
+                ~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.13/inspect.py", line 978, in getsourcefile
+    filename = (os.path.splitext(filename)[0] +
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<frozen posixpath>", line 118, in splitext
+TypeError: expected str, bytes or os.PathLike object, not _Any
+

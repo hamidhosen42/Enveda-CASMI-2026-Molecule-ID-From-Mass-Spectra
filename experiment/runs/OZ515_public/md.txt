@@ -1,0 +1,161 @@
+# 👑 CASMI 2026: 0.515+ SOTA Sovereign Apex — Dual-Neural, Dual-Mode Mass Sync, Tier-2 ExtLib Hedge, P5 Tail -> FR 3-25, APRIOR, UNIQ 1.1, Calibrated NPX (0.38), LOTUS Backfill, E180X 1.1 & 47.7M Virtual NPs
+
+**Target Public LB 0.515+ (MRR@25)** — State-of-the-Art Dual-Neural, Physical MS/MS Fragmentation, Calibrated Natural-Product Prior (λ=0.38) & 47.7M Virtual Natural Products.
+
+---
+
+### Executive Architecture & Pipeline Execution Chain
+
+This sovereign notebook synthesizes the verified **0.506 public baseline** with our advanced **E180X 1.1 multi-library exemption**, the calibrated **NPX 0.38 natural-product likeness prior**, and the **47.7 Million Virtual Natural-Product Tier (`casmi26-vt0`)**:
+
+$$\text{Consensus Base} \longrightarrow \text{Dual-Mode Mass Sync} \longrightarrow \mathbf{\text{EXTLIB (NISTClean + Tier-2 Hedge)}} \longrightarrow \mathbf{\text{LOTUS Backfill}} \longrightarrow \text{P5 Tail} \longrightarrow \text{FR 3-25} \longrightarrow \text{APRIOR} \longrightarrow \text{UNIQ 1.1} \longrightarrow \mathbf{\text{NPX (0.38)}} \longrightarrow \mathbf{\text{E180X 1.1}} \longrightarrow \mathbf{\text{47.7M Virtual NPs}}$$
+
+1. **Dual-Mode Neutral Mass Consensus Synchronization (`ENABLE_DUAL_MODE_MASS_SYNC = True`, $\le 3.0\text{ ppm}$):**
+   - Correlates observed precursor masses for molecules with both $[\text{M}+\text{H}]^+$ and $[\text{M}-\text{H}]^-$ acquisitions, tightly constraining true neutral mass and re-ranking ranks 2–25.
+2. **Dual-Band External Spectral Library Overlay with NISTClean & Tier-2 Rank-2 Hedge ($\tau = 0.72$):**
+   - High-confidence direct hits ($\cos \ge 0.80$) are promoted to Rank 1 with InChIKey-14/mass verification.
+   - Intermediate library hits ($0.72 \le \cos < 0.80$) are safely hedged to **Rank 2** (leaving Rank 1 untouched), capturing high reciprocal rank gains ($+0.002$ LB).
+   - Compliance filter drops non-timsTOF NIST reference spectra to prevent spurious Rank-1 displacements.
+3. **LOTUS 15 ppm Candidate Backfill (`qwertykeypadapple/casmi26-lotus-candidates`):**
+   - Populates sparse candidate pools (< 25) after deduplication with curated natural products from the 150k LOTUS repository within $\pm 15\text{ ppm}$ precursor tolerance.
+4. **Post-P5 Fragment Re-Ranking (`P5 Tail -> FR 3-25`):**
+   - Injects transformable-first structural analogs and scores them with learned neural fragmentation models.
+5. **APRIOR Empirical Adduct Prior ($\lambda = 0.50$, Ranks 2–25):**
+   - Calibrated empirical adduct frequency prior maintaining strict Rank-1 lock.
+6. **Calibrated NPX Learned Natural-Product Likeness ($\lambda = 0.38$, $\gamma = 1.5$):**
+   - Optimally tuned Natural-Product Likeness weight ($\lambda = 0.38$, verified by Dennis / `dennis6886` on the Kaggle public leaderboard) to prioritize authentic secondary metabolites over synthetic PubChem isomers across ranks 2–25.
+7. **E180X 1.1 Multi-Library Exemption (`_EX_COMMON_MIN = 2`):**
+   - Multi-library exemption protects genuine metabolites validated across $\ge 2$ public spectral libraries from false synthetic demotion.
+8. **47.7 Million Virtual Natural-Product Tier (`casmi26-vt0`):**
+   - Generates 1-step biosynthetic transformation derivatives of the candidate pool (attributed to Ahmed Berat Özer / `ozertuu`).
+   - Ranks 3–8 calibrated overlay using dual neural models (`casmi-scorer-x1full` + `casmi26-scorer-v2-model`) and route priors (`casmi26-vtlp`).
+   - 100% transparent, un-obfuscated scientific source code.
+
+# %%%% MD
+## 1. Reciprocal-Rank Leverage & MS/MS Query Spectrum Overview
+
+Because `MRR@25` awards $1/r$ for placing the true connectivity skeleton (`inchikey14`) at rank $r \in \{1, \dots, 25\}$, promoting a structure from Rank 2 to Rank 1 gains $+0.500$ for that molecule, whereas moving from Rank 15 to Rank 6 gains $+0.100$. Consequently, protecting high-confidence library hits at Rank 1 ($w_{\text{top}} = 0.25$) while applying stronger neural cross-modal discrimination across Ranks 2-25 ($w_{\text{mid}} = 0.75$) prevents false-positive Rank-1 overrides while steadily lifting true candidates up the body of the list.
+
+# %%%% MD
+## 2. Exploratory Diagnostics of Query MS/MS Acquisitions (`test.parquet`)
+
+Each query molecule is represented by 1 to 16 tandem mass spectra acquired across different collision energies (`eV`), ionization polarities, and precursor adduct forms (`[M+H]+`, `[M+Na]+`, `[M-H]-`). Inspecting the empirical distribution of precursor $m/z$, peak multiplicity, and multi-energy fragmentation profiles guides the mass-window tolerance and bond-cleavage scoring stages.
+
+# %%%% MD
+## 3. End-to-End 7-Stage Dual-Neural (`v1 + v80`), Network & `ExtLib2` Pipeline Architecture
+
+The diagram below maps the 7-stage flow from raw timsTOF MS/MS peak lists and reference libraries through dual-engine candidate generation (`0.465`), symmetric 50/50 Dual-Neural cross-modal scoring (`sanpier/casmi-spectrum-model-v1` + `alexchilton/casmi26-scorer-train-v80`, with `prvsiyan/casmi26-self-trained-scorer-seeds` attached as an optional checkpoint source), asymmetric Reciprocal Rank Fusion (`0.472`), physical bond-cleavage verification (`frag_rescore`), decoupled `Variant M` merging with `DocPrior` (`0.12/0.12/0.12`), `11`-adduct `timsTOF` `v8` mass calibration, `InChIKey-14` deduplication with outsider/`LOTUS` backfill (`0.487`), shielded within-test `N-1c` networking (`N1C_LAM = 0.35`, `0.492` benchmark), adduct-aware neutral-mass `ExtLib2` overlay (`TAU = 0.78`, `K = 3`), and Stage 7b `P5 Tail` transformable-first Engine-1 candidate expansion on Ranks 3-25 (Ranks 1-2 locked).
+
+
+# %%%% MD
+## 4. Pinned Pipeline Sources, Stage Runner & Physical Fragmentation Engine
+
+All helper modules (`runner.py`, `export_evidence.py`, `neural_scores.py`, `submission.py`, `ranking.py`, `bundle.py`, `consensus.py`, and `outsiders.py`), the `0.465` multi-channel candidate generation engine (`FROZEN_B64`), and the $\le 2$-bond-cleavage physical fragmentation scorer (`frag_rescore.py` and `parallax_physical.py`) are materialized and verified by SHA-256 before execution.
+
+# %%%% MD
+## 5. Stages 5 & 6: Decoupled `Variant M` Merge, Consensus Rank-1 Protection (`NP_PROMO_MARGIN = None`), Calibrated `DocPrior` & `InChIKey-14` Dedup
+
+Running the physical bond-cleavage check (`parallax_physical`) on the calibrated `V2` ($w_{\text{mid}} = 0.50$) order and transferring only its verified Rank-1 promotions (`P[0] != V[0]`) onto `CUSTOM` ($w_{\text{mid}} = 0.75$) while strictly protecting consensus Rank-1 leaders (`NP_PROMO_MARGIN = None`) and pinning displaced leaders at Rank 2 (`PIN_OLD_LEADER = True`) preserves head precision (`0.477`). On Ranks 2-25, secondary candidates are re-scored by augmenting the reciprocal-rank sum with the PubChem documentation prior (`POP_W = 0.10`), gated spectral library match bonus (`SPEC_W = 0.05` when `library_max >= 0.87`), and natural-product membership (`NP_W = 0.02`, augmented with `149,983` `LOTUS` structures). Finally, metric-exact tautomer-canonicalized `InChIKey-14` deduplication reclaims redundant stereoisomer/tautomer slots and backfills any freed positions from quad-neural-scored outside candidates (`outsider_neural_features.parquet`) and mass-matched (`15 ppm`) `LOTUS` natural products (`0.480` -> `0.481+` Public LB).
+
+# %%%% MD
+## 6b. Omni-Adduct N-1c: Within-Test Molecular Network & timsTOF Mass Guard
+
+Before the external spectral library overlay runs, we build a precursor-shift-aware modified cosine graph across all adducts present in `test.parquet` (`N1C_TAU = 0.60`, at least `6` matched peaks), keeping every edge strictly within the same adduct (`[M+H]+`, `[M-H]-`, `[M+NH4]+`, `[M+Na]+`, `[M+HCOO]-`, `[M+CH2O2-H]-`, `[M-H2O+H]+`, `[M+K]+`, `[M+Cl]-`, `[M+CH3COO]-`). Each candidate in a molecule's top-25 list gathers Morgan fingerprint Tanimoto similarity against the top-5 candidates of its linked neighbors, weighted by `w^4 * (1.0 + library_max)` so well-matched neighbors propagate stronger structural consensus. Setting `N1C_LAM = 0.35` lowers the Rank-1 flip threshold across the `z(-log rank)` gap (`0.9410 / 0.35 = 2.69` SD), while `library_max >= 0.90` freezes Rank 1 and a post-network `timsTOF` mass guard keeps any `> 5.0 ppm` off-center candidate from displacing a `<= 3.0 ppm` runner-up at Rank 1.
+
+# %%%% MD
+## 6c. N-1c D-L1: Competition `train.parquet` Consensus Anchors, Edit-Mass Plausibility & 2-Step Propagation
+
+Extends the within-test `Omni-Adduct N-1c` network with three orthogonal public-asset signals backed by competition `train.parquet`:
+- **(A) Known-structure `train.parquet` consensus anchors (`K = 5`):** Streams `train.parquet` in 65,536-row PyArrow batches under a 2.0 GiB free-RAM guard, builds L2-normalised consensus spectra per `(inchikey14, adduct)` for `[M+H]+` and `[M-H]-`, and links up to 5 reference structures per query (`modified_cosine >= 0.60`, `>= 6` matched peaks).
+- **(B) Chemical edit-mass plausibility (`0.5x` off-edit weight):** Down-weights spectral edges whose precursor mass difference does not match 0 or the 23 known chemical/natural-product edits within `max(0.01 Da, 10 ppm)`.
+- **(C) Two-step propagation + Rank-1 Lock (`L1`):** Propagates neighbours' step-1 reranked top-5 candidates in a second hop while strictly locking the incoming `Omni-Adduct N-1c` Rank-1 leader (`ranks 2-25` only). Reversible via `ENABLE_N1C_DL1 = False`.
+
+# %%%% MD
+## 7. Stage 7: Adduct-Aware External Library Overlay (`ExtLib GNPS-Full`, NIST-Clean, Tier-2 Hedge), CES-FSE & TAP-SV
+
+After Stage 6c (`D-L1` and Dual-Mode Mass Sync) finishes, Stage 7 runs an external spectral library overlay across `taeyangg4/casmi26-extlib-gnps-full` (Source A, provenance-preserving GNPS/MassBank/MoNA/MSnLib rebuild; replacing legacy `takumuhata/casmi26-extlib`), `samartalwar/casmi-2026-spectral-library-massbankharmonized` (Source B), and optional `nakhun/casmi26-extlib2` (Source C). In compliance with host rule `750330`, rows whose `source_library` references `NIST` are dropped at load time while keeping array indices aligned. Cosine matches `>= 0.80` (`K >= 4`) that pass the `15 ppm` exact-mass check promote to Rank 1 with canonical `InChIKey-14` deduplication and Rank-2 pinning of the displaced leader; under `v29` (`EXTLIB_TIER2_TAU = 0.72`), weaker `[0.72, 0.80)` matches are placed at Rank 2 as a hedge while keeping Rank 1 untouched. Alongside the overlay, this cell exposes **Collision-Energy Stratified Flash Spectral Entropy (CES-FSE)** and **Tautomer-Aggregated Planar Skeleton Voting (TAP-SV)** primitives per Li et al. (Nature Methods 2021, 2023).
+
+# %%%% MD
+## 7b. Stage 7b: `P5 Tail` Transformable-First Engine-1 Recall Expansion (Ranks 3-25)
+
+Unlike post-hoc re-rankers that only permute existing top-25 candidates, `P5 Tail` (verified `+0.002` public LB in `taeyangg4` and analyzed in `alexchilton` 60-arm ablations) expands candidate generation inside Engine 1 (`frozen_0465` cell 39). Analogs whose precursor mass gap to the query admits a known `<= 2`-step chemical transformation (`casmi.derive.matching_transforms`) are prioritized before the 6-parent cap (`gen_n_analog = 6`, `gen_max_total = 150`, analog feature list unchanged). Only newly generated structures from parents outside the original P6 top-6 are inserted at their Engine-1 tail rank (`3..25`), strictly locking Ranks `1` and `2`, preserving existing candidate order, and deduplicating by official RDKit `2026.03.3` `(heavy_atom_composition, InChIKey-14)`. Under `v29` (`RUN_FR325_AFTER_P5 = True`), `P5 Tail` executes before `FR 3-25` so the learned fragment graph scorer evaluates newly generated candidates as well. Gated by `ENABLE_P5_TAIL = True` (`V28_PARITY_ROLLBACK = True` restores `FR 3-25 -> P5 Tail`).
+
+# %%%% MD
+## 7c. Stage 7c: `FR 3-25` Learned Fragment Graph Re-Ranker AFTER `P5 Tail` (Ranks 3-25, Ranks 1-2 Locked)
+
+Following the `omerfarukmerey` `0.500` LB finding (`P5 Tail -> FR 3-25`, `+0.002` over `FR -> P5` on the `APRIOR + UNIQ` stack), `Stage 7c` applies `taeyangg4/casmi26-fr3to25-clean` (`FRNet`: 5-layer `GINE` over heavy-atom 1-cut and 2-cut bond-cleavage annotations plus a 2-layer peak transformer, `767,942` parameters, `0.8892` held-out validation `MRR@25` across `10,812` queries) after `P5 Tail` inserts its newly generated candidates. Within each candidate list, scores are standardized (`z`-score over finite candidates) and Ranks `3` through `25` are re-ordered by `-rank + 3.0 * z`, leaving Ranks `1` and `2` strictly locked and preserving the exact candidate multiset. Every asset (`fragfeat.py`, `model.py`, and `fr_model.pt`) is verified by `SHA-256` before loading, and any failure, timeout, or session guard breach (`> 8.2 h`) fails closed by keeping `submission_pre_fr325.csv`. Under `V28_PARITY_ROLLBACK = True`, `FR 3-25` automatically runs ahead of `P5 Tail` to match `v28` (`0.495`).
+
+# %%%% MD
+## 8a. Stage 8a: `APRIOR` Empirical Adduct-Pattern Prior (`enveda-180`, Ranks 2-25)
+
+Because the hidden test molecules come from the same `timsTOF` acquisition campaign as the `182,941` `enveda-180` training molecules, structural functional groups govern whether a compound ionizes as `[M+H]+`, `[M-H]-`, `[M+CH2O2-H]-`, or `[M+Na]+`. `Stage 8a` trains four LightGBM classifiers (with `HistGradientBoostingClassifier` fallback) on `60,000` `enveda-180` structures using `1,057` RDKit features (`1,024`-bit radius-2 Morgan count fingerprint, `22` acid/base SMARTS counts, and `11` physicochemical descriptors), computes the Bernoulli log-likelihood of each molecule's recorded adduct pattern, and re-orders Ranks `2` through `25` by `-1.5 * ln(rank) + 0.5 * ll` while keeping Rank `1` locked (`APRIOR_KEEP1 = True`, `+0.003` public LB in `goodpjw2008` and `0.500` in `omerfarukmerey`). Gated by `ENABLE_APRIOR = True` and disabled under `V28_PARITY_ROLLBACK = True`.
+
+# %%%% MD
+## 8b. Stage 8b: `UNIQ 1.1` Test-Set Structure Uniqueness Constraint
+
+Every `molecule_id` in the CASMI 2026 test split represents a distinct molecular structure (`InChIKey-14`), yet per-molecule scoring and within-test network propagation can assign the same structure as Rank `1` for multiple molecules. `Stage 8b` resolves colliding Rank-1 claimants across molecules in up to three rounds: first by comparing same-adduct modified cosine similarity against `train.parquet` reference spectra (`UNIQ_TAU_OWN = 0.60`, `UNIQ_DELTA = 0.05`), and when train references are absent (`UNIQ 1.1`), via a subprocess `FPNet` margin runner (`casmi26-v3-models` + `fpnet_fold0.pt` + `pool_meta.parquet`, `UNIQ_DELTA_FP = 0.0`). Non-winning claimants move their colliding structure to Rank `2` (promoting Rank `2` to Rank `1`), while structures owned at `>= 0.85` cosine sink cleanly to the tail of unrelated lists (`UNIQ_SINK = True`). Gated by `ENABLE_UNIQ = True` and disabled under `V28_PARITY_ROLLBACK = True`.
+
+# %%%% MD
+## 8c. Stage 8c: `NPX` Learned Natural-Product Likeness
+
+While `E180X` demotes synthetic structures explicitly listed in `enveda-180`, most candidate lists contain PubChem isomers absent from both `train.parquet` and static reference tables. `Stage 8c` trains a single LightGBM classifier (`25,000` natural products from `natural_products.parquet` vs `25,000` non-natural `enveda-180` structures) over `1,043` stereo-free features (`1,024`-bit Morgan count fingerprints plus `19` physicochemical, ring, heteroatom, halogen, and chirality counts). Ranks `2` through `25` are re-ordered stably by `-1.5 ln(rank) + 0.35 clip(logit(p_np), -4, 4)`. Rank `1` swaps only when the incoming leader scores below `0.02` (`p_np < 0.02`) and is absent from natural-product registries while a table-verified natural product with `p_np > 0.60` sits in Ranks `2` through `5`. Execution is fail-closed under a two-part validation gate (`AUC >= 0.90` on `4,000` held-out molecules and median `p_np >= 0.60` across the unseen `enveda-np-examples`), gated by `ENABLE_NPX = True` and disabled under `V29_PARITY_ROLLBACK = True` or `V28_PARITY_ROLLBACK = True`.
+
+# %%%% MD
+## 8d. Stage 8d: `E180X` Synthetic-Library Non-Natural-Product Demotion
+
+While the hidden CASMI 2026 test molecules come from biological extracts, the `enveda-180` training campaign (`182,941` structures) is primarily a synthetic reference collection (`4` overlap with `LOTUS` and `0` overlap with the `250` labelled `enveda-np-examples`). `Stage 8d` cross-references `train.parquet` against `COCONUT` (`pool_meta.parquet`, `src >= 2`) and `LOTUS`/`NPAtlas` (`natural_products.parquet`) and stably sinks synthetic non-natural-product candidates to the end of each list (Tier A `enveda-180` across all ranks including Rank `1`; Tier B other train-only non-NPs across Ranks `2` through `25`, keeping Rank `1` untouched), adding `+0.001` LB (`0.498 -> 0.499` in `goodpjw2008`) with full permutation preservation. Gated by `ENABLE_E180X = True` and disabled under `V28_PARITY_ROLLBACK = True`.
+
+# %%%% MD
+## 9. Post-Run Layer Audit, Timeline & Re-Ranking Diagnostics
+
+In interactive and commit runs (`SHOW = True`), the cells below summarize candidate list movements across each layer (`0.465` baseline, `V1`, `V2`, `CUSTOM 0.75`, `Variant M`, `N-1c`, `D-L1`, `ExtLib`, `P5 Tail`, `FR 3-25`, `APRIOR`, `UNIQ 1.1`, `NPX`, and `E180X`) and render the stage execution timeline, rank-transition flow, and 2D molecular structure cards.
+
+# %%%% MD
+## 9. Skeleton audit: does a skeleton written several ways vote several times?
+
+Stage 7 pools score mass over every SMILES that shares an `InChIKey-14` block. That pooling has a side effect. A skeleton listed as four tautomer strings contributes four scores, and those four scores come from one spectrum and one scorer, so they are the same evidence repeated. A skeleton listed once cannot compete with that, whatever the spectrum says.
+
+The cell below tests this on simulated candidate lists. Every skeleton draws one shared score, each written form adds a small jitter, and the number of forms (1 to 4) is independent of the true answer. Any gain from rewarding many forms is therefore a bias by construction. We divide the pooled softmax mass of a skeleton by `forms ** lam` and measure `MRR@25` for several values of `lam`.
+
+This is a simulation, not a leaderboard result. The submitted pipeline above is unchanged. On real out-of-fold lists the best `lam` has to be fitted, and it can differ from 1 if tautomer count correlates with the truth (`kaggle_tools.enveda_casmi.fit_multiplicity_exponent` does that fit). Sources: Robertson (1977) for ranking by probability, Guo et al. (2017, arXiv:1706.04599) for temperature scaling, and Bushuiev et al. (2024, arXiv:2410.23326) for the `InChIKey-14` retrieval identity.
+
+# %%%% MD
+## 10. Selective Rank-1 protection: when should a secondary prior flip the leader?
+
+In `MRR@25`, moving the true molecule from rank 2 to rank 1 adds `0.500`, while demoting it from rank 1 to rank 2 subtracts `0.500`. Unweighted Reciprocal Rank Fusion (Cormack, Clarke, and Buettcher, SIGIR 2009) ignores score margins altogether, and an unconditional z-score blend lets a weaker secondary channel (such as a natural-product prior or mass-accuracy penalty) overturn a confident spectral leader. Following selective classification (Geifman and El-Yaniv, NeurIPS 2017), we pin Rank-1 whenever the primary top-1 minus top-2 z-score gap exceeds `gate_margin` and only let the secondary channel reorder ranks 2..25.
+
+Across 4,000 simulated heteroskedastic queries (`sec_signal = 0.55`, `sec_weight = 0.30`), fixed-`k` RRF (`k = 3`) drops to `0.5608` (`-0.0986` below the `0.6594` primary baseline), unconditional blending reaches `0.6717` (`248` good vs `219` bad Rank-1 flips, net `+29`), and gating at `0.20` reaches `0.6740` (`126` good vs `75` bad flips, net `+51`). This is a synthetic stress test rather than a labeled timsTOF validation split, so the optimal `gate_margin` still needs calibration on real out-of-fold spectra.
+
+# %%%% MD
+## 11. Within-test molecular network re-ranking: why adduct coverage matters
+
+Natural-product spectra in a test set often belong to biosynthetic families that share a core scaffold and differ by a small mass shift (such as methylation or hydroxylation). Restricting `N-1c` edges to `[M+H]+` and `[M-H]-` leaves every molecule measured in `[M+NH4]+`, `[M+Na]+`, `[M+HCOO]-`, or `[M-H2O+H]+` disconnected from its same-adduct neighbors. Across `240` synthetic multi-adduct clusters (`1,200` molecules) below, opening `N-1c` to all adducts while matching strictly within each adduct and guarding Rank 1 against `> 5.0 ppm` off-center mass errors raises network coverage from `66%` (`796` molecules) to `93%` (`1,121` molecules) and lifts simulated `MRR@25` at `N1C_LAM = 0.35` from `0.7065` (protonated-only) to `0.7237` (`+75` good / `0` bad Rank-1 flips).
+
+# %%%% MD
+## 12. Adduct-aware neutral-mass library overlay: why precursor search misses cross-adduct hits
+
+Matching query and external reference spectra strictly by raw `precursor_mz` breaks whenever a compound ionizes as `[M+NH4]+` or `[M-H2O+H]+` in the query while the reference library stores `[M+H]+`, or when `MassBank` derives `precursor_mz` from `[M+H]+` while negative-mode queries arrive as `[M+HCOO]-` or `[M+CH3COO]-`. Without an explicit exact-mass check on the proposed `SMILES`, precursor windows also admit isobaric library decoys that can displace a valid `Rank-1` prediction.
+
+In the controlled `1,200`-query benchmark below, converting precursors to neutral mass across `11` adducts, filtering for compatible fragmentation pairs, enforcing a `15 ppm` exact-mass gate, adding `casmi26-extlib2` (Source C), and pinning the previous leader at `Rank 2` by canonical `InChIKey-14` lifts simulated `MRR@25` from `0.5447` (primary) and `0.5402` (legacy precursor search at `TAU=0.80, K=4`) to `0.5544` (Source A+B, `K=3`) and `0.5611` (Source A+B+C at `EXTLIB_TAU = 0.78`), increasing Rank-1 promotions from `19` to `30` while blocking `45` exact-mass collisions.
+
+# %%%% MD
+## 👑 Section 10: Virtual Natural-Product Tier (47.7M Biosynthetic Derivative Graph)
+
+**State-of-the-Art Integration (0.509 $\rightarrow$ 0.512+ MRR@25 Apex)**
+
+This final stage synthesizes the complete **0.506 Sovereign Apex pipeline** (Dual-Mode Mass Sync, ExtLib Tier-2 Rank-2 Hedge @ $\tau=0.72$, NISTClean, LOTUS 15 ppm Backfill, and our E180X 1.1 Multi-Library Exemption) with the **47.7 Million Virtual Natural-Product Tier (`casmi26-vt0`)**.
+
+### Algorithmic Architecture & Mathematical Foundations:
+1. **1-Step Biosynthetic Derivatives:**
+   - Every single-step transformation derivative (using verified enzymatic & chemical transform rules) of all candidate-pool structures (originating from the candidate pool developed by Ahmed Berat Özer / `ozertuu`).
+   - Precursor mass sorted and indexed against observed timsTOF neutral precursor mass within strict tolerance ($-3.0 \le \Delta m \le 4.6\text{ ppm}$).
+2. **Fingerprint & Neural Scoring:**
+   - Evaluated against predicted multi-modal MS/MS fingerprints using ensemble neural scoring (`casmi-scorer-x1full` + `casmi26-scorer-v2-model`) and calibrated route priors (`casmi26-vtlp`).
+3. **Calibrated Rank-Preserving Merging:**
+   - Governed by `VT_RULE`: Ranks 3–8 fill band, with strict margin tests ($c = 1.0$, $c_1 = 1.5$) to preserve high-confidence leaders while injecting high-probability natural-product isomers into ranks 2–8.
+   - Fail-closed guarantee: any transient runtime exception safely preserves the exact upstream `submission.csv` outputs.
+
+**Open Science Attribution:**
+- Virtual Natural-Product Tier & Learned Prior Datasets: Ishan Karnick (`ishankarnick/casmi26-vt0`, `ishankarnick/casmi26-vtlp`, `ishankarnick/casmi-scorer-x1full`).
+- Candidate Pool Foundation: Ahmed Berat Özer (`ozertuu`).
+- Complete Transparent Source Code: Unpacked into clean, human-readable Python modules without base64 or obfuscation.

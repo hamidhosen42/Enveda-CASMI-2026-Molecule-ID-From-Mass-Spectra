@@ -1,7 +1,7 @@
 # CASMI26 experiment tracker (from 2026-11-21)
 
 Official public LB only in the "Public LB" column. Everything else is labelled as local / proxy / pending.
-Best measured: **U509 = 0.509** (user-submitted public notebook "CASMI26 | LB 0.509 | 47.7M Virtual Natural Product", ref 58817669, 11-24; NIST compliance not yet checked); AQ9 = 0.506 (pablodiegoo starter fork, NIST-clean); AQ7 = 0.505 (`experiment/AQ7_nistclean_npx_e180x.ipynb`, ref 58755879, NIST-clean).
+Best measured: **U509 = 0.509** (user-submitted public notebook "CASMI26 | LB 0.509 | 47.7M Virtual Natural Product", ref 58817669, 11-24; NIST filter present, see row); AQ9 = 0.506 (pablodiegoo starter fork, NIST-clean); AQ7 = 0.505 (`experiment/AQ7_nistclean_npx_e180x.ipynb`, ref 58755879, NIST-clean).
 
 | ID | Method (one change vs base) | Base | Public LB | Δ | Compute | Status |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,8 @@ Best measured: **U509 = 0.509** (user-submitted public notebook "CASMI26 | LB 0.
 | AQ7 | AQ6 + NPX + E180X (kozykappa) | 0.500 | **0.505** | +0.005 | 1 GPU run | **best** |
 | AQ8 | heliosli 0.508 verbatim, demo weights | – | not submitted | – | 1 GPU run | commit ok; not reproducible (private weights) |
 | AQ9 | pablodiegoo starter (0.506): dual-neural v1+v80, dual-mode mass sync | 0.505 | **0.506** | +0.001 | 1 GPU run, 2 subs | done (ref 58801605; duplicate sub 58801620 from a second live chain) - top public number, below +0.004 gate |
-| U509 | public notebook "CASMI26 \| LB 0.509 \| 47.7M Virtual Natural Product" (submitted by user from editor) | – | **0.509** | +0.003 vs AQ9 | 1 user run + 1 sub | done (ref 58817669); code not yet reviewed here (NIST-row exclusion unknown) |
+| U509 | public notebook "CASMI26 \| LB 0.509 \| 47.7M Virtual Natural Product" (submitted by user from editor) | – | **0.509** | +0.003 vs AQ9 | 1 user run + 1 sub | done (ref 58817669). NIST check 11-24 (code read, no run): extlib cell drops `source_library~NIST` rows (author: the 117 NIST-matched GNPS rows), same filter as AQ7; MassBank keeps `is_casmi_subset` exclusion; vt0/vtlp built from pool (train+COCONUT+LOTUS), x1full trained on train.parquet only. Open: bgunshui scorer-v2 training data undocumented (training kernel 403), weight 0.125 in VT rerank. Run log not available via API. Source in `experiment/runs/U509_public_0509/` |
+| OZ515 | ozertuu "0.515+ Dual-Neural & Physical Isomer" v64 (public, 11-24 14:32): AQ9-style base (dual-neural v1+v80, dual-mode mass sync, ExtLib tier-2 hedge) + NPX 0.38 + LOTUS backfill + the U509 VT cell (same VT_CFG/VT_RULE) | U509 | pending | – | 1 GPU run + 1 sub (user-approved 11-24) | RUNNING: pushed 11-24 14:48 UTC as hosen42/casmi26-oz515-ozertuu-v64 v1; auto-submit once if log shows `excluded_rows=117` and CSV validates. Code read 11-24: "0.515+" is the author's *target*, no measured score in the notebook; NIST filter present (rule 750330); extra datasets: LOTUS candidates (CC0, public), `quantum-sim-linalg-cache` (unrelated, only rglob-printed, unused); source in `experiment/runs/OZ515_public/` |
 | DB1 | DreaMS ssl (host-allowed) + own contrastive head; retrieval eval on 250 NP examples | – | n/a (offline) | – | 1 GPU run (internet) | v3 FAILED at 102 s (stub module returned a fake `__file__`; real `umap` -> torchvision -> `inspect` crash; IPython traceback crashed too, kernel hung to the 12 h limit, no outputs). v4 fix ready (dunder attrs raise, umap force-stubbed, 5.5 h watchdog); needs GPU permission |
 | DBX | AQ7/AQ9 + DreaMS identity evidence on ranks 2–25 (`work/db/dbx_cell.py`, LAM 4, TAU 0.5) | best | – | – | 1 GPU run + 1 sub | code ready, waits DB1 |
 

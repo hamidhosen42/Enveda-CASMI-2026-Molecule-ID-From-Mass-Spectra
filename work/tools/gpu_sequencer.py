@@ -14,7 +14,13 @@ def busy():
     except Exception: return "err"
     for k in ks:
         r = k.get("ref", "")
-        if "/" in r and status(r.split("/")[1]) in ("running", "queued", "err"): return r
+        if "/" in r and status(r.split("/")[1]) in ("running", "queued", "err"):
+            try:   # only GPU sessions block a GPU push (CPU kernels run alongside)
+                md = get(f"https://www.kaggle.com/api/v1/kernels/pull?userName={r.split('/')[0]}&kernelSlug={r.split('/')[1]}")["metadata"]
+                if md.get("enableGpu") is False: continue
+            except Exception:
+                pass
+            return r
     return None
 for spec in sys.argv[1:]:
     ID, slug, desc = spec.split(":", 2)

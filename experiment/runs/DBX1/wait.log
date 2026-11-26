@@ -1,0 +1,91 @@
+11:35 queued
+11:37 running
+11:38 running
+11:39 running
+11:40 running
+11:41 running
+11:42 running
+11:43 running
+11:44 running
+11:45 running
+11:46 running
+11:47 running
+11:48 running
+11:49 running
+11:50 running
+11:51 running
+11:52 running
+11:53 running
+11:54 running
+11:55 running
+11:56 running
+11:57 running
+11:58 running
+11:59 running
+12:00 running
+12:01 running
+12:02 running
+12:03 running
+12:04 running
+12:05 running
+12:06 running
+12:07 running
+12:08 running
+12:09 running
+12:10 running
+12:11 running
+12:12 running
+12:13 running
+12:14 complete
+2, POP_W 0.12, NP_W 0.12
+InChIKey14 Deduplication: reclaimed 0 redundant isomer slots!
+Documentation Prior: reordered secondary ranks in 12 / 400 rows.
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 MERGE {"status": "applied", "rows": 400, "merged": 400, "leader_moves": 0, "ranks_reordered": 12, "dedup_swaps": 0, "output_equals_custom": false, "outsider_fills": 0, "old_leader_pinned": 0, "lib_hit_molecules": 12, "output_sha256": "6023b695b3f84b0c59e2c94ad9d0834273a2636d2755df61070a7139f829f169"}
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 | V8 MASS | mass lead {"status": "ran", "leader_moves": 0} | RR {"status": "off in this preset"}
+[n035net] {'version': 'L1-1.1.0', 'arm': 'D', 'lock1': True, 'lambda_value': 0.35, 'cap_s': 1800.0, 'status': 'applied', 'library': {'raw_edges': 16312, 'library_entries': {'[M+H]+': 243924, '[M-H]-': 98447}}, 'with_library_neighbours': 389, 'library_edges': 1882, 'lock_moved_to_rank2': 0, 'base_top1_changed': 0, 'molecules': 400, 'with_spectra': 391, 'with_neighbours': 114, 'edges': 109, 'changed_lists': 12, 'top1_changed': 0, 'elapsed_s': 416.298565028}
+[apex-extlib] Loading Takumu Hata extlib from /kaggle/input/casmi26-extlib-gnps-full/ext_meta.parquet...
+[apex-extlib] dropped 117 NIST-derived rows
+[apex-extlib] Loaded 198464 reference spectra from Source A.
+[apex-extlib] Loading MassBank harmonized from /kaggle/input/casmi-2026-spectral-library-massbankharmonized/spectra.parquet...
+[apex-extlib] Total references after Source B: 322624 spectra.
+[apex-extlib] SUCCESS: 0 library matches (TAU=0.8, K=4), 0 Rank-1 promotions applied in 40.3s. tier2 hits 0, moved 0, mass rejected 0.
+Commit run: the counts cover the 12 visible smoke molecules; the hidden scoring rerun is not shown to anyone.
+spectral_parallax_report.json {"control_sha256": "d5754cb0630276418814d834a02a39d1c47009c0248b0a9182fdb4134661b7ab", "submission_sha256": "74a1b3635f28cc3c2d9727e4a23270de787bf2b014be1d7b90bda97a79c6a14c", "rows": 400, "changed_rows": 2, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 3, "time_budget_exceeded": false, "elapsed_seconds": 2.46, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+merge_report.json {"status": "applied", "input_sha256": {"physical_v2": "74a1b3635f28cc3c2d9727e4a23270de787bf2b014be1d7b90bda97a79c6a14c", "v2": "d5754cb0630276418814d834a02a39d1c47009c0248b0a9182fdb4134661b7ab", "custom": "d70577d4c045f90a73d6221f60105995d3a0cfb516853f4f05baf0ac98111964"}, "overlay": {"control_sha256": "d5754cb0630276418814d834a02a39d1c47009c0248b0a9182fdb4134661b7ab", "submission_sha256": "74a1b3635f28cc3c2d9727e4a23270de787bf2b014be1d7b90bda97a79c6a14c", "changed_rows": 2, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 3}, "lib_hit_molecules": 12, "dedup_swaps": 0, "outsider_fills"
+P5TAIL FAILED AssertionError('p5tail: Engine 1 rerun molecules differ from the submission')
+[p5tail] {"status": "parent file kept after an error", "rdkit": "2026.03.3", "fr3to25_status": null, "selftest": "passed", "rerun": {"molecules": 12, "new_rows": 104, "parents_changed": 12, "n_err": 0, "is_rerun": false, "dev": "cuda", "wall_s": 140.2, "timings": {"2": 0.0, "3": 1.7, "4": 0.0, "5": 0.3, "6": 0.6, "9": 0.2, "12": 2.1, "14": 0.0, "16": 0.1, "18": 0.2, "20": 0.1, "21": 0.0, "22": 0.0, "23": 0.0, "24": 0.0, "25": 0.0, "26": 6.4, "27": 0.1, "29": 0.0, "30": 0.0, "31": 0.0, "33": 0.0, "35": 0.0, "36": 83.7, "37": 10.0, "38": 0.0, "39": 33.0}}, "counts": null, "selection": null, "total_s": 142.5, "exception": "AssertionError('p5tail: Engine 1 rerun molecules differ from the submission')"}
+Traceback (most recent call last):
+  File "/tmp/ipykernel_22/3623113442.py", line 295, in <cell line: 0>
+    assert set(_p5_e1['molecules_data']) == set(_p5_mids), 'p5tail: Engine 1 rerun molecules differ from the submission'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: p5tail: Engine 1 rerun molecules differ from the submission
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_22/3623113442.py", line 295, in <cell line: 0>
+    assert set(_p5_e1['molecules_data']) == set(_p5_mids), 'p5tail: Engine 1 rerun molecules differ from the submission'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: p5tail: Engine 1 rerun molecules differ from the submission
+[fr3to25] {"status": "applied", "w": 3.0, "keep": 2, "n_models": 1, "counts": {"feature_errors": 0, "scored": 12, "changed": 12, "moved_candidates": 188, "rank3_changed": 7, "skipped_short_or_empty": 388, "seconds": 2.9}, "dry_counts": null, "total_s": 9.1, "exception": null}
+[aprior] {"version": "1.0.0", "status": "applied", "lam": 0.5, "gamma": 1.5, "keep1": true, "n_train": 60000, "train_molecules": 60000, "label_rates": [0.932, 0.367, 0.057, 0.049], "engine": "lightgbm", "train_s": 98.0, "molecules": 400, "scored": 400, "changed_lists": 12, "top1_changed": 0, "elapsed_s": 102.2}
+[uniq] {"version": "1.1.0", "status": "applied", "tau_own": 0.6, "delta": 0.05, "sink": true, "tau_sink": 0.85, "delta_sink": 0.1, "min_match": 4, "cap_s": 1800.0, "molecules": 400, "with_spectra": 400, "leaders": 13, "leaders_with_references": 11, "read_s": 26.5, "fp_runner": {"molecules": 388, "no_logits": 0, "no_window": 0, "seconds": 26.6, "models": 3, "wall_s": 29.7}, "fp_molecules": 388, "duplicate_structures": 1, "duplicate_claimants": 388, "with_references": 0, "decided": 0, "demoted": 0, "sunk": 0, "rounds": 1, "decided_fp": 1, "demoted_fp": 0, "no_evidence": 0, "changed_lists": 0, "top1_changed": 0, "pairs_scored": 11, "elapsed_s": 58.72}
+[npx] {"version": "1.0.0", "status": "applied", "lam": 0.35, "rank1": true, "train": 50000, "auc_holdout": 0.9999, "np_examples": 250, "np_examples_median_p": 1.0, "np_examples_share_p_gt_0_5": 0.924, "train_s": 77.3, "gate_ok": true, "table_keys": 483105, "molecules": 400, "changed_lists": 10, "top1_changed": 1, "scored": 301, "unscored": 0, "elapsed_s": 78.4}
+[e180x] {"version": "1.0.0", "status": "applied", "use_tier_b": true, "e180": 182941, "other": 95157, "natural": 483364, "tier_a": 182895, "tier_b": 66525, "tables": ["pool_meta", "natural_products"], "sets_s": 1.4, "lead_a": 10, "top5_a": 12, "top5_b": 2, "flagged_a": 122, "flagged_b": 12, "unkeyed": 0, "molecules": 400, "changed_lists": 12, "top1_changed": 10, "elapsed_s": 1.7}
+[dbx] {"version": "1.0.0", "status": "applied", "lam": 4.0, "tau": 0.5, "gamma": 1.5, "how": "repo-class", "refs": 1934395, "test_spectra": 1213, "molecules": 400, "molecules_scored": 400, "candidates_with_refs": 125, "changed_lists": 12, "top1_changed": 0, "sim_quantiles": [0.514, 0.696, 0.936], "elapsed_s": 47.0}
+[vt] scorers [['/kaggle/input/casmi26-scorer-v2-model/final_model.pt', 0.125], ['/kaggle/input/casmi-scorer-x1full/final_model.pt', 0.375]]
+[vt] prior /kaggle/input/casmi26-vtlp/vt_lp_e1.npy
+[vt] session 0.60 h, overlay budget 6000 s
+[vt] logits for 12 molecules 9s on cpu
+[vt]   virtual tier 12/12 70s
+[vt] neural rerank 12/12 molecules, top-1 changed 6, 2 scorers, 1s on cpu
+[vt] vt_runner done 12 failed 0 window median 2786 mean 2961 max 7040 71s
+[vt] stratum notrestpos: 130 of 400 molecules
+VT OVERLAY {'mode': 'score', 'c': 1.0, 'c1': 1.5, 'pmin': 1, 'kmax': 10, 'strat': 'notrestpos', 'fill': [3, 8], 'cmp1': True} molecules 12/400 merge failures 0 changed 12 | window median 2786 max 7040 | first insert at rank 1: 3, 2-5: 9, 6+: 0, none: 0 | 82s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 1072691 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 2462925 bytes to __results__.html
+

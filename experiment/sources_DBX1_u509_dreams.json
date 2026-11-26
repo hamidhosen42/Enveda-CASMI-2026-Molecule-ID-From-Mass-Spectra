@@ -14,11 +14,11 @@
   "ishankarnick/casmi26-vt0",
   "ishankarnick/casmi26-vtlp",
   "sanpier/catalogue-experiment-saner",
-  "metric/rdkit-2026-3-3-wheel"
+  "metric/rdkit-2026-3-3-wheel",
+  "hosen42/casmi26-db1-out"
  ],
  "kernelDataSources": [
-  "popwenman/casmi26-scorer-train-v80",
-  "hosen42/casmi26-db1-dreams-build"
+  "popwenman/casmi26-scorer-train-v80"
  ],
  "competitionDataSources": [
   "enveda-CASMI26-molecule-id-mass-spectra"

@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "status": "applied",
+  "lam": 4.0,
+  "tau": 0.5,
+  "gamma": 1.5,
+  "how": "repo-class",
+  "refs": 1934395,
+  "test_spectra": 1213,
+  "molecules": 400,
+  "molecules_scored": 400,
+  "candidates_with_refs": 125,
+  "changed_lists": 12,
+  "top1_changed": 0,
+  "sim_quantiles": [
+    0.514,
+    0.696,
+    0.936
+  ],
+  "elapsed_s": 47.0
+}

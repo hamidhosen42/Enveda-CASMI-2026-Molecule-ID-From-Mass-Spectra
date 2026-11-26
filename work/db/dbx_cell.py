@@ -32,7 +32,120 @@ def dbx_load_model(db1, device):
     if ts.exists():
         backbone = torch.jit.load(str(ts), map_location=device).eval()
         return (lambda x: backbone(x)), head, "torchscript"
-    raise FileNotFoundError("dreams_ssl_ts_fp32.pt missing (state-dict fallback not wired in this cell)")
+    model = dbx_build_dreams(db1)
+    model = model.to(device).eval()
+    charge = bool(getattr(model, "charge_feature", False))
+    def backbone(x):
+        h = model(x, torch.ones(len(x), device=x.device)) if charge else model(x, None)
+        return h[:, 0, :].half().float()        # DB1 stored fp16 embeddings and trained the head on them
+    return backbone, head, "repo-class"
+
+
+def dbx_build_dreams(db1):
+    """Same loader as DB1 (work/db/db1_colab.py): repo class from DreaMS_src, optional deps stubbed, the public ssl
+    checkpoint read with weights_only=True and a growing allow-list limited to argparse/pathlib/collections/dreams."""
+    import importlib, importlib.abc, importlib.machinery, re, subprocess, sys, types, pickle, torch
+    src, ckpt = db1 / "DreaMS_src", db1 / "ssl_model.ckpt"
+    if not (src / "dreams").is_dir() or not ckpt.exists():
+        raise FileNotFoundError("DreaMS_src or ssl_model.ckpt missing from the DB1 dataset")
+    for mod, whl in (("pytorch_lightning", "pytorch_lightning"), ("lightning_utilities", "lightning_utilities"),
+                     ("torchmetrics", "torchmetrics")):
+        try:
+            importlib.import_module(mod)
+        except Exception:
+            wheels = sorted((db1 / "wheels").glob(whl + "-*.whl"))
+            if not wheels:
+                raise
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--no-deps", "--no-index", str(wheels[0])], check=True)
+    stub_roots = {"ase", "igraph", "matchms", "pandarallel", "pynndescent", "pyopenms", "pyteomics", "umap", "wandb",
+                  "molplotly", "fire", "click"}
+    force = {"umap", "wandb", "pynndescent"}
+
+    class _Any:
+        def __init__(self, *a, **k): pass
+        def __call__(self, *a, **k): return _Any()
+        def __getattr__(self, n):
+            if n.startswith("__") and n.endswith("__"):
+                raise AttributeError(n)
+            return _Any()
+        def __iter__(self): return iter(())
+        def __mro_entries__(self, bases): return (object,)
+
+    def _stub_attr(n):
+        if n.startswith("__") and n.endswith("__"):
+            raise AttributeError(n)
+        return _Any()
+
+    class _Loader(importlib.abc.Loader):
+        def create_module(self, spec):
+            m = types.ModuleType(spec.name); m.__path__ = []; m.__file__ = None; m.__getattr__ = _stub_attr; return m
+        def exec_module(self, module): pass
+
+    class _Finder(importlib.abc.MetaPathFinder):
+        def find_spec(self, name, path, target=None):
+            root = name.split(".")[0]
+            if root not in stub_roots:
+                return None
+            if root not in force:
+                for f in sys.meta_path:
+                    if f is self:
+                        continue
+                    try:
+                        s = f.find_spec(name, path, target)
+                    except Exception:
+                        s = None
+                    if s is not None:
+                        return None
+            return importlib.machinery.ModuleSpec(name, _Loader(), is_package=True)
+
+    finder = _Finder()
+    sys.meta_path.insert(0, finder)
+    sys.path.insert(0, str(src))
+    try:
+        for _ in range(30):
+            try:
+                from dreams.models.dreams.dreams import DreaMS as DreaMSModel
+                break
+            except ModuleNotFoundError as e:
+                root = str(e.name or "").split(".")[0]
+                if not root or root.startswith("dreams") or root in stub_roots or root in ("torch", "numpy", "pandas"):
+                    raise
+                stub_roots.add(root)
+                for m in [m for m in sys.modules if m == "dreams" or m.startswith("dreams.")]:
+                    del sys.modules[m]
+        allowed = []
+        for _ in range(40):
+            try:
+                with torch.serialization.safe_globals(allowed):
+                    ck = torch.load(ckpt, map_location="cpu", weights_only=True)
+                break
+            except pickle.UnpicklingError as e:
+                m = re.search(r"GLOBAL ([\w\.]+)\.(\w+) was not an allowed global", str(e))
+                if not m:
+                    raise
+                mod, name = m.group(1), m.group(2)
+                if not (mod.startswith("dreams") or mod.startswith("msml.") or mod in ("argparse", "pathlib", "collections")
+                        or mod.startswith("numpy") or mod.startswith("torch")):
+                    raise RuntimeError("refusing to unpickle " + mod + "." + name)
+                real = "dreams." + mod[len("msml."):] if mod.startswith("msml.") else mod
+                obj, full = getattr(importlib.import_module(real), name), mod + "." + name
+                if any(isinstance(a, tuple) and a[1] == full for a in allowed):
+                    raise RuntimeError("allow-list had no effect for " + full)
+                allowed.append((obj, full))
+        else:
+            raise RuntimeError("too many globals")
+        model = DreaMSModel(**ck["hyper_parameters"])
+        miss, unexp = model.load_state_dict(ck["state_dict"], strict=False)
+        if miss:
+            raise RuntimeError("DreaMS state_dict missing keys: %s" % miss[:5])
+        for attr in ("ff_out", "mz_masking_loss", "ro_out"):
+            if hasattr(model, attr):
+                delattr(model, attr)
+        del ck
+        return model
+    finally:
+        if finder in sys.meta_path:
+            sys.meta_path.remove(finder)
 
 
 def dbx_prep(mz, it, prec, n_peaks=100, prec_int=1.1):

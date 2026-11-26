@@ -96,12 +96,19 @@ def safe_load(path):
             if not m:
                 raise
             mod, name = m.group(1), m.group(2)
-            if not (mod.startswith('dreams') or mod in ('argparse', 'pathlib', 'collections') or mod.startswith('numpy')
-                    or mod.startswith('torch')):
+            if not (mod.startswith('dreams') or mod.startswith('msml.') or mod in ('argparse', 'pathlib', 'collections')
+                    or mod.startswith('numpy') or mod.startswith('torch')):
                 raise RuntimeError('refusing to unpickle ' + mod + '.' + name)
-            obj = getattr(importlib.import_module(mod), name)
-            allowed.append(obj)
-            log('allow-listed', mod + '.' + name)
+            # the public ssl checkpoint was saved when the package was called msml (now dreams); the pickle names
+            # msml.utils.data.SpectrumPreprocessor and msml.utils.dformats.DataFormatA, which live in dreams.utils.*
+            real = 'dreams.' + mod[len('msml.'):] if mod.startswith('msml.') else mod
+            obj = getattr(importlib.import_module(real), name)
+            full = mod + '.' + name
+            if any((a[1] if isinstance(a, tuple) else None) == full for a in allowed):
+                raise RuntimeError('allow-list had no effect for ' + full)
+            # (obj, name): the pickle's name can differ from obj.__module__ (py3.13: pathlib.PosixPath lives in pathlib._local)
+            allowed.append((obj, full))
+            log('allow-listed', full, '(defined in %s)' % getattr(obj, '__module__', '?'))
     raise RuntimeError('too many globals')
 
 ck = safe_load(CKPT)

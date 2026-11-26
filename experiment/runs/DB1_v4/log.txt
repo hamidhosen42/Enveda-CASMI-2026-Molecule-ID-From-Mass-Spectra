@@ -1,0 +1,94 @@
+[{"stream_name":"stderr","time":7.103061657,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.103103097,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.103121759,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.103126054,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.654438325,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.654477202,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.654482987,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.654487142,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.925794773,"data":"[db1      1s] pip download -q --no-deps -d /kaggle/working/db1/wheels pytorch-lightning==2.4.0 lightning -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":12.173136216,"data":"[db1      3s] pip install -q --no-deps /kaggle/working/db1/wheels/*.whl -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":16.011401815,"data":"[db1      7s] pip install -q rdkit -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":18.253233264,"data":"[db1     10s] git clone -q --depth 1 https://github.com/pluskal-lab/DreaMS /kaggle/working/db1/DreaMS_sr -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":18.276646972,"data":"[db1     10s] cd /kaggle/working/db1/DreaMS_src \u0026\u0026 git rev-parse HEAD \u003e ../dreams_commit.txt \u0026\u0026 rm -rf . -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":30.357990348,"data":"[db1     22s] wget -q -O /kaggle/temp/ssl_model.ckpt https://huggingface.co/roman-bushuiev/DreaMS/resolv -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":30.358743312,"data":"[db1     22s] ckpt bytes 1392710212\n"}
+,{"stream_name":"stdout","time":58.472559214,"data":"[db1     50s] allow-listed argparse.Namespace\n"}
+,{"stream_name":"stdout","time":59.42542665,"data":"[db1     51s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":60.323330133,"data":"[db1     52s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":61.265551483,"data":"[db1     53s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":62.199803701,"data":"[db1     54s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":63.08067199,"data":"[db1     54s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":63.993030053,"data":"[db1     55s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":64.896639934,"data":"[db1     56s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":65.794727635,"data":"[db1     57s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":66.563361875,"data":"[db1     58s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":67.50036152,"data":"[db1     59s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":68.319045596,"data":"[db1     60s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":69.210364535,"data":"[db1     61s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":70.198331943,"data":"[db1     62s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":71.101628771,"data":"[db1     62s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":72.052280639,"data":"[db1     63s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":72.913483703,"data":"[db1     64s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":73.828630881,"data":"[db1     65s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":74.735640312,"data":"[db1     66s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":75.63389535,"data":"[db1     67s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":76.530617803,"data":"[db1     68s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":77.429585148,"data":"[db1     69s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":78.280090294,"data":"[db1     70s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":79.195335904,"data":"[db1     71s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":80.154739091,"data":"[db1     71s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":81.0860027,"data":"[db1     72s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":82.007488358,"data":"[db1     73s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":82.912296199,"data":"[db1     74s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":83.817226672,"data":"[db1     75s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":84.741773738,"data":"[db1     76s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":85.634898032,"data":"[db1     77s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":86.528485945,"data":"[db1     78s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":87.283075632,"data":"[db1     79s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":88.177702868,"data":"[db1     79s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":88.977708572,"data":"[db1     80s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":89.748333388,"data":"[db1     81s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":90.652810573,"data":"[db1     82s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":91.586266723,"data":"[db1     83s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":92.486440133,"data":"[db1     84s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stdout","time":93.377329429,"data":"[db1     85s] allow-listed pathlib.PosixPath\n"}
+,{"stream_name":"stderr","time":96.279002265,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":96.279638337,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":96.279652139,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":96.279660479,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.279669074,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":96.279672707,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":96.279675531,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":96.279681205,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":96.27969172,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":96.279694172,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":96.279696393,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":96.279698668,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":96.279701535,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":96.279717698,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":96.279722002,"data":"/tmp/ipykernel_23/3682714208.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":96.279726158,"data":"     77     raise RuntimeError('too many globals')\n"}
+,{"stream_name":"stderr","time":96.279729773,"data":"     78 \n"}
+,{"stream_name":"stderr","time":96.279733731,"data":"---\u003e 79 ck = safe_load(CKPT)\n"}
+,{"stream_name":"stderr","time":96.279737665,"data":"     80 hp = ck['hyper_parameters']\n"}
+,{"stream_name":"stderr","time":96.279741026,"data":"     81 model = DreaMSModel(**hp)\n"}
+,{"stream_name":"stderr","time":96.27974429,"data":"\n"}
+,{"stream_name":"stderr","time":96.27974765,"data":"/tmp/ipykernel_23/3682714208.py in safe_load(path)\n"}
+,{"stream_name":"stderr","time":96.27975098,"data":"     75             allowed.append(obj)\n"}
+,{"stream_name":"stderr","time":96.279754195,"data":"     76             log('allow-listed', mod + '.' + name)\n"}
+,{"stream_name":"stderr","time":96.279757468,"data":"---\u003e 77     raise RuntimeError('too many globals')\n"}
+,{"stream_name":"stderr","time":96.279760957,"data":"     78 \n"}
+,{"stream_name":"stderr","time":96.279765732,"data":"     79 ck = safe_load(CKPT)\n"}
+,{"stream_name":"stderr","time":96.279771993,"data":"\n"}
+,{"stream_name":"stderr","time":96.279774181,"data":"RuntimeError: too many globals\n"}
+,{"stream_name":"stderr","time":96.279776344,"data":"\n"}
+,{"stream_name":"stderr","time":98.351759015,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":98.351802201,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":98.484903035,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":98.484932729,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":99.234637859,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":99.311218664,"data":"[NbConvertApp] Writing 30956 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":101.840882662,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":102.414879838,"data":"[NbConvertApp] Writing 402135 bytes to __results__.html\n"}
+]

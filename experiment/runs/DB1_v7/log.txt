@@ -1,0 +1,107 @@
+[{"stream_name":"stderr","time":8.493476658,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.493539265999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.493546257,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.493550667,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.107668354,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.107704795,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.107708434,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.107711114,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.864120984,"data":"[db1      2s] pip download -q --no-deps -d /kaggle/working/db1/wheels pytorch-lightning==2.4.0 lightning -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":14.255829045,"data":"[db1      4s] pip install -q --no-deps /kaggle/working/db1/wheels/*.whl -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":20.255409787,"data":"[db1     10s] pip install -q rdkit -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":26.332520033,"data":"[db1     16s] git clone -q --depth 1 https://github.com/pluskal-lab/DreaMS /kaggle/working/db1/DreaMS_sr -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":26.356981227,"data":"[db1     16s] cd /kaggle/working/db1/DreaMS_src \u0026\u0026 git rev-parse HEAD \u003e ../dreams_commit.txt \u0026\u0026 rm -rf . -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":40.73266004,"data":"[db1     30s] wget -q -O /kaggle/temp/ssl_model.ckpt https://huggingface.co/roman-bushuiev/DreaMS/resolv -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":40.733656691,"data":"[db1     30s] ckpt bytes 1392710212\n"}
+,{"stream_name":"stdout","time":80.223240388,"data":"[db1     70s] allow-listed argparse.Namespace (defined in argparse)\n"}
+,{"stream_name":"stdout","time":81.22063782,"data":"[db1     71s] allow-listed pathlib.PosixPath (defined in pathlib._local)\n"}
+,{"stream_name":"stdout","time":82.185371649,"data":"[db1     72s] allow-listed msml.utils.dformats.DataFormatA (defined in dreams.utils.dformats)\n"}
+,{"stream_name":"stdout","time":83.111362199,"data":"[db1     73s] allow-listed msml.utils.data.SpectrumPreprocessor (defined in dreams.utils.data)\n"}
+,{"stream_name":"stdout","time":85.319828533,"data":"[db1     75s] state_dict missing 0 [] unexpected 0 []\n"}
+,{"stream_name":"stdout","time":85.931711468,"data":"[db1     76s] d_model 1024 n_layers 7 charge_feature False\n"}
+,{"stream_name":"stdout","time":86.981655655,"data":"[db1     77s] embed self-test ok (2, 1024)\n"}
+,{"stream_name":"stdout","time":86.984757686,"data":"[db1     77s] torchscript export skipped: RuntimeError('DreaMS is not attached to a `Trainer`.')\n"}
+,{"stream_name":"stdout","time":87.214427935,"data":"[db1     77s] train columns ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']\n"}
+,{"stream_name":"stdout","time":98.565805901,"data":"[db1     88s] train row group 0 / 21 kept 109866\n"}
+,{"stream_name":"stdout","time":204.840691086,"data":"[db1    195s] train row group 10 / 21 kept 1250818\n"}
+,{"stream_name":"stdout","time":251.712617144,"data":"[db1    241s] train row group 20 / 21 kept 2348634\n"}
+,{"stream_name":"stdout","time":252.091673332,"data":"[db1    242s] extlib columns ['inchikey14', 'normalized_smiles', 'adduct', 'ionization_mode', 'instrument_type', 'precursor_mz', 'source_library', 'source_id', 'licence'] 198581\n"}
+,{"stream_name":"stdout","time":252.261225113,"data":"[db1    242s] extlib NIST rows excluded 117\n"}
+,{"stream_name":"stdout","time":283.876248943,"data":"[db1    274s] spectra 2547091 train 2348634 ext 198457 libs {'enveda-180': 962811, 'pluskal_ms2': 527581, 'riken': 347171, 'gnps': 220849, 'massbank': 101727, 'mona': 92416, 'spectraverse': 50933, 'ext:MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-1': 45974, 'msdial': 40765, 'ext:MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-4': 37973, 'ext:MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-5': 34371, 'ext:MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2': 33468, 'ext:MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3': 33324, 'ext:MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-6': 9542, 'drug_plus': 2545}\n"}
+,{"stream_name":"stdout","time":18868.876478092,"data":"[db1  18859s] embedded (2547091, 1024) 137 spectra/s\n"}
+,{"stream_name":"stdout","time":18897.410252258,"data":"[db1  18887s] head train structures 281275 held-out structures 21154\n"}
+,{"stream_name":"stdout","time":18897.858958365,"data":"[db1  18888s] head step 0 loss 3.5467\n"}
+,{"stream_name":"stdout","time":18903.74245071,"data":"[db1  18893s] head step 500 loss 1.5328\n"}
+,{"stream_name":"stdout","time":18909.824890579,"data":"[db1  18900s] head step 1000 loss 1.2873\n"}
+,{"stream_name":"stdout","time":18915.852797413,"data":"[db1  18906s] head step 1500 loss 1.0798\n"}
+,{"stream_name":"stdout","time":18921.8697653,"data":"[db1  18912s] head step 2000 loss 1.0017\n"}
+,{"stream_name":"stdout","time":18927.921739274,"data":"[db1  18918s] head step 2500 loss 0.8671\n"}
+,{"stream_name":"stdout","time":18933.999030872,"data":"[db1  18924s] head step 3000 loss 0.8488\n"}
+,{"stream_name":"stdout","time":18940.058735705,"data":"[db1  18930s] head step 3500 loss 0.7670\n"}
+,{"stream_name":"stdout","time":18946.082038542,"data":"[db1  18936s] head step 4000 loss 0.7530\n"}
+,{"stream_name":"stdout","time":18952.147152083,"data":"[db1  18942s] head step 4500 loss 0.7541\n"}
+,{"stream_name":"stdout","time":18958.200287984,"data":"[db1  18948s] head step 5000 loss 0.7357\n"}
+,{"stream_name":"stdout","time":18964.093228387,"data":"[db1  18954s] head step 5500 loss 0.6842\n"}
+,{"stream_name":"stderr","time":18996.316861312,"data":"Kernel died while waiting for execute reply.\n"}
+,{"stream_name":"stderr","time":18997.436385332,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":18997.436419051,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/client.py\", line 949, in async_execute_cell\n"}
+,{"stream_name":"stderr","time":18997.436423802,"data":"    exec_reply = await self.task_poll_for_reply\n"}
+,{"stream_name":"stderr","time":18997.436426753,"data":"                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.43642982,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/client.py\", line 730, in _async_poll_for_reply\n"}
+,{"stream_name":"stderr","time":18997.436432988,"data":"    msg = await ensure_async(self.kc.shell_channel.get_msg(timeout=new_timeout))\n"}
+,{"stream_name":"stderr","time":18997.436435999,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.436438958,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/util.py\", line 96, in ensure_async\n"}
+,{"stream_name":"stderr","time":18997.436441965,"data":"    result = await obj\n"}
+,{"stream_name":"stderr","time":18997.436454228,"data":"             ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.436456706,"data":"  File \"/usr/local/lib/python3.13/dist-packages/jupyter_client/channels.py\", line 224, in get_msg\n"}
+,{"stream_name":"stderr","time":18997.436459146,"data":"    ready = await self.socket.poll(timeout)\n"}
+,{"stream_name":"stderr","time":18997.436466103,"data":"            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.436468569,"data":"asyncio.exceptions.CancelledError\n"}
+,{"stream_name":"stderr","time":18997.436526161,"data":"\n"}
+,{"stream_name":"stderr","time":18997.436532173,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":18997.43653609,"data":"\n"}
+,{"stream_name":"stderr","time":18997.436539966,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":18997.439975057,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":18997.439992572,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":18997.43999903,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.440003298,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 116, in execute_notebook\n"}
+,{"stream_name":"stderr","time":18997.440007185,"data":"    nb = papermill_engines.execute_notebook_with_engine(\n"}
+,{"stream_name":"stderr","time":18997.440010734,"data":"        engine_name,\n"}
+,{"stream_name":"stderr","time":18997.440014143,"data":"    ...\u003c9 lines\u003e...\n"}
+,{"stream_name":"stderr","time":18997.440017799,"data":"        **engine_kwargs,\n"}
+,{"stream_name":"stderr","time":18997.440022984,"data":"    )\n"}
+,{"stream_name":"stderr","time":18997.440030099,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/engines.py\", line 49, in execute_notebook_with_engine\n"}
+,{"stream_name":"stderr","time":18997.4400329,"data":"    return self.get_engine(engine_name).execute_notebook(nb, kernel_name, **kwargs)\n"}
+,{"stream_name":"stderr","time":18997.440035383,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.440038061,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/engines.py\", line 371, in execute_notebook\n"}
+,{"stream_name":"stderr","time":18997.440040776,"data":"    cls.execute_managed_notebook(nb_man, kernel_name, log_output=log_output, **kwargs)\n"}
+,{"stream_name":"stderr","time":18997.440043256,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.440045765,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/engines.py\", line 443, in execute_managed_notebook\n"}
+,{"stream_name":"stderr","time":18997.440048397,"data":"    return PapermillNotebookClient(nb_man, **final_kwargs).execute()\n"}
+,{"stream_name":"stderr","time":18997.440050845,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":18997.44005331,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/clientwrap.py\", line 45, in execute\n"}
+,{"stream_name":"stderr","time":18997.440055884,"data":"    self.papermill_execute_cells()\n"}
+,{"stream_name":"stderr","time":18997.440058429,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":18997.440068277,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/clientwrap.py\", line 72, in papermill_execute_cells\n"}
+,{"stream_name":"stderr","time":18997.440070967,"data":"    self.execute_cell(cell, index)\n"}
+,{"stream_name":"stderr","time":18997.440073334,"data":"    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.440075943,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/util.py\", line 84, in wrapped\n"}
+,{"stream_name":"stderr","time":18997.440078465,"data":"    return just_run(coro(*args, **kwargs))\n"}
+,{"stream_name":"stderr","time":18997.440081451,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/util.py\", line 62, in just_run\n"}
+,{"stream_name":"stderr","time":18997.440084012,"data":"    return loop.run_until_complete(coro)\n"}
+,{"stream_name":"stderr","time":18997.440086491,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n"}
+,{"stream_name":"stderr","time":18997.44008892,"data":"  File \"/usr/lib/python3.13/asyncio/base_events.py\", line 726, in run_until_complete\n"}
+,{"stream_name":"stderr","time":18997.440091435,"data":"    return future.result()\n"}
+,{"stream_name":"stderr","time":18997.440093813,"data":"           ~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":18997.440096261,"data":"  File \"/usr/local/lib/python3.13/dist-packages/nbclient/client.py\", line 953, in async_execute_cell\n"}
+,{"stream_name":"stderr","time":18997.440098799,"data":"    raise DeadKernelError(\"Kernel died\")\n"}
+,{"stream_name":"stderr","time":18997.440101287,"data":"nbclient.exceptions.DeadKernelError: Kernel died\n"}
+,{"stream_name":"stderr","time":19001.19402515,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19001.194057724,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19001.519016681,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19001.519068237,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19003.60933181,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":19003.688873898,"data":"[NbConvertApp] Writing 30927 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":19006.238322249,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19006.505707674,"data":"[NbConvertApp] Writing 403560 bytes to __results__.html\n"}
+]

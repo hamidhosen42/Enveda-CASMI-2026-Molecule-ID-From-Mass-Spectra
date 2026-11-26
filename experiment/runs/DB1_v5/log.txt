@@ -1,0 +1,76 @@
+[{"stream_name":"stderr","time":13.105113878,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.105170361,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.105177583,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.105182128,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.922946452,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.922983196,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.922994362,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.922997876,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.414173983,"data":"[db1      2s] pip download -q --no-deps -d /kaggle/working/db1/wheels pytorch-lightning==2.4.0 lightning -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":20.63118695,"data":"[db1      5s] pip install -q --no-deps /kaggle/working/db1/wheels/*.whl -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":26.699315585,"data":"[db1     11s] pip install -q rdkit -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":29.971905434,"data":"[db1     15s] git clone -q --depth 1 https://github.com/pluskal-lab/DreaMS /kaggle/working/db1/DreaMS_sr -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":30.000895247,"data":"[db1     15s] cd /kaggle/working/db1/DreaMS_src \u0026\u0026 git rev-parse HEAD \u003e ../dreams_commit.txt \u0026\u0026 rm -rf . -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":45.707118272,"data":"[db1     30s] wget -q -O /kaggle/temp/ssl_model.ckpt https://huggingface.co/roman-bushuiev/DreaMS/resolv -\u003e rc 0 \n"}
+,{"stream_name":"stdout","time":45.708310739,"data":"[db1     30s] ckpt bytes 1392710212\n"}
+,{"stream_name":"stdout","time":103.102107312,"data":"[db1     88s] allow-listed argparse.Namespace (defined in argparse)\n"}
+,{"stream_name":"stdout","time":104.204561474,"data":"[db1     89s] allow-listed pathlib.PosixPath (defined in pathlib._local)\n"}
+,{"stream_name":"stderr","time":108.448922198,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":108.449664805,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":108.449682327,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":108.449692743,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":108.449699007,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":108.449705095,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":108.449710101,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":108.449714944,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":108.449720642,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":108.450166966,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":108.450178918,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":108.45018422,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":108.450188895,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":108.450193518,"data":"UnpicklingError                           Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":108.450197572,"data":"/tmp/ipykernel_23/2316867534.py in safe_load(path)\n"}
+,{"stream_name":"stderr","time":108.450203505,"data":"     64             with torch.serialization.safe_globals(allowed):\n"}
+,{"stream_name":"stderr","time":108.450207282,"data":"---\u003e 65                 return torch.load(path, map_location='cpu', weights_only=True)\n"}
+,{"stream_name":"stderr","time":108.450211417,"data":"     66         except pickle.UnpicklingError as e:\n"}
+,{"stream_name":"stderr","time":108.450215242,"data":"\n"}
+,{"stream_name":"stderr","time":108.450221204,"data":"/usr/local/lib/python3.13/dist-packages/torch/serialization.py in load(f, map_location, pickle_module, weights_only, mmap, **pickle_load_args)\n"}
+,{"stream_name":"stderr","time":108.450229399,"data":"   1577                     except pickle.UnpicklingError as e:\n"}
+,{"stream_name":"stderr","time":108.450232072,"data":"-\u003e 1578                         raise pickle.UnpicklingError(_get_wo_message(str(e))) from None\n"}
+,{"stream_name":"stderr","time":108.450234814,"data":"   1579                 return _load(\n"}
+,{"stream_name":"stderr","time":108.450237392,"data":"\n"}
+,{"stream_name":"stderr","time":108.450239982,"data":"UnpicklingError: Weights only load failed. This file can still be loaded, to do so you have two options, do those steps only if you trust the source of the checkpoint. \n"}
+,{"stream_name":"stderr","time":108.45024324,"data":"\t(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\n"}
+,{"stream_name":"stderr","time":108.450246486,"data":"\t(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.\n"}
+,{"stream_name":"stderr","time":108.450249242,"data":"\tWeightsUnpickler error: Unsupported global: GLOBAL msml.utils.dformats.DataFormatA was not an allowed global by default. Please use `torch.serialization.add_safe_globals([msml.utils.dformats.DataFormatA])` or the `torch.serialization.safe_globals([msml.utils.dformats.DataFormatA])` context manager to allowlist this global if you trust this class/function.\n"}
+,{"stream_name":"stderr","time":108.450252427,"data":"\n"}
+,{"stream_name":"stderr","time":108.450254838,"data":"Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.\n"}
+,{"stream_name":"stderr","time":108.450257625,"data":"\n"}
+,{"stream_name":"stderr","time":108.450260527,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":108.450263217,"data":"\n"}
+,{"stream_name":"stderr","time":108.450265588,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":108.450268169,"data":"/tmp/ipykernel_23/2316867534.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":108.450270912,"data":"     81     raise RuntimeError('too many globals')\n"}
+,{"stream_name":"stderr","time":108.450279147,"data":"     82 \n"}
+,{"stream_name":"stderr","time":108.450282798,"data":"---\u003e 83 ck = safe_load(CKPT)\n"}
+,{"stream_name":"stderr","time":108.45028677,"data":"     84 hp = ck['hyper_parameters']\n"}
+,{"stream_name":"stderr","time":108.450289274,"data":"     85 model = DreaMSModel(**hp)\n"}
+,{"stream_name":"stderr","time":108.45029179,"data":"\n"}
+,{"stream_name":"stderr","time":108.450294178,"data":"/tmp/ipykernel_23/2316867534.py in safe_load(path)\n"}
+,{"stream_name":"stderr","time":108.450296782,"data":"     71             if not (mod.startswith('dreams') or mod in ('argparse', 'pathlib', 'collections') or mod.startswith('numpy')\n"}
+,{"stream_name":"stderr","time":108.450299465,"data":"     72                     or mod.startswith('torch')):\n"}
+,{"stream_name":"stderr","time":108.450302039,"data":"---\u003e 73                 raise RuntimeError('refusing to unpickle ' + mod + '.' + name)\n"}
+,{"stream_name":"stderr","time":108.45030472,"data":"     74             obj = getattr(importlib.import_module(mod), name)\n"}
+,{"stream_name":"stderr","time":108.450307357,"data":"     75             full = mod + '.' + name\n"}
+,{"stream_name":"stderr","time":108.450309885,"data":"\n"}
+,{"stream_name":"stderr","time":108.450312312,"data":"RuntimeError: refusing to unpickle msml.utils.dformats.DataFormatA\n"}
+,{"stream_name":"stderr","time":108.450315004,"data":"\n"}
+,{"stream_name":"stderr","time":111.246394758,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":111.24644167,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":111.44980494,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":111.449833913,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":112.48523384,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":112.567576369,"data":"[NbConvertApp] Writing 33201 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":115.598257511,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":116.313331963,"data":"[NbConvertApp] Writing 406034 bytes to __results__.html\n"}
+]

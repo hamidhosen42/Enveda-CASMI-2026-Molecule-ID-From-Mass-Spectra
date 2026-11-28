@@ -80,3 +80,16 @@ Best measured: **U509 = 0.509** (user-submitted public notebook "CASMI26 | LB 0.
   - APRIOR dry run ok -> [axv] gate scored 12/12, errors 0. No change on dummy lists, as expected.
   - VT OVERLAY kmax 1: merge failures 0.
   - Wiring verified. The real effect needs the GPU scoring run.
+
+### K1V + K1V-AXV GPU runs (2026-11-28, user approved both GPU runs and both submissions)
+- 06:59 UTC: K1V pushed as GPU kernel hosen42/casmi26-k1v-u509 v1. Chain: work/tools/chain_k1v.sh -> experiment/runs/chain_k1v_1128.log.
+- Submit gates (REQUIRE_LOG on the commit log): OURS BUNDLE READY; neural rerank with 3 scorers; VT OVERLAY kmax 1 with merge failures 0; for AXV also `[axv] gate ... errors 0`.
+- K1V-AXV is pushed as v2 of hosen42/casmi26-k1v-axv-u509 (GPU) only after K1V was submitted.
+- Note: a separate account submission "casmi26 v35 kmax1" (hosen42/casmi26-v35-kmax1, 11-28 02:03 UTC, not from this session) was pending at 06:58 UTC. Its code is a different lineage (N1C, extlib, ...), so K1V does not duplicate it. Submissions used 11-28 before K1V: 1.
+- K1V v1: queued 06:59 -> cancelAcknowledged 07:13 UTC without ever running (not cancelled by this session; at 07:13:12 the CPU kernel hosen42/santa-2026-verified-frontier-lb-126-895 started). Chain stopped fail-closed: NOT SUBMITTED, K1V-AXV not pushed. Logs in experiment/runs/K1V_GPU/v1_cancelled/.
+- 07:17 UTC: user said re-push -> K1V v2 pushed (GPU), same chain (then K1V-AXV).
+- 08:48 UTC: account submission "casmi26 v35 kmax1" (hosen42/casmi26-v35-kmax1, submitted 02:03 UTC, not from this session) SCORED 0.511 -> team public best is now 0.511.
+  K1V v2 was still queued (90 min). The local auto-submit chain was stopped so K1V (expected ~0.511, same as the new best) is not submitted without a fresh decision; the Kaggle kernel itself was left queued.
+- User decision (08:5x UTC): do NOT submit K1V; go straight to K1V-AXV. work/tools/chain_axv.sh waits for the K1V commit to leave queued/running, then pushes K1V-AXV (GPU) and submits it once if the log gates pass (log: experiment/runs/chain_axv_1128.log).
+- 09:21 UTC: K1V still queued after 2 h, so K1V-AXV was pushed without waiting (SKIP_WAIT=1): hosen42/casmi26-k1v-axv-u509 v2 (GPU). K1V v2 stays queued and will not be submitted.
+- 09:33 UTC: K1V-AXV v2 commit complete (9 min, GPU), all 4 log gates passed, submission.csv 400 rows OK -> SUBMITTED (user-approved), ref 59046255. Score pending (~7 h).

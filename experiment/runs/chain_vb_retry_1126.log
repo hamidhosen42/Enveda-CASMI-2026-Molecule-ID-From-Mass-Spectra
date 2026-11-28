@@ -1,0 +1,5 @@
+VB_c1200
+11-27 00:20 run complete 
+11-27 00:20 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+11-27 00:20 submit response: {"message":"","ref":58960700}
+11-27 07:11 SCORE complete 0.509 

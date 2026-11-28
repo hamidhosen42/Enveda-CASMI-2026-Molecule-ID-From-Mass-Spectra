@@ -49,3 +49,34 @@ Best measured: **U509 = 0.509** (user-submitted public notebook "CASMI26 | LB 0.
 - VA_c125 (VT c 1.0 -> 1.25) SCORED 0.508 (ref 58920179) -> REJECTED. VT margin c: 0.75 -> 0.506, 1.0 -> 0.509, 1.25 -> 0.508; c=1.0 stays.
 - DBX1 SCORED 0.505 (ref 58931001, 2026-11-26 13:22 UTC) vs U509 0.509 -> REJECTED. DreaMS library evidence on ranks 2-25 (lam 4, tau 0.5) HURTS LB by 0.004
   even though np_examples hit@1 was 0.81 vs 0.51. Offline np_examples retrieval does not transfer to the LB (same pattern as rp3/NB4).
+
+### SC1 / SCX1 (2026-11-27): more VT neural scorers (seed ensemble)
+- Why: in the smoke log the VT neural rerank changes rank 1 in 6/12 molecules. It is the strongest lever we can still change. Lineages A and B agree on rank 1 for 10/12, so fusing A and B would add little.
+- SC1 (work/sc/sc1_train.py, experiment/SC1_train_scorers.ipynb):
+  - Public kit sanpier/casmi-spectrum-model-v1, competition train only.
+  - Phase 1: 2 seeds x 60 epochs on the kit holdout; diagnostic MRR@25 single vs z-scored average.
+  - Phase 2: 3 seeds full refit x 210 epochs (x1full recipe).
+  - Local CPU smoke test on synthetic data passed end to end; outputs load with the VT loader.
+- SCX1 (experiment/SCX1_u509_sc1.ipynb): U509 with VT NEURAL = v2 0.125, x1full 0.1875, sc1 s1/s2/s3 0.0625 each (total neural weight unchanged at 0.5).
+- Status: built, NOT run. Needs GPU permission (SC1 about 6 h T4), then a private dataset hosen42/casmi26-sc1-scorers, then the SCX1 run and submit permission.
+
+### Public top analysis (2026-11-28) -> experiment/ANALYSIS_public_top_20261128.md
+- The public top is now 0.511 (koushikrudra v80; jiyuhao1213 v168). Five independent notebooks score >= 0.510, and all of them use VT kmax 10 -> 1.
+- v80 = U509 + kmax 1 + the v80 scorer (OURS_BUNDLE) in VT NEURAL at 0.15. Only 6 lines differ from U509.
+- v168 = lineage B + kmax 1 + NPF + AXV adduct gate on VT c1 + extlib2.
+- c, c1, fill [3,12] and the x1full weight are flat. fill [2,10] hurts (0.506-0.508).
+- Next candidates (not run): K1V (= v80 repro), K1V-AXV, K2V (kmax 2), K1V-P2 (pmin 2), K1V-SC1.
+- 2026-11-28 BUILT:
+  - experiment/K1V_u509_kmax1_v80.ipynb: U509 + kmax 1 + v80 scorer 0.15 in VT NEURAL. Code is identical to public koushikrudra v80 (0.511) except comments; same data sources.
+  - experiment/K1V_AXV_u509_kmax1_v80_axv.ipynb: K1V + the v168 AXV gate.
+    - APRIOR keeps (models, cfeats, seen) in _AXV_STATE.
+    - The AXV cell sits verbatim before VT.
+    - The VT merge goes through _axv_merge; when AXV is missing it falls back to vt_core.merge.
+    - Unit test against the real vt_core.merge passed (the c1 gate moves rank 1 both ways; no adduct info keeps the base merge).
+  - Kaggle CPU commit validation of K1V-AXV pushed (hosen42/casmi26-k1v-axv-u509 v1, enableGpu False; user allowed Kaggle CPU 11-28). No submission.
+- K1V-AXV CPU commit v1 COMPLETE (Kaggle CPU, fast commit, dummy lists):
+  - OURS v80 bundle ready.
+  - VT neural rerank used 3 scorers.
+  - APRIOR dry run ok -> [axv] gate scored 12/12, errors 0. No change on dummy lists, as expected.
+  - VT OVERLAY kmax 1: merge failures 0.
+  - Wiring verified. The real effect needs the GPU scoring run.

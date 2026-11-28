@@ -1,0 +1,11 @@
+{
+ "datasetDataSources": [
+  "sanpier/casmi-spectrum-model-v1"
+ ],
+ "kernelDataSources": [],
+ "competitionDataSources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "machineShape": "NvidiaTeslaT4",
+ "enableInternet": false
+}

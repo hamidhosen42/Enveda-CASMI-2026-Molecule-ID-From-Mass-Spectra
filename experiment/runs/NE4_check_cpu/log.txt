@@ -1,0 +1,42 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+installing ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+Processing /kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl
+Processing /kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl
+Installing collected packages: rdkit
+Installing collected packages: rdkit
+Successfully installed rdkit-2026.3.3
+Successfully installed rdkit-2026.3.3
+rdkit 2026.03.3
+neural_scores.py ready
+public bundle /kaggle/input/datasets/sanpier/casmi-spectrum-model-v1/casmi_spectrum_model_v1
+x1full: own config_used.json; keys differing from public config: {"epochs": [16, 1000], "patience": [4, 1000], "max_validation_molecules": [1000, 2000], "refit_full": [true, false], "require_gpu": [true, false], "output": ["/kaggle/working/casmi_spectrum_model_v1", "../work/scorer/runs/x1full"], "work": ["/kaggle/working/casmi_training_cache_v1", "/Users/Ishan/dev/casmi/work/scorer/cache"]}
+v2: own config_used.json; keys differing from public config: {"epochs": [16, 80], "holdout_hours": [3.0, 5.0], "refit_hours": [3.0, 6.0], "output": ["/kaggle/working/casmi_spectrum_model_v1", "/kaggle/working/casmi_spectrum_model_v2"]}
+{'public': ('/kaggle/input/datasets/sanpier/casmi-spectrum-model-v1/casmi_spectrum_model_v1', 'public config', '/kaggle/input/datasets/sanpier/casmi-spectrum-model-v1/casmi_spectrum_model_v1'), 'v80': ('/kaggle/working/ne4_v80', 'public config', '/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/kit_staged'), 'x1full': ('/kaggle/working/ne4_x1full', 'config_used.json', '/kaggle/input/datasets/ishankarnick/casmi-scorer-x1full'), 'v2': ('/kaggle/working/ne4_v2', 'config_used.json', '/kaggle/input/datasets/bgunshui/casmi26-scorer-v2-model')}
+test (1213, 12) missing query columns: []
+evidence (1833, 4) molecules 39
+[public] rc 0 24s ['NEURAL input failures kept at baseline: 0', 'NEURAL FEATURES (1833, 11) final_model.pt']
+[public] neural_ok 1.000 finite True config public config
+[v80] rc 0 21s ['NEURAL input failures kept at baseline: 0', 'NEURAL FEATURES (1833, 11) final_model.pt']
+[v80] neural_ok 1.000 finite True config public config
+[x1full] rc 0 21s ['NEURAL input failures kept at baseline: 0', 'NEURAL FEATURES (1833, 11) final_model.pt']
+[x1full] neural_ok 1.000 finite True config config_used.json
+[v2] rc 0 21s ['NEURAL input failures kept at baseline: 0', 'NEURAL FEATURES (1833, 11) final_model.pt']
+[v2] neural_ok 1.000 finite True config config_used.json
+[ne4check] {"molecules": 39, "loaded": ["public", "v2", "v80", "x1full"], "pairs": {"public~v80": {"spearman": 1.0, "top1_agree": 1.0}, "public~x1full": {"spearman": 0.684, "top1_agree": 0.538}, "public~v2": {"spearman": 0.819, "top1_agree": 0.564}, "v80~x1full": {"spearman": 0.684, "top1_agree": 0.538}, "v80~v2": {"spearman": 0.819, "top1_agree": 0.564}, "x1full~v2": {"spearman": 0.807, "top1_agree": 0.615}}, "ens2_vs_ens4": {"top1_changed": 10, "molecules": 39, "spearman": 0.94, "top5_overlap": 4.0}}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 19071 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 340290 bytes to __results__.html

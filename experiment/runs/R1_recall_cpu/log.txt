@@ -1,0 +1,51 @@
+[{"stream_name":"stderr","time":8.029543702,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.029595393,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.203553788,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.203587679,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.20359236,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.203596665,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.96904553,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.969080742,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.969086224,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.969090627,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.630398178,"data":"Processing /kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":12.833205046,"data":"Processing /kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":13.802409346,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":14.005829283,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":15.345512601,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":15.554057223000001,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":18.984344564,"data":"[r1      7s] pool /kaggle/input/datasets/ahmedberatozer/casmi26-v2-pool/pool_meta.parquet (710701, 4) src counts {2: 436515, 1: 248440, 3: 25746}\n"}
+,{"stream_name":"stdout","time":213.730468614,"data":"[r1    202s] pool raw keys 710405 of 710701\n"}
+,{"stream_name":"stdout","time":213.80817106,"data":"[r1    202s] train columns ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']\n"}
+,{"stream_name":"stdout","time":215.467657862,"data":"[r1    204s] train (2539608, 2) libraries {'enveda-180': 1153785, 'pluskal_ms2': 527581, 'riken': 347171, 'gnps': 220849, 'massbank': 101727, 'mona': 92416, 'spectraverse': 50933, 'msdial': 40765, 'drug_plus': 2545, 'enveda-np-examples': 1184, 'masaryk': 652}\n"}
+,{"stream_name":"stdout","time":231.758809515,"data":"[r1    220s] probes {'E180X': 800, 'E180T': 500, 'NP': 251} np libraries ['enveda-np-examples']\n"}
+,{"stream_name":"stdout","time":354.404068718,"data":"[r1    343s] probes done 200 / 1551\n"}
+,{"stream_name":"stdout","time":783.41534364,"data":"[r1    772s] probes done 400 / 1551\n"}
+,{"stream_name":"stdout","time":1241.751814793,"data":"[r1   1230s] probes done 600 / 1551\n"}
+,{"stream_name":"stdout","time":1706.149826459,"data":"[r1   1695s] probes done 800 / 1551\n"}
+,{"stream_name":"stdout","time":2150.592417342,"data":"[r1   2139s] probes done 1000 / 1551\n"}
+,{"stream_name":"stdout","time":2581.353957515,"data":"[r1   2570s] probes done 1200 / 1551\n"}
+,{"stream_name":"stdout","time":3029.658519293,"data":"[r1   3018s] probes done 1400 / 1551\n"}
+,{"stream_name":"stdout","time":3634.197008825,"data":"[r1] {\"elapsed_s\": 3623, \"pool\": 710701, \"vt0_rows\": 47702392, \"tier_t45_rows_est\": 51130139, \"tier_ext_rows_est\": 22618059, \"sets\": {\"E180T\": {\"n\": 500, \"in_pool\": 1.0, \"vt1\": 0.05, \"ext1\": 0.01, \"ext1_not_vt1\": 0.006, \"two45_not1\": 0.05, \"two_all_not1\": 0.06, \"none\": 0.884, \"timeouts\": 14, \"med_w_pool\": 71.0, \"med_w_vt\": 2330.5, \"med_w_t45_est\": 2309.7782500000003, \"med_w_ext_est\": 177.67525, \"top_vt1_tf\": {\"x_demethyl_c\": 8, \"x_dechloro_c\": 7, \"methoxy_arom\": 3, \"decarboxyl\": 2, \"methyl_O\": 2, \"demethyl_N\": 2, \"methyl_N\": 1, \"demethoxy\": 1}, \"top_ext1_tf\": {\"e_methylester\": 2, \"e_debromo_c\": 1}}, \"E180X\": {\"n\": 800, \"in_pool\": 0.0, \"vt1\": 0.059, \"ext1\": 0.003, \"ext1_not_vt1\": 0.003, \"two45_not1\": 0.041, \"two_all_not1\": 0.049, \"none\": 0.89, \"timeouts\": 23, \"med_w_pool\": 103.0, \"med_w_vt\": 3235.0, \"med_w_t45_est\": 3020.4792500000003, \"med_w_ext_est\": 177.67525, \"top_vt1_tf\": {\"x_demethyl_c\": 13, \"methyl_N\": 8, \"x_dechloro_c\": 7, \"demethyl_N\": 7, \"demethoxy\": 4, \"x_deamine_c\": 2, \"demethyl_O\": 2, \"methoxy_arom\": 2}, \"top_ext1_tf\": {\"e_bromo_c\": 1, \"e_demethylester\": 1}, \"outside_pool\": {\"n\": 800, \"vt1\": 0.059, \"ext1_not_vt1\": 0.003, \"two_all_not1\": 0.049}}, \"NP\": {\"n\": 251, \"in_pool\": 1.0, \"vt1\": 0.88, \"ext1\": 0.478, \"ext1_not_vt1\": 0.024, \"two45_not1\": 0.008, \"two_all_not1\": 0.008, \"none\": 0.088, \"timeouts\": 5, \"med_w_pool\": 47.0, \"med_w_vt\": 1889.0, \"med_w_t45_est\": 1421.402, \"med_w_ext_est\": 355.3505, \"top_vt1_tf\": {\"hydroxyl_aliph\": 89, \"dehydroxyl_aliph\": 73, \"hexose_O\": 71, \"hydroxyl_arom\": 68, \"acetyl_O\": 64, \"dehydroxyl_arom\": 49, \"demethyl_O\": 48, \"dehydrogenate\": 43}, \"top_ext1_tf\": {\"e_bromo_c\": 2, \"e_methylester\": 2, \"e_deepoxide\": 1, \"e_n_oxide\": 1}}}}\n"}
+,{"stream_name":"stderr","time":3634.200822532,"data":"/tmp/ipykernel_16/620321809.py:338: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":3634.200855765,"data":"  timeouts=int(g.get('timeout', pd.Series(False, index=g.index)).fillna(False).sum()),\n"}
+,{"stream_name":"stderr","time":3634.200861376,"data":"/tmp/ipykernel_16/620321809.py:338: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":3634.200866476,"data":"  timeouts=int(g.get('timeout', pd.Series(False, index=g.index)).fillna(False).sum()),\n"}
+,{"stream_name":"stderr","time":3634.200870995,"data":"/tmp/ipykernel_16/620321809.py:338: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":3634.20087636,"data":"  timeouts=int(g.get('timeout', pd.Series(False, index=g.index)).fillna(False).sum()),\n"}
+,{"stream_name":"stderr","time":3634.200881063,"data":"\n"}
+,{"stream_name":"stderr","time":3634.200885551,"data":"/tmp/ipykernel_16/620321809.py:338: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":3634.200908075,"data":"  timeouts=int(g.get('timeout', pd.Series(False, index=g.index)).fillna(False).sum()),\n"}
+,{"stream_name":"stderr","time":3634.200912097,"data":"/tmp/ipykernel_16/620321809.py:338: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":3634.20091586,"data":"  timeouts=int(g.get('timeout', pd.Series(False, index=g.index)).fillna(False).sum()),\n"}
+,{"stream_name":"stderr","time":3634.200920776,"data":"/tmp/ipykernel_16/620321809.py:338: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":3634.200925681,"data":"  timeouts=int(g.get('timeout', pd.Series(False, index=g.index)).fillna(False).sum()),\n"}
+,{"stream_name":"stderr","time":3638.168689852,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3638.168726453,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3638.355267241,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3638.35529344,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3639.325353118,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3639.419111984,"data":"[NbConvertApp] Writing 28586 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3642.670963535,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3643.383102948,"data":"[NbConvertApp] Writing 372239 bytes to __results__.html\n"}
+]

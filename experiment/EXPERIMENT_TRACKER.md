@@ -93,3 +93,79 @@ Best measured: **U509 = 0.509** (user-submitted public notebook "CASMI26 | LB 0.
 - User decision (08:5x UTC): do NOT submit K1V; go straight to K1V-AXV. work/tools/chain_axv.sh waits for the K1V commit to leave queued/running, then pushes K1V-AXV (GPU) and submits it once if the log gates pass (log: experiment/runs/chain_axv_1128.log).
 - 09:21 UTC: K1V still queued after 2 h, so K1V-AXV was pushed without waiting (SKIP_WAIT=1): hosen42/casmi26-k1v-axv-u509 v2 (GPU). K1V v2 stays queued and will not be submitted.
 - 09:33 UTC: K1V-AXV v2 commit complete (9 min, GPU), all 4 log gates passed, submission.csv 400 rows OK -> SUBMITTED (user-approved), ref 59046255. Score pending (~7 h).
+- K1V-AXV SCORED 0.511 (ref 59046255, 2026-11-28 16:14 UTC) = ties team best 0.511 (v35 kmax1), not above. AXV on lineage A adds nothing visible on the public LB (v80 alone is 0.511). Not adopted as an improvement.
+
+### NE4: main neural ensemble with the VT scorers (2026-11-28)
+- Finding: the main pipeline's neural score is 0.5 z(public kit) + 0.5 z(v80 "ours"), and no public >= 0.505 notebook (132 checked) puts x1full or v2 in the main ensemble (they are explicitly excluded from the swap).
+- NE4 = K1V + neural_score = 0.25 z(public) + 0.25 z(v80) + 0.25 z(x1full) + 0.25 z(v2); x1full/v2 staged with the public model.py/features.py and their own config_used.json on top (as the VT runner loads them). Fail closed per molecule and on any error. Commit mode 'smoke' so the GPU commit exercises it ([ne4] audit line).
+  - Local mock test: passes (per-molecule fallback, shuffled-row alignment, missing-model -> unchanged).
+- Kaggle CPU check (hosen42/casmi26-ne4-check-cpu v3, 39 visible test molecules x up to 50 train candidates with the same adduct and precursor m/z +-0.01, the pipeline's own neural_scores.py on CPU):
+  - All 4 bundles load, neural_ok 1.0, finite. x1full/v2 own configs differ from public only in training keys (epochs, patience, paths).
+  - **public ~ v80: Spearman 1.000, top-1 agreement 1.000 -> the v80 "ours" scorer ranks exactly like the public kit model.** So the current main ensemble is effectively one model, and the "v80 0.15" VT scorer adds the public model again.
+  - public~x1full Spearman 0.684 (top-1 0.54); public~v2 0.819 (0.56); x1full~v2 0.807 (0.62).
+  - ens2 vs ens4: top-1 changed in 10/39, Spearman 0.94, top-5 overlap 4.0/5.
+- Notebook experiment/NE4_u509_k1v_neural4.ipynb (988,613 bytes) + sources_NE4_u509_k1v_neural4.json (= K1V sources). NOT run on GPU yet: needs GPU + submit permission.
+- NE4 v1 queued 16:35 -> cancelAcknowledged ~16:45 UTC (not by this session, never ran). User: 'submit again' -> re-pushed 16:47 UTC.
+
+### E01: adduct-balanced VT neural aggregation (2026-11-28, from GPT audit)
+- GPT audit triage: E00 (APEX NIST alignment) DROPPED: our logs never print 'dropped N NIST-derived rows' and Source A loads 200,724 rows, so the bug never fires. E02 (2-of-3 vote gate) deferred.
+- E01 = K1V + embedded vt_runner: zq/pq mean within each adduct group, then over groups (one adduct -> unchanged). Visible test: 108/400 molecules multi-adduct, 70 with unequal counts per adduct.
+- experiment/E01_u509_k1v_adductbal.ipynb (984,892 bytes). Kaggle CPU commit hosen42/casmi26-e01-u509 v1 pushed for validation; GPU + submit need permission.
+- NE4 v2 smoke commit (GPU, 16:48-17:25 UTC): [ne4] models x1full+v2 (config_used.json), molecules_4 12 (all smoke molecules), molecules_2 388 (placeholders, expected in smoke), top1_changed 2, error null. The chain gate demanded molecules_2 0 (wrong for smoke) -> NOT SUBMITTED; resubmitted with the corrected gate -> SUBMITTED ref 59063421 (17:28 UTC). Score pending.
+
+### NE4 result (2026-11-29 00:14 UTC)
+- NE4 (K1V + x1full/v2 added to the main-pipeline neural ensemble, 0.5 ens2 + 0.25 x1full + 0.25 v2), ref 59063421: **public 0.506** (vs 0.511 K1V/v35). Main-pipeline neural ensemble change HURTS; keep main neural = public + v80 only.
+- E01 / K1V-P2 chain was NOT launched (permission block); nothing pushed or submitted for them.
+
+### Discussion scan (2026-11-29)
+- alexchilton 77-arms (205 subs): on 0.510 code, kmax 2 = 0.510 and c1 1.25 = 0.510 (tie) -> K2V not worth a slot. Own scorer retrains vs public weights: -0.013..-0.024. Neural weight pushes: up to -0.047.
+- Host (Marie Killian, 761952, 11-28): offline- or inference-time enumerated derivative tables are ALLOWED as retrieval DB (class-3 route OK).
+- Tautomer trap (762746): metric key = stereo-strip + tautomer canon + IK block1; train inchikey14 skips tautomer step (1.82% differ). Check any dedup/match using raw inchikey14.
+- Noise (762779): pure-noise +0.005 occurs ~45% on 125-mol public; treat <0.01 as undecided.
+- Toshiko (755089): biosynthesis-like X+M->Y proposals beat MC graph generation; blaise (753400): 65 biotransformation rules, 2 steps, truth generated 46% but ranks poorly.
+- Antriksh (749412): "insert alternative engine top-1 at rank 2, never rank 1" gave +0.002 on two bases -> supports K1V-P2 logic.
+- No public notebook > 0.511 (12 notebooks at 0.511 on 11-29).
+
+## R1 recall audit (CPU, hosen42/casmi26-r1-recall-audit v2, 2026-11-29)
+Leave-out reachability of the true structure (its own key is never used as a parent). Window = ±5 ppm.
+| set | n | vt1 (T45 one step, = VT tier) | EXT adds (not vt1) | two-step adds | none |
+|---|---|---|---|---|---|
+| NP (enveda-np-examples) | 251 | 0.880 | +0.024 | +0.008 | 0.088 |
+| E180T (in pool) | 500 | 0.050 | +0.006 | +0.06 | 0.884 |
+| E180X (outside pool) | 800 | 0.059 | +0.003 | +0.049 | 0.890 |
+Window cost: VT ~1900–3200 candidates per molecule; EXT tier (~22.6M rows) adds ~180–355 per window.
+Read: the VT tier already covers ~88% of NP-like leave-outs, and EXT/two-step add only ~3%. Recall beyond the VT tier has a low ceiling. Out-of-pool E180 structures are ~89% unreachable. R2 (does the truth rank once it is in the list?) is running.
+
+## R2 rank simulation (CPU, hosen42/casmi26-r2-rank-sim v1, 2026-11-29, 7295 s)
+The true structure of every probe was injected as a VT extra tier, so the truth is always in the window. Probe keys were masked in the pool. Probe spectra: 413 molecules, 1317 spectra. Run A = vt0 + truth. Run B = A + EXT background (289k rows, window median 2145 -> 2739).
+| group (R1 class) | n | A top1 | A top8 | A in top-50 | A MRR | B top1 | B in top-50 | B MRR |
+|---|---|---|---|---|---|---|---|---|
+| NP/vt1 | 220 | 0.036 | 0.114 | 0.241 | 0.065 | 0.032 | 0.236 | 0.061 |
+| NP/none | 22 | 0.227 | 0.636 | 0.818 | 0.407 | 0.227 | 0.727 | 0.394 |
+| NP/ext1 | 6 | 0.167 | 0.5 | 0.667 | 0.288 | 0.167 | 0.667 | 0.286 |
+| EX/none | 143 | 0.14 | 0.343 | 0.462 | 0.202 | same | same | same |
+| EX/vt1 | 13 | 0.154 | 0.308 | 0.308 | 0.176 | same | same | same |
+Read:
+- The bottleneck is ranking, not recall. Even with the truth in the window, NP truths reach the VT top-50 list only 24% of the time (top1 3.6%).
+- Adding the EXT background makes the existing truths slightly worse (MRR 0.065 -> 0.061, NP/none in-list 0.82 -> 0.73).
+- Decision: do NOT build an EXT or two-step tier. Next lever: VT first-stage scoring (FPNet + lp) and rerank depth.
+
+## R3 rank knobs (CPU, hosen42/casmi26-r3-rank-knobs v1, 2026-11-29, 6693 s) + R2 correction
+Setup: one vt_runner run with K 300 and neural scores for all 300 candidates. 16 knob variants were re-scored offline: rerank depth 40–300, neural weight x1/x2/x4, neural only, W_LP 0/0.25/0.5/1, FPNet only.
+
+**ARTIFACT, which also affects the R2 numbers.** The injected truth rows carry lp = vt0 median (-7.67), while window candidates have median lp around -2.6 to -4.3. So the truth is artificially penalised, and on all probes "lp0" looks like a huge win (NP top1 0.037 -> 0.225). This is NOT real. R2's "truth reaches the top 50 only 24%" is biased low for the same reason.
+
+Unbiased subset: truths whose own vt0 copy, with its real lp, was kept (n 33: 25 NP + 8 EX).
+| variant | top1 | top8 | in50 | MRR |
+|---|---|---|---|---|
+| base (W_LP 0.25, rerank 40, weights x1) | **0.152** | 0.303 | 0.424 | 0.204 |
+| rerank 100/200/300 | 0.152 | 0.303 | 0.606 | 0.214 |
+| neural x2 / x4 | 0.121 / 0.091 | 0.273 | 0.424 | 0.187 / 0.176 |
+| neural only (300) | 0.061 | 0.242 | 0.727 | 0.141 |
+| W_LP 0 / 0.5 / 1 | 0.061 / 0.121 / 0.091 | 0.273 / 0.273 / 0.242 | | 0.131 / 0.187 / 0.144 |
+| FPNet only | 0.061 | 0.182 | 0.485 | 0.116 |
+Real truths have high lp (EX/vt1 truth lp percentile 0.95 in the window), so the route prior genuinely helps. The current VT config is the best tested on top1 and top8. A deeper rerank only moves ranks 9–50, which fill [3,8] never uses. No submission candidate comes out of this.
+Overall recall-study verdict:
+- R1 is valid: VT already reaches 88% of NP leave-outs, and EXT/two-step add about 3%.
+- R2/R3 rank levels are biased by the probe lp. On the unbiased subset, the VT knobs are already at their best.
+- Recall expansion and VT knob tuning are both closed.

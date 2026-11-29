@@ -1,0 +1,146 @@
+14:38 running
+14:39 running
+14:40 running
+14:41 running
+14:42 running
+14:43 running
+14:44 running
+14:45 running
+14:46 running
+14:47 running
+14:48 running
+14:49 running
+14:50 running
+14:51 running
+14:52 running
+14:53 running
+14:54 running
+14:55 running
+14:56 running
+14:57 running
+14:58 running
+14:59 running
+15:00 running
+15:01 running
+15:02 running
+15:03 running
+15:04 running
+15:05 running
+15:06 running
+15:07 running
+15:08 running
+15:09 running
+15:10 running
+15:11 running
+15:12 running
+15:13 running
+15:14 running
+15:15 running
+15:16 running
+15:17 running
+15:18 running
+15:19 running
+15:20 running
+15:21 running
+15:22 running
+15:23 running
+15:24 running
+15:25 running
+15:26 running
+15:27 running
+15:28 running
+15:29 running
+15:30 running
+15:31 running
+15:32 running
+15:33 running
+15:34 running
+15:35 running
+15:36 running
+15:37 running
+15:38 running
+15:39 running
+15:40 running
+15:41 running
+15:42 running
+15:43 running
+15:44 running
+15:45 running
+15:46 running
+15:47 running
+15:48 running
+15:49 running
+15:50 running
+15:51 running
+15:52 running
+15:53 running
+15:54 running
+15:55 running
+15:56 running
+15:57 running
+15:58 running
+15:59 running
+16:00 running
+16:01 running
+16:02 running
+16:03 running
+16:04 running
+16:05 running
+16:06 running
+16:07 running
+16:08 running
+16:09 running
+16:10 running
+16:11 running
+16:12 running
+16:13 running
+16:14 running
+16:15 running
+16:16 running
+16:17 running
+16:18 running
+16:19 running
+16:20 running
+16:21 running
+16:22 running
+16:23 running
+16:24 running
+16:25 running
+16:26 running
+16:27 running
+16:28 running
+16:29 running
+16:30 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+vt files ['vt_core.py', 'vt_runner.py', 'vt_kit_features.py', 'vt_kit_model.py'] EXT table written
+Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl
+Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl
+Installing collected packages: rdkit
+Installing collected packages: rdkit
+Successfully installed rdkit-2026.3.3
+Successfully installed rdkit-2026.3.3
+[r3      9s] code /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v3-models/code pool /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v2-pool vt /kaggle/input/datasets/ishankarnick/casmi26-vt0 scorers ['/kaggle/input/datasets/bgunshui/casmi26-scorer-v2-model/final_model.pt', '/kaggle/input/datasets/ishankarnick/casmi-scorer-x1full/final_model.pt', '/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/kit_staged/final_model.pt']
+[r3     10s] test columns ['molecule_id', 'spectrum_id', 'ms2_mzs', 'ms2_normalized_intensities', 'base_peak_intensity', 'adduct', 'ionization_mode', 'instrument_type', 'precursor_mz', 'collision_energy_orig', 'collision_energy_ev', 'collision_energy_orig_units'] train columns ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']
+[r3     80s] probe molecules {'NP': 788, 'EX': 529} spectra 1317
+[r3     83s] masked pool keys 250
+[r3     84s] vt0 route prior median (given to every extra row) -7.668
+[r3   6690s] run rc 0 ['  virtual tier 350/413 6033s', '  virtual tier 375/413 6230s', '  virtual tier 400/413 6426s', '  virtual tier 413/413 6570s', 'neural rerank 410/413 molecules, top-1 changed 200, 3 scorers, 30s on cpu', 'vt_runner done 413 failed 0 window median 2145 mean 3122 max 13195 6601s']
+[r3] {"elapsed_s": 6693, "groups": {"NP_vt1": {"n": 220, "in300": 0.615, "base": {"top1": 0.037, "top8": 0.115, "in50": 0.243, "mrr50": 0.0652}, "kn100": {"top1": 0.037, "top8": 0.11, "in50": 0.33, "mrr50": 0.0681}, "kn200": {"top1": 0.037, "top8": 0.106, "in50": 0.358, "mrr50": 0.0686}, "kn300": {"top1": 0.037, "top8": 0.106, "in50": 0.358, "mrr50": 0.0684}, "x2": {"top1": 0.037, "top8": 0.133, "in50": 0.243, "mrr50": 0.0708}, "x4": {"top1": 0.037, "top8": 0.147, "in50": 0.243, "mrr50": 0.0774}, "kn100x2": {"top1": 0.037, "top8": 0.138, "in50": 0.353, "mrr50": 0.0756}, "kn300x2": {"top1": 0.037, "top8": 0.124, "in50": 0.408, "mrr50": 0.0757}, "kn300x4": {"top1": 0.041, "top8": 0.188, "in50": 0.463, "mrr50": 0.0919}, "neural_only300": {"top1": 0.05, "top8": 0.216, "in50": 0.509, "mrr50": 0.1186}, "neural_only100": {"top1": 0.041, "top8": 0.206, "in50": 0.362, "mrr50": 0.1057}, "lp0": {"top1": 0.225, "top8": 0.404, "in50": 0.532, "mrr50": 0.2892}, "lp0.5": {"top1": 0.009, "top8": 0.046, "in50": 0.138, "mrr50": 0.0276}, "lp1": {"top1": 0.005, "top8": 0.032, "in50": 0.087, "mrr50": 0.0141}, "lp0_kn300x2": {"top1": 0.211, "top8": 0.367, "in50": 0.573, "mrr50": 0.2751}, "fz_only": {"top1": 0.252, "top8": 0.417, "in50": 0.532, "mrr50": 0.3169}}, "NP_all": {"n": 250, "in300": 0.653, "base": {"top1": 0.056, "top8": 0.177, "in50": 0.31, "mrr50": 0.1037}, "kn100": {"top1": 0.056, "top8": 0.177, "in50": 0.395, "mrr50": 0.1074}, "kn200": {"top1": 0.056, "top8": 0.173, "in50": 0.423, "mrr50": 0.1077}, "kn300": {"top1": 0.056, "top8": 0.169, "in50": 0.419, "mrr50": 0.1072}, "x2": {"top1": 0.065, "top8": 0.194, "in50": 0.31, "mrr50": 0.1141}, "x4": {"top1": 0.065, "top8": 0.21, "in50": 0.31, "mrr50": 0.1224}, "kn100x2": {"top1": 0.069, "top8": 0.202, "in50": 0.415, "mrr50": 0.1228}, "kn300x2": {"top1": 0.069, "top8": 0.19, "in50": 0.468, "mrr50": 0.1232}, "kn300x4": {"top1": 0.081, "top8": 0.258, "in50": 0.516, "mrr50": 0.1446}, "neural_only300": {"top1": 0.077, "top8": 0.274, "in50": 0.548, "mrr50": 0.1539}, "neural_only100": {"top1": 0.069, "top8": 0.274, "in50": 0.423, "mrr50": 0.1465}, "lp0": {"top1": 0.278, "top8": 0.46, "in50": 0.573, "mrr50": 0.345}, "lp0.5": {"top1": 0.016, "top8": 0.069, "in50": 0.185, "mrr50": 0.0389}, "lp1": {"top1": 0.008, "top8": 0.032, "in50": 0.105, "mrr50": 0.0176}, "lp0_kn300x2": {"top1": 0.274, "top8": 0.427, "in50": 0.613, "mrr50": 0.3363}, "fz_only": {"top1": 0.302, "top8": 0.468, "in50": 0.573, "mrr50": 0.3636}}, "EX_all": {"n": 163, "in300": 0.531, "base": {"top1": 0.136, "top8": 0.34, "in50": 0.444, "mrr50": 0.1963}, "kn100": {"top1": 0.142, "top8": 0.346, "in50": 0.444, "mrr50": 0.1974}, "kn200": {"top1": 0.142, "top8": 0.346, "in50": 0.438, "mrr50": 0.198}, "kn300": {"top1": 0.142, "top8": 0.34, "in50": 0.438, "mrr50": 0.1969}, "x2": {"top1": 0.16, "top8": 0.333, "in50": 0.444, "mrr50": 0.2156}, "x4": {"top1": 0.136, "top8": 0.352, "in50": 0.444, "mrr50": 0.2041}, "kn100x2": {"top1": 0.148, "top8": 0.333, "in50": 0.438, "mrr50": 0.2075}, "kn300x2": {"top1": 0.148, "top8": 0.333, "in50": 0.438, "mrr50": 0.2065}, "kn300x4": {"top1": 0.123, "top8": 0.327, "in50": 0.438, "mrr50": 0.1884}, "neural_only300": {"top1": 0.068, "top8": 0.198, "in50": 0.426, "mrr50": 0.1189}, "neural_only100": {"top1": 0.093, "top8": 0.302, "in50": 0.432, "mrr50": 0.1633}, "lp0": {"top1": 0.309, "top8": 0.42, "in50": 0.488, "mrr50": 0.3456}, "lp0.5": {"top1": 0.025, "top8": 0.111, "in50": 0.247, "mrr50": 0.0562}, "lp1": {"top1": 0.012, "top8": 0.019, "in50": 0.049, "mrr50": 0.0156}, "lp0_kn300x2": {"top1": 0.253, "top8": 0.42, "in50": 0.475, "mrr50": 0.3053}, "fz_only": {"top1": 0.309, "top8": 0.432, "in50": 0.488, "mrr50": 0.348}}}}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 74106 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 413022 bytes to __results__.html
+

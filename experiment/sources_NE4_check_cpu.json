@@ -1,0 +1,15 @@
+{
+ "datasetDataSources": [
+  "sanpier/casmi-spectrum-model-v1",
+  "bgunshui/casmi26-scorer-v2-model",
+  "ishankarnick/casmi-scorer-x1full",
+  "metric/rdkit-2026-3-3-wheel"
+ ],
+ "kernelDataSources": [
+  "popwenman/casmi26-scorer-train-v80"
+ ],
+ "competitionDataSources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "enableInternet": false
+}

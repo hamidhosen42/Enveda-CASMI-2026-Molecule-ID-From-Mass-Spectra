@@ -1,0 +1,104 @@
+{
+ "elapsed_s": 3623,
+ "pool": 710701,
+ "vt0_rows": 47702392,
+ "tier_t45_rows_est": 51130139,
+ "tier_ext_rows_est": 22618059,
+ "sets": {
+  "E180T": {
+   "n": 500,
+   "in_pool": 1.0,
+   "vt1": 0.05,
+   "ext1": 0.01,
+   "ext1_not_vt1": 0.006,
+   "two45_not1": 0.05,
+   "two_all_not1": 0.06,
+   "none": 0.884,
+   "timeouts": 14,
+   "med_w_pool": 71.0,
+   "med_w_vt": 2330.5,
+   "med_w_t45_est": 2309.7782500000003,
+   "med_w_ext_est": 177.67525,
+   "top_vt1_tf": {
+    "x_demethyl_c": 8,
+    "x_dechloro_c": 7,
+    "methoxy_arom": 3,
+    "decarboxyl": 2,
+    "methyl_O": 2,
+    "demethyl_N": 2,
+    "methyl_N": 1,
+    "demethoxy": 1
+   },
+   "top_ext1_tf": {
+    "e_methylester": 2,
+    "e_debromo_c": 1
+   }
+  },
+  "E180X": {
+   "n": 800,
+   "in_pool": 0.0,
+   "vt1": 0.059,
+   "ext1": 0.003,
+   "ext1_not_vt1": 0.003,
+   "two45_not1": 0.041,
+   "two_all_not1": 0.049,
+   "none": 0.89,
+   "timeouts": 23,
+   "med_w_pool": 103.0,
+   "med_w_vt": 3235.0,
+   "med_w_t45_est": 3020.4792500000003,
+   "med_w_ext_est": 177.67525,
+   "top_vt1_tf": {
+    "x_demethyl_c": 13,
+    "methyl_N": 8,
+    "x_dechloro_c": 7,
+    "demethyl_N": 7,
+    "demethoxy": 4,
+    "x_deamine_c": 2,
+    "demethyl_O": 2,
+    "methoxy_arom": 2
+   },
+   "top_ext1_tf": {
+    "e_bromo_c": 1,
+    "e_demethylester": 1
+   },
+   "outside_pool": {
+    "n": 800,
+    "vt1": 0.059,
+    "ext1_not_vt1": 0.003,
+    "two_all_not1": 0.049
+   }
+  },
+  "NP": {
+   "n": 251,
+   "in_pool": 1.0,
+   "vt1": 0.88,
+   "ext1": 0.478,
+   "ext1_not_vt1": 0.024,
+   "two45_not1": 0.008,
+   "two_all_not1": 0.008,
+   "none": 0.088,
+   "timeouts": 5,
+   "med_w_pool": 47.0,
+   "med_w_vt": 1889.0,
+   "med_w_t45_est": 1421.402,
+   "med_w_ext_est": 355.3505,
+   "top_vt1_tf": {
+    "hydroxyl_aliph": 89,
+    "dehydroxyl_aliph": 73,
+    "hexose_O": 71,
+    "hydroxyl_arom": 68,
+    "acetyl_O": 64,
+    "dehydroxyl_arom": 49,
+    "demethyl_O": 48,
+    "dehydrogenate": 43
+   },
+   "top_ext1_tf": {
+    "e_bromo_c": 2,
+    "e_methylester": 2,
+    "e_deepoxide": 1,
+    "e_n_oxide": 1
+   }
+  }
+ }
+}

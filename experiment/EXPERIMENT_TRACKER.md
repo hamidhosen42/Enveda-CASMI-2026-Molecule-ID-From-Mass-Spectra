@@ -169,3 +169,18 @@ Overall recall-study verdict:
 - R1 is valid: VT already reaches 88% of NP leave-outs, and EXT/two-step add about 3%.
 - R2/R3 rank levels are biased by the probe lp. On the unbiased subset, the VT knobs are already at their best.
 - Recall expansion and VT knob tuning are both closed.
+
+## K1V-P2 / E01 GPU attempts (2026-11-29): all cancelled, nothing submitted
+- try1: K1V-P2 v1 ran 11:32–~13:12 UTC, then was cancelled. E01 v2 was cancelled right after its 13:12 push.
+- try2: K1V-P2 v2 and E01 v3 were pushed at 14:48–14:50 after the pod-* kernels finished. Both sat queued and were cancelled at ~15:18.
+- try3: K1V-P2 v3 (15:19) and E01 v4 (15:24) were again queued and then cancelled before 16:05.
+- Most likely cause: the hosen42 weekly GPU quota is exhausted. This is unconfirmed, because the API does not show quota.
+- No submission was used. Retry after the quota resets.
+
+## K1V-P2 and E01 results (2026-11-30)
+After several cancelled attempts, K1V-P2 v5 started running at 20:21 UTC on 11-29; E01 v5 was pushed at 20:22.
+| Experiment | Change | Public LB |
+|---|---|---|
+| K1V-P2 (ref 59121346) | K1V + VT pmin 2 (VT never takes rank 1) | 0.511 (flat, ties best) |
+| E01 (ref 59122649) | K1V + VT neural adduct-balanced spectrum aggregation | 0.509 (hurts) |
+Read: P2 ties the best. So letting VT take rank 1 neither helps nor hurts on the public set. E01's aggregation change costs about 0.002.

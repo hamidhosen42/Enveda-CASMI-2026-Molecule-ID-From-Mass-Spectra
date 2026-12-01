@@ -184,3 +184,31 @@ After several cancelled attempts, K1V-P2 v5 started running at 20:21 UTC on 11-2
 | K1V-P2 (ref 59121346) | K1V + VT pmin 2 (VT never takes rank 1) | 0.511 (flat, ties best) |
 | E01 (ref 59122649) | K1V + VT neural adduct-balanced spectrum aggregation | 0.509 (hurts) |
 Read: P2 ties the best. So letting VT take rank 1 neither helps nor hurts on the public set. E01's aggregation change costs about 0.002.
+
+## Public 0.512 notebooks (2026-11-30)
+Three notebooks score 0.512:
+- mizeroluckygall/casmi26-parent-spectrum-evidence-layer-by-layer
+- dennis6886/casmi26-0-468-balanced-acquisition-evidence
+- mathleteutd/casmi26-virtual-nps-neighbour-analogues
+
+All three are alexchilton "board77" 0.511 (lineage B) with only ~6 lines changed in the VT cell:
+1. **v80 scorer at 0.15** added to VT NEURAL.
+2. **PS "parent-spectrum evidence"**, from the new dataset `ishankarnick/casmi26-vtpid` (vt_pid.npy = the parent pool pid of each tier row). How it works:
+   - It applies to VT rows whose pool parent has train library spectra, matched by inchikey14 and adduct ([M+H]+ / [M-H]-).
+   - For those rows it computes the greedy modified cosine between the query consensus spectrum and the parent consensus spectrum.
+   - The shift is the precursor difference, tolerance 0.02. A minimum of 4 matched peaks is required.
+   - The result times w 1.0 is added to the VT score s before the K=50 cut.
+   - Config: `'PS': {'w': 1.0, 'minm': 4, 'gate': False}`.
+
+Variants that make no difference: dennis's c1 1.68, and mathleteutd's extra neighbour-analogue candidates at rank 3. Both stay at 0.512.
+
++0.001 is about one molecule, so it is noise-level. It is still a genuinely new evidence source (analogue spectra) aimed at the VT ranking bottleneck.
+
+## 2026-12-01 — PS (parent-spectrum evidence) port: 4 submissions (user-approved "ajke total 4 ta")
+| run | change vs K1V (0.511) | ref | public |
+|---|---|---|---|
+| K1V-PS (casmi26-k1vps-u509 v1) | + mizero 0.512 VT cell: PS w1.0, gate False, v80 0.15 | 59168525 | **0.511** |
+| K1VPS-G (casmi26-k1vpsg-u509 v1) | PS w1.0, gate True | 59168801 | 0.510 |
+| K1VPS-W2 (casmi26-k1vpsw2-u509 v1) | PS w2.0 | 59169050 | 0.509 |
+| P512 (casmi26-p512-copy v1) | exact copy of public 0.512 (mizeroluckygall), outputs stripped | 59169939 | **0.512** (new team best) |
+Takeaways: PS on our K1V base = flat (0.511); gate on hurts (-0.001); w 2.0 hurts (-0.002). Exact copy of public 0.512 reproduces 0.512 -> its +0.001 comes from the board77 base + v80 + PS combo, not PS alone on K1V. Team best now 0.512 = hosen42/casmi26-p512-copy v1.

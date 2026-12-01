@@ -20,5 +20,5 @@ for i in range(60):
     if not r.get("error"):
         print(time.strftime('%H:%M'), "PUSHED", r.get("url"), "version", r.get("versionNumber"), flush=True); break
     print(time.strftime('%H:%M'), "waiting:", r["error"][:120], flush=True)
-    if "quota" in r["error"].lower(): break
+    if "quota" in r["error"].lower() or "megabyte" in r["error"].lower(): break
     time.sleep(600)

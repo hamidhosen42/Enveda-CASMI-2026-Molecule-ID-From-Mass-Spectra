@@ -212,3 +212,14 @@ Variants that make no difference: dennis's c1 1.68, and mathleteutd's extra neig
 | K1VPS-W2 (casmi26-k1vpsw2-u509 v1) | PS w2.0 | 59169050 | 0.509 |
 | P512 (casmi26-p512-copy v1) | exact copy of public 0.512 (mizeroluckygall), outputs stripped | 59169939 | **0.512** (new team best) |
 Takeaways: PS on our K1V base = flat (0.511); gate on hurts (-0.001); w 2.0 hurts (-0.002). Exact copy of public 0.512 reproduces 0.512 -> its +0.001 comes from the board77 base + v80 + PS combo, not PS alone on K1V. Team best now 0.512 = hosen42/casmi26-p512-copy v1.
+
+## 2026-12-01 — 0.513–0.515 public audit + P515 runs (user approved 3 submissions today)
+Code audit (cell SHA): ozertuu 0.513 = dfenglei p514 0.514 = kozykappa 0.514 (identical code) -> 0.001 = noise.
+exp355 (0.514) = our K1V (0.511) + NPF cell (ranks 2-25 only) + ICE/GL cell (wheel install failed in commit, 0 reorders; hardened h1n1 version: 11 reorders, 0 rank-1 swaps, same score). VT cell/files byte-identical to K1V. => +0.003 most likely from NPF (we never had NPF on K1V).
+exp356 (0.514) = exp355 + NPX 0.38 + NLC (rank1 off). dennis 0.515 = exp356 + 'corroborated_challenger' documentation overlay (PubChem/LOTUS, scale 1.35) -> +0.001.
+| run | change | slug | public |
+|---|---|---|---|
+| P515 | exact copy of dennis 0.515 (outputs stripped) | casmi26-p515-copy | pending |
+| P515-NPF50 | NPF lambda 0.35 -> 0.50 | casmi26-p515-npf050 | pending |
+| P515-OV2 | doc overlay scale 1.35 -> 2.0 | casmi26-p515-ov2 | pending |
+Gates: OURS BUNDLE READY, neural rerank 3 scorers, merge failures 0, VT kmax 1, [npf] gate_ok true, overlay corroborated_challenger. Builder: work/tools/build_p515.py.

@@ -1,0 +1,83 @@
+{
+  "all_passed": true,
+  "summary": {
+    "rows": 67083,
+    "queries": 426,
+    "positive_queries": 220,
+    "positive_query_recall": 0.5164,
+    "mean_candidates_per_query": 157.47,
+    "fold_row_counts": {
+      "0": 12762,
+      "1": 17908,
+      "2": 8718,
+      "3": 13959,
+      "4": 13736
+    },
+    "fold_query_counts": {
+      "0": 89,
+      "1": 95,
+      "2": 82,
+      "3": 83,
+      "4": 77
+    }
+  },
+  "checks": {
+    "schema": {
+      "passed": true,
+      "missing_columns": [],
+      "extra_columns": [],
+      "row_count": 67083,
+      "column_count": 27
+    },
+    "duplicates": {
+      "passed": true,
+      "duplicate_query_candidate_pairs": 0
+    },
+    "missing_and_finite": {
+      "passed": true,
+      "all_null_counts": {},
+      "critical_null_counts": {},
+      "non_finite_counts": {}
+    },
+    "label_integrity": {
+      "passed": true,
+      "unique_labels": [
+        0,
+        1
+      ],
+      "matches_metric_key_equality": true,
+      "max_positives_per_query": 1
+    },
+    "fold_metric_key_disjoint": {
+      "passed": true,
+      "metric_keys_in_multiple_folds": 0,
+      "folds_present": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "competition_fold_alignment": {
+      "passed": true,
+      "overlapping_query_metric_keys": 424,
+      "fold_mismatches": 0
+    },
+    "neighbor_leakage": {
+      "passed": true,
+      "strict_cv_enabled": true,
+      "self_metric_key_neighbor_leaks": 0,
+      "same_fold_neighbor_leaks": 0
+    },
+    "license_compliance": {
+      "passed": true,
+      "row_counts_by_license": {
+        "CC BY 4.0": 64621,
+        "dl-de/by-2-0": 1701,
+        "CC0 1.0": 761
+      },
+      "disallowed_licenses_found": []
+    }
+  }
+}

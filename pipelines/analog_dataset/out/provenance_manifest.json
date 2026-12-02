@@ -1,0 +1,59 @@
+{
+  "generated_utc": "2026-12-02T17:27:17.652649+00:00",
+  "pipeline_version": "clean-room-v1",
+  "cli_args": {
+    "source": "massbank",
+    "max_queries": 800,
+    "seed": 42,
+    "strict_cv": true,
+    "out_dir": "/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/pipelines/analog_dataset/out"
+  },
+  "source_summary": {
+    "source": "massbank_open_spectra",
+    "path": "external/libs/massbank_open_spectra.parquet",
+    "raw_rows": 96949,
+    "rows_after_license_filter": 76037,
+    "rows_after_adduct_and_test_exclusion": 70627,
+    "indexed_spectra": 56877,
+    "unique_metric_keys": 6053,
+    "overlap_with_competition_folds": 6007,
+    "allowed_licenses": [
+      "CC0 1.0",
+      "CC BY 4.0",
+      "dl-de/by-2-0"
+    ],
+    "license_counts_by_structure": {
+      "CC BY 4.0": 5281,
+      "dl-de/by-2-0": 566,
+      "CC0 1.0": 206
+    }
+  },
+  "generation_stats": {
+    "processed": 800,
+    "no_neighbors": 255,
+    "no_candidates": 119,
+    "with_candidates": 426,
+    "with_positive": 220
+  },
+  "output_rows": 67083,
+  "output_queries": 426,
+  "positive_queries": 220,
+  "positive_recall": 0.5164319248826291,
+  "fold_query_counts": {
+    "0": 89,
+    "1": 95,
+    "2": 82,
+    "3": 83,
+    "4": 77
+  },
+  "provenance_and_compliance": {
+    "clean_room_implementation": true,
+    "kaggle_reference_audited": "foysalemonshanto/casmi26-analog-src",
+    "kaggle_reference_status": "isPrivate=true (403 Forbidden unauthenticated); NOT copied or redistributed.",
+    "test_parquet_used_for_labels": false,
+    "enveda_180_excluded": true,
+    "strict_cv_fold_isolation": true,
+    "competition_folds_source": "work/validation/out/structures.parquet (tautomer-canonical metric_key)"
+  },
+  "elapsed_seconds": 486.22
+}

@@ -1,0 +1,22 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+library: 1,385,823 non-enveda180 spectra -> 1,193,707 kept, 90,298 structures (metric key) 1633s
+library: 1,385,823 non-enveda180 spectra -> 1,193,707 kept, 90,298 structures (metric key) 1633s
+REPORT {"rows": 14523, "queries": 280, "dup_qid_cand": 0, "missing": {}, "labels_per_query_max": 1, "query_is_neighbour": 0, "query_key_in_2_folds": 0, "prevalence": 0.004888797080493011, "stats": {"ok": 280, "no_candidate": 64, "no_neighbour": 56}, "recall_ok_queries": 0.25357142857142856, "positives": 71, "mrr_oof": 0.5243428478839163, "mrr_nb_cos": 0.348824118846102, "mrr_frag": 0.2978123911810981, "hours": 0.6210811211665471}
+REPORT {"rows": 14523, "queries": 280, "dup_qid_cand": 0, "missing": {}, "labels_per_query_max": 1, "query_is_neighbour": 0, "query_key_in_2_folds": 0, "prevalence": 0.004888797080493011, "stats": {"ok": 280, "no_candidate": 64, "no_neighbour": 56}, "recall_ok_queries": 0.25357142857142856, "positives": 71, "mrr_oof": 0.5243428478839163, "mrr_nb_cos": 0.348824118846102, "mrr_frag": 0.2978123911810981, "hours": 0.6210811211665471}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 26918 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 338212 bytes to __results__.html

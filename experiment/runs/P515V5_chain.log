@@ -1,0 +1,7 @@
+12-02 05:47 P515V5_GPU pushed v1 (attempt 1)
+12-02 05:49 status running
+12-02 13:08 done
+12-02 12:01 run complete 
+12-02 12:01 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+12-02 12:02 submit response: {"message":"","ref":59239523}
+12-02 19:08 SCORE complete 0.515 

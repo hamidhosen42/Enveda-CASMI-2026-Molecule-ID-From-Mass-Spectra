@@ -219,7 +219,10 @@ exp355 (0.514) = our K1V (0.511) + NPF cell (ranks 2-25 only) + ICE/GL cell (whe
 exp356 (0.514) = exp355 + NPX 0.38 + NLC (rank1 off). dennis 0.515 = exp356 + 'corroborated_challenger' documentation overlay (PubChem/LOTUS, scale 1.35) -> +0.001.
 | run | change | slug | public |
 |---|---|---|---|
-| P515 | exact copy of dennis 0.515 (outputs stripped) | casmi26-p515-copy | pending |
-| P515-NPF50 | NPF lambda 0.35 -> 0.50 | casmi26-p515-npf050 | pending |
-| P515-OV2 | doc overlay scale 1.35 -> 2.0 | casmi26-p515-ov2 | pending |
+| P515 | exact copy of dennis 0.515 | casmi26-p515-copy | NOT submitted (user already submitted the dennis copy 14:44 UTC) |
+| P515-NPF50 | NPF lambda 0.35 -> 0.50 | casmi26-p515-npf050 | ref 59215865 | **0.496** |
+| P515-OV2 | doc overlay scale 1.35 -> 2.0 | casmi26-p515-ov2 | ref 59216281 | **0.492** |
 Gates: OURS BUNDLE READY, neural rerank 3 scorers, merge failures 0, VT kmax 1, [npf] gate_ok true, overlay corroborated_challenger. Builder: work/tools/build_p515.py.
+RESULT 12-02: user-submitted exact copy of dennis notebook (current version v7, 'corroborated_challenger' overlay) = 0.497 (NOT 0.515). NPF50 0.496, OV2 0.492.
+dennis kernel has 7 versions (12-01 02:37-04:18 UTC): v2/v3 no overlay; v4 'documentation', v5 'formula_consensus', v6 'source_agreement' (rank-1 locked) + NPX 0.38, v7 'corroborated_challenger' (can swap rank 1). bestPublicScore 0.515 belongs to one of v2-v6, not v7 (our copy of v7 = 0.497). Overlay on top of exp356 (0.514) costs ~-0.017; bigger scale (OV2) worse -> documentation overlay HURTS. Lesson: ListKernels scriptVersionId = latest version, not the best-scoring one -> always verify which version scored. Sources: external/public_nb_0512_0515/dennis_versions/v1-v7.ipynb.
+| P515V5 | exact copy of dennis VERSION 5 (formula_consensus, NPX 0.35) — the real 0.515 version (v6 = 0.507 per Kaggle page) | casmi26-p515-v5 | ref 59239523 | **0.515** (new team best) |

@@ -1,0 +1,21 @@
+{
+ "rows": 325649,
+ "queries": 6038,
+ "dup_qid_cand": 0,
+ "missing": {},
+ "labels_per_query_max": 1,
+ "query_is_neighbour": 0,
+ "query_key_in_2_folds": 0,
+ "prevalence": 0.0052019198584979534,
+ "stats": {
+  "ok": 6038,
+  "no_candidate": 2381,
+  "no_neighbour": 1090
+ },
+ "recall_ok_queries": 0.2805564756541901,
+ "positives": 1694,
+ "mrr_oof": 0.5685634409310568,
+ "mrr_nb_cos": 0.3783704029858562,
+ "mrr_frag": 0.3145099519793623,
+ "hours": 9.01887115067906
+}

@@ -13,8 +13,12 @@ try:
     import rdkit
     print("RDKit already installed:", rdkit.__version__, flush=True)
 except ImportError:
-    whls = sorted(glob.glob("/kaggle/input/**/rdkit*.whl", recursive=True))
-    assert whls, "rdkit wheel not found in /kaggle/input"
+    tag = f"cp{sys.version_info.major}{sys.version_info.minor}"
+    whls = sorted(glob.glob(f"/kaggle/input/**/rdkit*{tag}*.whl", recursive=True))
+    if not whls:
+        whls = sorted(glob.glob("/kaggle/input/**/rdkit*.whl", recursive=True))
+    assert whls, f"rdkit wheel for {tag} not found in /kaggle/input"
+    print("Installing RDKit wheel:", whls[0], flush=True)
     subprocess.run([sys.executable, "-m", "pip", "install", "--no-index", "--no-deps", whls[0]], check=True)
     import rdkit
     print("Installed RDKit:", rdkit.__version__, flush=True)
@@ -50,7 +54,12 @@ cmd_build = [
     "--out-dir", OUT_DIR,
 ]
 print("Running:", " ".join(cmd_build), flush=True)
-subprocess.run(cmd_build, check=True)
+res = subprocess.run(cmd_build, text=True, capture_output=True)
+print(res.stdout, flush=True)
+if res.stderr:
+    print(res.stderr, file=sys.stderr, flush=True)
+if res.returncode != 0:
+    raise RuntimeError(f"build_dataset.py failed (rc={res.returncode}): {res.stderr[-1000:]}")
 
 # 5. Run full dataset validation (schema, duplicates, missing/finite, split leakage, license)
 cmd_val = [
@@ -58,7 +67,12 @@ cmd_val = [
     "--out-dir", OUT_DIR,
 ]
 print("Running:", " ".join(cmd_val), flush=True)
-subprocess.run(cmd_val, check=True)
+res2 = subprocess.run(cmd_val, text=True, capture_output=True)
+print(res2.stdout, flush=True)
+if res2.stderr:
+    print(res2.stderr, file=sys.stderr, flush=True)
+if res2.returncode != 0:
+    raise RuntimeError(f"validate_dataset.py failed (rc={res2.returncode}): {res2.stderr[-1000:]}")
 """
 
 

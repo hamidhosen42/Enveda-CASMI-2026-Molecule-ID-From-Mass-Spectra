@@ -200,8 +200,12 @@ def build_library_from_train(
     test_spec_ids: set[str],
     skip_libs: tuple[str, ...] = ("enveda-180",),
 ) -> SpectralLibrary:
-    cols = ["spectrum_id", "ingest_lib", "inchikey14", "normalized_smiles", "adduct", "precursor_mz", "ms2_mzs", "ms2_normalized_intensities"]
     pf = pq.ParquetFile(parquet_path)
+    avail_cols = set(pf.schema_arrow.names)
+    has_spec_id = "spectrum_id" in avail_cols
+    cols = ["ingest_lib", "inchikey14", "normalized_smiles", "adduct", "precursor_mz", "ms2_mzs", "ms2_normalized_intensities"]
+    if has_spec_id:
+        cols.insert(0, "spectrum_id")
     mk_to_sidx: dict[str, int] = {}
     smi_cache: dict[str, tuple[str, str, float, int] | None] = {}
     struct_rows: list[dict] = []
@@ -220,7 +224,8 @@ def build_library_from_train(
         raw_rows += len(df)
         df = df[~df["ingest_lib"].isin(skip_libs)]
         df = df[df["adduct"].isin(ch.ADDUCT_MASS_SHIFT)]
-        df = df[~df["spectrum_id"].astype(str).isin(test_spec_ids)]
+        if has_spec_id and test_spec_ids:
+            df = df[~df["spectrum_id"].astype(str).isin(test_spec_ids)]
         for r in df.itertuples(index=False):
             if r.normalized_smiles not in smi_cache:
                 ik14, mk, mass, ha = ch.canonical_keys(r.normalized_smiles)
@@ -257,7 +262,7 @@ def build_library_from_train(
             mz_chunks.append(mzs)
             it_chunks.append(its)
             offsets.append(offsets[-1] + len(mzs))
-            spec_ids.append(str(r.spectrum_id))
+            spec_ids.append(str(r.spectrum_id) if has_spec_id else f"row_{len(spec_ids)}")
 
     structs_df = pd.DataFrame(struct_rows)
     prec_arr = np.asarray(prec_list, dtype=np.float64)

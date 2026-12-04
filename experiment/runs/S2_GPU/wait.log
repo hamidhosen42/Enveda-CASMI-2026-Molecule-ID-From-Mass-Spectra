@@ -41,3 +41,70 @@
 11:43 running
 11:44 running
 11:45 complete
+, "wall_s": 35.8}, "fp_molecules": 388, "duplicate_structures": 1, "duplicate_claimants": 388, "with_references": 0, "decided": 0, "demoted": 0, "sunk": 0, "rounds": 1, "demoted_ids": [], "sunk_ids": [], "decided_fp": 1, "demoted_fp": 0, "demoted_fp_
+npx_audit.json {"version": "1.0.0", "status": "applied", "lam": 0.35, "rank1": true, "train": 50000, "auc_holdout": 0.9999, "np_examples": 250, "np_examples_median_p": 1.0, "np_examples_share_p_gt_0_5": 0.924, "engine": "lightgbm", "train_s": 76.5, "gate_ok": true, "table_keys": 483105, "molecules": 400, "changed_lists": 9, "top1_changed": 1, "scored": 301, "unscored": 0, "elapsed_s": 77.8}
+e180x_audit.json {"version": "1.0.1", "status": "applied", "use_tier_b": true, "e180": 182941, "other": 95157, "natural": 483364, "tier_a": 182895, "tier_b": 66525, "tables": ["pool_meta", "natural_products"], "sets_s": 1.5, "lead_a": 10, "top5_a": 12, "top5_b": 2, "flagged_a": 87, "flagged_b": 11, "unkeyed": 0, "molecules": 400, "changed_lists": 12, "top1_changed": 10, "elapsed_s": 1.8}
+Primary MRR@25: 0.6594 | Uncond blend: 0.6717 (248/219) | Gated(0.2): 0.6740 (126/75)
+[analog] library 1,222,450 spectra / 94,550 structures in 65s
+[analog] ['fpnet logits 400 molecules on cuda']
+[analog] ['fpnet logits 250 molecules on cuda']
+[analog] panel logit check: n=234 corr ab=1.0000 f0=1.0000 scale ab=inf
+[analog] dumped candidates for 290 molecules in 388s {'no_cands': 110}
+[vt] scorers [['/kaggle/input/datasets/bgunshui/casmi26-scorer-v2-model/final_model.pt', 0.125], ['/kaggle/input/datasets/ishankarnick/casmi-scorer-x1full/final_model.pt', 0.375], ['/kaggle/working/ours_bundle/final_model.pt', 0.15]]
+[vt] prior /kaggle/input/datasets/ishankarnick/casmi26-vtlp/vt_lp_e1.npy
+[vt] parent spectra {'w': 1.0, 'minm': 4, 'gate': False, 'pid': '/kaggle/input/datasets/ishankarnick/casmi26-vtpid/vt_pid.npy', 'train': '/kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra/train.parquet'}
+[vt] session 0.67 h, overlay budget 6000 s
+[vt] logits for 12 molecules 9s on cpu
+[vt] parent spectra: 12/12 molecules with a query spectrum, 8319 parents in the windows, 6068 with a library spectrum, 7735 consensus spectra, w 1.0, 36s
+[vt]   virtual tier 12/12 107s
+[vt] parent-spectrum evidence non-zero for 12/12 molecules, on the first candidate for 11
+[vt] neural rerank 12/12 molecules, top-1 changed 5, 3 scorers, 1s on cpu
+[vt] vt_runner done 12 failed 0 window median 2786 mean 2961 max 7040 108s
+[vt] stratum notrestpos: 130 of 400 molecules
+VT OVERLAY {'mode': 'score', 'c': 1.0, 'c1': 1.5, 'pmin': 1, 'kmax': 1, 'strat': 'notrestpos', 'fill': [3, 8], 'cmp1': True} molecules 12/400 merge failures 0 changed 12 | window median 2786 max 7040 | first insert at rank 1: 3, 2-5: 9, 6+: 0, none: 0 | 112s
+[agree] {'no_overlap': 4, 'seconds': 0}
+{'method': 'formula_consensus', 'rows': 400, 'changed_lists': 10, 'changed_leaders': 1, 'matched_structures': 83, 'unique_structures': 301, 'neutral_mass_rows': 400}
+[an2] commit dry run ok: {"eligible": 52, "chosen": 26, "inserted": 26, "moved": 0, "already_top": 0, "no_smiles": 0, "error": 0, "changed": 26, "seconds": 0.0} | submission.csv untouched
+[ice     0.1s] stubbed (absent) modules: ['pygmtools']
+[ice    12.9s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache
+[ice    13.3s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True)
+/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))
+[ice    30.9s] chunk: 11 mols 543 jobs 13.3s (11/11 covered mols scored)
+[ice    30.9s] status ok {'n_mols': 12, 'n_mols_covered': 11, 'n_mols_scored': 11, 'n_cands': 293, 'n_scored': 271}
+
+{'status': 'ok', 'n_mols': 12, 'n_mols_covered': 11, 'n_mols_scored': 11, 'n_cands': 293, 'n_scored': 271, 'seconds': 30.89, 'pred_per_s': 41.9, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 3.1}
+[gl     0.1s] site ready (marker matches): /kaggle/working/ice_site
+[gl     0.1s] stubbed (absent) modules: ['pygmtools']
+[gl    13.5s] GLACIER loaded: 15,108,154 params 
+[gl    13.5s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True, threads 2)
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+[gl    24.2s] chunk: 11 mols 543 jobs 7.0s (11/11 covered mols scored)
+[gl    24.2s] status ok {'n_mols': 12, 'n_mols_covered': 11, 'n_mols_scored': 11, 'n_cands': 293, 'n_scored': 271}
+
+{'status': 'ok', 'n_mols': 12, 'n_mols_covered': 11, 'n_mols_scored': 11, 'n_cands': 293, 'n_scored': 271, 'seconds': 24.21, 'pred_per_s': 81.65, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 0.33}
+ICE+GL finished in 60.4s (ice=12, gl=12)
+ICE+GL rerank_multi complete: reranked=11/400, R1_isomer_swaps=0
+[icegl2] commit dry run ok: {"policy": "AS355", "status": "written", "selftest": "ok", "molecules": 12, "site": true, "ice": {"budget": 1500, "meta": {"status": "ok", "n_mols": 12, "n_mols_covered": 11, "n_mols_scored": 11, "n_scored": 271, "seconds": 30.89}}, "gl": {"budget": 1500, "meta": {"status": "ok", "n_mols": 12, "n_mols_covered": 11, "n_mols_scored": 11, "n_scored": 271, "seconds": 24.21}}, "reranked": 11, "r1_isomer_swaps": 0, "ice_mols": 11, "gl_mols": 11, "seconds": 60.4}
+{"tag": "1203-casmi0520-calibrated_swap", "source_script": 377264739, "source_receipt": 59262698, "evidence_sha256": "e3b4ffe4b4f05c9b815807f09bf931329ec9df5e955b078afb543e342b06f897", "policy_sha256": "631ee840c26415fc5021b77f626323bfde0b0202378a3e435fc72544642ccbf4", "policy": "calibrated_swap", "parameters": [[0.0, 0.0, 0.6940961689637336, 0.3364113752630982, 0.40751334763681574, 0.05039358060992749], 12, 0.18], "rows": 400, "base_sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6", "output_sha256": "4047bb9d036afe5dca6bb464e7ebb271319da1df9a8a7fe374d0cff1ddc7b563", "snapshot_rows": [400, 400, 400, 400], "forward_rows": [12, 12], "rows_changed": 12, "top1_text_changed": 0, "top1_identity_changed": 0}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 3741400 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 1949413 bytes to __results__.html
+

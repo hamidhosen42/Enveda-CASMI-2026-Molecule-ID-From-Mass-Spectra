@@ -1,0 +1,36 @@
+{
+  "tag": "1203-casmi0520-calibrated_swap",
+  "source_script": 377264739,
+  "source_receipt": 59262698,
+  "evidence_sha256": "e3b4ffe4b4f05c9b815807f09bf931329ec9df5e955b078afb543e342b06f897",
+  "policy_sha256": "631ee840c26415fc5021b77f626323bfde0b0202378a3e435fc72544642ccbf4",
+  "policy": "calibrated_swap",
+  "parameters": [
+    [
+      0.0,
+      0.0,
+      0.6940961689637336,
+      0.3364113752630982,
+      0.40751334763681574,
+      0.05039358060992749
+    ],
+    12,
+    0.18
+  ],
+  "rows": 400,
+  "base_sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+  "output_sha256": "4047bb9d036afe5dca6bb464e7ebb271319da1df9a8a7fe374d0cff1ddc7b563",
+  "snapshot_rows": [
+    400,
+    400,
+    400,
+    400
+  ],
+  "forward_rows": [
+    12,
+    12
+  ],
+  "rows_changed": 12,
+  "top1_text_changed": 0,
+  "top1_identity_changed": 0
+}

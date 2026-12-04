@@ -1,0 +1,60 @@
+11:07 running
+11:08 running
+11:09 running
+11:10 running
+11:11 running
+11:12 running
+11:13 running
+11:14 running
+11:15 running
+11:16 running
+11:17 running
+11:18 running
+11:19 running
+11:20 running
+11:21 running
+11:22 complete
+and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+installing ['/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl
+Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl
+Installing collected packages: rdkit
+Installing collected packages: rdkit
+Successfully installed rdkit-2026.3.3
+Successfully installed rdkit-2026.3.3
+COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra files ['analog_core.py', 'analog_fpnet.py', 'analog_gen.py', 'analog_ranker3.txt', 'frag_rescore.py']
+[r4    2.4m] library 1,222,450 spectra / 94,550 structures
+[r4    2.4m] library 1,222,450 spectra / 94,550 structures
+[r4    2.5m] train columns used ['ingest_lib', 'inchikey14', 'adduct', 'ionization_mode', 'precursor_mz', 'collision_energy_ev', 'ms2_mzs', 'ms2_normalized_intensities', 'base_peak_intensity']
+[r4    2.5m] train columns used ['ingest_lib', 'inchikey14', 'adduct', 'ionization_mode', 'precursor_mz', 'collision_energy_ev', 'ms2_mzs', 'ms2_normalized_intensities', 'base_peak_intensity']
+[r4    2.8m] queries with spectra: 560 (hold 299)
+[r4    2.8m] queries with spectra: 560 (hold 299)
+[r4    3.7m] fpnet: ['fpnet logits 560 molecules on cuda']
+[r4    3.7m] fpnet: ['fpnet logits 560 molecules on cuda']
+[r4    8.5m] 250 {'no_neighbour': 28, 'ok': 192, 'no_candidate': 30}
+[r4    8.5m] 250 {'no_neighbour': 28, 'ok': 192, 'no_candidate': 30}
+[r4   12.2m] 500 {'no_neighbour': 48, 'ok': 413, 'no_candidate': 39}
+[r4   12.2m] 500 {'no_neighbour': 48, 'ok': 413, 'no_candidate': 39}
+[r4   13.6m] dataset {'rows': 90514, 'queries': 465, 'dup_qid_cand': 0, 'recall_ok': 0.5526881720430108, 'recall_ok_np': 0.7021276595744681}
+[r4   13.6m] dataset {'rows': 90514, 'queries': 465, 'dup_qid_cand': 0, 'recall_ok': 0.5526881720430108, 'recall_ok_np': 0.7021276595744681}
+[r4   14.1m] REPORT {"n_hold_queries": 300, "n_np_queries": 265, "stats": {"no_neighbour": 54, "ok": 465, "no_candidate": 41}, "rows": 90514, "queries": 465, "dup_qid_cand": 0, "labels_per_query_max": 1, "qkey_in_2_folds": 0, "hold_np_overlap": 0, "fp_missing_share": 0.00017676823474821574, "recall_ok": 0.5526881720430108, "recall_ok_np": 0.7021276595744681, "hold_oof": {"ar3": [0.6447341859700116, 0.532608695652174], "r4_all": [0.6534462163882518, 0.5543478260869565], "r4_noab": [0.655143777008986, 0.5543478260869565], "b_sc": [0.39595960842496675, 0.2826086956521739], "n_queries": 92, "r4_all_minus_ar3": [0.008712030418240115, -0.04458998331082671, 0.06294153825229268], "r4_noab_minus_ar3": [0.010409591038974387, -0.0393740458680428, 0.06004005216316373]}, "np_holdout": {"ar3": [0.7596817156249505, 0.6727272727272727], "r4_all": [0.6697337162062522, 0.5575757575757576], "r4_noab": [0.6866580554471248, 0.5757575757575758], "b_sc": [0.3613456173525838, 0.23636363636363636], "n_queries": 165, "r4_all_minus_ar3": [-0.08994799941869816, -0.13012785336418972, -0.04886921510603663], "r4_noab_minus_ar3": [-0.07302366017782565, -0.11278468249086232, -0.03301597841744076]}, "hold_oof_direct_lt_0.8": {"ar3": [0.6832022032552089, 0.5652173913043478], "r4_all": [0.7048342157227829, 0.6231884057971014], "r4_noab": [0.7024337090383015, 0.6086956521739131], "b_sc": [0.41292109375091923, 0.2898550724637681], "n_queries": 69, "r4_all_minus_ar3": [0.021632012467573934, -0.04384112138869121, 0.08344275923478381], "r4_noab_minus_ar3": [0.019231505783092642, -0.046306428784972806, 0.07708818624761343]}, "np_direct_lt_0.8": {"ar3": [0.8319680247344662, 0.7872340425531915], "r4_all": [0.7724366567612844, 0.6914893617021277], "r4_noab": [0.795936852386146, 0.7127659574468085], "b_sc": [0.46391160716002516, 0.32978723404255317], "n_queries": 94, "r4_all_minus_ar3": [-0.059531367973181794, -0.10454796785793377, -0.013456365122713643], "r4_noab_minus_ar3": [-0.03603117234832037, -0.07597987396303546, 0.005780773842770649]}, "final_model": "r4_noab", "final_features": ["n_nb", "max_sc", "sum_sc", "min_rank", "max_nm", "min_steps", "n_alt", "frag", "frag_rank", "frag_gap", "n_cands", "path_code", "q_best_sc", "sc_gap", "atoms", "fp_f0_z", "fp_f0_rank"], "hours": 0.23547885451051925}
+[r4   14.1m] REPORT {"n_hold_queries": 300, "n_np_queries": 265, "stats": {"no_neighbour": 54, "ok": 465, "no_candidate": 41}, "rows": 90514, "queries": 465, "dup_qid_cand": 0, "labels_per_query_max": 1, "qkey_in_2_folds": 0, "hold_np_overlap": 0, "fp_missing_share": 0.00017676823474821574, "recall_ok": 0.5526881720430108, "recall_ok_np": 0.7021276595744681, "hold_oof": {"ar3": [0.6447341859700116, 0.532608695652174], "r4_all": [0.6534462163882518, 0.5543478260869565], "r4_noab": [0.655143777008986, 0.5543478260869565], "b_sc": [0.39595960842496675, 0.2826086956521739], "n_queries": 92, "r4_all_minus_ar3": [0.008712030418240115, -0.04458998331082671, 0.06294153825229268], "r4_noab_minus_ar3": [0.010409591038974387, -0.0393740458680428, 0.06004005216316373]}, "np_holdout": {"ar3": [0.7596817156249505, 0.6727272727272727], "r4_all": [0.6697337162062522, 0.5575757575757576], "r4_noab": [0.6866580554471248, 0.5757575757575758], "b_sc": [0.3613456173525838, 0.23636363636363636], "n_queries": 165, "r4_all_minus_ar3": [-0.08994799941869816, -0.13012785336418972, -0.04886921510603663], "r4_noab_minus_ar3": [-0.07302366017782565, -0.11278468249086232, -0.03301597841744076]}, "hold_oof_direct_lt_0.8": {"ar3": [0.6832022032552089, 0.5652173913043478], "r4_all": [0.7048342157227829, 0.6231884057971014], "r4_noab": [0.7024337090383015, 0.6086956521739131], "b_sc": [0.41292109375091923, 0.2898550724637681], "n_queries": 69, "r4_all_minus_ar3": [0.021632012467573934, -0.04384112138869121, 0.08344275923478381], "r4_noab_minus_ar3": [0.019231505783092642, -0.046306428784972806, 0.07708818624761343]}, "np_direct_lt_0.8": {"ar3": [0.8319680247344662, 0.7872340425531915], "r4_all": [0.7724366567612844, 0.6914893617021277], "r4_noab": [0.795936852386146, 0.7127659574468085], "b_sc": [0.46391160716002516, 0.32978723404255317], "n_queries": 94, "r4_all_minus_ar3": [-0.059531367973181794, -0.10454796785793377, -0.013456365122713643], "r4_noab_minus_ar3": [-0.03603117234832037, -0.07597987396303546, 0.005780773842770649]}, "final_model": "r4_noab", "final_features": ["n_nb", "max_sc", "sum_sc", "min_rank", "max_nm", "min_steps", "n_alt", "frag", "frag_rank", "frag_gap", "n_cands", "path_code", "q_best_sc", "sc_gap", "atoms", "fp_f0_z", "fp_f0_rank"], "hours": 0.23547885451051925}
+exit 0
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 517605 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 939261 bytes to __results__.html
+

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CASMI26 Validation Lab</title>
+<style>
+:root{--bg:#f4f5f7;--card:#ffffff;--ink:#16181d;--ink2:#5b6270;--ink3:#8a909c;--line:#e6e8ec;--soft:#f0f2f5;
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--good:#127a2a;--goodbg:#e6f4e9;--bad:#c0392b;--badbg:#fbeaea;
+  --warn:#9a6b00;--warnbg:#fdf3dc;--accent:#257de0;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--bg:#121316;--card:#1b1d21;--ink:#eceef2;--ink2:#a4aab5;--ink3:#7b818c;--line:#2b2e34;
+  --soft:#23262b;--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--good:#5cc46a;--goodbg:#173322;--bad:#ef6b6b;
+  --badbg:#3a1d1d;--warn:#e0b04a;--warnbg:#3a2f14;--accent:#338ced;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.top{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top .in{max-width:1240px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:14px}
+.logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--s1),var(--s3));display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px}
+.top h1{font-size:16px;margin:0;font-weight:650}
+.top .meta{margin-left:auto;color:var(--ink2);font-size:12px;display:flex;gap:16px}
+.top .meta b{color:var(--ink);font-weight:600}
+main{max-width:1240px;margin:0 auto;padding:22px 28px 60px}
+.intro{color:var(--ink2);max-width:900px;margin:0 0 18px}
+.verdict{display:flex;gap:14px;align-items:flex-start;border-radius:12px;padding:14px 18px;margin-bottom:18px;border:1px solid var(--line)}
+.verdict .badge{font-weight:700;font-size:12px;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.v-go{background:var(--goodbg)} .v-go .badge{background:var(--good);color:#fff}
+.v-hold{background:var(--warnbg)} .v-hold .badge{background:var(--warn);color:#fff}
+.v-rej{background:var(--badbg)} .v-rej .badge{background:var(--bad);color:#fff}
+.verdict .txt b{display:block;margin-bottom:2px}
+.grid{display:grid;gap:14px}
+.k4{grid-template-columns:repeat(4,1fr)} .k2{grid-template-columns:1.25fr 1fr}
+@media (max-width:980px){.k4{grid-template-columns:repeat(2,1fr)}.k2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.kpi .l{color:var(--ink2);font-size:12px} .kpi .v{font-size:26px;font-weight:680;font-variant-numeric:tabular-nums;margin:2px 0}
+.kpi .h{color:var(--ink3);font-size:12px}
+.card h2{font-size:14px;margin:0 0 2px;font-weight:650} .card .cap{color:var(--ink3);font-size:12px;margin:0 0 10px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--ink2);font-size:12px;margin-bottom:6px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+svg text{font-family:inherit}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:13px}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line)}
+th{color:var(--ink3);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;position:sticky;top:0;background:var(--card)}
+td:first-child,th:first-child{text-align:left}
+tr:hover td{background:var(--soft)}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.p-pos{background:var(--goodbg);color:var(--good)} .p-neg{background:var(--badbg);color:var(--bad)} .p-0{background:var(--soft);color:var(--ink2)}
+.ci{color:var(--ink3);font-size:12px}
+.rk{display:inline-block;min-width:26px;text-align:center;border-radius:6px;padding:1px 6px;background:var(--soft)}
+.rk1{background:var(--goodbg);color:var(--good);font-weight:700}
+.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.seg{display:inline-flex;background:var(--soft);border-radius:8px;padding:3px}
+.seg button{border:0;background:transparent;color:var(--ink2);padding:5px 12px;border-radius:6px;font:inherit;font-size:12.5px;cursor:pointer}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+input[type=search]{background:var(--soft);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 10px;font:inherit;font-size:12.5px;width:220px}
+label.ck{color:var(--ink2);font-size:12.5px;display:flex;gap:6px;align-items:center}
+.scroll{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;display:none;box-shadow:0 6px 20px rgba(0,0,0,.18);z-index:9}
+.foot{color:var(--ink3);font-size:12px;margin-top:22px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+@media (max-width:980px){.how{grid-template-columns:1fr}}
+.how .card b{display:block;margin-bottom:4px} .how .card{color:var(--ink2);font-size:13px}
+.num{width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;display:inline-grid;place-items:center;font-size:12px;font-weight:700;margin-right:8px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><div class="logo">VL</div><h1>CASMI26 Validation Lab</h1>
+<div class="meta"><span>Experiment <b id="m-run"></b></span><span>Candidates <b id="m-rows"></b></span><span>Baseline <b>analog_ranker3</b></span></div></div></header>
+<main>
+<p class="intro">Every change is scored on molecules the models have never seen, before anything is submitted. The public leaderboard holds about 125 molecules, so one molecule moving one rank shifts it by about 0.004; this page shows whether a change helps on held-out molecules and which molecules it helps or hurts.</p>
+<div class="how">
+ <div class="card"><b><span class="num">1</span>Held-out panels</b>Panel A: fold-0 structures the fold-safe FPNet never trained on (scored out-of-fold). Panel B: Enveda natural-product spectra, the closest match to the test instrument.</div>
+ <div class="card"><b><span class="num">2</span>Paired comparison</b>Each variant is compared with the current model on the same molecules; the 95% interval comes from a bootstrap over molecules.</div>
+ <div class="card"><b><span class="num">3</span>Decision rule</b>GO only if Panel B improves with an interval above 0, or ties while Panel A improves, and rank-1 rescues outnumber breaks at least 2 to 1.</div>
+</div>
+<div id="verdict"></div>
+<div class="grid k4" id="kpis"></div>
+<div class="grid k2" style="margin-top:14px">
+ <div class="card"><h2>MRR by panel</h2><p class="cap">Mean reciprocal rank of the true structure among the analog candidates (queries whose truth is a candidate).</p>
+  <div class="legend" id="legend"></div><svg id="chart" viewBox="0 0 620 300" width="100%" role="img" aria-label="MRR by panel and variant"></svg></div>
+ <div class="card"><h2>Rank-1 transitions on Panel B</h2><p class="cap">Where the truth lands under the baseline (rows) and the challenger (columns).</p><div id="matrix"></div></div>
+</div>
+<div class="card" style="margin-top:14px"><h2>Paired comparison against the baseline</h2><p class="cap">Δ MRR with 95% bootstrap interval. Green: interval above 0. Red: below 0. Grey: undecided.</p><div id="cmp"></div></div>
+<div class="card" style="margin-top:14px"><h2>Molecule explorer</h2><p class="cap">Rank of the true structure per variant. Sorted by the largest loss first, so harmful changes surface at the top.</p>
+ <div class="tools"><div class="seg" id="seg"><button data-v="all" class="on">All</button><button data-v="0">Panel A</button><button data-v="1">Panel B</button></div>
+ <label class="ck"><input type="checkbox" id="onlych"> Only molecules that changed</label><input type="search" id="q" placeholder="Search InChIKey14"></div>
+ <div class="scroll"><table id="rows"></table></div></div>
+<p class="foot" id="foot"></p>
+</main>
+<div class="tip" id="tip"></div>
+<script>
+const D=/*DATA*/null;
+const V=[["ar3","Baseline · analog_ranker3","--s1"],["r4","Challenger · R4 (all features)","--s2"],["r4_noab","Challenger · R4 (no fp_ab)","--s3"],["base","Neighbour cosine","--s4"]];
+const cv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const f3=x=>(+x).toFixed(3), sg=x=>(x>=0?'+':'')+f3(x);
+const P=Object.keys(D.summary), A=D.summary[P[0]], B=D.summary[P[1]];
+document.getElementById('m-run').textContent=D.run; document.getElementById('m-rows').textContent=D.n_rows.toLocaleString();
+// verdict
+const dB=B.r4.delta_vs_ar3, dA=A.r4.delta_vs_ar3, resc=A.r4.rescues+B.r4.rescues, brk=A.r4.breaks+B.r4.breaks;
+let cls='v-hold',lab='HOLD',msg='Evidence is mixed: keep the baseline and gather more data.';
+if(dB[2]<0){cls='v-rej';lab='REJECT';msg=`The challenger is worse on the Enveda panel (Δ ${sg(dB[0])}, interval ${f3(dB[1])} to ${f3(dB[2])}). Keep analog_ranker3.`}
+else if((dB[1]>0||(dB[0]>=0&&dA[1]>0))&&resc>=2*Math.max(1,brk)){cls='v-go';lab='GO';msg=`The challenger improves held-out ranking (Panel B Δ ${sg(dB[0])}, Panel A Δ ${sg(dA[0])}) with ${resc} rank-1 rescues against ${brk} breaks.`}
+document.getElementById('verdict').innerHTML=`<div class="verdict ${cls}"><span class="badge">${lab}</span><div class="txt"><b>Decision for R4 (all features) vs analog_ranker3</b>${msg}</div></div>`;
+// kpis
+const K=[["Candidate recall · Panel B",(100*D.recall.np).toFixed(1)+'%',"truth among the analog candidates"],
+ ["Candidate recall · Panel A",(100*D.recall.hold).toFixed(1)+'%',"fold-0 held-out structures"],
+ ["Δ MRR · Panel B",sg(dB[0]),`95% interval ${f3(dB[1])} to ${f3(dB[2])}`],
+ ["Rank-1 rescues / breaks",`${resc} / ${brk}`,"both panels, challenger vs baseline"]];
+document.getElementById('kpis').innerHTML=K.map(([l,v,h])=>`<div class="card kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="h">${h}</div></div>`).join('');
+// chart
+const tip=document.getElementById('tip');
+document.getElementById('legend').innerHTML=V.map(([k,l,c])=>`<span><span class="sw" style="background:${cv(c)}"></span>${l}</span>`).join('');
+const W=620,H=300,m={l:36,r:8,t:8,b:46},iw=W-m.l-m.r,ih=H-m.t-m.b,gw=iw/P.length,bw=Math.min(24,(gw-26)/V.length-2);
+let s='';
+for(let i=0;i<=5;i++){const y=m.t+ih-ih*i/5;s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y}" y2="${y}" stroke="${cv('--line')}"/><text x="${m.l-6}" y="${y+4}" text-anchor="end" font-size="10.5" fill="${cv('--ink3')}">${(i/5).toFixed(1)}</text>`}
+const short=p=>p.startsWith('Panel A')?(p.includes('direct')?['Panel A','no direct match']:['Panel A','all']):(p.includes('direct')?['Panel B','no direct match']:['Panel B','all']);
+P.forEach((p,i)=>{const x0=m.l+i*gw+(gw-V.length*(bw+2))/2;
+ V.forEach(([k,l,c],j)=>{const v=D.summary[p][k].mrr,h=ih*v,x=x0+j*(bw+2),y=m.t+ih-h,t=`<b>${p}</b><br>${l}<br>MRR ${f3(v)} · top-1 ${(100*D.summary[p][k].top1).toFixed(1)}%`;
+  s+=`<path d="M${x},${m.t+ih}V${y+4}q0,-4 4,-4h${bw-8}q4,0 4,4V${m.t+ih}Z" fill="${cv(c)}"/><rect x="${x-1}" y="${m.t}" width="${bw+2}" height="${ih}" fill="transparent" data-t="${t}"/>`});
+ const [a,b]=short(p);s+=`<text x="${m.l+i*gw+gw/2}" y="${H-28}" text-anchor="middle" font-size="11.5" font-weight="600" fill="${cv('--ink2')}">${a}</text><text x="${m.l+i*gw+gw/2}" y="${H-13}" text-anchor="middle" font-size="10.5" fill="${cv('--ink3')}">${b}</text>`});
+const svg=document.getElementById('chart');svg.innerHTML=s;
+svg.onmousemove=e=>{const t=e.target.dataset&&e.target.dataset.t;if(!t){tip.style.display='none';return}tip.innerHTML=t;tip.style.display='block';tip.style.left=(e.clientX+14)+'px';tip.style.top=(e.clientY+14)+'px'};
+svg.onmouseleave=()=>tip.style.display='none';
+// transition matrix (Panel B)
+const bk=r=>r==1?'1':r<=3?'2–3':r<=10?'4–10':'>10', BK=['1','2–3','4–10','>10'];
+const rb=D.rows.filter(x=>x.is_np==1), M={};BK.forEach(a=>BK.forEach(b=>M[a+b]=0));rb.forEach(x=>M[bk(x.rank_ar3)+bk(x.rank_r4)]++);
+const mx=Math.max(1,...Object.values(M));
+let mt='<table><tr><th>baseline ↓ / R4 →</th>'+BK.map(b=>`<th>${b}</th>`).join('')+'</tr>';
+BK.forEach((a,i)=>{mt+=`<tr><td><b>${a}</b></td>`;BK.forEach((b,j)=>{const n=M[a+b],al=n?0.12+0.55*n/mx:0,col=i==j?cv('--s1'):(j<i?cv('--good'):cv('--bad'));
+ mt+=`<td style="background:${n?col+Math.round(al*255).toString(16).padStart(2,'0'):'transparent'};text-align:center;font-weight:${n?600:400}">${n||'·'}</td>`});mt+='</tr>'});
+document.getElementById('matrix').innerHTML=mt+'</table><p class="cap" style="margin-top:8px">Diagonal: unchanged bucket. Left of the diagonal (green): truth moved up. Right (red): moved down.</p>';
+// comparison table
+const pill=d=>`<span class="pill ${d[1]>0?'p-pos':d[2]<0?'p-neg':'p-0'}">${sg(d[0])}</span> <span class="ci">[${f3(d[1])}, ${f3(d[2])}]</span>`;
+let c='<table><tr><th>Panel</th><th>Molecules</th><th>Baseline MRR</th><th>R4 MRR</th><th>Δ R4</th><th>Rescues / breaks</th><th>R4 no fp_ab MRR</th><th>Δ R4 no fp_ab</th><th>Rescues / breaks</th></tr>';
+P.forEach(p=>{const S=D.summary[p];c+=`<tr><td>${p}</td><td>${S.n}</td><td>${f3(S.ar3.mrr)}</td><td>${f3(S.r4.mrr)}</td><td>${pill(S.r4.delta_vs_ar3)}</td><td>${S.r4.rescues} / ${S.r4.breaks}</td><td>${f3(S.r4_noab.mrr)}</td><td>${pill(S.r4_noab.delta_vs_ar3)}</td><td>${S.r4_noab.rescues} / ${S.r4_noab.breaks}</td></tr>`});
+document.getElementById('cmp').innerHTML=c+'</table>';
+// explorer
+let PF='all';
+const rk=r=>`<span class="rk ${r==1?'rk1':''}">${r}</span>`;
+function draw(){const only=document.getElementById('onlych').checked,q=document.getElementById('q').value.trim().toUpperCase();
+ const r=D.rows.filter(x=>(PF==='all'||String(x.is_np)===PF)&&(!only||x.rank_r4!==x.rank_ar3)&&(!q||x.qkey.includes(q)));
+ let t='<tr><th>Query InChIKey14</th><th>Panel</th><th>Direct cosine</th><th>Candidates</th><th>Baseline</th><th>R4</th><th>R4 no fp_ab</th><th>Neighbour cos</th><th>Δ RR</th></tr>';
+ r.slice(0,800).forEach(x=>{t+=`<tr><td style="font-family:ui-monospace,Menlo,monospace">${x.qkey}</td><td>${x.is_np?'B':'A'}</td><td>${f3(x.direct)}</td><td>${x.n_cands}</td><td>${rk(x.rank_ar3)}</td><td>${rk(x.rank_r4)}</td><td>${rk(x.rank_r4_noab)}</td><td>${rk(x.rank_base)}</td><td><span class="pill ${x.d>0?'p-pos':x.d<0?'p-neg':'p-0'}">${x.d>0?'+':''}${f3(x.d)}</span></td></tr>`});
+ document.getElementById('rows').innerHTML=t}
+document.getElementById('seg').onclick=e=>{if(!e.target.dataset.v)return;PF=e.target.dataset.v;[...e.currentTarget.children].forEach(b=>b.classList.toggle('on',b===e.target));draw()};
+document.getElementById('onlych').onchange=draw;document.getElementById('q').oninput=draw;draw();
+document.getElementById('foot').textContent=`Leak-free setup: a query's own structure never serves as a neighbour; FPNet features come from fpnet_fold0, which never saw these identities; cross-validation folds are split by structure. Candidate recall bounds what any ranker can reach.`;
+</script>
+</body>
+</html>

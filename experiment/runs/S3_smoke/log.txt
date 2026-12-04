@@ -1,0 +1,29 @@
+[{"stream_name":"stderr","time":10.313456291,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.313528268,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.824515313,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.824551339,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.824555463,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.824558395,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.757377196,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.75744914,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.75745711,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.757461377,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":20.212564439,"data":"Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":20.415902397,"data":"Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":21.367899221,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":21.571264091,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":23.101868443,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":23.305436016,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":339.589045563,"data":"fpnet logits 400 molecules on cpu\n"}
+,{"stream_name":"stdout","time":339.589198501,"data":"\n"}
+,{"stream_name":"stdout","time":433.837752615,"data":"library 1222450 fpnet 400 401\n"}
+,{"stream_name":"stdout","time":770.010510684,"data":"SMOKE {\"audit\": {\"ok\": 290, \"no_cands\": 110}, \"n\": 290, \"same_top_all\": 0.5241379310344828, \"n_elig\": 281, \"same_top_elig\": 0.5195729537366548, \"floor_share_ar3\": 0.17437722419928825, \"floor_share_r4\": 0.0711743772241993, \"spearman_top\": 0.6299789533763779, \"secs\": 737}\n"}
+,{"stream_name":"stderr","time":774.564945642,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":774.564986687,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":774.786370354,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":774.786399528,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":775.783492817,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":775.891289884,"data":"[NbConvertApp] Writing 1001599 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":779.33452104,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":780.271370966,"data":"[NbConvertApp] Writing 1569573 bytes to __results__.html\n"}
+]

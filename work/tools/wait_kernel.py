@@ -7,9 +7,14 @@ while True:
     print(time.strftime('%H:%M'), st, flush=True)
     if not any(x in str(st).lower() for x in ('queued', 'running')): break
     time.sleep(60)
-o = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.kaggle.com/api/v1/kernels/output?userName={u}&kernelSlug={s}", headers=H)))
-log = o.get('log') or ''; open(os.path.join(out, 'log.txt'), 'w').write(log)
-for f in o.get('files', []):
+import urllib.parse
+files, tok, log = [], None, ''
+while True:   # the output API is paginated: walk every page
+    o = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.kaggle.com/api/v1/kernels/output?userName={u}&kernelSlug={s}" + (f"&pageToken={urllib.parse.quote(tok)}" if tok else ''), headers=H)))
+    log = log or o.get('log') or ''; files += o.get('files', []); tok = o.get('nextPageToken')
+    if not tok: break
+open(os.path.join(out, 'log.txt'), 'w').write(log)
+for f in files:
     try: open(os.path.join(out, os.path.basename(f['fileName'])), 'wb').write(urllib.request.urlopen(f['url']).read())
     except Exception as e: print('dl fail', f.get('fileName'), e)
 try: txt = ''.join(x.get('data', '') for x in json.loads(log))

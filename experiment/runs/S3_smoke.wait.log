@@ -1,0 +1,44 @@
+13:26 running
+13:27 running
+13:28 running
+13:29 running
+13:30 running
+13:31 running
+13:32 running
+13:33 running
+13:34 running
+13:35 running
+13:36 running
+13:37 running
+13:38 running
+13:39 running
+13:40 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl
+Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl
+Installing collected packages: rdkit
+Installing collected packages: rdkit
+Successfully installed rdkit-2026.3.3
+Successfully installed rdkit-2026.3.3
+fpnet logits 400 molecules on cpu
+
+library 1222450 fpnet 400 401
+SMOKE {"audit": {"ok": 290, "no_cands": 110}, "n": 290, "same_top_all": 0.5241379310344828, "n_elig": 281, "same_top_elig": 0.5195729537366548, "floor_share_ar3": 0.17437722419928825, "floor_share_r4": 0.0711743772241993, "spearman_top": 0.6299789533763779, "secs": 737}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 1001599 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 1569573 bytes to __results__.html
+

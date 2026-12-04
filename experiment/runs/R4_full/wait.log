@@ -46,3 +46,120 @@
 12:09 running
 12:10 running
 12:11 running
+12:12 running
+12:13 running
+12:14 running
+12:15 running
+12:16 running
+12:17 running
+12:18 running
+12:19 running
+12:20 running
+12:21 running
+12:22 running
+12:23 running
+12:24 running
+12:25 running
+12:26 running
+12:27 running
+12:28 running
+12:29 running
+12:30 running
+12:31 running
+12:32 running
+12:33 running
+12:34 running
+12:35 running
+12:36 running
+12:37 running
+12:38 running
+12:39 running
+12:40 running
+12:41 running
+12:42 running
+12:43 running
+12:44 running
+12:45 running
+12:46 running
+12:47 running
+12:48 running
+12:49 running
+12:50 running
+12:51 running
+12:52 running
+12:53 running
+12:54 running
+12:55 running
+12:56 running
+12:57 running
+12:58 running
+12:59 running
+13:00 running
+13:01 running
+13:02 running
+13:03 running
+13:04 running
+13:05 running
+13:06 running
+13:07 running
+13:08 running
+13:09 running
+13:10 running
+13:11 running
+13:12 running
+13:13 running
+13:14 running
+13:15 running
+13:16 running
+13:17 running
+13:18 running
+13:20 complete
+ok': 2102, 'no_neighbour': 329}
+[r4   64.9m] 3000 {'no_candidate': 346, 'ok': 2297, 'no_neighbour': 357}
+[r4   64.9m] 3000 {'no_candidate': 346, 'ok': 2297, 'no_neighbour': 357}
+[r4   72.0m] 3250 {'no_candidate': 378, 'ok': 2491, 'no_neighbour': 381}
+[r4   72.0m] 3250 {'no_candidate': 378, 'ok': 2491, 'no_neighbour': 381}
+[r4   74.7m] 3500 {'no_candidate': 410, 'ok': 2680, 'no_neighbour': 410}
+[r4   74.7m] 3500 {'no_candidate': 410, 'ok': 2680, 'no_neighbour': 410}
+[r4   76.4m] 3750 {'no_candidate': 445, 'ok': 2870, 'no_neighbour': 435}
+[r4   76.4m] 3750 {'no_candidate': 445, 'ok': 2870, 'no_neighbour': 435}
+[r4   78.3m] 4000 {'no_candidate': 478, 'ok': 3063, 'no_neighbour': 459}
+[r4   78.3m] 4000 {'no_candidate': 478, 'ok': 3063, 'no_neighbour': 459}
+[r4   80.3m] 4250 {'no_candidate': 519, 'ok': 3237, 'no_neighbour': 494}
+[r4   80.3m] 4250 {'no_candidate': 519, 'ok': 3237, 'no_neighbour': 494}
+[r4   83.4m] 4500 {'no_candidate': 555, 'ok': 3426, 'no_neighbour': 519}
+[r4   83.4m] 4500 {'no_candidate': 555, 'ok': 3426, 'no_neighbour': 519}
+[r4   85.3m] 4750 {'no_candidate': 592, 'ok': 3613, 'no_neighbour': 545}
+[r4   85.3m] 4750 {'no_candidate': 592, 'ok': 3613, 'no_neighbour': 545}
+[r4   86.8m] 5000 {'no_candidate': 624, 'ok': 3800, 'no_neighbour': 576}
+[r4   86.8m] 5000 {'no_candidate': 624, 'ok': 3800, 'no_neighbour': 576}
+[r4   89.1m] 5250 {'no_candidate': 649, 'ok': 3994, 'no_neighbour': 607}
+[r4   89.1m] 5250 {'no_candidate': 649, 'ok': 3994, 'no_neighbour': 607}
+[r4   92.0m] 5500 {'no_candidate': 678, 'ok': 4192, 'no_neighbour': 630}
+[r4   92.0m] 5500 {'no_candidate': 678, 'ok': 4192, 'no_neighbour': 630}
+[r4   93.6m] 5750 {'no_candidate': 705, 'ok': 4384, 'no_neighbour': 661}
+[r4   93.6m] 5750 {'no_candidate': 705, 'ok': 4384, 'no_neighbour': 661}
+[r4   94.9m] 6000 {'no_candidate': 739, 'ok': 4564, 'no_neighbour': 697}
+[r4   94.9m] 6000 {'no_candidate': 739, 'ok': 4564, 'no_neighbour': 697}
+[r4   97.7m] 6250 {'no_candidate': 774, 'ok': 4755, 'no_neighbour': 721}
+[r4   97.7m] 6250 {'no_candidate': 774, 'ok': 4755, 'no_neighbour': 721}
+[r4  100.3m] 6500 {'no_candidate': 803, 'ok': 4942, 'no_neighbour': 755}
+[r4  100.3m] 6500 {'no_candidate': 803, 'ok': 4942, 'no_neighbour': 755}
+[r4  102.9m] 6750 {'no_candidate': 829, 'ok': 5134, 'no_neighbour': 787}
+[r4  102.9m] 6750 {'no_candidate': 829, 'ok': 5134, 'no_neighbour': 787}
+[r4  105.9m] 7000 {'no_candidate': 850, 'ok': 5325, 'no_neighbour': 825}
+[r4  105.9m] 7000 {'no_candidate': 850, 'ok': 5325, 'no_neighbour': 825}
+[r4  109.5m] dataset {'rows': 1088447, 'queries': 5547, 'dup_qid_cand': 0, 'recall_ok': 0.3794844059852172, 'recall_ok_np': 0.7219917012448133}
+[r4  109.5m] dataset {'rows': 1088447, 'queries': 5547, 'dup_qid_cand': 0, 'recall_ok': 0.3794844059852172, 'recall_ok_np': 0.7219917012448133}
+[r4  114.2m] REPORT {"n_hold_queries": 7000, "n_np_queries": 265, "stats": {"no_candidate": 859, "ok": 5547, "no_neighbour": 837}, "rows": 1088447, "queries": 5547, "dup_qid_cand": 0, "labels_per_query_max": 1, "qkey_in_2_folds": 0, "hold_np_overlap": 0, "fp_missing_share": 0.00017088567472738682, "recall_ok": 0.3794844059852172, "recall_ok_np": 0.7219917012448133, "hold_oof": {"ar3": [0.6245242652640454, 0.49249093733816673], "r4_all": [0.6393670429148227, 0.5075090626618333], "r4_noab": [0.6445726930652034, 0.5152770585189022], "b_sc": [0.3566373682579374, 0.24495080269290523], "n_queries": 1931, "r4_all_minus_ar3": [0.014842777650777373, 0.003666947744624223, 0.025582597991696383], "r4_noab_minus_ar3": [0.020048427801158047, 0.009160384282186294, 0.03040480172315945]}, "np_holdout": {"ar3": [0.6773276421136883, 0.5517241379310345], "r4_all": [0.6660480778440927, 0.5344827586206896], "r4_noab": [0.6794869544228584, 0.5517241379310345], "b_sc": [0.3992444664711595, 0.28160919540229884], "n_queries": 174, "r4_all_minus_ar3": [-0.01127956426959571, -0.04609870327847132, 0.021047357678865817], "r4_noab_minus_ar3": [0.0021593123091700173, -0.02918925030145535, 0.031022156870099564]}, "hold_oof_direct_lt_0.8": {"ar3": [0.6575793425182483, 0.525974025974026], "r4_all": [0.6738370579711895, 0.5468975468975469], "r4_noab": [0.6810306727096637, 0.5584415584415584], "b_sc": [0.3907435725682659, 0.2741702741702742], "n_queries": 1386, "r4_all_minus_ar3": [0.016257715452941125, 0.003756516926777718, 0.02875522227805934], "r4_noab_minus_ar3": [0.023451330191415196, 0.011115249022024506, 0.03571014402011786]}, "np_direct_lt_0.8": {"ar3": [0.7344863575029188, 0.6355140186915887], "r4_all": [0.7226794195105346, 0.6261682242990654], "r4_noab": [0.7195768981454591, 0.616822429906542], "b_sc": [0.4890216989475579, 0.3644859813084112], "n_queries": 107, "r4_all_minus_ar3": [-0.011806937992384104, -0.0556211506299331, 0.02802422232885761], "r4_noab_minus_ar3": [-0.014909459357459659, -0.05635030799768597, 0.025853992680577573]}, "final_model": "r4_noab", "final_features": ["n_nb", "max_sc", "sum_sc", "min_rank", "max_nm", "min_steps", "n_alt", "frag", "frag_rank", "frag_gap", "n_cands", "path_code", "q_best_sc", "sc_gap", "atoms", "fp_f0_z", "fp_f0_rank"], "hours": 1.9034197533130646}
+[r4  114.2m] REPORT {"n_hold_queries": 7000, "n_np_queries": 265, "stats": {"no_candidate": 859, "ok": 5547, "no_neighbour": 837}, "rows": 1088447, "queries": 5547, "dup_qid_cand": 0, "labels_per_query_max": 1, "qkey_in_2_folds": 0, "hold_np_overlap": 0, "fp_missing_share": 0.00017088567472738682, "recall_ok": 0.3794844059852172, "recall_ok_np": 0.7219917012448133, "hold_oof": {"ar3": [0.6245242652640454, 0.49249093733816673], "r4_all": [0.6393670429148227, 0.5075090626618333], "r4_noab": [0.6445726930652034, 0.5152770585189022], "b_sc": [0.3566373682579374, 0.24495080269290523], "n_queries": 1931, "r4_all_minus_ar3": [0.014842777650777373, 0.003666947744624223, 0.025582597991696383], "r4_noab_minus_ar3": [0.020048427801158047, 0.009160384282186294, 0.03040480172315945]}, "np_holdout": {"ar3": [0.6773276421136883, 0.5517241379310345], "r4_all": [0.6660480778440927, 0.5344827586206896], "r4_noab": [0.6794869544228584, 0.5517241379310345], "b_sc": [0.3992444664711595, 0.28160919540229884], "n_queries": 174, "r4_all_minus_ar3": [-0.01127956426959571, -0.04609870327847132, 0.021047357678865817], "r4_noab_minus_ar3": [0.0021593123091700173, -0.02918925030145535, 0.031022156870099564]}, "hold_oof_direct_lt_0.8": {"ar3": [0.6575793425182483, 0.525974025974026], "r4_all": [0.6738370579711895, 0.5468975468975469], "r4_noab": [0.6810306727096637, 0.5584415584415584], "b_sc": [0.3907435725682659, 0.2741702741702742], "n_queries": 1386, "r4_all_minus_ar3": [0.016257715452941125, 0.003756516926777718, 0.02875522227805934], "r4_noab_minus_ar3": [0.023451330191415196, 0.011115249022024506, 0.03571014402011786]}, "np_direct_lt_0.8": {"ar3": [0.7344863575029188, 0.6355140186915887], "r4_all": [0.7226794195105346, 0.6261682242990654], "r4_noab": [0.7195768981454591, 0.616822429906542], "b_sc": [0.4890216989475579, 0.3644859813084112], "n_queries": 107, "r4_all_minus_ar3": [-0.011806937992384104, -0.0556211506299331, 0.02802422232885761], "r4_noab_minus_ar3": [-0.014909459357459659, -0.05635030799768597, 0.025853992680577573]}, "final_model": "r4_noab", "final_features": ["n_nb", "max_sc", "sum_sc", "min_rank", "max_nm", "min_steps", "n_alt", "frag", "frag_rank", "frag_gap", "n_cands", "path_code", "q_best_sc", "sc_gap", "atoms", "fp_f0_z", "fp_f0_rank"], "hours": 1.9034197533130646}
+exit 0
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 519803 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 941794 bytes to __results__.html
+

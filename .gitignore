@@ -27,3 +27,9 @@ work/rp/panel*/
 experiment/runs/rp*/
 work/ec/out/
 work/ec/dataset/
+
+# Kaggle run outputs: large binaries and numba caches stay local (GitHub 100 MB limit)
+experiment/runs/**/*.npz
+experiment/runs/**/*.parquet
+experiment/runs/**/*.nbc
+experiment/runs/**/*.nbi

@@ -1,2 +1,11 @@
 23:34 K2 push attempt 1
 23:34 PUSHED https://www.kaggle.com/code/hosen42/casmi26-k2-c1-keep1 version 1
+00:14 K2 status cancelAcknowledged
+00:19 K2 push attempt 2
+00:19 PUSHED https://www.kaggle.com/code/hosen42/casmi26-k2-c1-keep1 version 2
+01:58 K2 status complete
+02:26 K2 DONE complete
+02:26 K1 push attempt 1
+02:26 PUSHED https://www.kaggle.com/code/hosen42/casmi26-k1-c1-keep1 version 2
+03:12 K1 status complete
+03:40 K1 DONE complete

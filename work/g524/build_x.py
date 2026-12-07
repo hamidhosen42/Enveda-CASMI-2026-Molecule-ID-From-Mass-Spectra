@@ -3,7 +3,10 @@ usage: python3 work/g524/build_x.py NAME SCALE   -> experiment/NAME_j526.ipynb
 Only the packed 6P fusion cell changes: the four lam lists in step 6 (and the audit copy) are scaled."""
 import base64, json, re, sys, zlib
 name, scale = sys.argv[1], float(sys.argv[2])
-nb = json.load(open('experiment/J1_j526.ipynb'))
+import os
+nb = json.load(open(os.environ.get('SRC', 'experiment/J1_j526.ipynb')))
+for c in nb['cells']:
+    if c['cell_type'] == 'code': c['outputs'], c['execution_count'] = [], None
 cells = [c for c in nb['cells'] if c['cell_type'] == 'code']
 tgt = [c for c in cells if '_E160_CELL35_Z' in ''.join(c['source'])]
 assert len(tgt) == 1
@@ -26,6 +29,6 @@ new = new.replace(') - 1.0) < 1e-9', f') - {scale}) < 1e-9')
 z2 = base64.b64encode(zlib.compress(new.encode('utf-8'), 9)).decode()
 assert zlib.decompress(base64.b64decode(z2)).decode() == new
 tgt[0]['source'] = s.replace(z, z2).replace('# Cell 36: e160_0524_strat_k1_6p_h1n1', f'# Cell 36 ({name}: all fusion lams x{scale}): e160_0524_strat_k1_6p_h1n1', 1)
-out = f'experiment/{name}_j526.ipynb'
+out = os.environ.get('OUT', f'experiment/{name}_j526.ipynb')
 json.dump(nb, open(out, 'w'), indent=1)
 print('wrote', out)

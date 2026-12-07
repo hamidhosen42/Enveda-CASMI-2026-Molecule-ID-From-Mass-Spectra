@@ -1,38 +1,49 @@
-[{"stream_name":"stderr","time":8.787755828,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
-,{"stream_name":"stderr","time":8.787833762,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
-,{"stream_name":"stderr","time":10.123446174,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":10.123477588,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":10.123483414,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":10.123493038,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stderr","time":10.975939367,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":10.975978675,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":10.975985262,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":10.975989902,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stdout","time":59.485776011,"data":"[fp1     46s] queries np 10 hold 10\n"}
-,{"stream_name":"stdout","time":63.476500921,"data":"[fp1     50s] panel 19 top1 0.632 in25 1.0\n"}
-,{"stream_name":"stdout","time":66.273739397,"data":"[fp1     53s] ice items 19 cands 394 spectra 71\n"}
-,{"stream_name":"stdout","time":73.633366843,"data":"[ice     0.3s] installing wheels -\u003e /kaggle/working/ice_site\n"}
-,{"stream_name":"stdout","time":73.633410186,"data":"[ice     1.5s] ERROR RuntimeError('pip install failed: Processing ./ice_site/.wheels/einops-0.8.2-py3-none-any.whl\\nProcessing ./ice_site/.wheels/lightning_utilities-0.15.3-py3-none-any.whl\\nProcessing ./ice_site/.wheels/pytorch_lightning-2.6.6-py3-none-any.whl\\nERROR: rdkit-2025.3.6-cp312-cp312-manylinux_2_28_x86_64.wh\n"}
-,{"stream_name":"stdout","time":73.633419625,"data":"[ice     1.5s] status error {'n_mols': 19, 'n_mols_covered': 0, 'n_mols_scored': 0, 'n_cands': 394, 'n_scored': 0}\n"}
-,{"stream_name":"stdout","time":73.633425234,"data":"\n"}
-,{"stream_name":"stdout","time":73.633430353,"data":"{'status': 'error', 'n_mols': 19, 'n_mols_covered': 0, 'n_mols_scored': 0, 'n_cands': 394, 'n_scored': 0, 'seconds': 1.46, 'pred_per_s': None, 'device': None, 'rdkit': None, 'max_mem_gb': None}\n"}
-,{"stream_name":"stdout","time":73.633443282,"data":"[fp1     60s] ice done 19 0\n"}
-,{"stream_name":"stdout","time":77.220154344,"data":"[gl     1.5s] installing wheels /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/wheels -\u003e /kaggle/working/ice_site\n"}
-,{"stream_name":"stdout","time":77.220187327,"data":"[gl     2.1s] ERROR RuntimeError('pip install failed: Processing ./ice_site/.wheels/einops-0.8.2-py3-none-any.whl\\nProcessing ./ice_site/.wheels/lightning_utilities-0.15.3-py3-none-any.whl\\nProcessing ./ice_site/.wheels/pytorch_lightning-2.6.6-py3-none-any.whl\\nERROR: rdkit-2025.3.6-cp312-cp312-manylinux_2_28_x86_64.wh\n"}
-,{"stream_name":"stdout","time":77.220195892,"data":"[gl     2.1s] status error {'n_mols': 19, 'n_mols_covered': 0, 'n_mols_scored': 0, 'n_cands': 394, 'n_scored': 0}\n"}
-,{"stream_name":"stdout","time":77.220201532,"data":"\n"}
-,{"stream_name":"stdout","time":77.220228864,"data":"{'status': 'error', 'n_mols': 19, 'n_mols_covered': 0, 'n_mols_scored': 0, 'n_cands': 394, 'n_scored': 0, 'seconds': 2.11, 'pred_per_s': None, 'device': None, 'rdkit': None, 'max_mem_gb': None}\n"}
-,{"stream_name":"stdout","time":77.220234018,"data":"[fp1     64s] gl done 19 0\n"}
-,{"stream_name":"stdout","time":77.226959136,"data":"[fp1     64s] ice_work {\"status\": \"error\", \"n_mols\": 19, \"n_mols_scored\": 0, \"n_mols_covered\": 0, \"n_cands\": 394, \"n_scored\": 0, \"errors\": [\"Traceback (most recent call last):\\n  File \\\"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/ice_runner.py\\\", line 666, in main\\n    meta['rdkit'] = setup_env(a, log)\\n                    ~~~~~~~~~^^^^^^^^\\n  File \\\"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/ice_runner.py\\\", line 139, in setup_env\\n    install_site(pkg, a.site, log)\\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\\n  File \n"}
-,{"stream_name":"stdout","time":77.232253983,"data":"[fp1     64s] gl_work {\"model\": \"glacier\", \"status\": \"error\", \"n_mols\": 19, \"n_mols_scored\": 0, \"n_mols_covered\": 0, \"n_cands\": 394, \"n_scored\": 0, \"errors\": [\"Traceback (most recent call last):\\n  File \\\"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-glacier/gl_runner.py\\\", line 801, in main\\n    meta['rdkit'] = setup_env(a, log)\\n                    ~~~~~~~~~^^^^^^^^\\n  File \\\"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-glacier/gl_runner.py\\\", line 176, in setup_env\\n    install_site(find_wheels(pkg, a.wheels), a.site, log)\\n  \n"}
-,{"stream_name":"stdout","time":77.23329802,"data":"[fp1     64s] QUICK {\"keep1=False lam=(0, 0)\": {\"np\": [0.7037, 9], \"hold\": [0.8583, 10]}, \"keep1=False lam=(0.5, 0.5)\": {\"np\": [0.7037, 9], \"hold\": [0.8583, 10]}, \"keep1=True lam=(0, 0)\": {\"np\": [0.7037, 9], \"hold\": [0.8583, 10]}, \"keep1=True lam=(0.5, 0.5)\": {\"np\": [0.7037, 9], \"hold\": [0.8583, 10]}}\n"}
-,{"stream_name":"stdout","time":77.235705088,"data":"[fp1     64s] DONE\n"}
-,{"stream_name":"stderr","time":81.659645377,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":81.659692563,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":81.868889489,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":81.868924452,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":82.936878715,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
-,{"stream_name":"stderr","time":83.028064092,"data":"[NbConvertApp] Writing 12801 bytes to __notebook__.ipynb\n"}
-,{"stream_name":"stderr","time":86.551851708,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
-,{"stream_name":"stderr","time":87.252492211,"data":"[NbConvertApp] Writing 322420 bytes to __results__.html\n"}
+[{"stream_name":"stderr","time":9.074411738,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.074756018,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.550512897,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.55055564,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.550562461,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.550567777,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.560796259,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.560839949,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.560848227,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.560858283,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":60.996465787,"data":"[fp1     46s] queries np 10 hold 10\n"}
+,{"stream_name":"stdout","time":64.941061797,"data":"[fp1     50s] panel 19 top1 0.632 in25 1.0\n"}
+,{"stream_name":"stdout","time":67.367105264,"data":"[fp1     53s] ice items 19 cands 394 spectra 71\n"}
+,{"stream_name":"stdout","time":71.927900189,"data":"[fp1     57s] ice site pre-built for cp313 rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":384.169890378,"data":"[ice     0.3s] stubbed (absent) modules: ['pygmtools']\n"}
+,{"stream_name":"stdout","time":384.169967995,"data":"[ice    32.7s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache\n"}
+,{"stream_name":"stdout","time":384.169974833,"data":"[ice    33.6s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True)\n"}
+,{"stream_name":"stdout","time":384.169981177,"data":"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stdout","time":384.169992444,"data":"  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))\n"}
+,{"stream_name":"stdout","time":384.169997701,"data":"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1175: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)\n"}
+,{"stream_name":"stdout","time":384.170003512,"data":"  out = out @ adj\n"}
+,{"stream_name":"stdout","time":384.170013867,"data":"[ice   303.8s] status budget {'n_mols': 19, 'n_mols_covered': 19, 'n_mols_scored': 0, 'n_cands': 394, 'n_scored': 0}\n"}
+,{"stream_name":"stdout","time":384.17002868,"data":"\n"}
+,{"stream_name":"stdout","time":384.170031715,"data":"{'status': 'budget', 'n_mols': 19, 'n_mols_covered': 19, 'n_mols_scored': 0, 'n_cands': 394, 'n_scored': 0, 'seconds': 303.76, 'pred_per_s': 1.55, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}\n"}
+,{"stream_name":"stdout","time":384.170034772,"data":"[fp1    370s] ice done 19 0\n"}
+,{"stream_name":"stdout","time":562.698765631,"data":"[gl     1.5s] site ready (marker matches): /kaggle/working/ice_site\n"}
+,{"stream_name":"stdout","time":562.698886455,"data":"[gl     1.7s] stubbed (absent) modules: ['pygmtools']\n"}
+,{"stream_name":"stdout","time":562.698894003,"data":"[gl    21.5s] GLACIER loaded: 15,108,154 params \n"}
+,{"stream_name":"stdout","time":562.698899434,"data":"[gl    21.5s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True, threads 2)\n"}
+,{"stream_name":"stdout","time":562.698906043,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)\n"}
+,{"stream_name":"stdout","time":562.698913081,"data":"  output = torch._nested_tensor_from_mask(\n"}
+,{"stream_name":"stdout","time":562.698917966,"data":"[gl   174.9s] chunk: 19 mols 1379 jobs 147.8s (19/19 covered mols scored)\n"}
+,{"stream_name":"stdout","time":562.698922854,"data":"[gl   174.9s] status ok {'n_mols': 19, 'n_mols_covered': 19, 'n_mols_scored': 19, 'n_cands': 394, 'n_scored': 394}\n"}
+,{"stream_name":"stdout","time":562.698927775,"data":"\n"}
+,{"stream_name":"stdout","time":562.698932475,"data":"{'status': 'ok', 'n_mols': 19, 'n_mols_covered': 19, 'n_mols_scored': 19, 'n_cands': 394, 'n_scored': 394, 'seconds': 174.89, 'pred_per_s': 9.36, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}\n"}
+,{"stream_name":"stdout","time":562.698937849,"data":"[fp1    548s] gl done 19 394\n"}
+,{"stream_name":"stdout","time":562.70339502,"data":"[fp1    548s] ice_work {\"status\": \"budget\", \"n_mols\": 19, \"n_mols_scored\": 0, \"n_mols_covered\": 19, \"n_cands\": 394, \"n_scored\": 0, \"errors\": [], \"rdkit\": \"2025.03.6\", \"torch\": \"2.11.0+cpu\", \"device\": \"cpu\", \"t_load\": 33.61, \"n_pred\": 408, \"n_pred_fail\": 0, \"t_pred\": 263.42, \"n_bad_smiles\": 0, \"pred_per_s\": 1.55, \"seconds\": 303.76, \"log_tail\": [\"[ice     0.3s] stubbed (absent) modules: ['pygmtools']\", \"[ice    32.7s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache\", \"[ice    33.6s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True)\"]}\n"}
+,{"stream_name":"stdout","time":562.713527017,"data":"[fp1    548s] gl_work {\"model\": \"glacier\", \"status\": \"ok\", \"n_mols\": 19, \"n_mols_scored\": 19, \"n_mols_covered\": 19, \"n_cands\": 394, \"n_scored\": 394, \"errors\": [], \"rdkit\": \"2025.03.6\", \"torch\": \"2.11.0+cpu\", \"device\": \"cpu\", \"t_load\": 21.47, \"n_pred\": 1379, \"n_pred_fail\": 0, \"n_feat_fail\": 0, \"t_pred\": 147.34, \"n_bad_smiles\": 0, \"pred_per_s\": 9.36, \"bs_final\": 32, \"seconds\": 174.89, \"log_tail\": [\"[gl     1.5s] site ready (marker matches): /kaggle/working/ice_site\", \"[gl     1.7s] stubbed (absent) modules: ['pygmtools']\", \"[gl    21.5s] GLACIER loaded: 15,108,154 params \", \"[gl    21.5s] model loaded on cpu (rdkit 2\n"}
+,{"stream_name":"stdout","time":562.714893654,"data":"[fp1    548s] QUICK {\"keep1=False lam=(0, 0)\": {\"np\": [0.7037, 9], \"hold\": [0.8583, 10]}, \"keep1=False lam=(0.5, 0.5)\": {\"np\": [0.7037, 9], \"hold\": [0.8559, 10]}, \"keep1=True lam=(0, 0)\": {\"np\": [0.7037, 9], \"hold\": [0.8583, 10]}, \"keep1=True lam=(0.5, 0.5)\": {\"np\": [0.7037, 9], \"hold\": [0.8571, 10]}}\n"}
+,{"stream_name":"stdout","time":562.715944685,"data":"[fp1    548s] DONE\n"}
+,{"stream_name":"stderr","time":566.998852983,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":566.998895635,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":567.231176478,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":567.23120884,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":568.3569949,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":568.450485931,"data":"[NbConvertApp] Writing 15888 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":572.063963392,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":572.816096294,"data":"[NbConvertApp] Writing 333123 bytes to __results__.html\n"}
 ]

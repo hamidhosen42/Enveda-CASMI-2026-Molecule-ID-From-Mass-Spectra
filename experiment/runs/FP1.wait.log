@@ -1,0 +1,85 @@
+17:05 complete
+ 3056 jobs 94.0s (127/1189 covered mols scored)
+[ice   474.8s] chunk: 30 mols 3036 jobs 97.1s (157/1189 covered mols scored)
+[ice   578.9s] chunk: 30 mols 3051 jobs 102.3s (187/1189 covered mols scored)
+[ice   683.1s] chunk: 28 mols 3110 jobs 102.1s (215/1189 covered mols scored)
+[ice   782.0s] chunk: 29 mols 3020 jobs 97.3s (244/1189 covered mols scored)
+[ice   868.2s] chunk: 41 mols 3074 jobs 83.8s (285/1189 covered mols scored)
+[ice   960.5s] chunk: 40 mols 3040 jobs 89.8s (325/1189 covered mols scored)
+[ice  1048.6s] chunk: 43 mols 3062 jobs 85.7s (368/1189 covered mols scored)
+[ice  1132.9s] chunk: 41 mols 3011 jobs 82.2s (409/1189 covered mols scored)
+[ice  1214.5s] chunk: 38 mols 3017 jobs 79.1s (447/1189 covered mols scored)
+[ice  1312.2s] chunk: 39 mols 3000 jobs 95.2s (486/1189 covered mols scored)
+[ice  1402.9s] chunk: 45 mols 3030 jobs 87.9s (531/1189 covered mols scored)
+[ice  1489.5s] chunk: 38 mols 3053 jobs 84.4s (569/1189 covered mols scored)
+[ice  1577.2s] chunk: 42 mols 3081 jobs 85.1s (611/1189 covered mols scored)
+[ice  1671.2s] chunk: 38 mols 3065 jobs 91.5s (649/1189 covered mols scored)
+[ice  1760.2s] chunk: 40 mols 3006 jobs 86.5s (689/1189 covered mols scored)
+[ice  1842.3s] chunk: 36 mols 3029 jobs 80.0s (725/1189 covered mols scored)
+[ice  1926.6s] chunk: 36 mols 3094 jobs 82.0s (761/1189 covered mols scored)
+[ice  2016.6s] chunk: 40 mols 3074 jobs 87.6s (801/1189 covered mols scored)
+[ice  2101.3s] chunk: 40 mols 3007 jobs 82.1s (841/1189 covered mols scored)
+[ice  2194.3s] chunk: 41 mols 3073 jobs 90.2s (882/1189 covered mols scored)
+[ice  2281.2s] chunk: 33 mols 3005 jobs 84.9s (915/1189 covered mols scored)
+[ice  2367.0s] chunk: 44 mols 3023 jobs 83.1s (959/1189 covered mols scored)
+[ice  2465.1s] chunk: 46 mols 3112 jobs 95.3s (1005/1189 covered mols scored)
+[ice  2558.1s] chunk: 39 mols 3001 jobs 90.4s (1044/1189 covered mols scored)
+[ice  2640.3s] chunk: 40 mols 3029 jobs 79.9s (1084/1189 covered mols scored)
+[ice  2724.8s] chunk: 43 mols 3069 jobs 82.1s (1127/1189 covered mols scored)
+[ice  2817.2s] chunk: 36 mols 3023 jobs 90.4s (1163/1189 covered mols scored)
+[ice  2875.5s] chunk: 26 mols 2246 jobs 56.5s (1189/1189 covered mols scored)
+[ice  2875.6s] status ok {'n_mols': 1189, 'n_mols_covered': 1189, 'n_mols_scored': 1189, 'n_cands': 24303, 'n_scored': 24303}
+
+{'status': 'ok', 'n_mols': 1189, 'n_mols_covered': 1189, 'n_mols_scored': 1189, 'n_cands': 24303, 'n_scored': 24303, 'seconds': 2875.52, 'pred_per_s': 34.23, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 4.7}
+[fp1   2925s] ice done 1189 24303
+ch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+[gl    42.3s] chunk: 37 mols 3055 jobs 23.4s (37/1189 covered mols scored)
+[gl    69.3s] chunk: 31 mols 3067 jobs 26.6s (68/1189 covered mols scored)
+[gl    94.2s] chunk: 29 mols 3075 jobs 24.5s (97/1189 covered mols scored)
+[gl   124.0s] chunk: 30 mols 3056 jobs 29.3s (127/1189 covered mols scored)
+[gl   158.0s] chunk: 30 mols 3036 jobs 33.4s (157/1189 covered mols scored)
+[gl   191.3s] chunk: 30 mols 3051 jobs 32.7s (187/1189 covered mols scored)
+[gl   222.9s] chunk: 28 mols 3110 jobs 31.0s (215/1189 covered mols scored)
+[gl   253.2s] chunk: 29 mols 3020 jobs 29.8s (244/1189 covered mols scored)
+[gl   279.9s] chunk: 41 mols 3074 jobs 26.1s (285/1189 covered mols scored)
+[gl   313.0s] chunk: 40 mols 3040 jobs 32.4s (325/1189 covered mols scored)
+[gl   339.6s] chunk: 43 mols 3062 jobs 26.0s (368/1189 covered mols scored)
+[gl   366.9s] chunk: 41 mols 3011 jobs 26.7s (409/1189 covered mols scored)
+[gl   392.6s] chunk: 38 mols 3017 jobs 25.1s (447/1189 covered mols scored)
+[gl   424.5s] chunk: 39 mols 3000 jobs 31.2s (486/1189 covered mols scored)
+[gl   452.9s] chunk: 45 mols 3030 jobs 27.7s (531/1189 covered mols scored)
+[gl   481.6s] chunk: 38 mols 3053 jobs 28.0s (569/1189 covered mols scored)
+[gl   510.6s] chunk: 42 mols 3081 jobs 28.3s (611/1189 covered mols scored)
+[gl   541.0s] chunk: 38 mols 3065 jobs 29.7s (649/1189 covered mols scored)
+[gl   569.9s] chunk: 40 mols 3006 jobs 28.3s (689/1189 covered mols scored)
+[gl   596.5s] chunk: 36 mols 3029 jobs 26.0s (725/1189 covered mols scored)
+[gl   622.4s] chunk: 36 mols 3094 jobs 25.3s (761/1189 covered mols scored)
+[gl   650.7s] chunk: 40 mols 3074 jobs 27.6s (801/1189 covered mols scored)
+[gl   677.7s] chunk: 40 mols 3007 jobs 26.2s (841/1189 covered mols scored)
+[gl   707.7s] chunk: 41 mols 3073 jobs 29.3s (882/1189 covered mols scored)
+[gl   735.1s] chunk: 33 mols 3005 jobs 26.9s (915/1189 covered mols scored)
+[gl   761.3s] chunk: 44 mols 3023 jobs 25.5s (959/1189 covered mols scored)
+[gl   795.4s] chunk: 46 mols 3112 jobs 33.3s (1005/1189 covered mols scored)
+[gl   826.5s] chunk: 39 mols 3001 jobs 30.3s (1044/1189 covered mols scored)
+[gl   852.6s] chunk: 40 mols 3029 jobs 25.5s (1084/1189 covered mols scored)
+[gl   878.9s] chunk: 43 mols 3069 jobs 25.7s (1127/1189 covered mols scored)
+[gl   909.8s] chunk: 36 mols 3023 jobs 30.3s (1163/1189 covered mols scored)
+[gl   928.4s] chunk: 26 mols 2246 jobs 18.1s (1189/1189 covered mols scored)
+[gl   928.4s] status ok {'n_mols': 1189, 'n_mols_covered': 1189, 'n_mols_scored': 1189, 'n_cands': 24303, 'n_scored': 24303}
+
+{'status': 'ok', 'n_mols': 1189, 'n_mols_covered': 1189, 'n_mols_scored': 1189, 'n_cands': 24303, 'n_scored': 24303, 'seconds': 928.35, 'pred_per_s': 107.21, 'device': 'cuda', 'rdkit': '2025.03.6', 'max_mem_gb': 0.46}
+[fp1   3857s] gl done 1189 24303
+[fp1   3857s] ice_work {"status": "ok", "n_mols": 1189, "n_mols_scored": 1189, "n_mols_covered": 1189, "n_cands": 24303, "n_scored": 24303, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cu130", "device": "cuda", "t_load": 22.9, "n_pred": 94838, "n_pred_fail": 0, "t_pred": 2770.86, "n_bad_smiles": 0, "pred_per_s": 34.23, "max_mem_gb": 4.7, "seconds": 2875.52, "log_tail": ["[ice     0.4s] stubbed (absent) modules: ['pygmtools']", "[ice    22.2s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache", "[ice    22.9s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True)", "[ice    99.5s] chunk: 
+[fp1   3857s] gl_work {"model": "glacier", "status": "ok", "n_mols": 1189, "n_mols_scored": 1189, "n_mols_covered": 1189, "n_cands": 24303, "n_scored": 24303, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cu130", "device": "cuda", "t_load": 14.35, "n_pred": 94838, "n_pred_fail": 0, "n_feat_fail": 0, "t_pred": 884.61, "n_bad_smiles": 0, "pred_per_s": 107.21, "bs_final": 32, "max_mem_gb": 0.46, "seconds": 928.35, "log_tail": ["[gl     0.5s] site ready (marker matches): /kaggle/working/ice_site", "[gl     0.6s] stubbed (absent) modules: ['pygmtools']", "[gl    14.3s] GLACIER loaded: 15,108,154 params ", "[gl   
+[fp1   3858s] QUICK {"keep1=False lam=(0, 0)": {"np": [0.5137, 245], "hold": [0.8039, 964]}, "keep1=False lam=(0.5, 0.5)": {"np": [0.5746, 245], "hold": [0.834, 964]}, "keep1=True lam=(0, 0)": {"np": [0.5137, 245], "hold": [0.8039, 964]}, "keep1=True lam=(0.5, 0.5)": {"np": [0.5445, 245], "hold": [0.8127, 964]}}
+[fp1   3858s] DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 20302 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 336938 bytes to __results__.html
+

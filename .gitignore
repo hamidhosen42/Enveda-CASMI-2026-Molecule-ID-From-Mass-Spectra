@@ -33,3 +33,15 @@ experiment/runs/**/*.npz
 experiment/runs/**/*.parquet
 experiment/runs/**/*.nbc
 experiment/runs/**/*.nbi
+
+# Kaggle output dumps that include flattened rdkit/site-packages files: keep only our own result files
+experiment/runs/FP1/*
+experiment/runs/FP1S/*
+experiment/runs/FV1_GPU/*
+!experiment/runs/FP1/fp1_*.json
+!experiment/runs/FP1/ice_*.json
+!experiment/runs/FP1/gl_*.json
+!experiment/runs/FP1/log.txt
+!experiment/runs/FV1_GPU/log.txt
+!experiment/runs/FV1_GPU/run_manifest.json
+!experiment/runs/FV1_GPU/submission*.csv

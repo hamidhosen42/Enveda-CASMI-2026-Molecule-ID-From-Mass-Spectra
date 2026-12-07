@@ -1,1 +1,60 @@
 11:48 queued
+11:49 running
+11:50 running
+11:51 running
+11:52 running
+11:53 running
+11:54 running
+11:55 running
+11:56 running
+11:57 running
+11:58 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[fp1     46s] queries np 10 hold 10
+[fp1     50s] panel 19 top1 0.632 in25 1.0
+[fp1     53s] ice items 19 cands 394 spectra 71
+[fp1     57s] ice site pre-built for cp313 rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl
+[ice     0.3s] stubbed (absent) modules: ['pygmtools']
+[ice    32.7s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache
+[ice    33.6s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True)
+/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))
+/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1175: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  out = out @ adj
+[ice   303.8s] status budget {'n_mols': 19, 'n_mols_covered': 19, 'n_mols_scored': 0, 'n_cands': 394, 'n_scored': 0}
+
+{'status': 'budget', 'n_mols': 19, 'n_mols_covered': 19, 'n_mols_scored': 0, 'n_cands': 394, 'n_scored': 0, 'seconds': 303.76, 'pred_per_s': 1.55, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}
+[fp1    370s] ice done 19 0
+[gl     1.5s] site ready (marker matches): /kaggle/working/ice_site
+[gl     1.7s] stubbed (absent) modules: ['pygmtools']
+[gl    21.5s] GLACIER loaded: 15,108,154 params 
+[gl    21.5s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True, threads 2)
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+[gl   174.9s] chunk: 19 mols 1379 jobs 147.8s (19/19 covered mols scored)
+[gl   174.9s] status ok {'n_mols': 19, 'n_mols_covered': 19, 'n_mols_scored': 19, 'n_cands': 394, 'n_scored': 394}
+
+{'status': 'ok', 'n_mols': 19, 'n_mols_covered': 19, 'n_mols_scored': 19, 'n_cands': 394, 'n_scored': 394, 'seconds': 174.89, 'pred_per_s': 9.36, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}
+[fp1    548s] gl done 19 394
+[fp1    548s] ice_work {"status": "budget", "n_mols": 19, "n_mols_scored": 0, "n_mols_covered": 19, "n_cands": 394, "n_scored": 0, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cpu", "device": "cpu", "t_load": 33.61, "n_pred": 408, "n_pred_fail": 0, "t_pred": 263.42, "n_bad_smiles": 0, "pred_per_s": 1.55, "seconds": 303.76, "log_tail": ["[ice     0.3s] stubbed (absent) modules: ['pygmtools']", "[ice    32.7s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache", "[ice    33.6s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True)"]}
+[fp1    548s] gl_work {"model": "glacier", "status": "ok", "n_mols": 19, "n_mols_scored": 19, "n_mols_covered": 19, "n_cands": 394, "n_scored": 394, "errors": [], "rdkit": "2025.03.6", "torch": "2.11.0+cpu", "device": "cpu", "t_load": 21.47, "n_pred": 1379, "n_pred_fail": 0, "n_feat_fail": 0, "t_pred": 147.34, "n_bad_smiles": 0, "pred_per_s": 9.36, "bs_final": 32, "seconds": 174.89, "log_tail": ["[gl     1.5s] site ready (marker matches): /kaggle/working/ice_site", "[gl     1.7s] stubbed (absent) modules: ['pygmtools']", "[gl    21.5s] GLACIER loaded: 15,108,154 params ", "[gl    21.5s] model loaded on cpu (rdkit 2
+[fp1    548s] QUICK {"keep1=False lam=(0, 0)": {"np": [0.7037, 9], "hold": [0.8583, 10]}, "keep1=False lam=(0.5, 0.5)": {"np": [0.7037, 9], "hold": [0.8559, 10]}, "keep1=True lam=(0, 0)": {"np": [0.7037, 9], "hold": [0.8583, 10]}, "keep1=True lam=(0.5, 0.5)": {"np": [0.7037, 9], "hold": [0.8571, 10]}}
+[fp1    548s] DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 15888 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 333123 bytes to __results__.html
+

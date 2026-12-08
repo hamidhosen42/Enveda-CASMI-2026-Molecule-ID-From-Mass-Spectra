@@ -23,3 +23,11 @@
 ## Final selection (eligibility)
 - Host 12-07: must supply training code + allowed data for every intermediate artifact. analog_ranker3 (in our 0.532 base)
   is unresolved -> keep one final pick eligibility-safe (own R4 ranker variant) or get clarity.
+
+## XR4 (eligibility-safe X531): built + CPU smoke PASSED (hosen42/casmi26-xr4-smoke v1, 764 s)
+- experiment/XR4_s531.ipynb = X531 with analog_ranker3.txt replaced by our own R4 (work/analog_r4/train_r4.py) + calibration
+  (work/xr4/build_xr4.py; cells 0/31/32 only). Data sources: experiment/sources_S531.json (same as X531).
+- Smoke on 400 visible mols: 308 with analog candidates, no NaN, R4 features all present in sanpier's analog_core;
+  top-analog agreement with ar3 51%; AN2 floor pass 15.4% (r4) vs 16.8% (ar3) -> same insert volume.
+- Expected LB: ~0.53 (S3 on C1 was -0.001). Not submitted. GPU run by teammates; submission needs explicit user permission.
+- Caveat: other public-lineage assets (fpnet_full1/v3, VT tiers, bgunshui, jnliang) remain eligibility-open.

@@ -1,0 +1,3662 @@
+{
+ "mizeroluckygall/casmi26-six-model-fusion-neural-rank-1-swap": {
+  "listed_ver": "379324317",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 350469549,
+    "date": "2026-09-17T04:42",
+    "status": "ERROR",
+    "lines": 4753,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 379324317,
+    "date": "2026-12-07T09:36",
+    "status": "COMPLETE",
+    "lines": 1771,
+    "extra": {}
+   }
+  ]
+ },
+ "evgendvorkin/spectra-to-structures-deep-eda-molecular-clues": {
+  "listed_ver": "379447779",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 10,
+    "run": 367339024,
+    "date": "2026-11-09T14:26",
+    "status": "CANCEL_REQUESTED",
+    "lines": 2112,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 367346075,
+    "date": "2026-11-09T14:36",
+    "status": "CANCEL_REQUESTED",
+    "lines": 2133,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 366924894,
+    "date": "2026-11-08T11:46",
+    "status": "COMPLETE",
+    "lines": 501,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 366928379,
+    "date": "2026-11-08T11:59",
+    "status": "COMPLETE",
+    "lines": 515,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 366930361,
+    "date": "2026-11-08T12:07",
+    "status": "COMPLETE",
+    "lines": 503,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 367073010,
+    "date": "2026-11-08T21:20",
+    "status": "COMPLETE",
+    "lines": 302,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 367078878,
+    "date": "2026-11-08T21:48",
+    "status": "ERROR",
+    "lines": 1062,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 367079963,
+    "date": "2026-11-08T21:52",
+    "status": "COMPLETE",
+    "lines": 1063,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 367297124,
+    "date": "2026-11-09T12:07",
+    "status": "COMPLETE",
+    "lines": 1320,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 367308495,
+    "date": "2026-11-09T12:46",
+    "status": "COMPLETE",
+    "lines": 1759,
+    "extra": {}
+   },
+   {
+    "vn": 9,
+    "run": 367312227,
+    "date": "2026-11-09T12:58",
+    "status": "COMPLETE",
+    "lines": 1759,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 367819687,
+    "date": "2026-11-09T20:39",
+    "status": "COMPLETE",
+    "lines": 2133,
+    "extra": {}
+   },
+   {
+    "vn": 13,
+    "run": 368104423,
+    "date": "2026-11-10T15:05",
+    "status": "COMPLETE",
+    "lines": 2661,
+    "extra": {}
+   },
+   {
+    "vn": 14,
+    "run": 368108100,
+    "date": "2026-11-10T15:15",
+    "status": "COMPLETE",
+    "lines": 2469,
+    "extra": {}
+   },
+   {
+    "vn": 15,
+    "run": 368118802,
+    "date": "2026-11-10T15:51",
+    "status": "COMPLETE",
+    "lines": 899,
+    "extra": {}
+   },
+   {
+    "vn": 16,
+    "run": 368136445,
+    "date": "2026-11-10T16:51",
+    "status": "COMPLETE",
+    "lines": 2683,
+    "extra": {}
+   },
+   {
+    "vn": 17,
+    "run": 368142494,
+    "date": "2026-11-10T17:12",
+    "status": "COMPLETE",
+    "lines": 2731,
+    "extra": {}
+   },
+   {
+    "vn": 18,
+    "run": 368148487,
+    "date": "2026-11-10T17:33",
+    "status": "COMPLETE",
+    "lines": 2729,
+    "extra": {}
+   },
+   {
+    "vn": 19,
+    "run": 368459386,
+    "date": "2026-11-11T14:12",
+    "status": "COMPLETE",
+    "lines": 2807,
+    "extra": {}
+   },
+   {
+    "vn": 20,
+    "run": 368463907,
+    "date": "2026-11-11T14:25",
+    "status": "COMPLETE",
+    "lines": 2851,
+    "extra": {}
+   },
+   {
+    "vn": 21,
+    "run": 368533861,
+    "date": "2026-11-11T18:10",
+    "status": "COMPLETE",
+    "lines": 5757,
+    "extra": {}
+   },
+   {
+    "vn": 22,
+    "run": 368542884,
+    "date": "2026-11-11T18:41",
+    "status": "COMPLETE",
+    "lines": 5844,
+    "extra": {}
+   },
+   {
+    "vn": 23,
+    "run": 368876596,
+    "date": "2026-11-12T17:27",
+    "status": "COMPLETE",
+    "lines": 5844,
+    "extra": {}
+   },
+   {
+    "vn": 24,
+    "run": 368878416,
+    "date": "2026-11-12T17:34",
+    "status": "COMPLETE",
+    "lines": 5835,
+    "extra": {}
+   },
+   {
+    "vn": 25,
+    "run": 368881614,
+    "date": "2026-11-12T17:46",
+    "status": "COMPLETE",
+    "lines": 5835,
+    "extra": {}
+   },
+   {
+    "vn": 26,
+    "run": 368884242,
+    "date": "2026-11-12T17:56",
+    "status": "COMPLETE",
+    "lines": 5835,
+    "extra": {}
+   },
+   {
+    "vn": 27,
+    "run": 369157836,
+    "date": "2026-11-13T12:51",
+    "status": "COMPLETE",
+    "lines": 5898,
+    "extra": {}
+   },
+   {
+    "vn": 28,
+    "run": 369162044,
+    "date": "2026-11-13T13:05",
+    "status": "COMPLETE",
+    "lines": 5898,
+    "extra": {}
+   },
+   {
+    "vn": 29,
+    "run": 369172805,
+    "date": "2026-11-13T13:43",
+    "status": "COMPLETE",
+    "lines": 6089,
+    "extra": {}
+   },
+   {
+    "vn": 30,
+    "run": 369289593,
+    "date": "2026-11-13T21:04",
+    "status": "COMPLETE",
+    "lines": 6087,
+    "extra": {}
+   },
+   {
+    "vn": 31,
+    "run": 369293591,
+    "date": "2026-11-13T21:23",
+    "status": "COMPLETE",
+    "lines": 6080,
+    "extra": {}
+   },
+   {
+    "vn": 32,
+    "run": 369529245,
+    "date": "2026-11-14T13:25",
+    "status": "COMPLETE",
+    "lines": 6491,
+    "extra": {}
+   },
+   {
+    "vn": 33,
+    "run": 369536046,
+    "date": "2026-11-14T13:47",
+    "status": "COMPLETE",
+    "lines": 6559,
+    "extra": {}
+   },
+   {
+    "vn": 34,
+    "run": 369664833,
+    "date": "2026-11-14T21:12",
+    "status": "COMPLETE",
+    "lines": 6306,
+    "extra": {}
+   },
+   {
+    "vn": 35,
+    "run": 369666210,
+    "date": "2026-11-14T21:19",
+    "status": "COMPLETE",
+    "lines": 6403,
+    "extra": {}
+   },
+   {
+    "vn": 36,
+    "run": 369667838,
+    "date": "2026-11-14T21:27",
+    "status": "COMPLETE",
+    "lines": 6601,
+    "extra": {}
+   },
+   {
+    "vn": 37,
+    "run": 369806163,
+    "date": "2026-11-15T07:48",
+    "status": "COMPLETE",
+    "lines": 6109,
+    "extra": {}
+   },
+   {
+    "vn": 38,
+    "run": 369879261,
+    "date": "2026-11-15T12:12",
+    "status": "COMPLETE",
+    "lines": 6109,
+    "extra": {}
+   },
+   {
+    "vn": 39,
+    "run": 369889671,
+    "date": "2026-11-15T12:46",
+    "status": "COMPLETE",
+    "lines": 6372,
+    "extra": {}
+   },
+   {
+    "vn": 40,
+    "run": 370329310,
+    "date": "2026-11-16T15:18",
+    "status": "COMPLETE",
+    "lines": 6021,
+    "extra": {}
+   },
+   {
+    "vn": 41,
+    "run": 370352724,
+    "date": "2026-11-16T16:30",
+    "status": "COMPLETE",
+    "lines": 6124,
+    "extra": {}
+   },
+   {
+    "vn": 42,
+    "run": 370538110,
+    "date": "2026-11-17T05:19",
+    "status": "COMPLETE",
+    "lines": 6286,
+    "extra": {}
+   },
+   {
+    "vn": 43,
+    "run": 370749708,
+    "date": "2026-11-17T17:33",
+    "status": "COMPLETE",
+    "lines": 6351,
+    "extra": {}
+   },
+   {
+    "vn": 44,
+    "run": 370752532,
+    "date": "2026-11-17T17:43",
+    "status": "COMPLETE",
+    "lines": 6286,
+    "extra": {}
+   },
+   {
+    "vn": 45,
+    "run": 370770304,
+    "date": "2026-11-17T18:53",
+    "status": "COMPLETE",
+    "lines": 6221,
+    "extra": {}
+   },
+   {
+    "vn": 46,
+    "run": 371415804,
+    "date": "2026-11-19T12:21",
+    "status": "COMPLETE",
+    "lines": 6120,
+    "extra": {}
+   },
+   {
+    "vn": 47,
+    "run": 372555644,
+    "date": "2026-11-22T10:19",
+    "status": "COMPLETE",
+    "lines": 6890,
+    "extra": {}
+   },
+   {
+    "vn": 48,
+    "run": 373043482,
+    "date": "2026-11-23T12:27",
+    "status": "COMPLETE",
+    "lines": 7412,
+    "extra": {}
+   },
+   {
+    "vn": 49,
+    "run": 373500781,
+    "date": "2026-11-24T12:48",
+    "status": "COMPLETE",
+    "lines": 7600,
+    "extra": {}
+   },
+   {
+    "vn": 50,
+    "run": 375213304,
+    "date": "2026-11-28T09:13",
+    "status": "COMPLETE",
+    "lines": 7613,
+    "extra": {}
+   },
+   {
+    "vn": 51,
+    "run": 376603141,
+    "date": "2026-12-01T09:07",
+    "status": "COMPLETE",
+    "lines": 7939,
+    "extra": {}
+   },
+   {
+    "vn": 52,
+    "run": 377729200,
+    "date": "2026-12-03T16:09",
+    "status": "COMPLETE",
+    "lines": 9495,
+    "extra": {}
+   },
+   {
+    "vn": 53,
+    "run": 378967700,
+    "date": "2026-12-06T14:04",
+    "status": "COMPLETE",
+    "lines": 9266,
+    "extra": {}
+   },
+   {
+    "vn": 54,
+    "run": 379447779,
+    "date": "2026-12-07T15:17",
+    "status": "COMPLETE",
+    "lines": 9629,
+    "extra": {}
+   }
+  ]
+ },
+ "ozertuu/casmi26-public-lb-0-531-neural-rank-1-swap-on": {
+  "listed_ver": "379488804",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 9,
+    "run": 368042870,
+    "date": "2026-11-10T11:45",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1782,
+    "extra": {}
+   },
+   {
+    "vn": 17,
+    "run": 368218344,
+    "date": "2026-11-10T22:48",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1894,
+    "extra": {}
+   },
+   {
+    "vn": 18,
+    "run": 368245713,
+    "date": "2026-11-11T01:03",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1894,
+    "extra": {}
+   },
+   {
+    "vn": 21,
+    "run": 368573717,
+    "date": "2026-11-11T21:03",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1846,
+    "extra": {}
+   },
+   {
+    "vn": 50,
+    "run": 372234062,
+    "date": "2026-11-21T14:31",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 4320,
+    "extra": {}
+   },
+   {
+    "vn": 51,
+    "run": 372287223,
+    "date": "2026-11-21T17:10",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 4320,
+    "extra": {}
+   },
+   {
+    "vn": 52,
+    "run": 372287237,
+    "date": "2026-11-21T17:10",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 4320,
+    "extra": {}
+   },
+   {
+    "vn": 54,
+    "run": 372725642,
+    "date": "2026-11-22T18:49",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 4257,
+    "extra": {}
+   },
+   {
+    "vn": 66,
+    "run": 373700183,
+    "date": "2026-11-24T23:07",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 5883,
+    "extra": {}
+   },
+   {
+    "vn": 111,
+    "run": 375214153,
+    "date": "2026-11-28T09:15",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 223,
+    "run": 378389120,
+    "date": "2026-12-05T07:29",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1782,
+    "extra": {}
+   },
+   {
+    "vn": 224,
+    "run": 378530941,
+    "date": "2026-12-05T14:24",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1934,
+    "extra": {}
+   },
+   {
+    "vn": 227,
+    "run": 378849108,
+    "date": "2026-12-06T08:30",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1391,
+    "extra": {}
+   },
+   {
+    "vn": 228,
+    "run": 378962200,
+    "date": "2026-12-06T13:50",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1391,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 367011054,
+    "date": "2026-11-08T16:58",
+    "status": "COMPLETE",
+    "lines": 1853,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 367067406,
+    "date": "2026-11-08T20:52",
+    "status": "COMPLETE",
+    "lines": 1885,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 367086265,
+    "date": "2026-11-08T22:23",
+    "status": "COMPLETE",
+    "lines": 1909,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 367312292,
+    "date": "2026-11-09T12:59",
+    "status": "COMPLETE",
+    "lines": 1796,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 367857938,
+    "date": "2026-11-09T23:53",
+    "status": "ERROR",
+    "lines": 1784,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 367858286,
+    "date": "2026-11-09T23:55",
+    "status": "COMPLETE",
+    "lines": 1784,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 368018527,
+    "date": "2026-11-10T10:20",
+    "status": "COMPLETE",
+    "lines": 1784,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 368041912,
+    "date": "2026-11-10T11:42",
+    "status": "COMPLETE",
+    "lines": 1784,
+    "extra": {}
+   },
+   {
+    "vn": 10,
+    "run": 368060392,
+    "date": "2026-11-10T12:46",
+    "status": "COMPLETE",
+    "lines": 1782,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 368084084,
+    "date": "2026-11-10T14:03",
+    "status": "COMPLETE",
+    "lines": 1782,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 368123380,
+    "date": "2026-11-10T16:07",
+    "status": "COMPLETE",
+    "lines": 1782,
+    "extra": {}
+   },
+   {
+    "vn": 13,
+    "run": 368135579,
+    "date": "2026-11-10T16:48",
+    "status": "COMPLETE",
+    "lines": 1901,
+    "extra": {}
+   },
+   {
+    "vn": 14,
+    "run": 368183717,
+    "date": "2026-11-10T19:56",
+    "status": "COMPLETE",
+    "lines": 1901,
+    "extra": {}
+   },
+   {
+    "vn": 15,
+    "run": 368193537,
+    "date": "2026-11-10T20:43",
+    "status": "COMPLETE",
+    "lines": 1906,
+    "extra": {}
+   },
+   {
+    "vn": 16,
+    "run": 368215911,
+    "date": "2026-11-10T22:35",
+    "status": "COMPLETE",
+    "lines": 1894,
+    "extra": {}
+   },
+   {
+    "vn": 19,
+    "run": 368366727,
+    "date": "2026-11-11T09:07",
+    "status": "COMPLETE",
+    "lines": 1894,
+    "extra": {}
+   },
+   {
+    "vn": 20,
+    "run": 368504765,
+    "date": "2026-11-11T16:36",
+    "status": "COMPLETE",
+    "lines": 1846,
+    "extra": {}
+   },
+   {
+    "vn": 22,
+    "run": 368881598,
+    "date": "2026-11-12T17:46",
+    "status": "COMPLETE",
+    "lines": 1846,
+    "extra": {}
+   },
+   {
+    "vn": 23,
+    "run": 368884879,
+    "date": "2026-11-12T17:58",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 24,
+    "run": 368900274,
+    "date": "2026-11-12T18:59",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 25,
+    "run": 368913992,
+    "date": "2026-11-12T19:59",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 26,
+    "run": 368925499,
+    "date": "2026-11-12T20:59",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 27,
+    "run": 368935994,
+    "date": "2026-11-12T22:00",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 28,
+    "run": 368945911,
+    "date": "2026-11-12T23:00",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 29,
+    "run": 368955689,
+    "date": "2026-11-13T00:01",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 30,
+    "run": 368966779,
+    "date": "2026-11-13T01:01",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 31,
+    "run": 368977444,
+    "date": "2026-11-13T02:01",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 32,
+    "run": 369066494,
+    "date": "2026-11-13T07:29",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 33,
+    "run": 369100235,
+    "date": "2026-11-13T09:27",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 34,
+    "run": 369116892,
+    "date": "2026-11-13T10:27",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 35,
+    "run": 369165748,
+    "date": "2026-11-13T13:18",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 36,
+    "run": 369183972,
+    "date": "2026-11-13T14:18",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 37,
+    "run": 369202199,
+    "date": "2026-11-13T15:19",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 38,
+    "run": 369221806,
+    "date": "2026-11-13T16:29",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 39,
+    "run": 369238372,
+    "date": "2026-11-13T17:30",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 40,
+    "run": 369254403,
+    "date": "2026-11-13T18:30",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 41,
+    "run": 369276044,
+    "date": "2026-11-13T20:02",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 42,
+    "run": 369289230,
+    "date": "2026-11-13T21:02",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 43,
+    "run": 369301285,
+    "date": "2026-11-13T22:03",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 44,
+    "run": 369310770,
+    "date": "2026-11-13T23:03",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 45,
+    "run": 369335737,
+    "date": "2026-11-14T01:08",
+    "status": "COMPLETE",
+    "lines": 1843,
+    "extra": {}
+   },
+   {
+    "vn": 46,
+    "run": 369654148,
+    "date": "2026-11-14T20:27",
+    "status": "COMPLETE",
+    "lines": 2054,
+    "extra": {}
+   },
+   {
+    "vn": 47,
+    "run": 370759650,
+    "date": "2026-11-17T18:10",
+    "status": "COMPLETE",
+    "lines": 1878,
+    "extra": {}
+   },
+   {
+    "vn": 48,
+    "run": 371473409,
+    "date": "2026-11-19T15:12",
+    "status": "COMPLETE",
+    "lines": 3575,
+    "extra": {}
+   },
+   {
+    "vn": 49,
+    "run": 371567127,
+    "date": "2026-11-19T20:38",
+    "status": "COMPLETE",
+    "lines": 3601,
+    "extra": {}
+   },
+   {
+    "vn": 53,
+    "run": 372376259,
+    "date": "2026-11-21T22:47",
+    "status": "COMPLETE",
+    "lines": 3876,
+    "extra": {}
+   },
+   {
+    "vn": 233,
+    "run": 379301685,
+    "date": "2026-12-07T08:32",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1414,
+    "extra": {}
+   },
+   {
+    "vn": 234,
+    "run": 379316695,
+    "date": "2026-12-07T09:14",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1806,
+    "extra": {}
+   },
+   {
+    "vn": 55,
+    "run": 372746168,
+    "date": "2026-11-22T20:00",
+    "status": "COMPLETE",
+    "lines": 4257,
+    "extra": {}
+   },
+   {
+    "vn": 56,
+    "run": 372747199,
+    "date": "2026-11-22T20:03",
+    "status": "COMPLETE",
+    "lines": 4257,
+    "extra": {}
+   },
+   {
+    "vn": 57,
+    "run": 372751053,
+    "date": "2026-11-22T20:16",
+    "status": "COMPLETE",
+    "lines": 4257,
+    "extra": {}
+   },
+   {
+    "vn": 58,
+    "run": 372755060,
+    "date": "2026-11-22T20:30",
+    "status": "COMPLETE",
+    "lines": 4257,
+    "extra": {}
+   },
+   {
+    "vn": 59,
+    "run": 373134770,
+    "date": "2026-11-23T16:44",
+    "status": "COMPLETE",
+    "lines": 4596,
+    "extra": {}
+   },
+   {
+    "vn": 60,
+    "run": 373237663,
+    "date": "2026-11-23T22:34",
+    "status": "ERROR",
+    "lines": 5714,
+    "extra": {}
+   },
+   {
+    "vn": 61,
+    "run": 373238799,
+    "date": "2026-11-23T22:38",
+    "status": "ERROR",
+    "lines": 5713,
+    "extra": {}
+   },
+   {
+    "vn": 62,
+    "run": 373239508,
+    "date": "2026-11-23T22:40",
+    "status": "COMPLETE",
+    "lines": 5713,
+    "extra": {}
+   },
+   {
+    "vn": 63,
+    "run": 373361452,
+    "date": "2026-11-24T06:21",
+    "status": "COMPLETE",
+    "lines": 5912,
+    "extra": {}
+   },
+   {
+    "vn": 64,
+    "run": 373539917,
+    "date": "2026-11-24T14:32",
+    "status": "COMPLETE",
+    "lines": 5912,
+    "extra": {}
+   },
+   {
+    "vn": 65,
+    "run": 373700162,
+    "date": "2026-11-24T23:07",
+    "status": "COMPLETE",
+    "lines": 5883,
+    "extra": {}
+   },
+   {
+    "vn": 67,
+    "run": 374573179,
+    "date": "2026-11-26T22:12",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 68,
+    "run": 374588564,
+    "date": "2026-11-26T23:23",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 69,
+    "run": 374598995,
+    "date": "2026-11-27T00:06",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 70,
+    "run": 374610362,
+    "date": "2026-11-27T00:51",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 71,
+    "run": 374621709,
+    "date": "2026-11-27T01:37",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 72,
+    "run": 374623325,
+    "date": "2026-11-27T01:44",
+    "status": "COMPLETE",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 73,
+    "run": 374631435,
+    "date": "2026-11-27T02:17",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 74,
+    "run": 374637163,
+    "date": "2026-11-27T02:40",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 75,
+    "run": 374640186,
+    "date": "2026-11-27T02:52",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 76,
+    "run": 374652529,
+    "date": "2026-11-27T03:38",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 77,
+    "run": 374652802,
+    "date": "2026-11-27T03:39",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 78,
+    "run": 374667021,
+    "date": "2026-11-27T04:27",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 79,
+    "run": 374682501,
+    "date": "2026-11-27T05:17",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 80,
+    "run": 374683673,
+    "date": "2026-11-27T05:21",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 81,
+    "run": 374694989,
+    "date": "2026-11-27T05:56",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 82,
+    "run": 374710254,
+    "date": "2026-11-27T06:44",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 83,
+    "run": 374711941,
+    "date": "2026-11-27T06:49",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 84,
+    "run": 374726689,
+    "date": "2026-11-27T07:32",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 85,
+    "run": 374742841,
+    "date": "2026-11-27T08:19",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 86,
+    "run": 374746166,
+    "date": "2026-11-27T08:29",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 87,
+    "run": 374761997,
+    "date": "2026-11-27T09:14",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 88,
+    "run": 374762653,
+    "date": "2026-11-27T09:16",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 89,
+    "run": 374774326,
+    "date": "2026-11-27T09:50",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 90,
+    "run": 374786776,
+    "date": "2026-11-27T10:27",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 91,
+    "run": 374790347,
+    "date": "2026-11-27T10:37",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   },
+   {
+    "vn": 92,
+    "run": 374802510,
+    "date": "2026-11-27T11:13",
+    "status": "ERROR",
+    "lines": 5884,
+    "extra": {}
+   },
+   {
+    "vn": 93,
+    "run": 374894980,
+    "date": "2026-11-27T15:43",
+    "status": "COMPLETE",
+    "lines": 5885,
+    "extra": {}
+   }
+  ]
+ },
+ "banany338/casmi26-0-522-explained-ice-gl-rank-1-lock": {
+  "listed_ver": "379568584",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 2,
+    "run": 378404085,
+    "date": "2026-12-05T08:16",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1810,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 378450184,
+    "date": "2026-12-05T10:36",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1852,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 378470969,
+    "date": "2026-12-05T11:38",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1852,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 378471183,
+    "date": "2026-12-05T11:38",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1852,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 378614582,
+    "date": "2026-12-05T18:19",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1940,
+    "extra": {}
+   },
+   {
+    "vn": 9,
+    "run": 378614802,
+    "date": "2026-12-05T18:20",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1940,
+    "extra": {}
+   },
+   {
+    "vn": 10,
+    "run": 378618860,
+    "date": "2026-12-05T18:32",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1940,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 378619314,
+    "date": "2026-12-05T18:33",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1940,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 378639966,
+    "date": "2026-12-05T19:35",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1940,
+    "extra": {}
+   },
+   {
+    "vn": 13,
+    "run": 378681647,
+    "date": "2026-12-05T22:09",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1941,
+    "extra": {}
+   },
+   {
+    "vn": 14,
+    "run": 378681830,
+    "date": "2026-12-05T22:10",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1941,
+    "extra": {}
+   },
+   {
+    "vn": 15,
+    "run": 378720197,
+    "date": "2026-12-06T00:57",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2752,
+    "extra": {}
+   },
+   {
+    "vn": 16,
+    "run": 378731128,
+    "date": "2026-12-06T01:43",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2752,
+    "extra": {}
+   },
+   {
+    "vn": 17,
+    "run": 378740587,
+    "date": "2026-12-06T02:22",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2752,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 378212558,
+    "date": "2026-12-04T19:38",
+    "status": "COMPLETE",
+    "lines": 1637,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 378404660,
+    "date": "2026-12-05T08:17",
+    "status": "COMPLETE",
+    "lines": 1810,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 378594421,
+    "date": "2026-12-05T17:19",
+    "status": "COMPLETE",
+    "lines": 1852,
+    "extra": {}
+   },
+   {
+    "vn": 18,
+    "run": 378746348,
+    "date": "2026-12-06T02:46",
+    "status": "COMPLETE",
+    "lines": 2752,
+    "extra": {}
+   },
+   {
+    "vn": 19,
+    "run": 378834453,
+    "date": "2026-12-06T07:47",
+    "status": "COMPLETE",
+    "lines": 1891,
+    "extra": {}
+   },
+   {
+    "vn": 20,
+    "run": 378853822,
+    "date": "2026-12-06T08:44",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1417,
+    "extra": {}
+   },
+   {
+    "vn": 21,
+    "run": 378861781,
+    "date": "2026-12-06T09:07",
+    "status": "COMPLETE",
+    "lines": 1417,
+    "extra": {}
+   },
+   {
+    "vn": 22,
+    "run": 379146021,
+    "date": "2026-12-06T23:42",
+    "status": "COMPLETE",
+    "lines": 1426,
+    "extra": {}
+   },
+   {
+    "vn": 23,
+    "run": 379146363,
+    "date": "2026-12-06T23:43",
+    "status": "COMPLETE",
+    "lines": 1427,
+    "extra": {}
+   },
+   {
+    "vn": 24,
+    "run": 379318978,
+    "date": "2026-12-07T09:20",
+    "status": "COMPLETE",
+    "lines": 1768,
+    "extra": {}
+   },
+   {
+    "vn": 25,
+    "run": 379526448,
+    "date": "2026-12-07T19:02",
+    "status": "COMPLETE",
+    "lines": 1769,
+    "extra": {}
+   },
+   {
+    "vn": 26,
+    "run": 379568584,
+    "date": "2026-12-07T21:34",
+    "status": "COMPLETE",
+    "lines": 1775,
+    "extra": {}
+   }
+  ]
+ },
+ "sanpier/casmi26-lb-0-531-neural-rank-1-swap": {
+  "listed_ver": "379153727",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 2,
+    "run": 379316491,
+    "date": "2026-12-07T09:13",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1806,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 379153727,
+    "date": "2026-12-07T00:11",
+    "status": "COMPLETE",
+    "lines": 1730,
+    "extra": {}
+   }
+  ]
+ },
+ "easonyanyan/casmi26-v75-san531": {
+  "listed_ver": "379319781",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379319781,
+    "date": "2026-12-07T09:22",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "amanatar/casmi26-0531-public-match": {
+  "listed_ver": "379403165",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379322514,
+    "date": "2026-12-07T09:30",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1745,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 379403165,
+    "date": "2026-12-07T13:16",
+    "status": "COMPLETE",
+    "lines": 1745,
+    "extra": {}
+   }
+  ]
+ },
+ "jnliang/casmi-e167-verbatim-sanpier-0531-r1swap": {
+  "listed_ver": "379527778",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379337356,
+    "date": "2026-12-07T10:11",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 379527778,
+    "date": "2026-12-07T19:06",
+    "status": "COMPLETE",
+    "lines": 1810,
+    "extra": {}
+   }
+  ]
+ },
+ "ferchichiwassim/casmi26-lb-0-531-neural-rank-1-swap": {
+  "listed_ver": "379345458",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379345320,
+    "date": "2026-12-07T10:33",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1730,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 379345458,
+    "date": "2026-12-07T10:33",
+    "status": "COMPLETE",
+    "lines": 1730,
+    "extra": {}
+   }
+  ]
+ },
+ "guiwuer/casmi26-kz550-s531": {
+  "listed_ver": "379453624",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379453624,
+    "date": "2026-12-07T15:33",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "listenj/casmi26-fork531": {
+  "listed_ver": "379347628",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379347628,
+    "date": "2026-12-07T10:39",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "haomingyang0629/casmi26-0531-verbatim-20261207": {
+  "listed_ver": "379370571",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379370571,
+    "date": "2026-12-07T11:45",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "kchuang/casmi26-e367-nb16-on-531": {
+  "listed_ver": "379383356",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379383356,
+    "date": "2026-12-07T12:22",
+    "status": "COMPLETE",
+    "lines": 1808,
+    "extra": {}
+   }
+  ]
+ },
+ "listenj/casmi26-s2cap30": {
+  "listed_ver": "379422387",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379422387,
+    "date": "2026-12-07T14:09",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "listenj/casmi26-s2cap8": {
+  "listed_ver": "379459975",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379459975,
+    "date": "2026-12-07T15:51",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "omsingh59/lb-0-531": {
+  "listed_ver": "379431144",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379431144,
+    "date": "2026-12-07T14:33",
+    "status": "COMPLETE",
+    "lines": 1730,
+    "extra": {}
+   }
+  ]
+ },
+ "xhqm666/casmi26-lb-0-531-neural-rank-1-swap-fork": {
+  "listed_ver": "379465897",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379465897,
+    "date": "2026-12-07T16:06",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "xinghe0124/casmi26-v162-san531-cap30": {
+  "listed_ver": "379475423",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379475423,
+    "date": "2026-12-07T16:32",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "abhirupdas10/lb-0-531-score-notebook": {
+  "listed_ver": "379671752",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 2,
+    "run": 379669829,
+    "date": "2026-12-08T04:14",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1821,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 379671429,
+    "date": "2026-12-08T04:20",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1823,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 379473586,
+    "date": "2026-12-07T16:27",
+    "status": "COMPLETE",
+    "lines": 1821,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 379671752,
+    "date": "2026-12-08T04:21",
+    "status": "COMPLETE",
+    "lines": 1823,
+    "extra": {}
+   }
+  ]
+ },
+ "xinghe0124/casmi26-v164-san531-fork": {
+  "listed_ver": "379487036",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379487036,
+    "date": "2026-12-07T17:04",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "masumhuq/casmi26-531-fork-1207": {
+  "listed_ver": "379497486",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379497486,
+    "date": "2026-12-07T17:33",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "wangmingye0829/v125-ey531": {
+  "listed_ver": "379530111",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379530111,
+    "date": "2026-12-07T19:15",
+    "status": "COMPLETE",
+    "lines": 1806,
+    "extra": {}
+   }
+  ]
+ },
+ "banany338/casmi26-0-531-explained-small-experiments": {
+  "listed_ver": "379772001",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379554404,
+    "date": "2026-12-07T20:40",
+    "status": "COMPLETE",
+    "lines": 1733,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 379772001,
+    "date": "2026-12-08T09:13",
+    "status": "COMPLETE",
+    "lines": 1734,
+    "extra": {}
+   }
+  ]
+ },
+ "gaozheng123/casmi26-531-full": {
+  "listed_ver": "379567346",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379567346,
+    "date": "2026-12-07T21:29",
+    "status": "COMPLETE",
+    "lines": 1811,
+    "extra": {}
+   }
+  ]
+ },
+ "gaozheng123/casmi26-531-mqs10": {
+  "listed_ver": "379575234",
+  "score": "0.531",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379575234,
+    "date": "2026-12-07T22:00",
+    "status": "COMPLETE",
+    "lines": 1811,
+    "extra": {}
+   }
+  ]
+ },
+ "mizeroluckygall/casmi26-e160-0-526-nb12-analog-channel": {
+  "listed_ver": "379217077",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 350316218,
+    "date": "2026-09-16T12:52",
+    "status": "COMPLETE",
+    "lines": 4305,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 350324378,
+    "date": "2026-09-16T13:32",
+    "status": "ERROR",
+    "lines": 4437,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 350368088,
+    "date": "2026-09-16T17:01",
+    "status": "ERROR",
+    "lines": 4482,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 350401796,
+    "date": "2026-09-16T20:16",
+    "status": "COMPLETE",
+    "lines": 4523,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 379217077,
+    "date": "2026-12-07T04:16",
+    "status": "COMPLETE",
+    "lines": 1438,
+    "extra": {}
+   }
+  ]
+ },
+ "alexchilton/casmi26-0-527-what-moved-the-board-79-arms": {
+  "listed_ver": "379457566",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 20,
+    "run": 379322961,
+    "date": "2026-12-07T09:32",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1900,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 369763482,
+    "date": "2026-11-15T05:05",
+    "status": "COMPLETE",
+    "lines": 1881,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 369948988,
+    "date": "2026-11-15T16:03",
+    "status": "COMPLETE",
+    "lines": 1886,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 371184507,
+    "date": "2026-11-18T22:03",
+    "status": "COMPLETE",
+    "lines": 3321,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 372366481,
+    "date": "2026-11-21T22:04",
+    "status": "COMPLETE",
+    "lines": 4469,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 372553874,
+    "date": "2026-11-22T10:13",
+    "status": "COMPLETE",
+    "lines": 4481,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 372886678,
+    "date": "2026-11-23T04:55",
+    "status": "COMPLETE",
+    "lines": 4760,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 373228321,
+    "date": "2026-11-23T22:00",
+    "status": "COMPLETE",
+    "lines": 4769,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 373354271,
+    "date": "2026-11-24T06:00",
+    "status": "COMPLETE",
+    "lines": 6057,
+    "extra": {}
+   },
+   {
+    "vn": 9,
+    "run": 373772725,
+    "date": "2026-11-25T04:03",
+    "status": "COMPLETE",
+    "lines": 4701,
+    "extra": {}
+   },
+   {
+    "vn": 10,
+    "run": 375176552,
+    "date": "2026-11-28T07:30",
+    "status": "COMPLETE",
+    "lines": 4732,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 375233194,
+    "date": "2026-11-28T10:02",
+    "status": "COMPLETE",
+    "lines": 6479,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 376062551,
+    "date": "2026-11-30T06:18",
+    "status": "COMPLETE",
+    "lines": 6533,
+    "extra": {}
+   },
+   {
+    "vn": 13,
+    "run": 376282951,
+    "date": "2026-11-30T16:02",
+    "status": "COMPLETE",
+    "lines": 6632,
+    "extra": {}
+   },
+   {
+    "vn": 14,
+    "run": 376630145,
+    "date": "2026-12-01T10:12",
+    "status": "COMPLETE",
+    "lines": 4927,
+    "extra": {}
+   },
+   {
+    "vn": 15,
+    "run": 377575813,
+    "date": "2026-12-03T10:02",
+    "status": "COMPLETE",
+    "lines": 2097,
+    "extra": {}
+   },
+   {
+    "vn": 16,
+    "run": 377831193,
+    "date": "2026-12-03T22:01",
+    "status": "COMPLETE",
+    "lines": 2102,
+    "extra": {}
+   },
+   {
+    "vn": 17,
+    "run": 378246115,
+    "date": "2026-12-04T22:02",
+    "status": "COMPLETE",
+    "lines": 2125,
+    "extra": {}
+   },
+   {
+    "vn": 18,
+    "run": 378679866,
+    "date": "2026-12-05T22:02",
+    "status": "COMPLETE",
+    "lines": 2431,
+    "extra": {}
+   },
+   {
+    "vn": 19,
+    "run": 379125935,
+    "date": "2026-12-06T22:17",
+    "status": "COMPLETE",
+    "lines": 1898,
+    "extra": {}
+   },
+   {
+    "vn": 21,
+    "run": 379457566,
+    "date": "2026-12-07T15:44",
+    "status": "COMPLETE",
+    "lines": 1900,
+    "extra": {}
+   }
+  ]
+ },
+ "sachchidanandadaki/casmi26": {
+  "listed_ver": "379223352",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 370120882,
+    "date": "2026-11-16T04:06",
+    "status": "COMPLETE",
+    "lines": 1713,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 370121243,
+    "date": "2026-11-16T04:07",
+    "status": "COMPLETE",
+    "lines": 1713,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 370274128,
+    "date": "2026-11-16T12:29",
+    "status": "COMPLETE",
+    "lines": 1736,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 370274360,
+    "date": "2026-11-16T12:30",
+    "status": "COMPLETE",
+    "lines": 1713,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 370398545,
+    "date": "2026-11-16T19:10",
+    "status": "COMPLETE",
+    "lines": 1735,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 370647053,
+    "date": "2026-11-17T11:40",
+    "status": "COMPLETE",
+    "lines": 1759,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 370683278,
+    "date": "2026-11-17T13:48",
+    "status": "ERROR",
+    "lines": 2104,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 370740143,
+    "date": "2026-11-17T16:59",
+    "status": "COMPLETE",
+    "lines": 2113,
+    "extra": {}
+   },
+   {
+    "vn": 9,
+    "run": 370885353,
+    "date": "2026-11-18T04:21",
+    "status": "COMPLETE",
+    "lines": 1759,
+    "extra": {}
+   },
+   {
+    "vn": 10,
+    "run": 370960188,
+    "date": "2026-11-18T08:39",
+    "status": "COMPLETE",
+    "lines": 1759,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 371067909,
+    "date": "2026-11-18T14:43",
+    "status": "COMPLETE",
+    "lines": 1759,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 371069162,
+    "date": "2026-11-18T14:47",
+    "status": "COMPLETE",
+    "lines": 1759,
+    "extra": {}
+   },
+   {
+    "vn": 13,
+    "run": 371439509,
+    "date": "2026-11-19T13:31",
+    "status": "COMPLETE",
+    "lines": 3367,
+    "extra": {}
+   },
+   {
+    "vn": 14,
+    "run": 371461271,
+    "date": "2026-11-19T14:35",
+    "status": "COMPLETE",
+    "lines": 3518,
+    "extra": {}
+   },
+   {
+    "vn": 15,
+    "run": 371498798,
+    "date": "2026-11-19T16:28",
+    "status": "COMPLETE",
+    "lines": 3518,
+    "extra": {}
+   },
+   {
+    "vn": 16,
+    "run": 371503694,
+    "date": "2026-11-19T16:43",
+    "status": "COMPLETE",
+    "lines": 3518,
+    "extra": {}
+   },
+   {
+    "vn": 17,
+    "run": 371711660,
+    "date": "2026-11-20T07:19",
+    "status": "COMPLETE",
+    "lines": 3665,
+    "extra": {}
+   },
+   {
+    "vn": 18,
+    "run": 371727218,
+    "date": "2026-11-20T08:14",
+    "status": "COMPLETE",
+    "lines": 3665,
+    "extra": {}
+   },
+   {
+    "vn": 19,
+    "run": 372052594,
+    "date": "2026-11-21T04:35",
+    "status": "COMPLETE",
+    "lines": 3665,
+    "extra": {}
+   },
+   {
+    "vn": 20,
+    "run": 372053191,
+    "date": "2026-11-21T04:37",
+    "status": "COMPLETE",
+    "lines": 3665,
+    "extra": {}
+   },
+   {
+    "vn": 21,
+    "run": 372055166,
+    "date": "2026-11-21T04:45",
+    "status": "COMPLETE",
+    "lines": 3665,
+    "extra": {}
+   },
+   {
+    "vn": 22,
+    "run": 372221572,
+    "date": "2026-11-21T13:55",
+    "status": "COMPLETE",
+    "lines": 3766,
+    "extra": {}
+   },
+   {
+    "vn": 23,
+    "run": 372221965,
+    "date": "2026-11-21T13:56",
+    "status": "COMPLETE",
+    "lines": 3766,
+    "extra": {}
+   },
+   {
+    "vn": 24,
+    "run": 372569074,
+    "date": "2026-11-22T11:01",
+    "status": "COMPLETE",
+    "lines": 3945,
+    "extra": {}
+   },
+   {
+    "vn": 25,
+    "run": 372569423,
+    "date": "2026-11-22T11:02",
+    "status": "COMPLETE",
+    "lines": 3945,
+    "extra": {}
+   },
+   {
+    "vn": 26,
+    "run": 373088893,
+    "date": "2026-11-23T14:33",
+    "status": "COMPLETE",
+    "lines": 2753,
+    "extra": {}
+   },
+   {
+    "vn": 27,
+    "run": 373089224,
+    "date": "2026-11-23T14:34",
+    "status": "COMPLETE",
+    "lines": 3030,
+    "extra": {}
+   },
+   {
+    "vn": 28,
+    "run": 373403993,
+    "date": "2026-11-24T08:26",
+    "status": "COMPLETE",
+    "lines": 3656,
+    "extra": {}
+   },
+   {
+    "vn": 29,
+    "run": 373406238,
+    "date": "2026-11-24T08:32",
+    "status": "COMPLETE",
+    "lines": 3848,
+    "extra": {}
+   },
+   {
+    "vn": 30,
+    "run": 373831803,
+    "date": "2026-11-25T07:09",
+    "status": "COMPLETE",
+    "lines": 6206,
+    "extra": {}
+   },
+   {
+    "vn": 31,
+    "run": 374370426,
+    "date": "2026-11-26T11:32",
+    "status": "COMPLETE",
+    "lines": 6240,
+    "extra": {}
+   },
+   {
+    "vn": 32,
+    "run": 374370613,
+    "date": "2026-11-26T11:33",
+    "status": "COMPLETE",
+    "lines": 6240,
+    "extra": {}
+   },
+   {
+    "vn": 33,
+    "run": 375648405,
+    "date": "2026-11-29T07:40",
+    "status": "COMPLETE",
+    "lines": 6358,
+    "extra": {}
+   },
+   {
+    "vn": 34,
+    "run": 375648557,
+    "date": "2026-11-29T07:41",
+    "status": "COMPLETE",
+    "lines": 6358,
+    "extra": {}
+   },
+   {
+    "vn": 35,
+    "run": 378525743,
+    "date": "2026-12-05T14:10",
+    "status": "COMPLETE",
+    "lines": 1827,
+    "extra": {}
+   },
+   {
+    "vn": 36,
+    "run": 378947441,
+    "date": "2026-12-06T13:11",
+    "status": "COMPLETE",
+    "lines": 1365,
+    "extra": {}
+   },
+   {
+    "vn": 37,
+    "run": 379223352,
+    "date": "2026-12-07T04:36",
+    "status": "COMPLETE",
+    "lines": 1392,
+    "extra": {}
+   }
+  ]
+ },
+ "banany338/casmi26-v66ag-explained-public-inputs-only": {
+  "listed_ver": "379301515",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 377239183,
+    "date": "2026-12-02T15:37",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1259,
+    "extra": {}
+   },
+   {
+    "vn": 9,
+    "run": 377664390,
+    "date": "2026-12-03T13:25",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2183,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 377276491,
+    "date": "2026-12-02T17:16",
+    "status": "COMPLETE",
+    "lines": 1259,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 377418016,
+    "date": "2026-12-03T02:08",
+    "status": "COMPLETE",
+    "lines": 1279,
+    "extra": {}
+   },
+   {
+    "vn": 15,
+    "run": 378000455,
+    "date": "2026-12-04T08:35",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2192,
+    "extra": {}
+   },
+   {
+    "vn": 21,
+    "run": 378719430,
+    "date": "2026-12-06T00:53",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1997,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 377420887,
+    "date": "2026-12-03T02:19",
+    "status": "COMPLETE",
+    "lines": 1925,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 377421220,
+    "date": "2026-12-03T02:20",
+    "status": "COMPLETE",
+    "lines": 1925,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 377442032,
+    "date": "2026-12-03T03:30",
+    "status": "COMPLETE",
+    "lines": 1965,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 377445092,
+    "date": "2026-12-03T03:40",
+    "status": "COMPLETE",
+    "lines": 2076,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 377464553,
+    "date": "2026-12-03T04:43",
+    "status": "COMPLETE",
+    "lines": 2089,
+    "extra": {}
+   },
+   {
+    "vn": 24,
+    "run": 379256093,
+    "date": "2026-12-07T06:19",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1414,
+    "extra": {}
+   },
+   {
+    "vn": 25,
+    "run": 379256656,
+    "date": "2026-12-07T06:20",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1414,
+    "extra": {}
+   },
+   {
+    "vn": 27,
+    "run": 379526906,
+    "date": "2026-12-07T19:03",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1415,
+    "extra": {}
+   },
+   {
+    "vn": 10,
+    "run": 377701562,
+    "date": "2026-12-03T14:55",
+    "status": "COMPLETE",
+    "lines": 2183,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 377789494,
+    "date": "2026-12-03T19:16",
+    "status": "COMPLETE",
+    "lines": 2183,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 377796332,
+    "date": "2026-12-03T19:41",
+    "status": "COMPLETE",
+    "lines": 2183,
+    "extra": {}
+   },
+   {
+    "vn": 13,
+    "run": 377811020,
+    "date": "2026-12-03T20:39",
+    "status": "COMPLETE",
+    "lines": 2183,
+    "extra": {}
+   },
+   {
+    "vn": 14,
+    "run": 377999379,
+    "date": "2026-12-04T08:32",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2192,
+    "extra": {}
+   },
+   {
+    "vn": 16,
+    "run": 378017315,
+    "date": "2026-12-04T09:25",
+    "status": "COMPLETE",
+    "lines": 2196,
+    "extra": {}
+   },
+   {
+    "vn": 17,
+    "run": 378018065,
+    "date": "2026-12-04T09:27",
+    "status": "COMPLETE",
+    "lines": 2196,
+    "extra": {}
+   },
+   {
+    "vn": 18,
+    "run": 378280729,
+    "date": "2026-12-05T00:39",
+    "status": "COMPLETE",
+    "lines": 2238,
+    "extra": {}
+   },
+   {
+    "vn": 19,
+    "run": 378281044,
+    "date": "2026-12-05T00:40",
+    "status": "COMPLETE",
+    "lines": 2238,
+    "extra": {}
+   },
+   {
+    "vn": 20,
+    "run": 378719031,
+    "date": "2026-12-06T00:51",
+    "status": "COMPLETE",
+    "lines": 1915,
+    "extra": {}
+   },
+   {
+    "vn": 22,
+    "run": 378730799,
+    "date": "2026-12-06T01:41",
+    "status": "COMPLETE",
+    "lines": 1997,
+    "extra": {}
+   },
+   {
+    "vn": 23,
+    "run": 379111493,
+    "date": "2026-12-06T21:18",
+    "status": "COMPLETE",
+    "lines": 1434,
+    "extra": {}
+   },
+   {
+    "vn": 26,
+    "run": 379301515,
+    "date": "2026-12-07T08:32",
+    "status": "COMPLETE",
+    "lines": 1414,
+    "extra": {}
+   }
+  ]
+ },
+ "dennis6886/casmi26-candidate-rank-stability": {
+  "listed_ver": "378937900",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 10,
+    "run": 378857608,
+    "date": "2026-12-06T08:55",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2143,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 378877655,
+    "date": "2026-12-06T09:52",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2143,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 377239715,
+    "date": "2026-12-02T15:38",
+    "status": "COMPLETE",
+    "lines": 1714,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 377653386,
+    "date": "2026-12-03T13:04",
+    "status": "COMPLETE",
+    "lines": 1962,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 377769091,
+    "date": "2026-12-03T18:10",
+    "status": "COMPLETE",
+    "lines": 1962,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 377784228,
+    "date": "2026-12-03T19:00",
+    "status": "COMPLETE",
+    "lines": 1962,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 378360029,
+    "date": "2026-12-05T05:59",
+    "status": "COMPLETE",
+    "lines": 1671,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 378375676,
+    "date": "2026-12-05T06:49",
+    "status": "COMPLETE",
+    "lines": 1744,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 378380943,
+    "date": "2026-12-05T07:05",
+    "status": "COMPLETE",
+    "lines": 1777,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 378540654,
+    "date": "2026-12-05T14:50",
+    "status": "COMPLETE",
+    "lines": 1857,
+    "extra": {}
+   },
+   {
+    "vn": 9,
+    "run": 378819986,
+    "date": "2026-12-06T07:04",
+    "status": "COMPLETE",
+    "lines": 2139,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 378937900,
+    "date": "2026-12-06T12:46",
+    "status": "COMPLETE",
+    "lines": 1392,
+    "extra": {}
+   }
+  ]
+ },
+ "davutkursun/casmi26-v66ag-guarded-overlay-cell": {
+  "listed_ver": "379287637",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 9,
+    "run": 378789509,
+    "date": "2026-12-06T05:26",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2872,
+    "extra": {}
+   },
+   {
+    "vn": 10,
+    "run": 378799828,
+    "date": "2026-12-06T05:59",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2880,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 377388593,
+    "date": "2026-12-03T00:06",
+    "status": "COMPLETE",
+    "lines": 2266,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 378005358,
+    "date": "2026-12-04T08:50",
+    "status": "COMPLETE",
+    "lines": 2238,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 379058689,
+    "date": "2026-12-06T18:12",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 2248,
+    "extra": {}
+   },
+   {
+    "vn": 14,
+    "run": 379267936,
+    "date": "2026-12-07T06:54",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1988,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 378055071,
+    "date": "2026-12-04T11:21",
+    "status": "COMPLETE",
+    "lines": 2266,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 378490180,
+    "date": "2026-12-05T12:32",
+    "status": "COMPLETE",
+    "lines": 2490,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 378728459,
+    "date": "2026-12-06T01:30",
+    "status": "ERROR",
+    "lines": 2631,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 378731357,
+    "date": "2026-12-06T01:43",
+    "status": "ERROR",
+    "lines": 2643,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 378739634,
+    "date": "2026-12-06T02:18",
+    "status": "COMPLETE",
+    "lines": 2648,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 378742840,
+    "date": "2026-12-06T02:32",
+    "status": "COMPLETE",
+    "lines": 2776,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 379058474,
+    "date": "2026-12-06T18:12",
+    "status": "COMPLETE",
+    "lines": 1980,
+    "extra": {}
+   },
+   {
+    "vn": 13,
+    "run": 379076056,
+    "date": "2026-12-06T19:08",
+    "status": "COMPLETE",
+    "lines": 1984,
+    "extra": {}
+   },
+   {
+    "vn": 15,
+    "run": 379287637,
+    "date": "2026-12-07T07:51",
+    "status": "COMPLETE",
+    "lines": 1989,
+    "extra": {}
+   }
+  ]
+ },
+ "kozykappa/casmi26-lb-0-527-6-scorer-fusion-analog-n12": {
+  "listed_ver": "378977532",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 4,
+    "run": 378146737,
+    "date": "2026-12-04T15:57",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 378150850,
+    "date": "2026-12-04T16:10",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 6,
+    "run": 378150893,
+    "date": "2026-12-04T16:10",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 7,
+    "run": 378151349,
+    "date": "2026-12-04T16:11",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 9,
+    "run": 378151666,
+    "date": "2026-12-04T16:12",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 10,
+    "run": 378151811,
+    "date": "2026-12-04T16:13",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 12,
+    "run": 378167987,
+    "date": "2026-12-04T17:03",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 13,
+    "run": 378168143,
+    "date": "2026-12-04T17:04",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 14,
+    "run": 378168830,
+    "date": "2026-12-04T17:06",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 15,
+    "run": 378168910,
+    "date": "2026-12-04T17:06",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 17,
+    "run": 378169574,
+    "date": "2026-12-04T17:08",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 18,
+    "run": 378169670,
+    "date": "2026-12-04T17:08",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 27,
+    "run": 378850137,
+    "date": "2026-12-06T08:33",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 28,
+    "run": 378850423,
+    "date": "2026-12-06T08:34",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 377411864,
+    "date": "2026-12-03T01:43",
+    "status": "COMPLETE",
+    "lines": 1878,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 377763636,
+    "date": "2026-12-03T17:54",
+    "status": "COMPLETE",
+    "lines": 1632,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 377764291,
+    "date": "2026-12-03T17:56",
+    "status": "COMPLETE",
+    "lines": 1632,
+    "extra": {}
+   },
+   {
+    "vn": 8,
+    "run": 378151361,
+    "date": "2026-12-04T16:11",
+    "status": "COMPLETE",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 11,
+    "run": 378151898,
+    "date": "2026-12-04T16:13",
+    "status": "COMPLETE",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 16,
+    "run": 378169556,
+    "date": "2026-12-04T17:08",
+    "status": "COMPLETE",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 19,
+    "run": 378169721,
+    "date": "2026-12-04T17:09",
+    "status": "COMPLETE",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 20,
+    "run": 378306147,
+    "date": "2026-12-05T02:32",
+    "status": "COMPLETE",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 21,
+    "run": 378306321,
+    "date": "2026-12-05T02:33",
+    "status": "COMPLETE",
+    "lines": 1643,
+    "extra": {}
+   },
+   {
+    "vn": 22,
+    "run": 378527688,
+    "date": "2026-12-05T14:15",
+    "status": "COMPLETE",
+    "lines": 1838,
+    "extra": {}
+   },
+   {
+    "vn": 23,
+    "run": 378652880,
+    "date": "2026-12-05T20:21",
+    "status": "COMPLETE",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 24,
+    "run": 378653051,
+    "date": "2026-12-05T20:21",
+    "status": "COMPLETE",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 25,
+    "run": 378849753,
+    "date": "2026-12-06T08:32",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 26,
+    "run": 378849807,
+    "date": "2026-12-06T08:32",
+    "status": "COMPLETE",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 29,
+    "run": 378850504,
+    "date": "2026-12-06T08:34",
+    "status": "COMPLETE",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 30,
+    "run": 378866766,
+    "date": "2026-12-06T09:22",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 31,
+    "run": 378866876,
+    "date": "2026-12-06T09:22",
+    "status": "COMPLETE",
+    "lines": 1829,
+    "extra": {}
+   },
+   {
+    "vn": 32,
+    "run": 378954239,
+    "date": "2026-12-06T13:30",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1369,
+    "extra": {}
+   },
+   {
+    "vn": 33,
+    "run": 378954316,
+    "date": "2026-12-06T13:30",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1369,
+    "extra": {}
+   },
+   {
+    "vn": 34,
+    "run": 378954425,
+    "date": "2026-12-06T13:30",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1369,
+    "extra": {}
+   },
+   {
+    "vn": 35,
+    "run": 378954446,
+    "date": "2026-12-06T13:30",
+    "status": "ERROR",
+    "lines": 1369,
+    "extra": {}
+   },
+   {
+    "vn": 36,
+    "run": 378977532,
+    "date": "2026-12-06T14:31",
+    "status": "COMPLETE",
+    "lines": 1369,
+    "extra": {}
+   }
+  ]
+ },
+ "shalukumari456/casmi26-exp475-oz526-as355-k1f-fclc-sdr": {
+  "listed_ver": "379104006",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379104006,
+    "date": "2026-12-06T20:49",
+    "status": "COMPLETE",
+    "lines": 1965,
+    "extra": {}
+   }
+  ]
+ },
+ "hanzalatafzeel23/casmi26-exp478-oz526-h1n1-k1f-fclc-sdr": {
+  "listed_ver": "379306212",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379306212,
+    "date": "2026-12-07T08:45",
+    "status": "COMPLETE",
+    "lines": 1965,
+    "extra": {}
+   }
+  ]
+ },
+ "coder057/casmi26-exp480-oz526-as355-k1f-lt85": {
+  "listed_ver": "379306155",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379306155,
+    "date": "2026-12-07T08:45",
+    "status": "COMPLETE",
+    "lines": 1965,
+    "extra": {}
+   }
+  ]
+ },
+ "shalukumari456/casmi26-exp482-oz526-k1f-dn-r3-tail": {
+  "listed_ver": "379119300",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379119300,
+    "date": "2026-12-06T21:48",
+    "status": "COMPLETE",
+    "lines": 2057,
+    "extra": {}
+   }
+  ]
+ },
+ "ghazarosbarseghyan91/casmi26-0526-an12-ours": {
+  "listed_ver": "379177926",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379177926,
+    "date": "2026-12-07T01:54",
+    "status": "COMPLETE",
+    "lines": 1393,
+    "extra": {}
+   }
+  ]
+ },
+ "zakebb/casmi26-candidate-rank-stability": {
+  "listed_ver": "379181970",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379181372,
+    "date": "2026-12-07T02:07",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1392,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 379181480,
+    "date": "2026-12-07T02:08",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1392,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 379181761,
+    "date": "2026-12-07T02:09",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1392,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 379181863,
+    "date": "2026-12-07T02:09",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1392,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 379181970,
+    "date": "2026-12-07T02:10",
+    "status": "COMPLETE",
+    "lines": 1392,
+    "extra": {}
+   }
+  ]
+ },
+ "zakebb/casmi26-v11-n16-offline": {
+  "listed_ver": "379184365",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379184301,
+    "date": "2026-12-07T02:18",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1387,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 379184365,
+    "date": "2026-12-07T02:18",
+    "status": "COMPLETE",
+    "lines": 1387,
+    "extra": {}
+   }
+  ]
+ },
+ "dennis6886/casmi26-spectral-neighbour-reranking": {
+  "listed_ver": "379273594",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 2,
+    "run": 379273283,
+    "date": "2026-12-07T07:09",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1395,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 379371639,
+    "date": "2026-12-07T11:48",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1755,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 379251798,
+    "date": "2026-12-07T06:06",
+    "status": "COMPLETE",
+    "lines": 1395,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 379273594,
+    "date": "2026-12-07T07:10",
+    "status": "COMPLETE",
+    "lines": 1397,
+    "extra": {}
+   }
+  ]
+ },
+ "kchuang/casmi26-nb16-dose-527": {
+  "listed_ver": "379293461",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379293461,
+    "date": "2026-12-07T08:08",
+    "status": "COMPLETE",
+    "lines": 1369,
+    "extra": {}
+   }
+  ]
+ },
+ "swx7ppj/casmi26-six-scorer-fusion-527": {
+  "listed_ver": "379303275",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379303275,
+    "date": "2026-12-07T08:37",
+    "status": "COMPLETE",
+    "lines": 1369,
+    "extra": {}
+   }
+  ]
+ },
+ "adityaraj0612/casmi26-exp485-a1b2-as355-fclc-sdr": {
+  "listed_ver": "379306401",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379306401,
+    "date": "2026-12-07T08:46",
+    "status": "COMPLETE",
+    "lines": 1948,
+    "extra": {}
+   }
+  ]
+ },
+ "shalukumari456/casmi26-exp486-a1b2-dn-r3-tail": {
+  "listed_ver": "379306451",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379306451,
+    "date": "2026-12-07T08:46",
+    "status": "COMPLETE",
+    "lines": 2040,
+    "extra": {}
+   }
+  ]
+ },
+ "hanzalatafzeel23/casmi26-exp487-a1b2-h1n1-dn-r3": {
+  "listed_ver": "379306499",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379306499,
+    "date": "2026-12-07T08:46",
+    "status": "COMPLETE",
+    "lines": 2040,
+    "extra": {}
+   }
+  ]
+ },
+ "coder057/casmi26-exp488-a1b2-pure": {
+  "listed_ver": "379332533",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379332533,
+    "date": "2026-12-07T09:58",
+    "status": "COMPLETE",
+    "lines": 1374,
+    "extra": {}
+   }
+  ]
+ },
+ "wangmingye0829/v124-yd527": {
+  "listed_ver": "379428343",
+  "score": "0.527",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379341040,
+    "date": "2026-12-07T10:21",
+    "status": "ERROR",
+    "lines": 1374,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 379355773,
+    "date": "2026-12-07T11:02",
+    "status": "ERROR",
+    "lines": 1374,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 379428343,
+    "date": "2026-12-07T14:25",
+    "status": "COMPLETE",
+    "lines": 1374,
+    "extra": {}
+   }
+  ]
+ },
+ "mizeroluckygall/casmi26-6-scorer-rank-1-locked-fusion": {
+  "listed_ver": "378897162",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 2,
+    "run": 378438403,
+    "date": "2026-12-05T10:00",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1895,
+    "extra": {}
+   },
+   {
+    "vn": 4,
+    "run": 378897059,
+    "date": "2026-12-06T10:49",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1429,
+    "extra": {}
+   },
+   {
+    "vn": 1,
+    "run": 377585857,
+    "date": "2026-12-03T10:30",
+    "status": "COMPLETE",
+    "lines": 1940,
+    "extra": {}
+   },
+   {
+    "vn": 3,
+    "run": 378438595,
+    "date": "2026-12-05T10:01",
+    "status": "COMPLETE",
+    "lines": 1895,
+    "extra": {}
+   },
+   {
+    "vn": 5,
+    "run": 378897162,
+    "date": "2026-12-06T10:49",
+    "status": "COMPLETE",
+    "lines": 1429,
+    "extra": {}
+   }
+  ]
+ },
+ "jnliang/casmi-e160-0524-strat-keep1-6p-h1n1": {
+  "listed_ver": "378848992",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 378627924,
+    "date": "2026-12-05T18:58",
+    "status": "COMPLETE",
+    "lines": 1365,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 378848992,
+    "date": "2026-12-06T08:30",
+    "status": "COMPLETE",
+    "lines": 1391,
+    "extra": {}
+   }
+  ]
+ },
+ "jnliang/casmi-e159-0524-strat-keep1-6p-as355": {
+  "listed_ver": "378608778",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 378608778,
+    "date": "2026-12-05T18:02",
+    "status": "COMPLETE",
+    "lines": 1365,
+    "extra": {}
+   }
+  ]
+ },
+ "hzz1759780295/casmi26-oz526-capture-1206": {
+  "listed_ver": "378892479",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 378892479,
+    "date": "2026-12-06T10:35",
+    "status": "COMPLETE",
+    "lines": 1391,
+    "extra": {}
+   }
+  ]
+ },
+ "wangxintong111/casmi26-e160-fork-v1": {
+  "listed_ver": "378958888",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 378930727,
+    "date": "2026-12-06T12:27",
+    "status": "CANCEL_ACKNOWLEDGED",
+    "lines": 1391,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 378958888,
+    "date": "2026-12-06T13:42",
+    "status": "COMPLETE",
+    "lines": 1391,
+    "extra": {}
+   }
+  ]
+ },
+ "shalukumari456/casmi26-exp476-oz526-fclc04-sdr": {
+  "listed_ver": "379119408",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379119408,
+    "date": "2026-12-06T21:49",
+    "status": "COMPLETE",
+    "lines": 1965,
+    "extra": {}
+   }
+  ]
+ },
+ "adityaraj0612/casmi26-exp473-oz526-base": {
+  "listed_ver": "379104114",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379104114,
+    "date": "2026-12-06T20:49",
+    "status": "COMPLETE",
+    "lines": 1391,
+    "extra": {}
+   }
+  ]
+ },
+ "adityaraj0612/casmi26-exp474-oz526-as355-fclc-sdr": {
+  "listed_ver": "379119377",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379119377,
+    "date": "2026-12-06T21:48",
+    "status": "COMPLETE",
+    "lines": 1965,
+    "extra": {}
+   }
+  ]
+ },
+ "hanzalatafzeel23/casmi26-exp477-oz526-as355-v11boost": {
+  "listed_ver": "379119434",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379119434,
+    "date": "2026-12-06T21:49",
+    "status": "COMPLETE",
+    "lines": 1965,
+    "extra": {}
+   }
+  ]
+ },
+ "coder057/casmi26-exp479-oz526-as355-fclc4-sdr": {
+  "listed_ver": "379104217",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379104217,
+    "date": "2026-12-06T20:49",
+    "status": "COMPLETE",
+    "lines": 1965,
+    "extra": {}
+   }
+  ]
+ },
+ "adityaraj0612/casmi26-exp481-oz526-dn-weak-r3": {
+  "listed_ver": "379119280",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379119280,
+    "date": "2026-12-06T21:48",
+    "status": "COMPLETE",
+    "lines": 2057,
+    "extra": {}
+   }
+  ]
+ },
+ "easonyanyan/casmi26-v74-jnl160": {
+  "listed_ver": "379168326",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379168326,
+    "date": "2026-12-07T01:16",
+    "status": "COMPLETE",
+    "lines": 1391,
+    "extra": {}
+   }
+  ]
+ },
+ "mraz1006/casmi26-v26-jnliang-e160-6scorer-fork": {
+  "listed_ver": "379185362",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379185362,
+    "date": "2026-12-07T02:22",
+    "status": "COMPLETE",
+    "lines": 1391,
+    "extra": {}
+   }
+  ]
+ },
+ "listenj/casmi26-fork526": {
+  "listed_ver": "379319358",
+  "score": "0.526",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 379319358,
+    "date": "2026-12-07T09:21",
+    "status": "COMPLETE",
+    "lines": 1898,
+    "extra": {}
+   }
+  ]
+ },
+ "yunlong/casmi26-v111-v524-nb12": {
+  "listed_ver": "378893253",
+  "score": "0.525",
+  "versions": [
+   {
+    "vn": 1,
+    "run": 378542798,
+    "date": "2026-12-05T14:56",
+    "status": "COMPLETE",
+    "lines": 1934,
+    "extra": {}
+   },
+   {
+    "vn": 2,
+    "run": 378893253,
+    "date": "2026-12-06T10:38",
+    "status": "COMPLETE",
+    "lines": 1951,
+    "extra": {}
+   }
+  ]
+ }
+}

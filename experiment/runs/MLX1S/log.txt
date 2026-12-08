@@ -1,0 +1,22 @@
+[{"stream_name":"stderr","time":10.670830676,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.670877351,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.67088166,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.670885583,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.563979455,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.564025207,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.564029575,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.5640326,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.99488282,"data":"/kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra\n"}
+,{"stream_name":"stdout","time":141.352601932,"data":"[mlx1] precision curve (n_hits, precision) : {\"0.40\": {\"all\": [246, 0.837], \"weaklike\": [53, 0.792], \"covered_only\": [246, 0.837]}, \"0.45\": {\"all\": [246, 0.837], \"weaklike\": [53, 0.792], \"covered_only\": [246, 0.837]}, \"0.50\": {\"all\": [245, 0.841], \"weaklike\": [52, 0.808], \"covered_only\": [245, 0.841]}, \"0.55\": {\"all\": [244, 0.84], \"weaklike\": [51, 0.804], \"covered_only\": [244, 0.84]}, \"0.60\": {\"all\": [244, 0.84], \"weaklike\": [51, 0.804], \"covered_only\": [244, 0.84]}, \"0.65\": {\"all\": [242, 0.839], \"weaklike\": [49, 0.796], \"covered_only\": [242, 0.839]}, \"0.70\": {\"all\": [237, 0.84], \"weaklike\": [44, 0.795], \"covered_only\": [237, 0.84]}, \"0.75\": {\"all\": [224, 0.844], \"weaklike\": [31, 0.806], \"covered_only\": [224, 0.844]}, \"0.80\": {\"all\": [212, 0.844], \"weaklike\": [19, 0.789], \"covered_only\": [212, 0.844]}, \"0.85\": {\"all\": [178, 0.843], \"weaklike\": [0, null], \"covered_only\": [178, 0.843]}, \"0.90\": {\"all\": [142, 0.838], \"weaklike\": [0, null], \"covered_only\": [142, 0.838]}, \"0.95\": {\"all\": [66, 0.864], \"weaklike\": [0, null], \"covered_only\": [66, 0.864]}}\n"}
+,{"stream_name":"stdout","time":141.352875436,"data":"[mlx1] covered-only (upstream) summary: {\"single\": {\"n\": 250, \"mrr\": 0.8879, \"top1\": 0.828}, \"merged\": {\"n\": 250, \"mrr\": 0.8665, \"top1\": 0.796}} biased thresholds: {\"promote\": 0.3, \"insert\": 0.3}\n"}
+,{"stream_name":"stdout","time":141.353822841,"data":"[mlx1] validation: {\"covered\": 250, \"single\": {\"n\": 250, \"mrr\": 0.8879, \"top1\": 0.828}, \"merged\": {\"n\": 250, \"mrr\": 0.8665, \"top1\": 0.796}} method=single promote\u003e=0.3 insert\u003e=0.3\n"}
+,{"stream_name":"stdout","time":141.354661827,"data":"[mlx1] VALIDATE ONLY {\"validation\": {\"covered\": 250, \"single\": {\"n\": 250, \"mrr\": 0.8879, \"top1\": 0.828}, \"merged\": {\"n\": 250, \"mrr\": 0.8665, \"top1\": 0.796}}, \"method\": \"single\", \"tau_promote\": 0.3, \"tau_insert\": 0.3, \"n_all\": 250, \"n_weaklike\": 57, \"n_covered\": 250, \"library_rows\": 141552, \"validation_s\": 126.7}\n"}
+,{"stream_name":"stderr","time":145.119470043,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":145.119510422,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":145.328621598,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":145.328654617,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":146.321977618,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":146.410015127,"data":"[NbConvertApp] Writing 29742 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":149.679275111,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":150.429661437,"data":"[NbConvertApp] Writing 395981 bytes to __results__.html\n"}
+]

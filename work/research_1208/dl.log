@@ -1,0 +1,60 @@
+0.531 masumhuq/casmi26-531-fork-1207 3730310
+0.531 wangmingye0829/v125-ey531 3741540
+0.531 banany338/casmi26-0-531-explained-small-experiments 3722467
+0.531 gaozheng123/casmi26-531-full 1157947
+0.531 gaozheng123/casmi26-531-mqs10 1157958
+0.527 mizeroluckygall/casmi26-e160-0-526-nb12-analog-channel 3710940
+0.527 alexchilton/casmi26-0-527-what-moved-the-board-79-arms 3739107
+0.527 sachchidanandadaki/casmi26 3695333
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/755875206587/scratchpad/dl.py", line 13, in <module>
+    src = urllib.request.urlopen(urllib.request.Request(f"https://www.kaggle.com/kernels/scriptcontent/{r['ver']}/download", headers=H), timeout=300).read(); break
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 497, in read
+    return self._read_chunked(amt)
+           ~~~~~~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 638, in _read_chunked
+    value.append(self._safe_read(chunk_left))
+                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 678, in _safe_read
+    data = self.fp.read(cursize)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 738, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/ssl.py", line 1366, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/ssl.py", line 1165, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+0.527 banany338/casmi26-v66ag-explained-public-inputs-only 3708871
+0.527 dennis6886/casmi26-candidate-rank-stability 3704439
+0.527 davutkursun/casmi26-v66ag-guarded-overlay-cell 3748666
+0.527 kozykappa/casmi26-lb-0-527-6-scorer-fusion-analog-n12 3700401
+0.527 shalukumari456/casmi26-exp475-oz526-as355-k1f-fclc-sdr 3720278
+0.527 hanzalatafzeel23/casmi26-exp478-oz526-h1n1-k1f-fclc-sdr 3722334
+0.527 coder057/casmi26-exp480-oz526-as355-k1f-lt85 3723626
+0.527 shalukumari456/casmi26-exp482-oz526-k1f-dn-r3-tail 3725504
+0.527 ghazarosbarseghyan91/casmi26-0526-an12-ours 3709717
+0.527 zakebb/casmi26-candidate-rank-stability 3703980
+0.527 zakebb/casmi26-v11-n16-offline 3699549
+0.527 dennis6886/casmi26-spectral-neighbour-reranking 3704288
+retry kchuang/casmi26-nb16-dose-527 TimeoutError
+0.527 kchuang/casmi26-nb16-dose-527 3702557
+retry swx7ppj/casmi26-six-scorer-fusion-527 TimeoutError
+0.527 swx7ppj/casmi26-six-scorer-fusion-527 3676082
+0.527 adityaraj0612/casmi26-exp485-a1b2-as355-fclc-sdr 3721604
+0.527 shalukumari456/casmi26-exp486-a1b2-dn-r3-tail 3733491
+0.527 hanzalatafzeel23/casmi26-exp487-a1b2-h1n1-dn-r3 3726619
+0.527 coder057/casmi26-exp488-a1b2-pure 3703212
+0.527 wangmingye0829/v124-yd527 3700469
+0.526 mizeroluckygall/casmi26-6-scorer-rank-1-locked-fusion 3709171
+0.526 jnliang/casmi-e160-0524-strat-keep1-6p-h1n1 3702537
+retry rishabhbafnaiiitd/casmi26-skip-weak-sims-guard-the-leader TimeoutError
+0.524 rishabhbafnaiiitd/casmi26-skip-weak-sims-guard-the-leader 3746593
+0.473 adityaraj0612/casmi26-exp491-v531-dreams-stack 3778438
+0.456 swx7ppj/casmi26-e1-multispectrum-adjudication-541 3724702
+0.453 swx7ppj/casmi26-neutral-loss-rrf-535 3812386
+ mohammedhasanabdulla/casmi26-log-what-moved-the-lb-and-what-did-not 5910
+ cracker1war/casmi26-evidence-gap-baseline 856297
+ youdian1s/casmi26-a1-b2-adduct-widen-and-rank1-unlock 3700526

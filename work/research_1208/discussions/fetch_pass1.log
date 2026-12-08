@@ -1,0 +1,224 @@
+'enveda': 20 topics so far
+'CASMI': 29 topics so far
+'molecule': 29 topics so far
+'mass spectra': 32 topics so far
+'spectra': 36 topics so far
+'spectrum': 39 topics so far
+'MS/MS': 39 topics so far
+'SMILES': 39 topics so far
+'InChIKey': 53 topics so far
+'formula': 53 topics so far
+'fingerprint': 53 topics so far
+'candidate': 53 topics so far
+'retrieval': 53 topics so far
+'ranking': 53 topics so far
+'top-1': 53 topics so far
+'top 1': 53 topics so far
+'accuracy': 53 topics so far
+'score': 53 topics so far
+'metric': 53 topics so far
+'leaderboard': 53 topics so far
+'LB': 53 topics so far
+'CV': 53 topics so far
+'validation': 53 topics so far
+'submission': 53 topics so far
+'notebook': 53 topics so far
+'baseline': 53 topics so far
+'model': 53 topics so far
+'transformer': 53 topics so far
+'GNN': 53 topics so far
+'MIST': 53 topics so far
+'SIRIUS': 55 topics so far
+'CFM-ID': 72 topics so far
+'MassSpecGym': 85 topics so far
+'NIST': 87 topics so far
+'GNPS': 97 topics so far
+'MoNA': 97 topics so far
+'external data': 97 topics so far
+'license': 97 topics so far
+'data': 97 topics so far
+'dataset': 97 topics so far
+'test set': 97 topics so far
+'train': 97 topics so far
+'leak': 97 topics so far
+'adduct': 103 topics so far
+'collision energy': 106 topics so far
+ERR precursor 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'precursor': 107 topics so far
+'peak': 107 topics so far
+ERR library 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'library': 107 topics so far
+'PubChem': 113 topics so far
+'COCONUT': 118 topics so far
+ERR natural product 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'natural product': 119 topics so far
+'isomer': 128 topics so far
+ERR stereo 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'stereo': 128 topics so far
+'Tanimoto': 131 topics so far
+ERR MCES 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'MCES': 131 topics so far
+'error': 131 topics so far
+ERR help 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'help': 131 topics so far
+'question': 131 topics so far
+ERR team 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'team': 131 topics so far
+'merge': 131 topics so far
+ERR deadline 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'deadline': 131 topics so far
+'prize': 131 topics so far
+ERR host 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'host': 131 topics so far
+'rules': 131 topics so far
+ERR GPU 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'GPU': 131 topics so far
+'runtime': 131 topics so far
+ERR internet 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'internet': 131 topics so far
+'thank': 131 topics so far
+ERR solution 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'solution': 131 topics so far
+'idea': 131 topics so far
+ERR paper 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'paper': 131 topics so far
+'chemistry': 131 topics so far
+ERR ensemble 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'ensemble': 131 topics so far
+'embedding': 131 topics so far
+ERR contrastive 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'contrastive': 131 topics so far
+'DreaMS': 132 topics so far
+ERR MS2 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'MS2': 135 topics so far
+'fragmentation': 136 topics so far
+ERR tree 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'tree': 136 topics so far
+'scoring': 136 topics so far
+ERR CASMI 2026 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'CASMI 2026': 136 topics so far
+'Kaggle': 136 topics so far
+ERR issue 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+'issue': 136 topics so far
+'bug': 136 topics so far
+ERR comments 765986 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 1/210
+ERR get 765880 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 765794 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765765 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765748 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765732 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 765726 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 765708 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 765678 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 765641 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 765560 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 21/210
+ERR get 765470 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765432 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765403 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765368 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765343 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765292 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 765273 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 765140 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 764804 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 764475 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 764288 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 41/210
+ERR comments 763616 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 762746 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 762228 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 761171 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 760376 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 760328 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 759916 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 759307 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 759109 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 757307 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 756741 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 61/210
+ERR get 756504 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 755965 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 755319 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 755039 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 754610 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 754292 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 753900 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 753724 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 753662 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 753525 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 753502 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 81/210
+ERR get 753400 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 752846 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 752541 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 752356 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 752234 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 751356 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 750703 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 750614 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 101/210
+ERR get 750572 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 750461 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 750444 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 750330 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 750241 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 749799 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 749778 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 749412 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 749251 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 749209 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 748799 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 121/210
+ERR get 748540 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 748363 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 748270 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 748065 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 748029 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 746878 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 746430 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 746302 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 745952 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 745841 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 745758 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 141/210
+ERR get 745645 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 745604 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 745228 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 745134 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 745072 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 745056 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 744893 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 744556 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 744446 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 744343 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 161/210
+ERR get 744172 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 743974 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 743569 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 743368 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 743236 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 743064 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 742789 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 742278 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 742274 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 742193 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 181/210
+ERR get 742171 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 742087 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 742055 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 742011 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 741912 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 741874 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 741851 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 741844 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 741791 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 741745 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 741659 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+fetched 201/210
+ERR comments 741607 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR get 741548 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 741423 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+ERR comments 741359 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/discussio
+DONE 148 topics 264 comments

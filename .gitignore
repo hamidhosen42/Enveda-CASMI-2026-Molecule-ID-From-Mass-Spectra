@@ -45,3 +45,6 @@ experiment/runs/FV1_GPU/*
 !experiment/runs/FV1_GPU/log.txt
 !experiment/runs/FV1_GPU/run_manifest.json
 !experiment/runs/FV1_GPU/submission*.csv
+
+# XR4 GPU run download (mostly an RDKit library dump, 1.2 GB)
+experiment/runs/XR4_GPU/

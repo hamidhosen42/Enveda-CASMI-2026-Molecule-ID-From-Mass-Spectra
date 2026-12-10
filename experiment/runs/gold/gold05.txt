@@ -1,0 +1,59 @@
+===== XN 396
+baseline_submission            MRR 0.5754 dedup 0.5754 top1 0.455 top3 0.654 R25 0.889
+submission_e006_control        MRR 0.5766 dedup 0.5766 top1 0.457 top3 0.657 R25 0.889
+submission_public0466          MRR 0.5634 dedup 0.5634 top1 0.455 top3 0.616 R25 0.889
+submission_control_V2          MRR 0.5484 dedup 0.5484 top1 0.455 top3 0.571 R25 0.889
+submission_before_mass_lead    MRR 0.5953 dedup 0.5953 top1 0.457 top3 0.694 R25 0.889
+submission_before_rr8          MRR 0.6000 dedup 0.6000 top1 0.467 top3 0.694 R25 0.889
+submission_pre_apex_extlib     MRR 0.6030 dedup 0.6030 top1 0.470 top3 0.697 R25 0.889
+submission                     MRR 0.4813 dedup 0.4840 top1 0.298 top3 0.598 R25 0.884
+FPNet alone: covered 396 window median 27.0 truth in window 395 {'R@1': 0.366, 'R@5': 0.753, 'R@25': 0.924, 'R@100': 0.995, 'R@500': 0.997}
+submission_pre_apex_extlib total lost RR 157.2 of 396
+                     size      sum     mrr
+c                                         
+ORDER r2-3             90  50.1667  0.1267
+ORDER r4-25            76  63.0462  0.1592
+POOL-RANK too low      42  42.0000  0.1061
+SELECTION lost          1   1.0000  0.0025
+not in pool/unknown     1   1.0000  0.0025
+ok                    186   0.0000  0.0000
+submission total lost RR 205.4 of 396
+                     size      sum     mrr
+c                                         
+ORDER r2-3            119  64.3333  0.1625
+ORDER r4-25           113  95.0838  0.2401
+POOL-RANK too low      42  42.0000  0.1061
+SELECTION lost          3   3.0000  0.0076
+not in pool/unknown     1   1.0000  0.0025
+ok                    118   0.0000  0.0000
+absent lists: FPNet rank quantiles [  2.    9.   27.   39.5 109. ]
+MULTIPLEX 314 MRR 0.561 R25 0.860 top1 0.424
+other 82 MRR 0.762 R25 1.000 top1 0.646
+analog top-1 on XN: lists 217 right 28 | on absent lists 0 of 44
+===== C2 250
+baseline_submission            MRR 0.9255 dedup 0.9255 top1 0.876 top3 0.976 R25 1.000
+submission_e006_control        MRR 0.9239 dedup 0.9239 top1 0.872 top3 0.976 R25 1.000
+submission_public0466          MRR 0.9182 dedup 0.9182 top1 0.868 top3 0.972 R25 1.000
+submission_control_V2          MRR 0.9121 dedup 0.9121 top1 0.868 top3 0.940 R25 1.000
+submission_before_mass_lead    MRR 0.9022 dedup 0.9022 top1 0.832 top3 0.976 R25 1.000
+submission_before_rr8          MRR 0.9022 dedup 0.9022 top1 0.832 top3 0.976 R25 1.000
+submission_pre_apex_extlib     MRR 0.9028 dedup 0.9028 top1 0.836 top3 0.976 R25 1.000
+submission                     MRR 0.8635 dedup 0.8635 top1 0.764 top3 0.964 R25 1.000
+FPNet alone: covered 234 window median 59.0 truth in window 234 {'R@1': 0.376, 'R@5': 0.791, 'R@25': 0.97, 'R@100': 1.0, 'R@500': 1.0}
+submission_pre_apex_extlib total lost RR 24.3 of 250
+             size     sum     mrr
+c                                
+ORDER r2-3     35  19.500  0.0780
+ORDER r4-25     6   4.796  0.0192
+ok            209   0.000  0.0000
+submission total lost RR 34.1 of 250
+             size      sum     mrr
+c                                 
+ORDER r2-3     50  26.6667  0.1067
+ORDER r4-25     9   7.4658  0.0299
+ok            191   0.0000  0.0000
+absent lists: FPNet rank quantiles None
+analog NP all queries 247 raw recall 0.704 {'R@1': 0.389, 'R@2': 0.478, 'R@5': 0.591, 'R@25': 0.676, 'R@100': 0.696} | top1 pred>=-0.5: 200 right 93
+analog NP direct<.8 queries 154 raw recall 0.695 {'R@1': 0.455, 'R@2': 0.5, 'R@5': 0.597, 'R@25': 0.682, 'R@100': 0.688} | top1 pred>=-0.5: 129 right 68
+analog hold all queries 6996 raw recall 0.276 {'R@1': 0.14, 'R@2': 0.182, 'R@5': 0.224, 'R@25': 0.263, 'R@100': 0.273} | top1 pred>=-0.5: 3424 right 944
+analog hold direct<.8 queries 4111 raw recall 0.337 {'R@1': 0.184, 'R@2': 0.234, 'R@5': 0.284, 'R@25': 0.324, 'R@100': 0.333} | top1 pred>=-0.5: 2572 right 731

@@ -1,0 +1,9 @@
+canonicalization: n 15062 GOLD key == pipeline score_key 15055 errors 0
+xn lists 396 with duplicate GOLD keys (notebook raises ValueError) 2
+xn {'n': 396, 'r1': 186, 'r2-3': 90, 'absent': 44, '>=2 adducts': 133, '>=2 ads & all pos': 87, 'G3 oracle wins (any list, >=2 adducts, truth r2-3)': 29, 'G3 oracle wins (all-pos)': 16, '[M+H]+ & all pos & absent (G1/G2 room)': 27}
+c2 lists 250 with duplicate GOLD keys (notebook raises ValueError) 0
+c2 {'n': 250, 'r1': 209, 'r2-3': 35, 'absent': 0, '>=2 adducts': 160, '>=2 ads & all pos': 29, 'G3 oracle wins (any list, >=2 adducts, truth r2-3)': 20, 'G3 oracle wins (all-pos)': 5, '[M+H]+ & all pos & absent (G1/G2 room)': 0}
+public test.parquet mols 400 >=2 adducts 108 >=2 adducts all positive 11
+R4 hold queries with c31 candidates 5306 truth in c31 pool 1931 of them reachable by a GOLD edit (one step, upper bound) 171 direct<.8: 126 {'+OH': np.int64(97), '+Me(O)': np.int64(41), '+Me(c)': np.int64(33)}
+R4 NP queries with c31 candidates 241 truth in c31 pool 174 of them reachable by a GOLD edit (one step, upper bound) 30 direct<.8: 21 {'+OH': np.int64(22), '+Me(O)': np.int64(8)}
+GOLD products already made by c31 from the same parent: {'O': (2304, 0), 'C': (3484, 0), 'F': (0, 2304)}

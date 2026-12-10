@@ -1,0 +1,110 @@
+[{"stream_name":"stderr","time":8.016590561,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.016640115,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.165883808,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.165919842,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.165926232,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.165930741,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.902636741,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.902671457,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.90267701,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.902681048,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.964463168,"data":"[xnice      7s] ice site pre-built for cp313 rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":19.008808996,"data":"[xnice      7s] cpus 4 items 506\n"}
+,{"stream_name":"stdout","time":217.741391823,"data":"[ice     0.3s] stubbed (absent) modules: ['pygmtools']\n"}
+,{"stream_name":"stdout","time":217.741430651,"data":"[ice    31.9s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache\n"}
+,{"stream_name":"stdout","time":217.741437243,"data":"[ice    32.8s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True)\n"}
+,{"stream_name":"stdout","time":217.74144444,"data":"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stdout","time":217.741453408,"data":"  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))\n"}
+,{"stream_name":"stdout","time":217.74145688,"data":"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1175: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)\n"}
+,{"stream_name":"stdout","time":217.741460851,"data":"  out = out @ adj\n"}
+,{"stream_name":"stdout","time":217.741463888,"data":"[ice   195.0s] chunk: 3 mols 198 jobs 155.2s (3/3 covered mols scored)\n"}
+,{"stream_name":"stdout","time":217.741467069,"data":"[ice   195.0s] status ok {'n_mols': 3, 'n_mols_covered': 3, 'n_mols_scored': 3, 'n_cands': 66, 'n_scored': 66}\n"}
+,{"stream_name":"stdout","time":217.741479994,"data":"\n"}
+,{"stream_name":"stdout","time":217.741482677,"data":"{'status': 'ok', 'n_mols': 3, 'n_mols_covered': 3, 'n_mols_scored': 3, 'n_cands': 66, 'n_scored': 66, 'seconds': 194.95, 'pred_per_s': 1.28, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}\n"}
+,{"stream_name":"stdout","time":217.741485496,"data":"[xnice    206s] smoke ice 3\n"}
+,{"stream_name":"stdout","time":269.241052964,"data":"[gl     1.3s] site ready (marker matches): /kaggle/working/ice_site\n"}
+,{"stream_name":"stdout","time":269.241088896,"data":"[gl     1.3s] stubbed (absent) modules: ['pygmtools']\n"}
+,{"stream_name":"stdout","time":269.241094585,"data":"[gl    18.6s] GLACIER loaded: 15,108,154 params \n"}
+,{"stream_name":"stdout","time":269.24109995,"data":"[gl    18.6s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True, threads 2)\n"}
+,{"stream_name":"stdout","time":269.241104803,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)\n"}
+,{"stream_name":"stdout","time":269.241111477,"data":"  output = torch._nested_tensor_from_mask(\n"}
+,{"stream_name":"stdout","time":269.241116603,"data":"[gl    48.5s] chunk: 3 mols 198 jobs 25.1s (3/3 covered mols scored)\n"}
+,{"stream_name":"stdout","time":269.24112144,"data":"[gl    48.5s] status ok {'n_mols': 3, 'n_mols_covered': 3, 'n_mols_scored': 3, 'n_cands': 66, 'n_scored': 66}\n"}
+,{"stream_name":"stdout","time":269.241127292,"data":"\n"}
+,{"stream_name":"stdout","time":269.24113172,"data":"{'status': 'ok', 'n_mols': 3, 'n_mols_covered': 3, 'n_mols_scored': 3, 'n_cands': 66, 'n_scored': 66, 'seconds': 48.55, 'pred_per_s': 8.0, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}\n"}
+,{"stream_name":"stdout","time":269.241136251,"data":"[xnice    258s] smoke gl 3\n"}
+,{"stream_name":"stdout","time":13550.271852741,"data":"[ice     0.1s] stubbed (absent) modules: ['pygmtools']\n"}
+,{"stream_name":"stdout","time":13550.27207879,"data":"[ice    14.7s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache\n"}
+,{"stream_name":"stdout","time":13550.272087497,"data":"[ice    14.9s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True)\n"}
+,{"stream_name":"stdout","time":13550.272093304,"data":"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stdout","time":13550.272100993,"data":"  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))\n"}
+,{"stream_name":"stdout","time":13550.272104431,"data":"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1175: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)\n"}
+,{"stream_name":"stdout","time":13550.272108259,"data":"  out = out @ adj\n"}
+,{"stream_name":"stdout","time":13550.27211909,"data":"[ice  1861.5s] chunk: 42 mols 3024 jobs 1835.0s (42/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":13550.2721218,"data":"[ice  4015.7s] chunk: 43 mols 3021 jobs 2109.9s (85/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":13550.272124472,"data":"[ice  5972.7s] chunk: 45 mols 3030 jobs 1932.0s (130/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":13550.27212696,"data":"[ice  8077.0s] chunk: 45 mols 3042 jobs 2046.6s (175/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":13550.272129567,"data":"[ice  9830.0s] chunk: 44 mols 3042 jobs 1724.4s (219/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":13550.272132149,"data":"[ice 11387.2s] chunk: 44 mols 3036 jobs 1533.3s (263/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":13550.272134666,"data":"[ice 13278.0s] chunk: 41 mols 2853 jobs 1817.1s (304/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":13550.272137143,"data":"[ice 13278.0s] status ok {'n_mols': 304, 'n_mols_covered': 304, 'n_mols_scored': 304, 'n_cands': 7128, 'n_scored': 7128}\n"}
+,{"stream_name":"stdout","time":13550.272139694,"data":"\n"}
+,{"stream_name":"stdout","time":13550.272143875,"data":"{'status': 'ok', 'n_mols': 304, 'n_mols_covered': 304, 'n_mols_scored': 304, 'n_cands': 7128, 'n_scored': 7128, 'seconds': 13278.0, 'pred_per_s': 1.47, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}\n"}
+,{"stream_name":"stdout","time":13550.272147047,"data":"[xnice  13539s] xn ice 304\n"}
+,{"stream_name":"stdout","time":15449.856096914,"data":"[gl     0.1s] site ready (marker matches): /kaggle/working/ice_site\n"}
+,{"stream_name":"stdout","time":15449.856150163,"data":"[gl     0.1s] stubbed (absent) modules: ['pygmtools']\n"}
+,{"stream_name":"stdout","time":15449.856157424,"data":"[gl    15.2s] GLACIER loaded: 15,108,154 params \n"}
+,{"stream_name":"stdout","time":15449.856161046,"data":"[gl    15.2s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True, threads 2)\n"}
+,{"stream_name":"stdout","time":15449.856165165,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)\n"}
+,{"stream_name":"stdout","time":15449.856170035,"data":"  output = torch._nested_tensor_from_mask(\n"}
+,{"stream_name":"stdout","time":15449.856173181,"data":"[gl   321.1s] chunk: 42 mols 3024 jobs 300.4s (42/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":15449.856176189,"data":"[gl   617.4s] chunk: 43 mols 3021 jobs 295.4s (85/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":15449.856179415,"data":"[gl   896.7s] chunk: 45 mols 3030 jobs 278.4s (130/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":15449.856182417,"data":"[gl  1183.3s] chunk: 45 mols 3042 jobs 285.7s (175/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":15449.856185538,"data":"[gl  1429.1s] chunk: 44 mols 3042 jobs 245.0s (219/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":15449.856188645,"data":"[gl  1647.6s] chunk: 44 mols 3036 jobs 217.7s (263/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":15449.856191709,"data":"[gl  1896.2s] chunk: 41 mols 2853 jobs 247.8s (304/304 covered mols scored)\n"}
+,{"stream_name":"stdout","time":15449.8561947,"data":"[gl  1896.2s] status ok {'n_mols': 304, 'n_mols_covered': 304, 'n_mols_scored': 304, 'n_cands': 7128, 'n_scored': 7128}\n"}
+,{"stream_name":"stdout","time":15449.856197793,"data":"\n"}
+,{"stream_name":"stdout","time":15449.856211318,"data":"{'status': 'ok', 'n_mols': 304, 'n_mols_covered': 304, 'n_mols_scored': 304, 'n_cands': 7128, 'n_scored': 7128, 'seconds': 1896.21, 'pred_per_s': 10.21, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}\n"}
+,{"stream_name":"stdout","time":15449.856214608,"data":"[xnice  15438s] xn gl 304\n"}
+,{"stream_name":"stdout","time":24456.747393871,"data":"[ice     0.1s] stubbed (absent) modules: ['pygmtools']\n"}
+,{"stream_name":"stdout","time":24456.747446236,"data":"[ice    15.4s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache\n"}
+,{"stream_name":"stdout","time":24456.747454187,"data":"[ice    15.6s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True)\n"}
+,{"stream_name":"stdout","time":24456.747462466,"data":"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stdout","time":24456.747473739,"data":"  adj = torch.sparse_coo_tensor(indices=torch.stack((row, col)), values=value, size=(N, N))\n"}
+,{"stream_name":"stdout","time":24456.74747733,"data":"/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-iceberg/src/ms_pred/nn_utils/nn_utils.py:1175: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)\n"}
+,{"stream_name":"stdout","time":24456.747481646,"data":"  out = out @ adj\n"}
+,{"stream_name":"stdout","time":24456.747485266,"data":"[ice  1992.0s] chunk: 42 mols 3057 jobs 1968.8s (42/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":24456.747489175,"data":"[ice  4104.7s] chunk: 42 mols 3015 jobs 2109.6s (84/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":24456.747492699,"data":"[ice  5930.6s] chunk: 43 mols 3051 jobs 1823.1s (127/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":24456.747496121,"data":"[ice  7990.7s] chunk: 42 mols 3036 jobs 2056.6s (169/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":24456.747499644,"data":"[ice  9003.7s] status budget {'n_mols': 202, 'n_mols_covered': 202, 'n_mols_scored': 169, 'n_cands': 4914, 'n_scored': 4118}\n"}
+,{"stream_name":"stdout","time":24456.74750318,"data":"\n"}
+,{"stream_name":"stdout","time":24456.747506615,"data":"{'status': 'budget', 'n_mols': 202, 'n_mols_covered': 202, 'n_mols_scored': 169, 'n_cands': 4914, 'n_scored': 4118, 'seconds': 9003.73, 'pred_per_s': 1.52, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}\n"}
+,{"stream_name":"stdout","time":24456.747510464,"data":"[xnice  24445s] c2 ice 202\n"}
+,{"stream_name":"stdout","time":25833.518600379,"data":"[gl     0.1s] site ready (marker matches): /kaggle/working/ice_site\n"}
+,{"stream_name":"stdout","time":25833.51865904,"data":"[gl     0.1s] stubbed (absent) modules: ['pygmtools']\n"}
+,{"stream_name":"stdout","time":25833.518665162,"data":"[gl    15.6s] GLACIER loaded: 15,108,154 params \n"}
+,{"stream_name":"stdout","time":25833.5186705,"data":"[gl    15.6s] model loaded on cpu (rdkit 2025.03.6, torch 2.11.0+cpu, numba True, threads 2)\n"}
+,{"stream_name":"stdout","time":25833.518676907,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)\n"}
+,{"stream_name":"stdout","time":25833.518693592,"data":"  output = torch._nested_tensor_from_mask(\n"}
+,{"stream_name":"stdout","time":25833.518697778,"data":"[gl   333.2s] chunk: 42 mols 3057 jobs 312.0s (42/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":25833.518701774,"data":"[gl   625.3s] chunk: 42 mols 3015 jobs 291.2s (84/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":25833.518705509,"data":"[gl   885.7s] chunk: 43 mols 3051 jobs 259.5s (127/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":25833.51870919,"data":"[gl  1160.0s] chunk: 42 mols 3036 jobs 273.3s (169/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":25833.518712681,"data":"[gl  1373.5s] chunk: 33 mols 2388 jobs 212.7s (202/202 covered mols scored)\n"}
+,{"stream_name":"stdout","time":25833.518716551,"data":"[gl  1373.5s] status ok {'n_mols': 202, 'n_mols_covered': 202, 'n_mols_scored': 202, 'n_cands': 4914, 'n_scored': 4914}\n"}
+,{"stream_name":"stdout","time":25833.51872075,"data":"\n"}
+,{"stream_name":"stdout","time":25833.518724549,"data":"{'status': 'ok', 'n_mols': 202, 'n_mols_covered': 202, 'n_mols_scored': 202, 'n_cands': 4914, 'n_scored': 4914, 'seconds': 1373.46, 'pred_per_s': 10.72, 'device': 'cpu', 'rdkit': '2025.03.6', 'max_mem_gb': None}\n"}
+,{"stream_name":"stdout","time":25833.518729147,"data":"[xnice  25822s] c2 gl 202\n"}
+,{"stream_name":"stdout","time":25833.599547271,"data":"[xnice  25822s] DONE\n"}
+,{"stream_name":"stderr","time":25836.905624317,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":25836.905666876,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25837.10956417,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25837.109596812,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":25838.045880624,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":25838.143657042,"data":"[NbConvertApp] Writing 832274 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":25841.349630373,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":25842.001503703,"data":"[NbConvertApp] Writing 1121689 bytes to __results__.html\n"}
+]

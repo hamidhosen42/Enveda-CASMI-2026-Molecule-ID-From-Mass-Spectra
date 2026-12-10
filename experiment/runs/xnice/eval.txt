@@ -1,0 +1,31 @@
+lists 646 scored 506 both 473
+## H1 lam .50 vs .25
+  XN            n 304 net RR -1.40 mol CI [-2.36 -0.43] scaffold CI [-2.52 -0.42] up 10 down 34
+  XN MULTIPLEX  n 238 net RR -1.40 mol CI [-2.38 -0.44] scaffold CI [-2.47 -0.44] up 10 down 34
+  XN other      n  66 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+  C2 np         n 202 net RR -0.01 mol CI [-0.74  0.76] scaffold CI [-0.71  0.7 ] up 4 down 6
+## diag lam 1.0 vs .50
+  XN            n 304 net RR -4.46 mol CI [-6.55 -2.6 ] scaffold CI [-7.36 -2.05] up 11 down 47
+  XN MULTIPLEX  n 238 net RR -4.57 mol CI [-6.57 -2.81] scaffold CI [-7.38 -2.26] up 8 down 46
+  XN other      n  66 net RR +0.12 mol CI [-0.38  0.62] scaffold CI [-0.33  0.62] up 3 down 1
+  C2 np         n 202 net RR -0.61 mol CI [-1.36 -0.09] scaffold CI [-1.38 -0.07] up 1 down 7
+## diag lam .5 vs none
+  XN            n 304 net RR -2.74 mol CI [-4.18 -1.4 ] scaffold CI [-4.53 -1.22] up 7 down 41
+  XN MULTIPLEX  n 238 net RR -2.66 mol CI [-4.08 -1.29] scaffold CI [-4.47 -1.2 ] up 7 down 39
+  XN other      n  66 net RR -0.08 mol CI [-0.21  0.  ] scaffold CI [-0.21  0.  ] up 0 down 2
+  C2 np         n 202 net RR -0.37 mol CI [-1.36  0.58] scaffold CI [-1.23  0.41] up 4 down 6
+## H2 gate 0.2 vs KEEP1 .50
+  XN            n 304 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+  XN MULTIPLEX  n 238 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+  XN other      n  66 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+  C2 np         n 202 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+## H2 gate 0.3 vs KEEP1 .50
+  XN            n 304 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+  XN MULTIPLEX  n 238 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+  XN other      n  66 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+  C2 np         n 202 net RR +0.00 mol CI [0. 0.] scaffold CI [0. 0.] up 0 down 0
+## diag free leader .50 vs KEEP1
+  XN            n 304 net RR -4.09 mol CI [-6.4  -2.18] scaffold CI [-7.73 -1.37] up 11 down 43
+  XN MULTIPLEX  n 238 net RR -4.11 mol CI [-6.35 -2.34] scaffold CI [-7.61 -1.43] up 8 down 40
+  XN other      n  66 net RR +0.02 mol CI [-0.5   0.55] scaffold CI [-0.67  0.62] up 3 down 3
+  C2 np         n 202 net RR -0.46 mol CI [-0.93 -0.09] scaffold CI [-0.97 -0.07] up 1 down 7

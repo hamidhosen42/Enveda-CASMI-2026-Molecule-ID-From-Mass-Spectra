@@ -1,0 +1,42 @@
+2333 Counter({'ok': 2328, 'no_spec': 5})
+[]
+===== np queries 247 with >=1 ref 245 | refs [M+H]+ strict>=2 35 relax>=2 238 | truth in c31 174 truth in GOLD raw edits 29 (top1 ref 10 ) and NOT in c31 0 | raw not in c31 total 5 nonF 5
+  g1_strict       accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 10s max 2.3s
+  g1ref12_strict  accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 1s max 0.1s
+  g1one_strict    accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 1s max 0.1s
+  g1_relax        accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 130s max 11.3s
+  g1ref12_relax   accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 118s max 13.3s
+  g1one_relax     accepted    5 correct   1 correct&new-vs-c31 0 already in base 0 | 50s max 5.0s
+  g2_relax        accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 3s max 0.2s
+===== hold queries 1456 with >=1 ref 1304 | refs [M+H]+ strict>=2 55 relax>=2 1133 | truth in c31 389 truth in GOLD raw edits 34 (top1 ref 11 ) and NOT in c31 0 | raw not in c31 total 0 nonF 0
+  g1_strict       accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 12s max 2.5s
+  g1ref12_strict  accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 2s max 0.1s
+  g1one_strict    accepted    1 correct   1 correct&new-vs-c31 0 already in base 0 | 2s max 0.1s
+  g1_relax        accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 426s max 32.1s
+  g1ref12_relax   accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 369s max 18.2s
+  g1one_relax     accepted   30 correct   2 correct&new-vs-c31 0 already in base 0 | 229s max 17.3s
+  g2_relax        accepted    7 correct   1 correct&new-vs-c31 0 already in base 0 | 14s max 1.4s
+===== xn queries 391 with >=1 ref 256 | refs [M+H]+ strict>=2 0 relax>=2 216 | truth in c31 61 truth in GOLD raw edits 12 (top1 ref 7 ) and NOT in c31 0 | raw not in c31 total 0 nonF 0
+  g1_strict       accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 1596s max 70.0s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1ref12_strict  accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 0s max 0.0s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1one_strict    accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 0s max 0.0s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1_relax        accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 112s max 35.1s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1ref12_relax   accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 29s max 2.3s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1one_relax     accepted    2 correct   0 correct&new-vs-c31 0 already in base 0 | 14s max 1.0s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss -0.00 up 0 down 0 nonMX +0.00
+  g2_relax        accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 24s max 0.8s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+===== c2 queries 234 with >=1 ref 221 | refs [M+H]+ strict>=2 0 relax>=2 212 | truth in c31 155 truth in GOLD raw edits 29 (top1 ref 10 ) and NOT in c31 0 | raw not in c31 total 0 nonF 0
+  g1_strict       accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 452s max 47.6s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1ref12_strict  accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 0s max 0.0s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1one_strict    accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 0s max 0.0s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1_relax        accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 106s max 14.7s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1ref12_relax   accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 91s max 13.0s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+  g1one_relax     accepted   10 correct   0 correct&new-vs-c31 0 already in base 0 | 33s max 5.0s | dMRR -0.00114 CI [-0.00299,+0.00000] gain 0.00 loss 0.27 up 0 down 3 nonMX -0.27
+  g2_relax        accepted    0 correct   0 correct&new-vs-c31 0 already in base 0 | 21s max 0.8s | dMRR +0.00000 CI [+0.00000,+0.00000] gain 0.00 loss 0.00 up 0 down 0 nonMX +0.00
+np g1_relax n 0 GOLD right 0 R4 top-1 right 0 | disagree 0 GOLD right 0 R4 right 0
+np g1ref12_relax n 0 GOLD right 0 R4 top-1 right 0 | disagree 0 GOLD right 0 R4 right 0
+np g1one_relax n 5 GOLD right 1 R4 top-1 right 2 | disagree 3 GOLD right 0 R4 right 1
+np g2_relax n 0 GOLD right 0 R4 top-1 right 0 | disagree 0 GOLD right 0 R4 right 0
+hold g1_relax n 0 GOLD right 0 R4 top-1 right 0 | disagree 0 GOLD right 0 R4 right 0
+hold g1ref12_relax n 0 GOLD right 0 R4 top-1 right 0 | disagree 0 GOLD right 0 R4 right 0
+hold g1one_relax n 30 GOLD right 2 R4 top-1 right 11 | disagree 28 GOLD right 1 R4 right 10
+hold g2_relax n 7 GOLD right 1 R4 top-1 right 5 | disagree 6 GOLD right 0 R4 right 4

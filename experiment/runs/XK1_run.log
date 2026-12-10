@@ -1,0 +1,6 @@
+22:58 PUSHED https://www.kaggle.com/code/hosen42/casmi26-xk1 version 2
+22:59 status complete
+12-09 22:59 run complete 
+12-09 22:59 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+12-09 22:59 submit response: {"message":"","ref":59612036}
+12-10 06:20 SCORE complete 0.527 

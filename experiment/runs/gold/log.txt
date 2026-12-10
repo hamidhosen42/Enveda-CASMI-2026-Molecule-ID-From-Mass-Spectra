@@ -1,0 +1,92 @@
+[{"stream_name":"stderr","time":9.262414148,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.263119286,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.605742936,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.60580137,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.605808703,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.605813851,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.53451807,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.534560043,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.534567606,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.534571836,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.276520556,"data":"Processing /kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":14.479388264,"data":"Processing /kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":14.647425739,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":14.850326655,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":16.28267927,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":16.485813467,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":147.812593642,"data":"[gold    128s] library 1222450 94550\n"}
+,{"stream_name":"stdout","time":148.020533933,"data":"[gold    128s] library 1222450 94550\n"}
+,{"stream_name":"stdout","time":211.154874507,"data":"[gold    191s] CE known 0.7339547629759908\n"}
+,{"stream_name":"stdout","time":211.361602002,"data":"[gold    191s] CE known 0.7339547629759908\n"}
+,{"stream_name":"stdout","time":212.703283713,"data":"[gold    193s] queries 2333 Counter({'hold': 1456, 'xn': 396, 'np': 247, 'c2': 234})\n"}
+,{"stream_name":"stdout","time":212.90588643,"data":"[gold    193s] queries 2333 Counter({'hold': 1456, 'xn': 396, 'np': 247, 'c2': 234})\n"}
+,{"stream_name":"stdout","time":251.100226927,"data":"[gold    231s] DONE Counter({'ok': 25})\n"}
+,{"stream_name":"stdout","time":251.312121119,"data":"[gold    231s] DONE Counter({'ok': 25})\n"}
+,{"stream_name":"stdout","time":251.631133931,"data":"[]\n"}
+,{"stream_name":"stdout","time":251.833735233,"data":"[]\n"}
+,{"stream_name":"stdout","time":252.187358027,"data":"SMOKE OK\n"}
+,{"stream_name":"stdout","time":328.397120136,"data":"[gold     75s] library 1222450 94550\n"}
+,{"stream_name":"stdout","time":328.605402873,"data":"[gold     75s] library 1222450 94550\n"}
+,{"stream_name":"stdout","time":389.864049987,"data":"[gold    137s] CE known 0.7339547629759908\n"}
+,{"stream_name":"stdout","time":390.075203807,"data":"[gold    137s] CE known 0.7339547629759908\n"}
+,{"stream_name":"stdout","time":391.474730437,"data":"[gold    138s] queries 2333 Counter({'hold': 1456, 'xn': 396, 'np': 247, 'c2': 234})\n"}
+,{"stream_name":"stdout","time":391.678398662,"data":"[gold    138s] queries 2333 Counter({'hold': 1456, 'xn': 396, 'np': 247, 'c2': 234})\n"}
+,{"stream_name":"stdout","time":462.317747043,"data":"[gold    209s] 100 Counter({'ok': 100})\n"}
+,{"stream_name":"stdout","time":462.538885083,"data":"[gold    209s] 100 Counter({'ok': 100})\n"}
+,{"stream_name":"stdout","time":535.988954679,"data":"[gold    283s] 200 Counter({'ok': 200})\n"}
+,{"stream_name":"stdout","time":536.211691067,"data":"[gold    283s] 200 Counter({'ok': 200})\n"}
+,{"stream_name":"stdout","time":602.835931628,"data":"[gold    350s] 300 Counter({'ok': 300})\n"}
+,{"stream_name":"stdout","time":603.059311238,"data":"[gold    350s] 300 Counter({'ok': 300})\n"}
+,{"stream_name":"stdout","time":655.091185929,"data":"[gold    402s] 400 Counter({'ok': 400})\n"}
+,{"stream_name":"stdout","time":655.325531698,"data":"[gold    402s] 400 Counter({'ok': 400})\n"}
+,{"stream_name":"stdout","time":714.534950886,"data":"[gold    461s] 500 Counter({'ok': 500})\n"}
+,{"stream_name":"stdout","time":714.759017581,"data":"[gold    461s] 500 Counter({'ok': 500})\n"}
+,{"stream_name":"stdout","time":771.833071066,"data":"[gold    519s] 600 Counter({'ok': 600})\n"}
+,{"stream_name":"stdout","time":772.054170702,"data":"[gold    519s] 600 Counter({'ok': 600})\n"}
+,{"stream_name":"stdout","time":825.728998315,"data":"[gold    573s] 700 Counter({'ok': 700})\n"}
+,{"stream_name":"stdout","time":825.948495992,"data":"[gold    573s] 700 Counter({'ok': 700})\n"}
+,{"stream_name":"stdout","time":891.454780884,"data":"[gold    638s] 800 Counter({'ok': 800})\n"}
+,{"stream_name":"stdout","time":891.673935143,"data":"[gold    638s] 800 Counter({'ok': 800})\n"}
+,{"stream_name":"stdout","time":947.944082952,"data":"[gold    695s] 900 Counter({'ok': 900})\n"}
+,{"stream_name":"stdout","time":948.164904496,"data":"[gold    695s] 900 Counter({'ok': 900})\n"}
+,{"stream_name":"stdout","time":1000.483966866,"data":"[gold    747s] 1000 Counter({'ok': 1000})\n"}
+,{"stream_name":"stdout","time":1000.721645954,"data":"[gold    747s] 1000 Counter({'ok': 1000})\n"}
+,{"stream_name":"stdout","time":1046.575239878,"data":"[gold    793s] 1100 Counter({'ok': 1100})\n"}
+,{"stream_name":"stdout","time":1046.797409625,"data":"[gold    793s] 1100 Counter({'ok': 1100})\n"}
+,{"stream_name":"stdout","time":1097.683429237,"data":"[gold    844s] 1200 Counter({'ok': 1200})\n"}
+,{"stream_name":"stdout","time":1097.904623995,"data":"[gold    844s] 1200 Counter({'ok': 1200})\n"}
+,{"stream_name":"stdout","time":1161.01928497,"data":"[gold    908s] 1300 Counter({'ok': 1300})\n"}
+,{"stream_name":"stdout","time":1161.246782601,"data":"[gold    908s] 1300 Counter({'ok': 1300})\n"}
+,{"stream_name":"stdout","time":1216.357973624,"data":"[gold    963s] 1400 Counter({'ok': 1400})\n"}
+,{"stream_name":"stdout","time":1216.579611524,"data":"[gold    963s] 1400 Counter({'ok': 1400})\n"}
+,{"stream_name":"stdout","time":1262.800887915,"data":"[gold   1010s] 1500 Counter({'ok': 1500})\n"}
+,{"stream_name":"stdout","time":1263.027971904,"data":"[gold   1010s] 1500 Counter({'ok': 1500})\n"}
+,{"stream_name":"stdout","time":1319.087137211,"data":"[gold   1066s] 1600 Counter({'ok': 1600})\n"}
+,{"stream_name":"stdout","time":1319.311386057,"data":"[gold   1066s] 1600 Counter({'ok': 1600})\n"}
+,{"stream_name":"stdout","time":1370.819228527,"data":"[gold   1118s] 1700 Counter({'ok': 1700})\n"}
+,{"stream_name":"stdout","time":1371.040430995,"data":"[gold   1118s] 1700 Counter({'ok': 1700})\n"}
+,{"stream_name":"stdout","time":1474.326961684,"data":"[gold   1221s] 1800 Counter({'ok': 1799, 'no_spec': 1})\n"}
+,{"stream_name":"stdout","time":1474.555972269,"data":"[gold   1221s] 1800 Counter({'ok': 1799, 'no_spec': 1})\n"}
+,{"stream_name":"stdout","time":1572.106970192,"data":"[gold   1319s] 1900 Counter({'ok': 1897, 'no_spec': 3})\n"}
+,{"stream_name":"stdout","time":1572.326000894,"data":"[gold   1319s] 1900 Counter({'ok': 1897, 'no_spec': 3})\n"}
+,{"stream_name":"stdout","time":1713.588853245,"data":"[gold   1460s] 2000 Counter({'ok': 1996, 'no_spec': 4})\n"}
+,{"stream_name":"stdout","time":1713.822497305,"data":"[gold   1460s] 2000 Counter({'ok': 1996, 'no_spec': 4})\n"}
+,{"stream_name":"stdout","time":1863.093149553,"data":"[gold   1610s] 2100 Counter({'ok': 2095, 'no_spec': 5})\n"}
+,{"stream_name":"stdout","time":1863.321984275,"data":"[gold   1610s] 2100 Counter({'ok': 2095, 'no_spec': 5})\n"}
+,{"stream_name":"stdout","time":2007.861769021,"data":"[gold   1755s] 2200 Counter({'ok': 2195, 'no_spec': 5})\n"}
+,{"stream_name":"stdout","time":2008.090674333,"data":"[gold   1755s] 2200 Counter({'ok': 2195, 'no_spec': 5})\n"}
+,{"stream_name":"stdout","time":2074.469122894,"data":"[gold   1821s] 2300 Counter({'ok': 2295, 'no_spec': 5})\n"}
+,{"stream_name":"stdout","time":2074.697963799,"data":"[gold   1821s] 2300 Counter({'ok': 2295, 'no_spec': 5})\n"}
+,{"stream_name":"stdout","time":2124.925525765,"data":"[gold   1872s] DONE Counter({'ok': 2328, 'no_spec': 5})\n"}
+,{"stream_name":"stdout","time":2125.133843104,"data":"[gold   1872s] DONE Counter({'ok': 2328, 'no_spec': 5})\n"}
+,{"stream_name":"stdout","time":2125.559452496,"data":"[]\n"}
+,{"stream_name":"stdout","time":2125.764260045,"data":"[]\n"}
+,{"stream_name":"stderr","time":2130.945697084,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2130.945748909,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2131.238508883,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2131.238666624,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2132.344367052,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2132.450273965,"data":"[NbConvertApp] Writing 421768 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2136.112837031,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2136.928757701,"data":"[NbConvertApp] Writing 811072 bytes to __results__.html\n"}
+]

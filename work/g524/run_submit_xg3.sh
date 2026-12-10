@@ -1,5 +1,5 @@
 #!/bin/bash
-# User-approved 12-08 (chat "daw"): XG3 = X531 + gated rank-1 release d=0.3, ONLY if XG2 LB >= 0.533.
+# User-approved 12-08 22:40 (AskUserQuestion "XG3 run + submit" as 5th submission of UTC 12-08).
 # run_validate_submit.py (waits for completion; gates: complete, 400 rows, log lines) as soon as its run is pushed.
 cd "$(dirname "$0")/../.."
 st() { python3 -c "

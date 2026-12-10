@@ -1,0 +1,24 @@
+hold all queries 5306 truth among cands 0.364 top1 right 0.187 top2-5 0.109
+hold direct<0.8 queries 4111 truth among cands 0.337 top1 right 0.189 top2-5 0.097
+np all queries 241 truth among cands 0.722 top1 right 0.398 top2-5 0.199
+np direct<0.8 queries 154 truth among cands 0.695 top1 right 0.435 top2-5 0.149
+
+ hold direct<0.8 n 4111 AUC: ranker score 0.870 gap 0.732 soft 0.726 conf 0.903
+  by s top5%: 0.80 top10%: 0.71 top20%: 0.59 top30%: 0.48 top50%: 0.35 top100%: 0.19
+  by p top5%: 0.93 top10%: 0.81 top20%: 0.64 top30%: 0.52 top50%: 0.36 top100%: 0.19
+  p>=0.3 n 930 (23%) right 0.60
+  p>=0.4 n 708 (17%) right 0.68
+  p>=0.5 n 567 (14%) right 0.74
+  p>=0.6 n 460 (11%) right 0.76
+  p>=0.7 n 350 (9%) right 0.84
+  p>=0.8 n 246 (6%) right 0.90
+
+ np direct<0.8 n 154 AUC: ranker score 0.847 gap 0.802 soft 0.783 conf 0.899
+  by s top5%: 1.00 top10%: 1.00 top20%: 0.93 top30%: 0.78 top50%: 0.70 top100%: 0.44
+  by p top5%: 1.00 top10%: 0.93 top20%: 0.97 top30%: 0.89 top50%: 0.75 top100%: 0.44
+  p>=0.3 n 57 (37%) right 0.84
+  p>=0.4 n 47 (31%) right 0.89
+  p>=0.5 n 35 (23%) right 0.97
+  p>=0.6 n 28 (18%) right 0.96
+  p>=0.7 n 19 (12%) right 0.95
+  p>=0.8 n 10 (6%) right 1.00

@@ -1,0 +1,5 @@
+analog_src/__pycache__/analog_core.cpython-313.pyc
+analog_src/__pycache__/analog_core.modcos-51.py313.1.nbc
+analog_src/__pycache__/analog_core.modcos-51.py313.nbi
+analog_src/__pycache__/analog_gen.cpython-313.pyc
+gold_out.json

@@ -1,0 +1,23 @@
+lists 396 rank1/2/3 truth [186  59  31] scaffolds 230
+OOF net RR 9.95 CI [ 4.27 15.91] | per-repeat [ 8.5 11.3 11.3 11.5  9.7  9.   9.  10.2 10.5  9.8  9.5  8.8 10.  10.2
+  9.7 10.7 10.2  8.5 10.5 10.2]
+swaps 91.2 gains 27.6 losses 8.2
+non-MULTIPLEX n 82 net -0.77
+  diag margin 0 swaps 110 gain 34 loss 12 net 11.33
+  diag margin 0.25 swaps 102 gain 31 loss 11 net 10.33
+  diag margin 0.5 swaps 92 gain 28 loss 9 net 9.83
+  diag margin 1 swaps 71 gain 25 loss 3 net 11.33
+  diag margin 1.5 swaps 55 gain 17 loss 2 net 7.83
+  diag margin 2 swaps 33 gain 12 loss 1 net 5.67
+final L2,margin 8 0.25 {'r2': np.float64(-0.321), 'r3': np.float64(-0.511), 'samef': np.float64(0.142), 'd_fp0': np.float64(0.019), 'd_lpop': np.float64(1.351), 'd_fr0': np.float64(0.5), 'd_fr2': np.float64(2.233), 'd_fr4': np.float64(2.678), 'd_ls0': np.float64(-0.361), 'd_ls1': np.float64(0.027), 'd_ls2': np.float64(-0.024), 'd_ls3': np.float64(-0.167)}
+C2 margin 0.25 n 250 rank truth [209  23  12] swaps 24 gain 17 loss 4 net 7.00
+C2 margin 0 n 250 rank truth [209  23  12] swaps 31 gain 20 loss 6 net 7.50
+C2 margin 0.5 n 250 rank truth [209  23  12] swaps 22 gain 16 loss 3 net 7.00
+C2 margin 1 n 250 rank truth [209  23  12] swaps 16 gain 11 loss 3 net 4.33
+single-feature diag (swap when best of 2-3 beats leader by the top-quantile gap):
+   d_lpop 1 0.7 swaps 119 +25 -18 net 3.33
+   d_lpop 1 0.85 swaps 60 +13 -3 net 4.50
+   d_lpop 1 0.95 swaps 19 +4 -1 net 1.33
+   d_fr0 1 0.95 swaps 20 +5 -3 net 0.67
+   d_fr4 1 0.85 swaps 60 +13 -13 net 0.00
+   d_fr4 1 0.95 swaps 20 +7 -3 net 1.83

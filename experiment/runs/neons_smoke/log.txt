@@ -1,0 +1,36 @@
+[{"stream_name":"stderr","time":10.770644329,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.77070779,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.286285512,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.286320628,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.28632603,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.286330735,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.195163032,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.19519988,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.19520607,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.195210394,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":20.550165247,"data":"Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":20.753964802,"data":"Processing /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":21.134170394,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":21.337152266,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":22.82484385,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":23.031768599,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":63.249456903,"data":"[neon17_12arch] Scored em_fpformer (w=0.19) on 12 mols in 7.89s\n"}
+,{"stream_name":"stdout","time":66.055083172,"data":"[neon17_12arch] Scored specconv (w=0.15) on 12 mols in 2.81s\n"}
+,{"stream_name":"stdout","time":67.19828335,"data":"[neon17_12arch] Scored cross_attn (w=0.10) on 12 mols in 1.14s\n"}
+,{"stream_name":"stdout","time":69.006193706,"data":"[neon17_12arch] Scored isoset_crossattn (w=0.07) on 12 mols in 1.80s\n"}
+,{"stream_name":"stdout","time":77.53163091,"data":"[neon17_12arch] Scored molgraph_2d (w=0.07) in 3.63s\n"}
+,{"stream_name":"stdout","time":77.533176173,"data":"[neon17_12arch] Scored atompeak_bridge (w=0.11) in 4.74s\n"}
+,{"stream_name":"stdout","time":86.259313969,"data":"[neon17_12arch] Scored fragdiff_emformer (w=0.21) in 5.01s\n"}
+,{"stream_name":"stdout","time":86.260647823,"data":"[neon17_12arch] Scored fragdiff_bridge (w=0.10) in 3.52s\n"}
+,{"stream_name":"stdout","time":86.280179654,"data":"[neon17_12arch_fdb] COMPLETE: {\"status\": \"written\", \"alpha_jn\": 0.45, \"w_log\": 0.31, \"rrf_alpha\": 0.25, \"lib_shield_tau\": 0.8, \"keep1\": true, \"device\": \"cpu\", \"lib_shield_entries\": 0, \"n_sub_mols\": 12, \"n_lib_shielded\": 0, \"n_active\": 12, \"fp_stats\": {\"total_unique\": 300, \"pool_hit\": 197, \"rdkit_ok\": 103, \"rdkit_fail\": 0}, \"fp_seconds\": 2.19, \"graph_feat_seconds\": 0.31, \"graph_valid\": 300, \"graph_fail\": 0, \"n_single_specs\": 41, \"n_merged_specs\": 13, \"crossattn_ckpt\": \"cross_attn_v3.pt\", \"fragdiff_ckpt\": \"fragdiff_v2.pt\", \"molgraph_ckpt\": \"molgraph_2d_v2.pt\", \"isoset_ckpt\": \"isoset_crossattn_v2.pt\", \"atompeak_ckpt\": \"atompeak_bridge_v1.pt\", \"fragdiff_bridge_ckpt\": \"fragdiff_bridge_v1.pt\", \"models_used\": {\"em_fpformer\": 0.19, \"specconv\": 0.15, \"cross_attn\": 0.1, \"isoset_crossattn\": 0.07, \"molgraph_2d\": 0.07, \"atompeak_bridge\": 0.11, \"fragdiff_emformer\": 0.21, \"fragdiff_bridge\": 0.1}, \"model_seconds\": {\"em_fpformer\": 7.89, \"specconv\": 2.81, \"cross_attn\": 1.14, \"isoset_crossattn\": 1.8, \"molgraph_2d\": 3.63, \"atompeak_bridge\": 4.74, \"fragdiff_emformer\": 5.01, \"fragdiff_bridge\": 3.52}, \"all_eight_self_ok\": true, \"jn4_cache_keys\": {\"v10\": 0, \"v9\": 0, \"cp\": 0, \"v11\": 0}, \"n_jn4_used\": 0, \"n_jn4_full4\": 0, \"reranked\": 12, \"top5_changed\": 6, \"r1_moved\": 0, \"seconds\": 53.88}\n"}
+,{"stream_name":"stdout","time":86.284939264,"data":"AUDIT {'status': 'written', 'models_used': {'em_fpformer': 0.19, 'specconv': 0.15, 'cross_attn': 0.1, 'isoset_crossattn': 0.07, 'molgraph_2d': 0.07, 'atompeak_bridge': 0.11, 'fragdiff_emformer': 0.21, 'fragdiff_bridge': 0.1}, 'all_eight_self_ok': True, 'reranked': 12, 'top5_changed': 6, 'r1_moved': 0, 'graph_fail': 0, 'fp_stats': {'total_unique': 300, 'pool_hit': 197, 'rdkit_ok': 103, 'rdkit_fail': 0}, 'model_seconds': {'em_fpformer': 7.89, 'specconv': 2.81, 'cross_attn': 1.14, 'isoset_crossattn': 1.8, 'molgraph_2d': 3.63, 'atompeak_bridge': 4.74, 'fragdiff_emformer': 5.01, 'fragdiff_bridge': 3.52}, 'seconds': 53.88}\n"}
+,{"stream_name":"stdout","time":86.28497972,"data":"SMOKE OK rows 12 changed 12\n"}
+,{"stream_name":"stderr","time":91.930155705,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":91.930211234,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":92.163620801,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":92.163664986,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":93.264741047,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":93.356224704,"data":"[NbConvertApp] Writing 117507 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":96.802376242,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":97.463627544,"data":"[NbConvertApp] Writing 476456 bytes to __results__.html\n"}
+]

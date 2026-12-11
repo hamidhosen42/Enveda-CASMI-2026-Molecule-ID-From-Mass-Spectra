@@ -1,0 +1,13 @@
+21:20 PUSHED https://www.kaggle.com/code/hosen42/casmi26-xr5n version 1
+21:30 XR5N status cancelAcknowledged
+21:31 PUSHED https://www.kaggle.com/code/hosen42/casmi26-xr5n version 2
+21:32 XR5N status cancelAcknowledged
+21:33 PUSHED https://www.kaggle.com/code/hosen42/casmi26-xr5n version 3
+21:34 retry loop stopped by Claude after v3 push (v2 status read was stale v1 cancel; a new push would cancel the queued version). Waiting on v3 only.
+21:48 PUSHED https://www.kaggle.com/code/hosen42/casmi26-xr5n version 4
+21:48 v4 status queued
+21:48 killed stale v3 waiter (pid 10253) so only the v4 waiter can submit
+12-10 21:52 run complete 
+12-10 21:52 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+12-10 21:52 submit response: {"message":"","ref":59660544}
+12-11 05:18 SCORE complete 0.532 

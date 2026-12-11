@@ -1,0 +1,46 @@
+[{"stream_name":"stderr","time":8.554837578,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.554890368,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.746315887,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.746354796,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.746360913,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.746366303,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.557224968,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.557264074999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.557274118,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.557277008,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.191114237,"data":"[hnp       6s] python 3.13.18 rdkit 2026.03.3 cpus 4\n"}
+,{"stream_name":"stdout","time":19.58113395,"data":"[hnp       8s] magma_v2_kit.py {'/kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/magma_v2_kit.py': '79dbaf8437', '/kaggle/input/datasets/jnliang/casmi26-scorers-training-code/magma_v2_kit.py': '79dbaf8437'}\n"}
+,{"stream_name":"stdout","time":20.912060154,"data":"[hnp       9s] v6_phys_kit.py {'/kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/v6_phys_kit.py': '6d34692311', '/kaggle/input/datasets/jnliang/casmi26-scorers-training-code/v6_phys_kit.py': '6d34692311'}\n"}
+,{"stream_name":"stdout","time":22.14115738,"data":"[hnp      10s] v10_fwdfrag_kit.py {'/kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/v10_fwdfrag_kit.py': 'd654f54fd8', '/kaggle/input/datasets/jnliang/casmi26-scorers-training-code/v10_fwdfrag_kit.py': 'd654f54fd8'}\n"}
+,{"stream_name":"stdout","time":26.060879687,"data":"[hnp      14s] kits /kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/magma_v2_kit.py /kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/v6_phys_kit.py /kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/v10_fwdfrag_kit.py\n"}
+,{"stream_name":"stdout","time":27.356193879,"data":"[hnp      15s] cv_excluded 7718 {'quarantined_same_scaffold': 6226, 'val1000': 992, 'timnp_cv500': 492, 'timnp_cv500+val1000': 8}\n"}
+,{"stream_name":"stdout","time":28.614152484,"data":"[hnp      17s] train /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra/train.parquet ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']\n"}
+,{"stream_name":"stdout","time":30.593176136,"data":"[hnp      19s] train rows 2539608 molecules 275810\n"}
+,{"stream_name":"stdout","time":59.582339064,"data":"[hnp      48s] train_sid order sorted key == ik14 0.0 {1: 0.0, 3: 0.0}\n"}
+,{"stream_name":"stdout","time":59.66521805,"data":"[hnp      48s] train_sid order first key == ik14 0.9846 {1: 0.9902, 3: 0.9313}\n"}
+,{"stream_name":"stdout","time":59.677808892,"data":"[hnp      48s] pool rows 710701 train-linked 274186 order first key == linked train ik14 0.9846\n"}
+,{"stream_name":"stdout","time":63.613729432,"data":"[hnp      52s] eligible anchors 230960 cv 226055 excl 4905\n"}
+,{"stream_name":"stdout","time":63.740663782,"data":"[hnp      52s] anchors sampled 33500 cv 30000\n"}
+,{"stream_name":"stdout","time":138.086735114,"data":"[hnp     126s] anchors with \u003e= 2 negatives 33413 mean negs 6.4 mean tanimoto top1 0.402\n"}
+,{"stream_name":"stdout","time":164.053209665,"data":"[hnp     152s] spectra rows for anchors 326638\n"}
+,{"stream_name":"stdout","time":246.525622328,"data":"[hnp     234s] anchors with spectra 33373 spectra 70682 tims share 0.762 neg-mode share 0.19\n"}
+,{"stream_name":"stdout","time":246.674019091,"data":"[hnp     235s] unique molecules to enumerate 148942\n"}
+,{"stream_name":"stdout","time":281.095776274,"data":"[hnp     269s] enumerated 20000 1.7 ms/mol wall\n"}
+,{"stream_name":"stdout","time":333.202763768,"data":"[hnp     321s] enumerated 40000 2.2 ms/mol wall\n"}
+,{"stream_name":"stdout","time":365.402213174,"data":"[hnp     353s] enumerated 60000 2.0 ms/mol wall\n"}
+,{"stream_name":"stdout","time":399.138412857,"data":"[hnp     387s] enumerated 80000 1.9 ms/mol wall\n"}
+,{"stream_name":"stdout","time":431.293856265,"data":"[hnp     419s] enumerated 100000 1.8 ms/mol wall\n"}
+,{"stream_name":"stdout","time":461.619432535,"data":"[hnp     450s] enumerated 120000 1.8 ms/mol wall\n"}
+,{"stream_name":"stdout","time":492.55845475,"data":"[hnp     481s] enumerated 140000 1.8 ms/mol wall\n"}
+,{"stream_name":"stdout","time":505.781515005,"data":"[hnp     494s] enumeration done 148942 failed 6 259s\n"}
+,{"stream_name":"stdout","time":522.611229148,"data":"[hnp     511s] stats {'n_anchors': 33371, 'n_cv': 29889, 'n_excl': 3482, 'n_mols': 148936, 'n_failed_enum': 6, 'n_spectra': 70679, 'mean_negs': 6.399118995535045, 'tani_top1_mean': 0.4015487878697072, 'elapsed_s': 495.9} pkl MB 941.6\n"}
+,{"stream_name":"stdout","time":522.612319627,"data":"[hnp     511s] HNP DONE\n"}
+,{"stream_name":"stderr","time":528.486257503,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":528.486302014,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":528.701369515,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":528.701403737,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":529.719848048,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":529.809916178,"data":"[NbConvertApp] Writing 17471 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":533.161783737,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":533.871911083,"data":"[NbConvertApp] Writing 359531 bytes to __results__.html\n"}
+]

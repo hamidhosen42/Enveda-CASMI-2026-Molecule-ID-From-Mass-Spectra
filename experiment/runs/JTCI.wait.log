@@ -1,0 +1,244 @@
+23:34 complete
+_crossphys.pt",
+    "bytes": 1330720,
+    "sha256": "4dbb878cd5a96796d942cc83afd95644162fc75996b7e7fc3b73447659a6ce4a",
+    "n_params": 650028,
+    "epoch": 12,
+    "stage": null,
+    "cfg": {
+      "d_in": 256,
+      "d_cross": 128,
+      "n_heads": 4,
+      "n_layers": 2,
+      "n_cand_phys": 8,
+      "dropout": 0.15
+    },
+    "ppm_sigma": 7.0,
+    "max_peaks_cross": 48,
+    "backbone": "best_validation_model.pt",
+    "val_metrics": {
+      "pure_cross_mrr25": 0.73518,
+      "timnp_mrr25": 0.75752,
+      "timnp_top1": 0.66,
+      "timnp_enp_mrr25": 0.52925,
+      "r1_flips": "22W/13L",
+      "ref_v7_plus_mag_mrr25": 0.73782,
+      "ref_v7_plus_mag_enp206": 0.50494,
+      "alpha_mag": 4.23,
+      "sel_score": 0.67763,
+      "epoch": 12
+    }
+  },
+  {
+    "kaggle_dataset": "jnliang/casmi26-scorer-v7-crossphys",
+    "checkpoint_file": "final_crossphys.pt",
+    "bytes": 1329198,
+    "sha256": "c9743ffea68bb8e5e417ea3e7e5b80b51632c61713ab308c7d34789b1c71e818",
+    "n_params": 650028,
+    "epoch": 14,
+    "stage": null,
+    "cfg": {
+      "d_in": 256,
+      "d_cross": 128,
+      "n_heads": 4,
+      "n_layers": 2,
+      "n_cand_phys": 8,
+      "dropout": 0.15
+    },
+    "ppm_sigma": 7.0,
+    "max_peaks_cross": 48,
+    "backbone": "final_model.pt"
+  },
+  {
+    "kaggle_dataset": "jnliang/casmi26-scorer-v9-fwdfrag",
+    "checkpoint_file": "best_validation_v9_fwdfrag.pt",
+    "bytes": 23096375,
+    "sha256": "91940b298ffe43403a4d17e0d21a9bc215da7d77b5b867e6ad96dda110573d6d",
+    "n_params": 11520966,
+    "epoch": 18,
+    "stage": null,
+    "cfg": {
+      "arch": "V9TimsFwdFrag",
+      "d_model": 320,
+      "gnn_layers": 6,
+      "comp_layers": 3,
+      "n_heads": 8,
+      "dropout": 0.1,
+      "max_atoms": 96,
+      "max_frags": 256
+    },
+    "val": {
+      "pure_c75_mrr25": 0.81369,
+      "pure_c75_top1": 0.738,
+      "pure_c05_mrr25": 0.81336,
+      "pure_c10_mrr25": 0.81097,
+      "pure_bl75_mrr25": 0.81299,
+      "pure_enp206_c75": 0.6034,
+      "pure_enp206_c05": 0.60503,
+      "pure_enp206_bl75": 0.60617,
+      "pure_mw300_c75": 0.79309,
+      "pure_mw300_c10": 0.79385,
+      "n_mw300": 133,
+      "pure_neg_c75": 0.7922,
+      "n_neg_mols": 262,
+      "ref_v7g_mrr25": 0.74781,
+      "ref_v7g_enp206": 0.51911,
+      "comb_v7g_c75_mrr25": 0.78385,
+      "comb_v7g_c75_top1": 0.694,
+      "comb_v7g_c75_enp206": 0.56226,
+      "r1_flips": "29W/8L",
+      "sel_score": 0.71594,
+      "eval_s": 61.7,
+      "epoch": 18
+    }
+  },
+  {
+    "kaggle_dataset": "jnliang/casmi26-scorer-v9-fwdfrag",
+    "checkpoint_file": "final_v9_fwdfrag.pt",
+    "bytes": 23093887,
+    "sha256": "34824f223cb349bab5bd91ffdf481815bfca3820a4fdf2e80da37a541c0fdd72",
+    "n_params": 11520966,
+    "epoch": 20,
+    "stage": null,
+    "cfg": {
+      "arch": "V9TimsFwdFrag",
+      "d_model": 320,
+      "gnn_layers": 6,
+      "comp_layers": 3,
+      "n_heads": 8,
+      "dropout": 0.1,
+      "max_atoms": 96,
+      "max_frags": 256
+    },
+    "val": null
+  },
+  {
+    "kaggle_dataset": "jnliang/casmi26-scorer-v10-fwdfrag",
+    "checkpoint_file": "best_validation_v10_fwdfrag.pt",
+    "bytes": 42677571,
+    "sha256": "40ca55569984f443db3ce755ef4120185a815a920b7b7013771056d1d7b4bef1",
+    "n_params": 21303790,
+    "epoch": 20,
+    "stage": null,
+    "cfg": {
+      "arch": "V10TimsFwdFragGPS",
+      "d_model": 384,
+      "gnn_layers": 6,
+      "comp_layers": 4,
+      "n_heads": 8,
+      "dropout": 0.1,
+      "max_atoms": 96,
+      "max_frags": 256,
+      "n_ion_ch": 14
+    },
+    "val": {
+      "pure_c75_mrr25": 0.82698,
+      "pure_c75_top1": 0.754,
+      "pure_bl_mrr25": 0.82235,
+      "pure_enp206_c75": 0.62737,
+      "pure_mw300_c75": 0.82525,
+      "pure_neg_c75": 0.783,
+      "comb_v7g_c75": 0.7885,
+      "v9_ref_mrr25": 0.81553,
+      "ens_v9_v10_mrr25": 0.83036,
+      "ens_v9_v10_enp206": 0.62952,
+      "sel_score": 0.82867,
+      "eval_s": 96.0,
+      "epoch": 20
+    }
+  },
+  {
+    "kaggle_dataset": "jnliang/casmi26-scorer-v10-fwdfrag",
+    "checkpoint_file": "final_v10_fwdfrag.pt",
+    "bytes": 42674859,
+    "sha256": "64275fe972a2e47180866d695f7bcdc7dbbd5bb87d8fbc3f99e1a8b5496198db",
+    "n_params": 21303790,
+    "epoch": 22,
+    "stage": null,
+    "cfg": {
+      "arch": "V10TimsFwdFragGPS",
+      "d_model": 384,
+      "gnn_layers": 6,
+      "comp_layers": 4,
+      "n_heads": 8,
+      "dropout": 0.1,
+      "max_atoms": 96,
+      "max_frags": 256,
+      "n_ion_ch": 14
+    },
+    "val": null
+  },
+  {
+    "kaggle_dataset": "jnliang/casmi26-scorer-v11-isomercross",
+    "checkpoint_file": "best_validation_v11_isomercross.pt",
+    "bytes": 24780779,
+    "sha256": "27684f92915a71ce9d622b65e98faa0aaabf8b40fdf83780b2c1ef1c96380147",
+    "n_params": 12336666,
+    "epoch": 18,
+    "stage": null,
+    "cfg": {
+      "d": 256,
+      "gnn_layers": 6,
+      "spec_layers": 3,
+      "cross_layers": 3,
+      "n_heads": 8,
+      "dropout": 0.1,
+      "ppm_sigma": 8.0,
+      "max_specs": 4,
+      "peaks_per_spec": 32
+    },
+    "val": {
+      "v11_mrr25": 0.7502,
+      "v11_top1": 0.642,
+      "v11_enp206": 0.50424,
+      "v11_mw300": 0.71196,
+      "v11_neg": 0.74923,
+      "corr_v10": 0.7655,
+      "corr_v9": 0.794,
+      "ens910_ref": 0.83266,
+      "ens91011_mrr25": 0.82987,
+      "ens91011_top1": 0.756,
+      "ens91011_enp206": 0.63075,
+      "sel_score": 0.79402,
+      "eval_s": 18.9,
+      "epoch": 18
+    }
+  },
+  {
+    "kaggle_dataset": "jnliang/casmi26-scorer-v11-isomercross",
+    "checkpoint_file": "final_v11_isomercross.pt",
+    "bytes": 24776907,
+    "sha256": "ff2ef465549a6812c7b823d01d06474e59b4373890b56f5160241bb92d0a9410",
+    "n_params": 12336666,
+    "epoch": 18,
+    "stage": null,
+    "cfg": {
+      "d": 256,
+      "gnn_layers": 6,
+      "spec_layers": 3,
+      "cross_layers": 3,
+      "n_heads": 8,
+      "dropout": 0.1,
+      "ppm_sigma": 8.0,
+      "max_specs": 4,
+      "peaks_per_spec": 32
+    },
+    "val": null
+  }
+]
+
+[jtc       4s] find casmi26-v2-pool/pool_meta.parquet ['/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v2-pool/pool_meta.parquet']
+[jtc       4s] find spectrum_split_manifest.parquet ['/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/kit_staged/spectrum_split_manifest.parquet']
+[jtc       4s] find molecules.parquet ['/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/kit_staged/molecules.parquet']
+[jtc       5s] find train.parquet ['/kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra/train.parquet']
+[jtc       5s] find *v7_g_xinst*/**/*.pt ['/kaggle/input/datasets/jnliang/casmi26-scorer-v7-xinst/v7_g_xinst_best/final_model.pt', '/kaggle/input/datasets/jnliang/casmi26-scorer-v7-xinst/v7_g_xinst_final/final_model.pt']
+[jtc       6s] find **/best_validation*.pt ['/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/casmi_spectrum_model_ours_v80/best_validation_model.pt', '/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/casmi_spectrum_model_ours_v80/best_validation_model.pt', '/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/casmi_spectrum_model_ours_v80/best_validation_model.pt', '/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/casmi_spectrum_model_ours_v80/best_validation_model.pt', '/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/casmi_spectrum_model_ours_v80/best_validation_model.pt', '/kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/kit_staged/best_validation_model.pt']
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 743866 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 897844 bytes to __results__.html
+

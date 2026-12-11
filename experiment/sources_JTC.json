@@ -1,0 +1,1 @@
+{"datasetDataSources": ["jnliang/casmi26-scorers-training-code", "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets", "jnliang/casmi26-scorer-v7-xinst", "metric/rdkit-2026-3-3-wheel"], "competitionDataSources": ["enveda-CASMI26-molecule-id-mass-spectra"], "kernelDataSources": ["popwenman/casmi26-scorer-train-v80"]}

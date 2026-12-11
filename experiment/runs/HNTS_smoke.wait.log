@@ -1,0 +1,41 @@
+23:52 queued
+23:53 running
+23:54 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[hnt      10s] python 3.13.18 torch 2.11.0+cpu rdkit 2026.03.3 dev cpu  cap (0, 0) train dtype torch.float16 eval dtype torch.float16 mode cv {'lr': 4e-05, 'wd': 0.0001, 'warm': 150, 'tau': 0.05, 'lam_spec': 1.0, 'B': 2, 'epochs': 2, 'train_min': 3, 'clip': 1.0, 'seed': 20261212, 'edge_drop': 0.05, 'n_evals': 1, 'max_steps': 6, 'workers': 0}
+[hnt      10s] start checkpoint /kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/best_validation_v10_fwdfrag.pt epoch 20 sha256 40ca55569984
+[hnt      23s] cohort 3 spectra 11
+[hnt      24s] cohort candidates prepared 75
+[hnt      31s] eval orig {'n': 3, 'mrr': 0.58333, 'top1': 0.3333, 'iso_win': 0.5, 'n_iso': 2} 8s
+[hnt      32s] anchors 300 samples 627 molecules 2466 mode cv
+[hnt      35s] parity differentiable c75 vs scorer: candidates 48 max abs diff 4.172413575864731e-06 mean 1.8724682528087995e-07
+/tmp/ipykernel_16/3068327316.py:284: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  hist.append((float(l_rank), float(l_spec), acc, marg))
+
+/tmp/ipykernel_16/3068327316.py:284: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  hist.append((float(l_rank), float(l_spec), acc, marg))
+[hnt      60s] timing 3.146 s/step data wait share 0.005 steps/epoch 313 total steps 6 eval/save at [6]
+[hnt      67s] eval s6 {'n': 3, 'mrr': 0.58333, 'top1': 0.3333, 'iso_win': 0.5, 'n_iso': 2} 7s
+[hnt      67s] saved /kaggle/working/hn_v10_cv_s6.pt 42.7 MB
+[hnt      67s] metrics {"orig": {"n": 3, "mrr": 0.58333, "top1": 0.3333, "iso_win": 0.5, "n_iso": 2}, "s6": {"n": 3, "mrr": 0.58333, "top1": 0.3333, "iso_win": 0.5, "n_iso": 2}}
+[hnt      67s] HNT DONE cv steps 6
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 300686 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 781416 bytes to __results__.html
+

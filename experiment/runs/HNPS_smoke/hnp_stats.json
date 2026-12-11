@@ -1,0 +1,11 @@
+{
+ "n_anchors": 330,
+ "n_cv": 300,
+ "n_excl": 30,
+ "n_mols": 2466,
+ "n_failed_enum": 0,
+ "n_spectra": 696,
+ "mean_negs": 6.5181818181818185,
+ "tani_top1_mean": 0.40722848484848484,
+ "elapsed_s": 81.9
+}

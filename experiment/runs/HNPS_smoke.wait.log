@@ -1,0 +1,42 @@
+23:49 queued
+23:50 running
+23:51 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[hnp       6s] python 3.13.18 rdkit 2026.03.3 cpus 4
+[hnp       6s] magma_v2_kit.py {'/kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/magma_v2_kit.py': '79dbaf8437', '/kaggle/input/datasets/jnliang/casmi26-scorers-training-code/magma_v2_kit.py': '79dbaf8437'}
+[hnp       7s] v6_phys_kit.py {'/kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/v6_phys_kit.py': '6d34692311', '/kaggle/input/datasets/jnliang/casmi26-scorers-training-code/v6_phys_kit.py': '6d34692311'}
+[hnp       7s] v10_fwdfrag_kit.py {'/kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/v10_fwdfrag_kit.py': 'd654f54fd8', '/kaggle/input/datasets/jnliang/casmi26-scorers-training-code/v10_fwdfrag_kit.py': 'd654f54fd8'}
+[hnp      10s] kits /kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/magma_v2_kit.py /kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/v6_phys_kit.py /kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/v10_fwdfrag_kit.py
+[hnp      11s] cv_excluded 7718 {'quarantined_same_scaffold': 6226, 'val1000': 992, 'timnp_cv500': 492, 'timnp_cv500+val1000': 8}
+[hnp      11s] train /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra/train.parquet ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']
+[hnp      13s] train rows 2539608 molecules 275810
+[hnp      45s] train_sid order sorted key == ik14 0.0 {1: 0.0, 3: 0.0}
+[hnp      45s] train_sid order first key == ik14 0.9846 {1: 0.9902, 3: 0.9313}
+[hnp      45s] pool rows 710701 train-linked 274186 order first key == linked train ik14 0.9846
+[hnp      49s] eligible anchors 230960 cv 226055 excl 4905
+[hnp      49s] anchors sampled 330 cv 300
+[hnp      54s] anchors with >= 2 negatives 330 mean negs 6.52 mean tanimoto top1 0.407
+[hnp      75s] spectra rows for anchors 3216
+[hnp      76s] anchors with spectra 330 spectra 696 tims share 0.789 neg-mode share 0.182
+[hnp      76s] unique molecules to enumerate 2466
+[hnp      82s] enumeration done 2466 failed 0 6s
+[hnp      82s] stats {'n_anchors': 330, 'n_cv': 300, 'n_excl': 30, 'n_mols': 2466, 'n_failed_enum': 0, 'n_spectra': 696, 'mean_negs': 6.5181818181818185, 'tani_top1_mean': 0.40722848484848484, 'elapsed_s': 81.9} pkl MB 15.3
+[hnp      82s] HNP DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 17028 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 359166 bytes to __results__.html
+

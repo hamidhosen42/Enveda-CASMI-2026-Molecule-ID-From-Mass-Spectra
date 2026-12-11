@@ -58,20 +58,23 @@ def ci(x): return np.percentile([x[rng.integers(0, len(x), len(x))].mean() for _
 dev = [m for m in mids if m in DEV]; con = [m for m in mids if m not in DEV]
 grp = {m: AB[m]['group'] for m in mids}
 print('\ncohort', len(mids), 'dev', len(dev), 'confirm', len(con))
+for nm, sub in (('dev', dev), ('confirm', con), ('all', mids)):
+    Vo, Fo, Ko = R['orig']
+    print('base %-8s V10-alone MRR %.4f | fused-4 MRR %.4f | KEEP1 MRR %.4f' % (nm, np.mean([Vo[m] for m in sub]), np.mean([Fo[m] for m in sub]), np.mean([Ko[m] for m in sub])))
 print('%-18s | dev fused-4 | dev V10 | conf fused-4 | conf V10 | all KEEP1 | np KEEP1 | np fused-4' % 'candidate')
 for c in CAND:
     V, Fu, K = R[c]; Vo, Fo, Ko = R['orig']
     f = lambda D, Do, sub: np.mean([D[m] - Do[m] for m in sub])
     npm = [m for m in mids if grp[m] == 'np']
-    print('%-18s | %+.4f     | %+.4f  | %+.4f      | %+.4f   | %+.4f    | %+.4f   | %+.4f' % (c, f(Fu, Fo, dev), f(V, Vo, dev), f(Fu, Fo, con), f(V, Vo, con), f(K, Ko, mids), f(K, Ko, npm), f(Fu, Fo, npm)))
+    print('%-18s | %+.5f    | %+.5f | %+.5f     | %+.5f  | %+.5f   | %+.5f  | %+.5f' % (c, f(Fu, Fo, dev), f(V, Vo, dev), f(Fu, Fo, con), f(V, Vo, con), f(K, Ko, mids), f(K, Ko, npm), f(Fu, Fo, npm)))
 best = max([c for c in CAND if c != 'orig'], key=lambda c: np.mean([R[c][1][m] for m in dev]))
 V, Fu, K = R[best]; Vo, Fo, Ko = R['orig']
 dv = np.array([V[m] - Vo[m] for m in con]); df = np.array([Fu[m] - Fo[m] for m in con]); dk = np.array([K[m] - Ko[m] for m in mids])
 n3o, n3b = n3('orig', con), n3(best, con)
 c1 = dv.mean() >= 0.010 and ci(dv)[0] > 0; c2 = df.mean() >= 0.005; c3 = n3b[2] <= n3o[2] + 1 and n3b[3] >= n3o[3]
 print('\nCHOSEN ON DEV:', best)
-print('  confirm V10-alone dMRR %+.4f CI [%+.4f, %+.4f] -> %s' % (dv.mean(), *ci(dv), 'PASS' if c1 else 'FAIL'))
-print('  confirm fused-4 dMRR   %+.4f CI [%+.4f, %+.4f] -> %s' % (df.mean(), *ci(df), 'PASS' if c2 else 'FAIL'))
+print('  confirm V10-alone dMRR %+.5f CI [%+.5f, %+.5f] -> %s' % (dv.mean(), *ci(dv), 'PASS' if c1 else 'FAIL'))
+print('  confirm fused-4 dMRR   %+.5f CI [%+.5f, %+.5f] -> %s' % (df.mean(), *ci(df), 'PASS' if c2 else 'FAIL'))
 print('  confirm N3 orig fired %d fix %d break %d dMRR %+.4f | chosen fired %d fix %d break %d dMRR %+.4f -> %s' % (*n3o, *n3b, 'PASS' if c3 else 'FAIL'))
 print('  all-cohort KEEP1 analog dMRR %+.4f CI [%+.4f, %+.4f]' % (dk.mean(), *ci(dk)))
 print('  DECISION:', 'GO' if (c1 and c2 and c3) else 'NO-GO (pre-registered rule)')

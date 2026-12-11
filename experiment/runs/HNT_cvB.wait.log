@@ -5,3 +5,117 @@
 00:55 running
 00:56 running
 00:57 running
+00:58 running
+00:59 running
+01:00 running
+01:01 running
+01:02 running
+01:03 running
+01:04 running
+01:05 running
+01:06 running
+01:07 running
+01:08 running
+01:09 running
+01:10 running
+01:11 running
+01:12 running
+01:13 running
+01:14 running
+01:15 running
+01:16 running
+01:17 running
+01:18 running
+01:19 running
+01:20 running
+01:21 running
+01:22 running
+01:23 running
+01:24 running
+01:25 running
+01:26 running
+01:27 running
+01:28 running
+01:29 running
+01:31 running
+01:32 running
+01:33 running
+01:34 running
+01:35 running
+01:36 running
+01:37 running
+01:38 running
+01:39 running
+01:40 running
+01:41 complete
+tep 4100 lr 5.36e-05 l_rank 0.5959 l_spec 0.2871 batch top1 0.769 margin 0.2512 skipped 0 scale 16384.0
+[hnt    1316s] step 4200 lr 5.24e-05 l_rank 0.5718 l_spec 0.2918 batch top1 0.774 margin 0.2511 skipped 0 scale 32768.0
+[hnt    1341s] step 4300 lr 5.13e-05 l_rank 0.5724 l_spec 0.2873 batch top1 0.774 margin 0.2669 skipped 0 scale 16384.0
+[hnt    1366s] step 4400 lr 5.01e-05 l_rank 0.5972 l_spec 0.2679 batch top1 0.793 margin 0.2629 skipped 0 scale 16384.0
+[hnt    1391s] step 4500 lr 4.89e-05 l_rank 0.5596 l_spec 0.2708 batch top1 0.78 margin 0.2759 skipped 0 scale 16384.0
+[hnt    1416s] step 4600 lr 4.77e-05 l_rank 0.5507 l_spec 0.2697 batch top1 0.785 margin 0.2566 skipped 0 scale 16384.0
+[hnt    1441s] step 4700 lr 4.66e-05 l_rank 0.5674 l_spec 0.2806 batch top1 0.775 margin 0.2612 skipped 0 scale 16384.0
+[hnt    1466s] step 4800 lr 4.54e-05 l_rank 0.5483 l_spec 0.2694 batch top1 0.796 margin 0.2718 skipped 0 scale 16384.0
+[hnt    1491s] step 4900 lr 4.42e-05 l_rank 0.5982 l_spec 0.2728 batch top1 0.771 margin 0.256 skipped 0 scale 16384.0
+[hnt    1516s] step 5000 lr 4.30e-05 l_rank 0.5317 l_spec 0.2653 batch top1 0.797 margin 0.2672 skipped 0 scale 16384.0
+[hnt    1542s] step 5100 lr 4.18e-05 l_rank 0.5631 l_spec 0.268 batch top1 0.805 margin 0.2647 skipped 0 scale 16384.0
+[hnt    1567s] step 5200 lr 4.06e-05 l_rank 0.5551 l_spec 0.2688 batch top1 0.785 margin 0.2797 skipped 0 scale 16384.0
+[hnt    1592s] step 5300 lr 3.95e-05 l_rank 0.4649 l_spec 0.2553 batch top1 0.81 margin 0.2859 skipped 0 scale 16384.0
+[hnt    1617s] step 5400 lr 3.83e-05 l_rank 0.467 l_spec 0.2611 batch top1 0.823 margin 0.2762 skipped 0 scale 16384.0
+[hnt    1643s] step 5500 lr 3.71e-05 l_rank 0.5017 l_spec 0.2543 batch top1 0.802 margin 0.2753 skipped 0 scale 16384.0
+[hnt    1668s] step 5600 lr 3.60e-05 l_rank 0.4806 l_spec 0.2532 batch top1 0.818 margin 0.2739 skipped 0 scale 16384.0
+[hnt    1693s] step 5700 lr 3.48e-05 l_rank 0.4561 l_spec 0.2581 batch top1 0.82 margin 0.2775 skipped 0 scale 16384.0
+[hnt    1718s] step 5800 lr 3.37e-05 l_rank 0.4481 l_spec 0.2595 batch top1 0.83 margin 0.2864 skipped 0 scale 16384.0
+[hnt    1743s] step 5900 lr 3.25e-05 l_rank 0.4727 l_spec 0.2645 batch top1 0.817 margin 0.2642 skipped 0 scale 16384.0
+[hnt    1768s] step 6000 lr 3.14e-05 l_rank 0.4891 l_spec 0.2612 batch top1 0.8 margin 0.2737 skipped 0 scale 16384.0
+[hnt    1793s] step 6100 lr 3.03e-05 l_rank 0.463 l_spec 0.2571 batch top1 0.813 margin 0.272 skipped 0 scale 16384.0
+[hnt    1818s] step 6200 lr 2.92e-05 l_rank 0.4664 l_spec 0.2646 batch top1 0.803 margin 0.2727 skipped 0 scale 16384.0
+[hnt    1843s] step 6300 lr 2.81e-05 l_rank 0.4321 l_spec 0.2548 batch top1 0.823 margin 0.2861 skipped 0 scale 32768.0
+[hnt    1868s] step 6400 lr 2.71e-05 l_rank 0.5094 l_spec 0.2465 batch top1 0.808 margin 0.2823 skipped 0 scale 16384.0
+[hnt    1968s] eval s6455 {'n': 516, 'mrr': 0.67424, 'top1': 0.5484, 'iso_win': 0.5388, 'n_iso': 451} 87s
+[hnt    1968s] saved /kaggle/working/hn_v10_cv_s6455.pt 42.7 MB
+[hnt    1980s] step 6500 lr 2.61e-05 l_rank 0.4551 l_spec 0.2634 batch top1 0.822 margin 0.2843 skipped 0 scale 16384.0
+[hnt    2005s] step 6600 lr 2.50e-05 l_rank 0.4657 l_spec 0.26 batch top1 0.819 margin 0.2823 skipped 0 scale 16384.0
+[hnt    2030s] step 6700 lr 2.40e-05 l_rank 0.4257 l_spec 0.2507 batch top1 0.828 margin 0.295 skipped 0 scale 16384.0
+[hnt    2055s] step 6800 lr 2.31e-05 l_rank 0.5374 l_spec 0.2523 batch top1 0.797 margin 0.263 skipped 0 scale 16384.0
+[hnt    2079s] step 6900 lr 2.21e-05 l_rank 0.5129 l_spec 0.253 batch top1 0.804 margin 0.2803 skipped 0 scale 16384.0
+[hnt    2104s] step 7000 lr 2.12e-05 l_rank 0.4692 l_spec 0.2606 batch top1 0.808 margin 0.2763 skipped 0 scale 16384.0
+[hnt    2129s] step 7100 lr 2.03e-05 l_rank 0.4757 l_spec 0.2435 batch top1 0.817 margin 0.2883 skipped 0 scale 16384.0
+[hnt    2154s] step 7200 lr 1.94e-05 l_rank 0.5033 l_spec 0.2505 batch top1 0.809 margin 0.268 skipped 0 scale 16384.0
+[hnt    2180s] step 7300 lr 1.85e-05 l_rank 0.4937 l_spec 0.2432 batch top1 0.814 margin 0.2857 skipped 0 scale 16384.0
+[hnt    2205s] step 7400 lr 1.77e-05 l_rank 0.5063 l_spec 0.2424 batch top1 0.813 margin 0.2822 skipped 0 scale 16384.0
+[hnt    2230s] step 7500 lr 1.69e-05 l_rank 0.4745 l_spec 0.2409 batch top1 0.823 margin 0.2834 skipped 0 scale 16384.0
+[hnt    2255s] step 7600 lr 1.62e-05 l_rank 0.4804 l_spec 0.2523 batch top1 0.809 margin 0.2816 skipped 0 scale 16384.0
+[hnt    2280s] step 7700 lr 1.54e-05 l_rank 0.4762 l_spec 0.2383 batch top1 0.813 margin 0.2792 skipped 0 scale 16384.0
+[hnt    2305s] step 7800 lr 1.47e-05 l_rank 0.4598 l_spec 0.2486 batch top1 0.806 margin 0.2811 skipped 0 scale 16384.0
+[hnt    2330s] step 7900 lr 1.40e-05 l_rank 0.4544 l_spec 0.2606 batch top1 0.832 margin 0.2898 skipped 0 scale 16384.0
+[hnt    2355s] step 8000 lr 1.34e-05 l_rank 0.4423 l_spec 0.2577 batch top1 0.818 margin 0.273 skipped 0 scale 16384.0
+[hnt    2380s] step 8100 lr 1.28e-05 l_rank 0.4539 l_spec 0.2399 batch top1 0.829 margin 0.287 skipped 0 scale 16384.0
+[hnt    2405s] step 8200 lr 1.22e-05 l_rank 0.4943 l_spec 0.2533 batch top1 0.803 margin 0.2662 skipped 0 scale 16384.0
+[hnt    2430s] step 8300 lr 1.17e-05 l_rank 0.4447 l_spec 0.2415 batch top1 0.846 margin 0.2911 skipped 0 scale 16384.0
+[hnt    2455s] step 8400 lr 1.12e-05 l_rank 0.4304 l_spec 0.2509 batch top1 0.84 margin 0.301 skipped 0 scale 32768.0
+[hnt    2480s] step 8500 lr 1.07e-05 l_rank 0.511 l_spec 0.2458 batch top1 0.801 margin 0.2672 skipped 0 scale 32768.0
+[hnt    2505s] step 8600 lr 1.03e-05 l_rank 0.4503 l_spec 0.2383 batch top1 0.832 margin 0.2849 skipped 0 scale 32768.0
+[hnt    2530s] step 8700 lr 9.87e-06 l_rank 0.4947 l_spec 0.2569 batch top1 0.816 margin 0.2903 skipped 0 scale 32768.0
+[hnt    2555s] step 8800 lr 9.51e-06 l_rank 0.4483 l_spec 0.2461 batch top1 0.824 margin 0.2924 skipped 0 scale 16384.0
+[hnt    2580s] step 8900 lr 9.19e-06 l_rank 0.4832 l_spec 0.2578 batch top1 0.802 margin 0.2898 skipped 0 scale 16384.0
+[hnt    2605s] step 9000 lr 8.91e-06 l_rank 0.4646 l_spec 0.2448 batch top1 0.818 margin 0.2919 skipped 0 scale 16384.0
+[hnt    2630s] step 9100 lr 8.66e-06 l_rank 0.4561 l_spec 0.2403 batch top1 0.805 margin 0.2918 skipped 0 scale 16384.0
+[hnt    2656s] step 9200 lr 8.46e-06 l_rank 0.4521 l_spec 0.244 batch top1 0.821 margin 0.2895 skipped 0 scale 16384.0
+[hnt    2681s] step 9300 lr 8.29e-06 l_rank 0.4463 l_spec 0.2541 batch top1 0.822 margin 0.2907 skipped 0 scale 16384.0
+[hnt    2706s] step 9400 lr 8.16e-06 l_rank 0.49 l_spec 0.2502 batch top1 0.807 margin 0.2883 skipped 0 scale 16384.0
+[hnt    2731s] step 9500 lr 8.07e-06 l_rank 0.4965 l_spec 0.2464 batch top1 0.824 margin 0.2745 skipped 0 scale 16384.0
+[hnt    2756s] step 9600 lr 8.01e-06 l_rank 0.4749 l_spec 0.2542 batch top1 0.829 margin 0.2792 skipped 0 scale 16384.0
+[hnt    2864s] eval s9683 {'n': 516, 'mrr': 0.6989, 'top1': 0.5853, 'iso_win': 0.5809, 'n_iso': 451} 87s
+[hnt    2864s] saved /kaggle/working/hn_v10_cv_s9683.pt 42.7 MB
+[hnt    2864s] metrics {"orig": {"n": 516, "mrr": 0.68767, "top1": 0.5756, "iso_win": 0.5743, "n_iso": 451}, "s3228": {"n": 516, "mrr": 0.67438, "top1": 0.5504, "iso_win": 0.541, "n_iso": 451}, "s6455": {"n": 516, "mrr": 0.67424, "top1": 0.5484, "iso_win": 0.5388, "n_iso": 451}, "s9683": {"n": 516, "mrr": 0.6989, "top1": 0.5853, "iso_win": 0.5809, "n_iso": 451}}
+[hnt    2864s] HNT DONE cv steps 9683
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 314004 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 794281 bytes to __results__.html
+

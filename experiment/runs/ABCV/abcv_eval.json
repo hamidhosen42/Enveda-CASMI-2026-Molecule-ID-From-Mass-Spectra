@@ -1,0 +1,435 @@
+{
+ "n": 251,
+ "base_mrr": 0.5507063367688333,
+ "rows": [
+  {
+   "rule": "arm b fused (XB1 rule) / all eligible",
+   "fired": 88,
+   "fix": 41,
+   "brk": 6,
+   "neutral": 41,
+   "precision": 0.872,
+   "dMRR": 0.09563,
+   "ci95": [
+    0.06041,
+    0.13157
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / top 9 by margin (cap 15 of 400)",
+   "fired": 9,
+   "fix": 9,
+   "brk": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "dMRR": 0.02344,
+   "ci95": [
+    0.00983,
+    0.04084
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / top 19 by margin (cap 30 of 400)",
+   "fired": 19,
+   "fix": 12,
+   "brk": 0,
+   "neutral": 7,
+   "precision": 1.0,
+   "dMRR": 0.02916,
+   "ci95": [
+    0.0135,
+    0.04745
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / top 38 by margin (cap 60 of 400)",
+   "fired": 38,
+   "fix": 22,
+   "brk": 0,
+   "neutral": 16,
+   "precision": 1.0,
+   "dMRR": 0.05531,
+   "ci95": [
+    0.03286,
+    0.08063
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / metric >= 0.5",
+   "fired": 62,
+   "fix": 35,
+   "brk": 0,
+   "neutral": 27,
+   "precision": 1.0,
+   "dMRR": 0.0915,
+   "ci95": [
+    0.06221,
+    0.12298
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / metric >= 1.0",
+   "fired": 53,
+   "fix": 30,
+   "brk": 0,
+   "neutral": 23,
+   "precision": 1.0,
+   "dMRR": 0.07679,
+   "ci95": [
+    0.04982,
+    0.10525
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / metric >= 1.5",
+   "fired": 39,
+   "fix": 22,
+   "brk": 0,
+   "neutral": 17,
+   "precision": 1.0,
+   "dMRR": 0.05465,
+   "ci95": [
+    0.03177,
+    0.08042
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / metric >= 2.0",
+   "fired": 27,
+   "fix": 17,
+   "brk": 0,
+   "neutral": 10,
+   "precision": 1.0,
+   "dMRR": 0.04104,
+   "ci95": [
+    0.02276,
+    0.06161
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / group np (n=201)",
+   "fired": 75,
+   "fix": 32,
+   "brk": 5,
+   "neutral": 38,
+   "precision": 0.865,
+   "dMRR": 0.07286,
+   "ci95": [
+    0.04212,
+    0.10511
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / group hold (n=50)",
+   "fired": 13,
+   "fix": 9,
+   "brk": 1,
+   "neutral": 3,
+   "precision": 0.9,
+   "dMRR": 0.02277,
+   "ci95": [
+    0.00754,
+    0.0407
+   ]
+  },
+  {
+   "rule": "arm b fused (XB1 rule) / challenger at rank 2 only",
+   "fired": 16,
+   "fix": 12,
+   "brk": 1,
+   "neutral": 3,
+   "precision": 0.923,
+   "dMRR": 0.02191,
+   "ci95": [
+    0.00996,
+    0.03586
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / all eligible",
+   "fired": 64,
+   "fix": 38,
+   "brk": 1,
+   "neutral": 25,
+   "precision": 0.974,
+   "dMRR": 0.09964,
+   "ci95": [
+    0.06852,
+    0.13254
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / top 9 by margin (cap 15 of 400)",
+   "fired": 9,
+   "fix": 9,
+   "brk": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "dMRR": 0.02344,
+   "ci95": [
+    0.00983,
+    0.04011
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / top 19 by margin (cap 30 of 400)",
+   "fired": 19,
+   "fix": 12,
+   "brk": 0,
+   "neutral": 7,
+   "precision": 1.0,
+   "dMRR": 0.02916,
+   "ci95": [
+    0.01389,
+    0.04715
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / top 38 by margin (cap 60 of 400)",
+   "fired": 38,
+   "fix": 22,
+   "brk": 0,
+   "neutral": 16,
+   "precision": 1.0,
+   "dMRR": 0.05531,
+   "ci95": [
+    0.03327,
+    0.07923
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / metric >= 0.5",
+   "fired": 58,
+   "fix": 36,
+   "brk": 0,
+   "neutral": 22,
+   "precision": 1.0,
+   "dMRR": 0.09528,
+   "ci95": [
+    0.06531,
+    0.12706
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / metric >= 1.0",
+   "fired": 51,
+   "fix": 30,
+   "brk": 0,
+   "neutral": 21,
+   "precision": 1.0,
+   "dMRR": 0.07692,
+   "ci95": [
+    0.04891,
+    0.10648
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / metric >= 1.5",
+   "fired": 39,
+   "fix": 22,
+   "brk": 0,
+   "neutral": 17,
+   "precision": 1.0,
+   "dMRR": 0.05465,
+   "ci95": [
+    0.03276,
+    0.08002
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / metric >= 2.0",
+   "fired": 27,
+   "fix": 17,
+   "brk": 0,
+   "neutral": 10,
+   "precision": 1.0,
+   "dMRR": 0.04104,
+   "ci95": [
+    0.02192,
+    0.06212
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / group np (n=201)",
+   "fired": 52,
+   "fix": 29,
+   "brk": 1,
+   "neutral": 22,
+   "precision": 0.967,
+   "dMRR": 0.07488,
+   "ci95": [
+    0.04763,
+    0.10543
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / group hold (n=50)",
+   "fired": 12,
+   "fix": 9,
+   "brk": 0,
+   "neutral": 3,
+   "precision": 1.0,
+   "dMRR": 0.02476,
+   "ci95": [
+    0.01015,
+    0.04286
+   ]
+  },
+  {
+   "rule": "arm b strict (XB2 rule) / challenger at rank 2 only",
+   "fired": 13,
+   "fix": 11,
+   "brk": 0,
+   "neutral": 2,
+   "precision": 1.0,
+   "dMRR": 0.02191,
+   "ci95": [
+    0.00996,
+    0.03586
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / all eligible",
+   "fired": 103,
+   "fix": 29,
+   "brk": 13,
+   "neutral": 61,
+   "precision": 0.69,
+   "dMRR": 0.04194,
+   "ci95": [
+    0.01017,
+    0.07558
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / top 9 by margin (cap 15 of 400)",
+   "fired": 9,
+   "fix": 2,
+   "brk": 0,
+   "neutral": 7,
+   "precision": 1.0,
+   "dMRR": 0.0024,
+   "ci95": [
+    -0.00352,
+    0.01023
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / top 19 by margin (cap 30 of 400)",
+   "fired": 19,
+   "fix": 6,
+   "brk": 0,
+   "neutral": 13,
+   "precision": 1.0,
+   "dMRR": 0.01251,
+   "ci95": [
+    0.00102,
+    0.0275
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / top 38 by margin (cap 60 of 400)",
+   "fired": 38,
+   "fix": 13,
+   "brk": 0,
+   "neutral": 25,
+   "precision": 1.0,
+   "dMRR": 0.02884,
+   "ci95": [
+    0.01093,
+    0.04836
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / metric >= 0.5",
+   "fired": 43,
+   "fix": 15,
+   "brk": 0,
+   "neutral": 28,
+   "precision": 1.0,
+   "dMRR": 0.03384,
+   "ci95": [
+    0.0145,
+    0.05561
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / metric >= 1.0",
+   "fired": 29,
+   "fix": 10,
+   "brk": 0,
+   "neutral": 19,
+   "precision": 1.0,
+   "dMRR": 0.02084,
+   "ci95": [
+    0.00603,
+    0.03788
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / metric >= 1.5",
+   "fired": 13,
+   "fix": 5,
+   "brk": 0,
+   "neutral": 8,
+   "precision": 1.0,
+   "dMRR": 0.00904,
+   "ci95": [
+    -0.00065,
+    0.021
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / metric >= 2.0",
+   "fired": 6,
+   "fix": 2,
+   "brk": 0,
+   "neutral": 4,
+   "precision": 1.0,
+   "dMRR": 0.00246,
+   "ci95": [
+    -0.00332,
+    0.01042
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / group np (n=201)",
+   "fired": 88,
+   "fix": 23,
+   "brk": 10,
+   "neutral": 55,
+   "precision": 0.697,
+   "dMRR": 0.03219,
+   "ci95": [
+    0.00421,
+    0.06146
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / group hold (n=50)",
+   "fired": 15,
+   "fix": 6,
+   "brk": 3,
+   "neutral": 6,
+   "precision": 0.667,
+   "dMRR": 0.00975,
+   "ci95": [
+    -0.00454,
+    0.02616
+   ]
+  },
+  {
+   "rule": "4-neural only (arm a rule on all lists) / challenger at rank 2 only",
+   "fired": 15,
+   "fix": 10,
+   "brk": 2,
+   "neutral": 3,
+   "precision": 0.833,
+   "dMRR": 0.01594,
+   "ci95": [
+    0.00199,
+    0.02988
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+22:01 complete
+19611, "n_pos": 3, "lib": 0.0, "branch": "n-cov", "weak": false, "vt_new": []}
+cell40_XCT8.py rerun  changed ['m1', 'm11', 'm2', 'm8'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 3, 'fired_n_weak': 1, 'fired_n_cov': 3, 'n_stats': {'lists': 8, 'with_challenger': 7, 'eligible': 3, 'lib_guarded': 1, 'below_rule': 3, 'rank_rejected': 1}}
+PASS 
+": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell40_XCT9.py rerun  changed ['m1'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 0, 'fired_n_weak': 0, 'fired_n_cov': 0, 'n_stats': {'lists': 8, 'with_challenger': 7, 'rank_rejected': 4, 'lib_guarded': 1, 'below_rule': 3}}
+PASS 
+ch": "blind", "weak": true, "vt_new": []}
+[c2a] {"mid": "m2", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_pos": 4, "lib": 0.0, "branch": "n-cov", "weak": true, "vt_new": []}
+cell40_XCT10.py rerun  changed ['m1', 'm2'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 1, 'fired_n_weak': 1, 'fired_n_cov': 1, 'n_stats': {'lists': 8, 'with_challenger': 7, 'eligible': 4, 'lib_guarded': 1, 'below_rule': 3}}
+PASS 
+ak": false, "vt_new": []}
+[c2a] {"mid": "m8", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.006205, "second": -0.219611, "n_pos": 3, "lib": 0.0, "branch": "n-cov", "weak": false, "vt_new": []}
+cell40_XCT11.py rerun  changed ['m1', 'm11', 'm14', 'm8'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 3, 'fired_n_weak': 0, 'fired_n_cov': 3, 'n_stats': {'lists': 8, 'with_challenger': 7, 'eligible': 4, 'lib_guarded': 1, 'below_rule': 3}}
+PASS 
+nged": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": null, "vt_new": []}
+cell40_XCT10.py rerun  changed ['m1'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 0, 'fired_n_weak': 0, 'fired_n_cov': 0, 'n_stats': {'lists': 8, 'with_challenger': 7, 'eligible': 4, 'lib_guarded': 1, 'below_rule': 3}}
+PASS 
+nged": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": null, "vt_new": []}
+cell40_XCT11.py rerun  changed ['m1'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 0, 'fired_n_weak': 0, 'fired_n_cov': 0, 'n_stats': {'lists': 8, 'with_challenger': 7, 'eligible': 4, 'lib_guarded': 1, 'below_rule': 3}}
+PASS 
+: "weak", "n_stats": {"lists": 8, "with_challenger": 8, "eligible": 5, "below_rule": 3}, "fired_n": 1, "fired_n_weak": 1, "fired_n_cov": 1, "fired_weak": 2, "fired_vt_new": 0, "changed": 2, "written": 2, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+cell40_XCT10.py commit  changed ['m1', 'm2'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 1, 'fired_n_weak': 1, 'fired_n_cov': 1, 'n_stats': {'lists': 8, 'with_challenger': 8, 'eligible': 5, 'below_rule': 3}}
+PASS 
+: {"lists": 8, "with_challenger": 8, "eligible": 4, "below_rule": 4}, "fired_n": 4, "fired_n_weak": 1, "fired_n_cov": 4, "fired_weak": 2, "fired_vt_new": 0, "changed": 5, "written": 5, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+cell40_XCT1.py commit  changed ['m1', 'm11', 'm14', 'm2', 'm5'] | {'n_rule': 'n1', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 4, 'fired_n_weak': 1, 'fired_n_cov': 4, 'n_stats': {'lists': 8, 'with_challenger': 8, 'eligible': 4, 'below_rule': 4}}
+PASS 
+sts": 8, "with_challenger": 8, "eligible": 5, "below_rule": 3}, "fired_n": 5, "fired_n_weak": 1, "fired_n_cov": 5, "fired_weak": 2, "fired_vt_new": 0, "changed": 6, "written": 6, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+cell40_XCT3.py commit  changed ['m1', 'm11', 'm14', 'm2', 'm5', 'm8'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 5, 'fired_n_weak': 1, 'fired_n_cov': 5, 'n_stats': {'lists': 8, 'with_challenger': 8, 'eligible': 5, 'below_rule': 3}}
+PASS 
+"below_rule": 3, "neural_missing": 5}, "fired_n": 6, "fired_n_weak": 1, "fired_n_cov": 5, "fired_weak": 2, "fired_vt_new": 0, "changed": 7, "written": 7, "fallback_unchanged": false, "reason": null, "seconds": 0.2}
+cell40_XCT5.py commit  changed ['m1', 'm11', 'm13', 'm14', 'm2', 'm5', 'm8'] | {'n_rule': 'n3', 'n_scope': 'all', 'n_cap': None, 'fired_n': 6, 'fired_n_weak': 1, 'fired_n_cov': 5, 'n_stats': {'lists': 14, 'with_challenger': 9, 'eligible': 6, 'below_rule': 3, 'neural_missing': 5}}
+PASS 
+ligible": 4, "below_rule": 3, "rank_rejected": 1}, "fired_n": 4, "fired_n_weak": 1, "fired_n_cov": 4, "fired_weak": 2, "fired_vt_new": 0, "changed": 5, "written": 5, "fallback_unchanged": false, "reason": null, "seconds": 0.2}
+cell40_XCT8.py commit  changed ['m1', 'm11', 'm2', 'm5', 'm8'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 4, 'fired_n_weak': 1, 'fired_n_cov': 4, 'n_stats': {'lists': 8, 'with_challenger': 8, 'eligible': 4, 'below_rule': 3, 'rank_rejected': 1}}
+PASS 
+0, "changed": 1, "written": 1, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell40_XCT3.py rerun boom changed ['m1'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 0, 'fired_n_weak': 0, 'fired_n_cov': 0, 'n_stats': {'error': "ValueError('injected')"}}
+PASS 
+0, "changed": 1, "written": 1, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell40_XCT8.py rerun boom changed ['m1'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 0, 'fired_n_weak': 0, 'fired_n_cov': 0, 'n_stats': {'error': "ValueError('injected')"}}
+PASS 
+: null, "vt_new": []}
+[c2a] {"mid": "m8", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.006205, "second": -0.219611, "n_pos": 3, "lib": 0.0, "branch": "n-cov", "weak": null, "vt_new": []}
+cell40_XCT3.py rerun  changed ['m1', 'm11', 'm14', 'm2', 'm8'] | {'n_rule': 'n3', 'n_scope': 'covered', 'n_cap': None, 'fired_n': 4, 'fired_n_weak': 0, 'fired_n_cov': 4, 'n_stats': {'lists': 8, 'with_challenger': 7, 'eligible': 4, 'lib_guarded': 1, 'below_rule': 3}}
+PASS 
+fired_weak": 1, "fired_vt_new": 0, "changed": 1, "written": 1, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell40_XR5.py rerun  changed ['m1'] | {'n_rule': None, 'n_scope': None, 'n_cap': None, 'fired_n': None, 'fired_n_weak': None, 'fired_n_cov': None, 'n_stats': None}
+PASS 
+passed 22 of 22
+XC SMOKE OK
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 311156 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 860653 bytes to __results__.html
+

@@ -67,3 +67,19 @@ submit S3C once; finals XR5 + S3C. GPT rates the jnliang risk MEDIUM-HIGH; x1ful
 S3C is "lower-risk, not certified". GPT decision bands (its own heuristics): >=0.520 accept hedge; 0.515-0.519 keep if eligible;
 <0.510 check for broken inference.
 Pushed hosen42/casmi26-s3c v1 at 10:00 local 12-11 (work/s3c/run_s3c.sh).
+Commit done 10:04; validated (400 rows, 25/25); submitted ref 59684297. Public LB score (17:05 local 12-11): **0.521**
+(same as S3 0.520 / C1 0.521 band; GPT accept-hedge band). Finals plan: XR5 (0.532) + S3C (0.521).
+
+## Update 12-11 evening: jnliang training code IS public (found via forum disclosures)
+`jnliang/casmi26-scorers-training-code` (Kaggle dataset, CC0, last updated 2026-12-08, 32 files, 1.36 MB): original training scripts
+for V7 XInst (G/X), V7 CrossPhys, V9 FwdFrag, V10 FwdFrag, V11 IsomerCross, data prep scripts, model kits, `checkpoint_configs.json`
+(sha256, epoch, seed, cfg of all 12 published .pt), reproduction commands, and the held-out split CSVs (`timnp_cv500_inchikey14.csv`,
+`val1000_inchikey14.csv`, `cv_excluded_train_inchikey14.csv`). README (saved: work/elig/jnliang_training_code_README.md): spectra come
+only from `train.parquet`; the `pool_meta` structures (train + COCONUT) are decoys / hard negatives only (SMILES, no external spectra).
+My morning audit read only the 5 kit files in the checkpoint datasets and missed this dataset.
+Effect: the jnliang scorers now meet the host wording "training code and permitted data are available" -> risk for XR5 drops from
+MEDIUM(-HIGH) to LOW-MEDIUM (not yet done: read the scripts, compare checkpoint sha256 with `checkpoint_configs.json`).
+Also: each checkpoint dataset ships Stage-1 CV checkpoints (`best_validation_*`) that never saw TimNP-CV-500 (500 Enveda timsTOF NPs)
+or val1000 -> a leak-free offline test bed for rank-1 swap rules now exists.
+Still open: `bgunshui/casmi26-scorer-train-public` (training notebook named in two disclosures for scorer-v2 / x1full architecture)
+returns 403 for us (private or removed).

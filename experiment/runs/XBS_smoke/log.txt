@@ -1,0 +1,67 @@
+[{"stream_name":"stderr","time":7.715386949,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.71544903,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.879140961000001,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.87918508,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.879190333,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.879212258,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.718079627,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.718139285,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.718146964,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.718151956,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.406669502,"data":"wheel ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']\n"}
+,{"stream_name":"stdout","time":14.725337602,"data":"python 3.13.18 rdkit 2026.03.3\n"}
+,{"stream_name":"stdout","time":16.522841639,"data":"0}}, \"overlap\": {\"ab\": 0, \"ac\": 0, \"bc\": 0}, \"fired_weak\": 1, \"fired_vt_new\": 0, \"changed\": 1, \"written\": 1, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 0.2}\n"}
+,{"stream_name":"stdout","time":16.522880042,"data":"[c2a] {\"mid\": \"m1\", \"lead\": \"OCC1OC(O)C(O)C(O)C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"blind\", \"weak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":16.522887551,"data":"cell40_XR5.py rerun changed ['m1'] | b: {'b_mode': None, 'b_scope': None, 'fired_b': None, 'fired_b_weak': None} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 4, 'lib_guarded': 1, 'no_agreement': 1, 'fired': 4}\n"}
+,{"stream_name":"stdout","time":16.522892169,"data":"PASS \n"}
+,{"stream_name":"stdout","time":17.421269224,"data":" \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"gl\", \"weak\": false, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":17.421308394,"data":"[c2a] {\"mid\": \"m3\", \"lead\": \"OCC1OC(O)C(O)C(O)C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 1.074468, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"ice+gl\", \"weak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":17.421315535,"data":"cell40_XB1.py rerun changed ['m1', 'm2', 'm3', 'm4', 'm7'] | b: {'b_mode': 'fused', 'b_scope': 'all', 'fired_b': 4, 'fired_b_weak': 2} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 4, 'lib_guarded': 1, 'no_agreement': 1, 'fired': 4}\n"}
+,{"stream_name":"stdout","time":17.421320577,"data":"PASS \n"}
+,{"stream_name":"stdout","time":18.289513062,"data":"al\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"ice+gl\", \"weak\": false, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":18.292710127,"data":"[c2a] {\"mid\": \"m7\", \"lead\": \"OCC1OC(O)C(O)C(O)C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"gl\", \"weak\": false, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":18.292727002,"data":"cell40_XB2.py rerun changed ['m1', 'm2', 'm4', 'm7'] | b: {'b_mode': 'strict', 'b_scope': 'all', 'fired_b': 3, 'fired_b_weak': 1} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}\n"}
+,{"stream_name":"stdout","time":18.292731923,"data":"PASS \n"}
+,{"stream_name":"stdout","time":19.168811971,"data":")C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"blind\", \"weak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":19.168851292,"data":"[c2a] {\"mid\": \"m2\", \"lead\": \"OCC1OC(O)C(O)C(O)C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"ice+gl\", \"weak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":19.16885891,"data":"cell40_XB3.py rerun changed ['m1', 'm2'] | b: {'b_mode': 'strict', 'b_scope': 'weak', 'fired_b': 1, 'fired_b_weak': 1} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}\n"}
+,{"stream_name":"stdout","time":19.168863749,"data":"PASS \n"}
+,{"stream_name":"stdout","time":20.028136837,"data":"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"ice+gl\", \"weak\": false, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":20.028177505,"data":"[c2a] {\"mid\": \"m7\", \"lead\": \"OCC1OC(O)C(O)C(O)C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"gl\", \"weak\": false, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":20.028185763,"data":"cell40_XB4.py rerun changed ['m1', 'm4', 'm7'] | b: {'b_mode': 'strict', 'b_scope': 'nonweak', 'fired_b': 2, 'fired_b_weak': 0} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}\n"}
+,{"stream_name":"stdout","time":20.028190818,"data":"PASS \n"}
+,{"stream_name":"stdout","time":20.912544074,"data":" \"with_isomer\": 6, \"eligible\": 5, \"no_agreement\": 1, \"fired\": 5}, \"c\": {\"pre_file\": 0, \"post_file\": 0, \"eligible\": 0, \"fired\": 0}}, \"overlap\": {\"ab\": 0, \"ac\": 0, \"bc\": 0}, \"b_mode\": \"fused\", \"b_scope\": \"all\", \"fired_b\": 5, \"fired_b_weak\": 2, \"fired_weak\": 3, \"fired_vt_new\": 0, \"changed\": 6, \"written\": 6, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 0.1}\n"}
+,{"stream_name":"stdout","time":20.912583449,"data":"cell40_XB1.py commit changed ['m1', 'm2', 'm3', 'm4', 'm5', 'm7'] | b: {'b_mode': 'fused', 'b_scope': 'all', 'fired_b': 5, 'fired_b_weak': 2} | stats b {'lists': 6, 'with_isomer': 6, 'eligible': 5, 'no_agreement': 1, 'fired': 5}\n"}
+,{"stream_name":"stdout","time":20.912589895,"data":"PASS \n"}
+,{"stream_name":"stdout","time":21.842332232,"data":": 6, \"with_isomer\": 6, \"eligible\": 4, \"no_agreement\": 2, \"fired\": 4}, \"c\": {\"pre_file\": 0, \"post_file\": 0, \"eligible\": 0, \"fired\": 0}}, \"overlap\": {\"ab\": 0, \"ac\": 0, \"bc\": 0}, \"b_mode\": \"strict\", \"b_scope\": \"all\", \"fired_b\": 4, \"fired_b_weak\": 1, \"fired_weak\": 2, \"fired_vt_new\": 0, \"changed\": 5, \"written\": 5, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 0.1}\n"}
+,{"stream_name":"stdout","time":21.842373048,"data":"cell40_XB2.py commit changed ['m1', 'm2', 'm4', 'm5', 'm7'] | b: {'b_mode': 'strict', 'b_scope': 'all', 'fired_b': 4, 'fired_b_weak': 1} | stats b {'lists': 6, 'with_isomer': 6, 'eligible': 4, 'no_agreement': 2, 'fired': 4}\n"}
+,{"stream_name":"stdout","time":21.842395455,"data":"PASS \n"}
+,{"stream_name":"stdout","time":22.731420352,"data":"}, \"b\": {\"lists\": 6, \"with_isomer\": 6, \"eligible\": 4, \"no_agreement\": 2, \"fired\": 4}, \"c\": {\"pre_file\": 0, \"post_file\": 0, \"eligible\": 0, \"fired\": 0}}, \"overlap\": {\"ab\": 0, \"ac\": 0, \"bc\": 0}, \"b_mode\": \"strict\", \"b_scope\": \"weak\", \"fired_b\": 1, \"fired_b_weak\": 1, \"fired_weak\": 2, \"fired_vt_new\": 0, \"changed\": 2, \"written\": 2, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 0.1}\n"}
+,{"stream_name":"stdout","time":22.731461753,"data":"cell40_XB3.py commit changed ['m1', 'm2'] | b: {'b_mode': 'strict', 'b_scope': 'weak', 'fired_b': 1, 'fired_b_weak': 1} | stats b {'lists': 6, 'with_isomer': 6, 'eligible': 4, 'no_agreement': 2, 'fired': 4}\n"}
+,{"stream_name":"stdout","time":22.731467942,"data":"PASS \n"}
+,{"stream_name":"stdout","time":23.600273393,"data":"6, \"with_isomer\": 6, \"eligible\": 4, \"no_agreement\": 2, \"fired\": 4}, \"c\": {\"pre_file\": 0, \"post_file\": 0, \"eligible\": 0, \"fired\": 0}}, \"overlap\": {\"ab\": 0, \"ac\": 0, \"bc\": 0}, \"b_mode\": \"strict\", \"b_scope\": \"nonweak\", \"fired_b\": 3, \"fired_b_weak\": 0, \"fired_weak\": 1, \"fired_vt_new\": 0, \"changed\": 4, \"written\": 4, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 0.1}\n"}
+,{"stream_name":"stdout","time":23.60031347,"data":"cell40_XB4.py commit changed ['m1', 'm4', 'm5', 'm7'] | b: {'b_mode': 'strict', 'b_scope': 'nonweak', 'fired_b': 3, 'fired_b_weak': 0} | stats b {'lists': 6, 'with_isomer': 6, 'eligible': 4, 'no_agreement': 2, 'fired': 4}\n"}
+,{"stream_name":"stdout","time":23.600319194,"data":"PASS \n"}
+,{"stream_name":"stdout","time":24.464850468,"data":"e\": \"weak\", \"fired_b\": 0, \"fired_b_weak\": 0, \"fired_weak\": 0, \"fired_vt_new\": 0, \"changed\": 1, \"written\": 1, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 0.1}\n"}
+,{"stream_name":"stdout","time":24.464886498,"data":"[c2a] {\"mid\": \"m1\", \"lead\": \"OCC1OC(O)C(O)C(O)C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"blind\", \"weak\": null, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":24.464893554,"data":"cell40_XB3.py rerun changed ['m1'] | b: {'b_mode': 'strict', 'b_scope': 'weak', 'fired_b': 0, 'fired_b_weak': 0} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}\n"}
+,{"stream_name":"stdout","time":24.464898482,"data":"PASS \n"}
+,{"stream_name":"stdout","time":25.341355273,"data":"onweak\", \"fired_b\": 0, \"fired_b_weak\": 0, \"fired_weak\": 0, \"fired_vt_new\": 0, \"changed\": 1, \"written\": 1, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 0.1}\n"}
+,{"stream_name":"stdout","time":25.34139273,"data":"[c2a] {\"mid\": \"m1\", \"lead\": \"OCC1OC(O)C(O)C(O)C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"blind\", \"weak\": null, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":25.341400562,"data":"cell40_XB4.py rerun changed ['m1'] | b: {'b_mode': 'strict', 'b_scope': 'nonweak', 'fired_b': 0, 'fired_b_weak': 0} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}\n"}
+,{"stream_name":"stdout","time":25.341405818,"data":"PASS \n"}
+,{"stream_name":"stdout","time":26.0135067,"data":", \"bc\": 0}, \"b_mode\": \"strict\", \"b_scope\": \"all\", \"fired_b\": 0, \"fired_b_weak\": 0, \"fired_weak\": 1, \"fired_vt_new\": 0, \"changed\": 1, \"written\": 1, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 0.1}\n"}
+,{"stream_name":"stdout","time":26.013568007,"data":"[c2a] {\"mid\": \"m1\", \"lead\": \"OCC1OC(O)C(O)C(O)C1O\", \"chal\": \"OCC1(O)OCC(O)C(O)C1O\", \"rank\": 2, \"metric\": 2.368548, \"second\": 2.368548, \"n_agree\": 1, \"lib\": 0.0, \"branch\": \"blind\", \"weak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":26.01357619,"data":"cell_boom.py rerun changed ['m1'] | b: {'b_mode': 'strict', 'b_scope': 'all', 'fired_b': 0, 'fired_b_weak': 0} | stats b {'error': \"ValueError('boom')\", 'eligible': 0, 'fired': 0}\n"}
+,{"stream_name":"stdout","time":26.013580617,"data":"PASS \n"}
+,{"stream_name":"stdout","time":26.013584502,"data":"passed 12 of 12\n"}
+,{"stream_name":"stdout","time":26.013588057,"data":"XB SMOKE OK\n"}
+,{"stream_name":"stderr","time":29.386919779,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":29.3869568,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":29.578581783,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":29.578612689,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":30.562486993,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":30.681202714,"data":"[NbConvertApp] Writing 117383 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":34.06002555,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":34.719883264,"data":"[NbConvertApp] Writing 495768 bytes to __results__.html\n"}
+]

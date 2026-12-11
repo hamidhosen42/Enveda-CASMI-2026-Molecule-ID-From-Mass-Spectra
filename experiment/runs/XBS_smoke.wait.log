@@ -1,0 +1,60 @@
+19:19 running
+19:20 complete
+isable this validation.
+wheel ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+python 3.13.18 rdkit 2026.03.3
+0}}, "overlap": {"ab": 0, "ac": 0, "bc": 0}, "fired_weak": 1, "fired_vt_new": 0, "changed": 1, "written": 1, "fallback_unchanged": false, "reason": null, "seconds": 0.2}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell40_XR5.py rerun changed ['m1'] | b: {'b_mode': None, 'b_scope': None, 'fired_b': None, 'fired_b_weak': None} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 4, 'lib_guarded': 1, 'no_agreement': 1, 'fired': 4}
+PASS 
+ "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "gl", "weak": false, "vt_new": []}
+[c2a] {"mid": "m3", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 1.074468, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "ice+gl", "weak": true, "vt_new": []}
+cell40_XB1.py rerun changed ['m1', 'm2', 'm3', 'm4', 'm7'] | b: {'b_mode': 'fused', 'b_scope': 'all', 'fired_b': 4, 'fired_b_weak': 2} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 4, 'lib_guarded': 1, 'no_agreement': 1, 'fired': 4}
+PASS 
+al": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "ice+gl", "weak": false, "vt_new": []}
+[c2a] {"mid": "m7", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "gl", "weak": false, "vt_new": []}
+cell40_XB2.py rerun changed ['m1', 'm2', 'm4', 'm7'] | b: {'b_mode': 'strict', 'b_scope': 'all', 'fired_b': 3, 'fired_b_weak': 1} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}
+PASS 
+)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+[c2a] {"mid": "m2", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "ice+gl", "weak": true, "vt_new": []}
+cell40_XB3.py rerun changed ['m1', 'm2'] | b: {'b_mode': 'strict', 'b_scope': 'weak', 'fired_b': 1, 'fired_b_weak': 1} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}
+PASS 
+chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "ice+gl", "weak": false, "vt_new": []}
+[c2a] {"mid": "m7", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "gl", "weak": false, "vt_new": []}
+cell40_XB4.py rerun changed ['m1', 'm4', 'm7'] | b: {'b_mode': 'strict', 'b_scope': 'nonweak', 'fired_b': 2, 'fired_b_weak': 0} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}
+PASS 
+ "with_isomer": 6, "eligible": 5, "no_agreement": 1, "fired": 5}, "c": {"pre_file": 0, "post_file": 0, "eligible": 0, "fired": 0}}, "overlap": {"ab": 0, "ac": 0, "bc": 0}, "b_mode": "fused", "b_scope": "all", "fired_b": 5, "fired_b_weak": 2, "fired_weak": 3, "fired_vt_new": 0, "changed": 6, "written": 6, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+cell40_XB1.py commit changed ['m1', 'm2', 'm3', 'm4', 'm5', 'm7'] | b: {'b_mode': 'fused', 'b_scope': 'all', 'fired_b': 5, 'fired_b_weak': 2} | stats b {'lists': 6, 'with_isomer': 6, 'eligible': 5, 'no_agreement': 1, 'fired': 5}
+PASS 
+: 6, "with_isomer": 6, "eligible": 4, "no_agreement": 2, "fired": 4}, "c": {"pre_file": 0, "post_file": 0, "eligible": 0, "fired": 0}}, "overlap": {"ab": 0, "ac": 0, "bc": 0}, "b_mode": "strict", "b_scope": "all", "fired_b": 4, "fired_b_weak": 1, "fired_weak": 2, "fired_vt_new": 0, "changed": 5, "written": 5, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+cell40_XB2.py commit changed ['m1', 'm2', 'm4', 'm5', 'm7'] | b: {'b_mode': 'strict', 'b_scope': 'all', 'fired_b': 4, 'fired_b_weak': 1} | stats b {'lists': 6, 'with_isomer': 6, 'eligible': 4, 'no_agreement': 2, 'fired': 4}
+PASS 
+}, "b": {"lists": 6, "with_isomer": 6, "eligible": 4, "no_agreement": 2, "fired": 4}, "c": {"pre_file": 0, "post_file": 0, "eligible": 0, "fired": 0}}, "overlap": {"ab": 0, "ac": 0, "bc": 0}, "b_mode": "strict", "b_scope": "weak", "fired_b": 1, "fired_b_weak": 1, "fired_weak": 2, "fired_vt_new": 0, "changed": 2, "written": 2, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+cell40_XB3.py commit changed ['m1', 'm2'] | b: {'b_mode': 'strict', 'b_scope': 'weak', 'fired_b': 1, 'fired_b_weak': 1} | stats b {'lists': 6, 'with_isomer': 6, 'eligible': 4, 'no_agreement': 2, 'fired': 4}
+PASS 
+6, "with_isomer": 6, "eligible": 4, "no_agreement": 2, "fired": 4}, "c": {"pre_file": 0, "post_file": 0, "eligible": 0, "fired": 0}}, "overlap": {"ab": 0, "ac": 0, "bc": 0}, "b_mode": "strict", "b_scope": "nonweak", "fired_b": 3, "fired_b_weak": 0, "fired_weak": 1, "fired_vt_new": 0, "changed": 4, "written": 4, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+cell40_XB4.py commit changed ['m1', 'm4', 'm5', 'm7'] | b: {'b_mode': 'strict', 'b_scope': 'nonweak', 'fired_b': 3, 'fired_b_weak': 0} | stats b {'lists': 6, 'with_isomer': 6, 'eligible': 4, 'no_agreement': 2, 'fired': 4}
+PASS 
+e": "weak", "fired_b": 0, "fired_b_weak": 0, "fired_weak": 0, "fired_vt_new": 0, "changed": 1, "written": 1, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": null, "vt_new": []}
+cell40_XB3.py rerun changed ['m1'] | b: {'b_mode': 'strict', 'b_scope': 'weak', 'fired_b': 0, 'fired_b_weak': 0} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}
+PASS 
+onweak", "fired_b": 0, "fired_b_weak": 0, "fired_weak": 0, "fired_vt_new": 0, "changed": 1, "written": 1, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": null, "vt_new": []}
+cell40_XB4.py rerun changed ['m1'] | b: {'b_mode': 'strict', 'b_scope': 'nonweak', 'fired_b': 0, 'fired_b_weak': 0} | stats b {'lists': 6, 'with_isomer': 5, 'eligible': 3, 'no_agreement': 2, 'lib_guarded': 1, 'fired': 3}
+PASS 
+, "bc": 0}, "b_mode": "strict", "b_scope": "all", "fired_b": 0, "fired_b_weak": 0, "fired_weak": 1, "fired_vt_new": 0, "changed": 1, "written": 1, "fallback_unchanged": false, "reason": null, "seconds": 0.1}
+[c2a] {"mid": "m1", "lead": "OCC1OC(O)C(O)C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell_boom.py rerun changed ['m1'] | b: {'b_mode': 'strict', 'b_scope': 'all', 'fired_b': 0, 'fired_b_weak': 0} | stats b {'error': "ValueError('boom')", 'eligible': 0, 'fired': 0}
+PASS 
+passed 12 of 12
+XB SMOKE OK
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 117383 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 495768 bytes to __results__.html
+

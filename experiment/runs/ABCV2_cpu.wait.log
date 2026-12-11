@@ -1,0 +1,71 @@
+21:13 queued
+21:14 running
+21:15 running
+21:16 running
+21:17 running
+21:18 running
+21:19 running
+21:20 running
+21:21 running
+21:22 running
+21:23 running
+21:24 running
+21:25 running
+21:26 running
+21:27 running
+21:28 running
+21:29 running
+21:30 running
+21:31 running
+21:32 running
+21:33 running
+21:34 running
+21:35 running
+21:36 running
+21:37 running
+21:38 running
+21:39 running
+21:40 running
+21:41 running
+21:42 running
+21:43 running
+21:44 running
+21:45 running
+21:46 running
+21:47 running
+21:48 running
+21:49 running
+21:50 running
+21:51 running
+21:52 running
+21:53 running
+21:54 running
+21:55 running
+21:56 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[abcv2     13s] python 3.13.18 rdkit 2026.03.3 cuda False
+[abcv2     14s] cv_excluded 7718 {'quarantined_same_scaffold': 6226, 'val1000': 992, 'timnp_cv500': 492, 'timnp_cv500+val1000': 8}
+[abcv2     17s] queries 7243 unseen by CV ckpts and fold-0 FPNet 617 {'hold': 399, 'np': 218}
+[abcv2     53s] panel 516 scoring 516 top1 0.471 in25 0.961
+[e160_0524_strat_k1_6p_h1n1] {"tag": "e160_0524_strat_k1_6p_h1n1", "status": "cv_scored", "is_rerun": true, "w_spec_fc": 0.0, "vanilla_fc": true, "strat_0524": true, "force_lock_r1": false, "step6_keep1": true, "pos_lams": [0.5, 0.5, 0.44, 0.2, 0.2, 0.16], "neg_lams": [0.96, 0.44, 0.32, 0.28], "gl_policy": "H1N1", "n_total": 516, "n_lib_protected": 0, "n_v10_scored": 516, "n_v9_scored": 516, "n_cp_scored": 516, "n_v11_scored": 516, "n_virt_imputed": 0, "fc_changed": 0, "fc_r1_moved": 0, "n_ice_scored": 0, "n_gl_scored": 0, "n_5p_reranked": 0, "n_5p_r1_moved": 0, "n_pos_fused": 0, "n_neg_fused": 0, "errors": 0, "session_left_s": 31146.6, "n_v10_seeds": 1, "n_v11_seeds": 1, "ckpts": {"v10": ["/kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/best_validation_v10_fwdfrag.pt"], "v9": "/kaggle/input/datasets/jnliang/casmi26-scorer-v9-fwdfrag/best_validation_v9_fwdfrag.pt", "cp": "/kaggle/input/datasets/jnliang/casmi26-scorer-v7-crossphys/best_validation_crossphys.pt", "v7g": "/kaggle/input/datasets/jnliang/casmi26-scorer-v7-xinst/v7_g_xinst_best/final_model.pt", "v11": ["/kaggle/input/datasets/jnliang/casmi26-scorer-v11-isomercross/best_validation_v11_isomercross.pt"]}, "elapsed_s": 2499.95}
+[abcv2   2553s] e160 audit {"tag": "e160_0524_strat_k1_6p_h1n1", "status": "cv_scored", "is_rerun": true, "w_spec_fc": 0.0, "vanilla_fc": true, "strat_0524": true, "force_lock_r1": false, "step6_keep1": true, "pos_lams": [0.5, 0.5, 0.44, 0.2, 0.2, 0.16], "neg_lams": [0.96, 0.44, 0.32, 0.28], "gl_policy": "H1N1", "n_total": 516, "n_lib_protected": 0, "n_v10_scored": 516, "n_v9_scored": 516, "n_cp_scored": 516, "n_v11_scored": 516, "n_virt_imputed": 0, "fc_changed": 0, "fc_r1_moved": 0, "n_ice_scored": 0, "n_gl_scored": 0, "n_5p_reranked": 0, "n_5p_r1_moved": 0, "n_pos_fused": 0, "n_neg_fused": 0, "errors": 0, "session_left_s": 31146.6, "n_v10_seeds": 1, "n_v11_seeds": 1, "ckpts": {"v10": ["/kaggle/input/datasets/jnliang/casmi26-scorer-v10-fwdfrag/best_validation_v10_fwdfrag.pt"], "v9": "/kaggle/input/datasets/jnliang/casmi26-scorer-v9-fwdfrag/best_validation_v9_fwdfrag.pt", "cp": "/kaggle/input/datasets/jnliang/casmi26-scorer-v7-crossphys/best_validation_crossphys.pt", "v7g": "/kaggle/input/datasets/jnliang/casmi26-scorer-v7-xinst/v7_g_xinst_best/final_model.pt", "v11": ["/kaggle/input/datasets/jnliang/casmi26-scorer-v11-isomercross/best_validation_v11_isomercross.pt"]}, "elapsed_s": 2499.95}
+[abcv2   2553s] scored molecules per model {'v10': 516, 'v9': 516, 'cp': 516, 'v11': 516}
+[abcv2   2554s] ABCV2 DONE 516
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 26997 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 339338 bytes to __results__.html
+

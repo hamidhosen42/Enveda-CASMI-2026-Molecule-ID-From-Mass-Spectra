@@ -1,0 +1,32 @@
+[{"stream_name":"stderr","time":9.595041398,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.595139397,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.973685259,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.973721568,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.973725628,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.973728948,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.792912811,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.792953531,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.792958301,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.792961961,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.743830621,"data":"[isdb      7s] isdb rows 298084 keys 148935 not in coconut 2212 not in coconut and not in pubchem 87\n"}
+,{"stream_name":"stdout","time":23.446641482,"data":"[isdb      9s] precursor index 1470988 adducts ['[M+CH2O2-H]-', '[M+Cl]-', '[M+H]+', '[M+K]+', '[M+NH4]+', '[M+Na]+', '[M-2H2O+H]+', '[M-H2O+H]+', '[M-H2O-H]-', '[M-H]-']\n"}
+,{"stream_name":"stdout","time":24.349252026,"data":"[isdb     10s] pool keys 710701\n"}
+,{"stream_name":"stdout","time":24.811814355,"data":"[isdb     10s] isdb keys 148935 in our pool 146860 not in our pool 2075\n"}
+,{"stream_name":"stdout","time":52.312867668,"data":"[isdb     38s] cohort rows 51712 molecules 516 instruments {'Orbitrap': 18395, 'QTOF': 8408, 'LC-ESI-QTOF': 7144, 'ESI-QFT': 3418, 'LC-ESI-ITFT': 2688, 'qTof': 2260, 'LC-ESI-QFT': 2124, 'timsTOF': 954, 'LC-ESI-QQ': 738, 'Flow-injection QqQ/MS': 682, 'Linear Ion Trap': 669, 'Hybrid FT': 546, 'ToF': 343, 'LC-ESI-QQQ': 287, 'orbitrap': 282, 'ESI-QTOF': 235, 'Maxis II HD Q-TOF Bruker': 216, 'qtof': 144, 'LC-ESI-IT': 136, 'LC-ESI-TOF': 126, 'LC-APPI-QQ': 114, 'QqQ': 106, 'QIT': 100, 'Ion Trap': 89, 'LC-Q-TOF/MS': 61, 'impact HD': 41, 'QQQ': 40, 'LC-Orbitrap MS': 37, 'ESI-TOF': 37, '': 36, 'LC-ESI-ITTOF': 32, 'nan': 29, 'qToF': 20, 'Quattro_QQQ:40eV': 20, 'Quattro_QQQ:10eV': 20, 'Quattro_QQQ:25eV': 20, 'LC-ESI-Orbitrap': 15, 'Q-Exactive Plus': 12, 'ESI-FT': 11, 'Q-TOF': 10, 'LC-APCI-QFT': 8, 'APCI-ITFT': 7, 'ESI-ITFT': 6, 'iontrap': 6, 'LC-ESI-QIT': 4, 'qTOF': 4, 'Q-Exactive Plus Orbitrap Res 70k': 3, 'LC-ESI-Q': 3, 'N/A': 2, 'Maxis HD qTOF': 2, 'Q-Exactive Plus Orbitrap Res 14k': 2, 'Qtof': 2, 'FAB-EBEB': 2, 'LC-ESI-FT': 2, 'LIT': 2, 'LC-ESI-HRMS-FT': 1, 'MALDI-TOFTOF': 1}\n"}
+,{"stream_name":"stdout","time":52.357900688,"data":"[isdb     38s] cohort 0 / 516\n"}
+,{"stream_name":"stdout","time":53.109675424,"data":"[isdb     38s] cohort 100 / 516\n"}
+,{"stream_name":"stdout","time":53.992884253,"data":"[isdb     39s] cohort 200 / 516\n"}
+,{"stream_name":"stdout","time":55.025248089,"data":"[isdb     40s] cohort 300 / 516\n"}
+,{"stream_name":"stdout","time":55.924259884,"data":"[isdb     41s] cohort 400 / 516\n"}
+,{"stream_name":"stdout","time":56.778520738,"data":"[isdb     42s] cohort 500 / 516\n"}
+,{"stream_name":"stdout","time":57.077769693,"data":"[isdb     42s] molecules with a usable adduct 509 of 516 | mean share of list candidates with an in-silico spectrum 0.327\n"}
+,{"stream_name":"stdout","time":57.078675493,"data":"[isdb     42s] ISDB2 DONE\n"}
+,{"stream_name":"stderr","time":61.264186734,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":61.264257804,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":61.449583623,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":61.449645223,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":62.339520929,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":62.41426891,"data":"[NbConvertApp] Writing 183032 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":65.740392472,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":66.426805902,"data":"[NbConvertApp] Writing 550606 bytes to __results__.html\n"}
+]

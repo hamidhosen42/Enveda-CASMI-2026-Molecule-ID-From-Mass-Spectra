@@ -14,22 +14,16 @@ nb = json.load(open(BASE))
 c37 = src(nb['cells'][37])
 m = re.search(r"_E160_CELL35_Z = '([A-Za-z0-9+/=]+)'", c37); assert m, 'cell 37 payload not found'
 body = zlib.decompress(base64.b64decode(m.group(1))).decode()
-OLD = "_v10_ckpts = [_v10_hits[0]] + ([_v10_cv_hits[0]] if _v10_cv_hits else [])"
-assert body.count(OLD) == 1, 'V10 checkpoint line not found exactly once'
+sys.path.insert(0, 'work/hn'); import xh_patch
 FULL_EXPR = "[_v10_hits[0]]" if FULL_CK == 'keep' else f"sorted(_ig_glob.glob('/kaggle/input/**/{FULL_CK}', recursive=True))"
-NEW = (f"_hn_full = {FULL_EXPR}; "
-       f"_hn_cv = sorted(_ig_glob.glob('/kaggle/input/**/{CV_CK}', recursive=True))\n"
-       "        assert _hn_full and _hn_cv, 'ours (XH): hard-negative V10 checkpoints missing'\n"
-       "        _v10_ckpts = [_hn_full[0], _hn_cv[0]]   # ours (XH): seed 2 (Stage-1 CV) replaced by our hard-negative tuned V10\n"
-       "        _audit['hn_v10'] = [str(p) for p in _v10_ckpts]")
-body2 = body.replace(OLD, NEW); ast.parse(body2)
+body2 = xh_patch.apply(body, CV_CK, FULL_EXPR); ast.parse(body2)
 z = base64.b64encode(zlib.compress(body2.encode('utf-8'), 9)).decode()
 c37n = c37.replace(m.group(1), z); assert c37n != c37
 nb['cells'][37]['source'] = c37n
 c0 = src(nb['cells'][0])
 nb['cells'][0]['source'] = (f"## {NAME}: {os.path.basename(BASE)[:-6]} with V10 seeds = [{'jnliang final_v10_fwdfrag.pt' if FULL_CK == 'keep' else FULL_CK}, OUR hard-negative tuned {CV_CK}]\n"
                             "Listwise fine-tune of jnliang's public V10 (CC0) on same-formula train-molecule negatives; recipe validated leak-free on "
-                            "the 516-molecule ABCV2 cohort (Stage-1 protocol). Only cell 37's V10 checkpoint list changes.\n\n" + c0)
+                            "the 516-molecule ABCV2 cohort (Stage-1 protocol). Only cell 37's V10 checkpoint list changes; if our file cannot be loaded the cell uses XR5's original two checkpoints.\n\n" + c0)
 json.dump(nb, open(f'experiment/{NAME}.ipynb', 'w'))
 bs = os.path.basename(BASE)[:-6]
 sp = f'experiment/sources_{bs}.json' if os.path.exists(f'experiment/sources_{bs}.json') else 'experiment/sources_XC.json'

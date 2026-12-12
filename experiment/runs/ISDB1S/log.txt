@@ -1,0 +1,95 @@
+[{"stream_name":"stderr","time":9.881746104,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.881910355,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.408016649,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.408100161,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.408109434,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.40811393,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.298239222,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.298278248,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.298283704,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.298296591,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":23.498611359,"data":"[isdb      8s] isdb rows 298084 keys 148935 not in coconut 2212 not in coconut and not in pubchem 87\n"}
+,{"stream_name":"stdout","time":25.308495089,"data":"[isdb     10s] precursor index 1470988 adducts ['[M+CH2O2-H]-', '[M+Cl]-', '[M+H]+', '[M+K]+', '[M+NH4]+', '[M+Na]+', '[M-2H2O+H]+', '[M-H2O+H]+', '[M-H2O-H]-', '[M-H]-']\n"}
+,{"stream_name":"stdout","time":26.727486782,"data":"[isdb     11s] pool keys 710701\n"}
+,{"stream_name":"stdout","time":74.636900489,"data":"[isdb     59s] train timsTOF rows 1154969 molecules 183191 libs {'enveda-180': 182941, 'enveda-np-examples': 250} | cohort rows 51849\n"}
+,{"stream_name":"stdout","time":75.527404575,"data":"[isdb     60s] tims 0 / 40\n"}
+,{"stream_name":"stdout","time":75.757759268,"data":"[isdb     60s] coh 0 / 30\n"}
+,{"stream_name":"stdout","time":75.919422122,"data":"[isdb     60s] tims all: molecules 40 | truth in library 0 (0.0%) | truth in 10 ppm window 0 | median window size 2\n"}
+,{"stream_name":"stdout","time":75.920796746,"data":"[isdb     60s] tims lib=enveda-180: molecules 40 | truth in library 0 (0.0%) | truth in 10 ppm window 0 | median window size 2\n"}
+,{"stream_name":"stdout","time":75.92176113,"data":"[isdb     60s] coh all: molecules 30 | truth in library 15 (50.0%) | truth in 10 ppm window 12 | median window size 9 | of those in window: top1 0.333 top3 0.750 top10 0.917 MRR 0.530\n"}
+,{"stream_name":"stdout","time":75.922925524,"data":"[isdb     60s] tims best match cos \u003e= 0.2: fired 3 of 30 | best match is the truth 0.000\n"}
+,{"stream_name":"stdout","time":75.923899302,"data":"[isdb     60s] tims best match cos \u003e= 0.3: fired 1 of 30 | best match is the truth 0.000\n"}
+,{"stream_name":"stdout","time":75.925115391,"data":"[isdb     60s] coh best match cos \u003e= 0.2: fired 16 of 25 | best match is the truth 0.125\n"}
+,{"stream_name":"stdout","time":75.92609658,"data":"[isdb     60s] coh best match cos \u003e= 0.3: fired 12 of 25 | best match is the truth 0.167\n"}
+,{"stream_name":"stdout","time":75.927107153,"data":"[isdb     60s] coh best match cos \u003e= 0.4: fired 4 of 25 | best match is the truth 0.000\n"}
+,{"stream_name":"stdout","time":75.928133717,"data":"[isdb     60s] coh best match cos \u003e= 0.5: fired 2 of 25 | best match is the truth 0.000\n"}
+,{"stream_name":"stdout","time":75.931029434,"data":"[isdb     60s] cohort np: n 12 base MRR 0.5000 | truth outside the list 0\n"}
+,{"stream_name":"stdout","time":75.932024827,"data":"[isdb     60s]   cos \u003e= 0.3 insert2  : fired 1 better 0 worse 1 dMRR -0.0020\n"}
+,{"stream_name":"stdout","time":75.933035329,"data":"[isdb     60s]   cos \u003e= 0.3 insert3  : fired 1 better 0 worse 1 dMRR -0.0020\n"}
+,{"stream_name":"stdout","time":75.934016616,"data":"[isdb     60s]   cos \u003e= 0.3 promote2 : fired 3 better 1 worse 1 dMRR +0.0285\n"}
+,{"stream_name":"stdout","time":75.934974352,"data":"[isdb     60s]   cos \u003e= 0.3 promote1 : fired 5 better 2 worse 3 dMRR +0.0285\n"}
+,{"stream_name":"stdout","time":75.936025595,"data":"[isdb     60s]   cos \u003e= 0.4 insert2  : fired 1 better 0 worse 1 dMRR -0.0020\n"}
+,{"stream_name":"stdout","time":75.937307556,"data":"[isdb     60s]   cos \u003e= 0.4 insert3  : fired 1 better 0 worse 1 dMRR -0.0020\n"}
+,{"stream_name":"stdout","time":75.937960374,"data":"[isdb     60s]   cos \u003e= 0.4 promote2 : fired 1 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.938809084,"data":"[isdb     60s]   cos \u003e= 0.4 promote1 : fired 1 better 0 worse 1 dMRR -0.0417\n"}
+,{"stream_name":"stdout","time":75.939694032,"data":"[isdb     60s]   cos \u003e= 0.5 insert2  : fired 1 better 0 worse 1 dMRR -0.0020\n"}
+,{"stream_name":"stdout","time":75.940545205,"data":"[isdb     60s]   cos \u003e= 0.5 insert3  : fired 1 better 0 worse 1 dMRR -0.0020\n"}
+,{"stream_name":"stdout","time":75.941468981,"data":"[isdb     60s]   cos \u003e= 0.5 promote2 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.942341484,"data":"[isdb     60s]   cos \u003e= 0.5 promote1 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.943238013,"data":"[isdb     60s]   cos \u003e= 0.6 insert2  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.94407971,"data":"[isdb     60s]   cos \u003e= 0.6 insert3  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.944873884,"data":"[isdb     60s]   cos \u003e= 0.6 promote2 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.945864582,"data":"[isdb     60s]   cos \u003e= 0.6 promote1 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.946694258,"data":"[isdb     60s] cohort hold: n 18 base MRR 0.7106 | truth outside the list 0\n"}
+,{"stream_name":"stdout","time":75.94750052,"data":"[isdb     60s]   cos \u003e= 0.3 insert2  : fired 2 better 0 worse 2 dMRR -0.0139\n"}
+,{"stream_name":"stdout","time":75.948534631,"data":"[isdb     60s]   cos \u003e= 0.3 insert3  : fired 2 better 0 worse 1 dMRR -0.0046\n"}
+,{"stream_name":"stdout","time":75.949568239,"data":"[isdb     60s]   cos \u003e= 0.3 promote2 : fired 3 better 0 worse 3 dMRR -0.0111\n"}
+,{"stream_name":"stdout","time":75.950582856,"data":"[isdb     60s]   cos \u003e= 0.3 promote1 : fired 3 better 0 worse 3 dMRR -0.0111\n"}
+,{"stream_name":"stdout","time":75.951572482,"data":"[isdb     60s]   cos \u003e= 0.4 insert2  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.952645657,"data":"[isdb     60s]   cos \u003e= 0.4 insert3  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.953510237,"data":"[isdb     60s]   cos \u003e= 0.4 promote2 : fired 1 better 0 worse 1 dMRR -0.0019\n"}
+,{"stream_name":"stdout","time":75.954366746,"data":"[isdb     60s]   cos \u003e= 0.4 promote1 : fired 1 better 0 worse 1 dMRR -0.0019\n"}
+,{"stream_name":"stdout","time":75.955209431,"data":"[isdb     60s]   cos \u003e= 0.5 insert2  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.956135959,"data":"[isdb     60s]   cos \u003e= 0.5 insert3  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.956888782,"data":"[isdb     60s]   cos \u003e= 0.5 promote2 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.957721982,"data":"[isdb     60s]   cos \u003e= 0.5 promote1 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.958550464,"data":"[isdb     60s]   cos \u003e= 0.6 insert2  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.959413598,"data":"[isdb     60s]   cos \u003e= 0.6 insert3  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.96034123,"data":"[isdb     60s]   cos \u003e= 0.6 promote2 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.961188826,"data":"[isdb     60s]   cos \u003e= 0.6 promote1 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.962084725,"data":"[isdb     60s] cohort all: n 30 base MRR 0.6264 | truth outside the list 0\n"}
+,{"stream_name":"stdout","time":75.962961498,"data":"[isdb     60s]   cos \u003e= 0.3 insert2  : fired 3 better 0 worse 3 dMRR -0.0091\n"}
+,{"stream_name":"stdout","time":75.963788541,"data":"[isdb     60s]   cos \u003e= 0.3 insert3  : fired 3 better 0 worse 2 dMRR -0.0036\n"}
+,{"stream_name":"stdout","time":75.964645418,"data":"[isdb     60s]   cos \u003e= 0.3 promote2 : fired 6 better 1 worse 4 dMRR +0.0047\n"}
+,{"stream_name":"stdout","time":75.965479864,"data":"[isdb     60s]   cos \u003e= 0.3 promote1 : fired 8 better 2 worse 6 dMRR +0.0047\n"}
+,{"stream_name":"stdout","time":75.966667026,"data":"[isdb     60s]   cos \u003e= 0.4 insert2  : fired 1 better 0 worse 1 dMRR -0.0008\n"}
+,{"stream_name":"stdout","time":75.968228767,"data":"[isdb     60s]   cos \u003e= 0.4 insert3  : fired 1 better 0 worse 1 dMRR -0.0008\n"}
+,{"stream_name":"stdout","time":75.969114914,"data":"[isdb     60s]   cos \u003e= 0.4 promote2 : fired 2 better 0 worse 1 dMRR -0.0011\n"}
+,{"stream_name":"stdout","time":75.969919755,"data":"[isdb     60s]   cos \u003e= 0.4 promote1 : fired 2 better 0 worse 2 dMRR -0.0178\n"}
+,{"stream_name":"stdout","time":75.970753701,"data":"[isdb     60s]   cos \u003e= 0.5 insert2  : fired 1 better 0 worse 1 dMRR -0.0008\n"}
+,{"stream_name":"stdout","time":75.97154003200001,"data":"[isdb     60s]   cos \u003e= 0.5 insert3  : fired 1 better 0 worse 1 dMRR -0.0008\n"}
+,{"stream_name":"stdout","time":75.97236281,"data":"[isdb     60s]   cos \u003e= 0.5 promote2 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.973192929,"data":"[isdb     60s]   cos \u003e= 0.5 promote1 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.974010592,"data":"[isdb     60s]   cos \u003e= 0.6 insert2  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.974897492,"data":"[isdb     60s]   cos \u003e= 0.6 insert3  : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.975706644,"data":"[isdb     60s]   cos \u003e= 0.6 promote2 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":75.976546962,"data":"[isdb     60s]   cos \u003e= 0.6 promote1 : fired 0 better 0 worse 0 dMRR +0.0000\n"}
+,{"stream_name":"stdout","time":76.148763011,"data":"[isdb     61s] test molecules 25 adduct rows {'[M+H]+': 959, '[M-H]-': 193, '[M+CH2O2-H]-': 31, '[M+Na]+': 22, '[M+NH4]+': 4, '[M+K]+': 2, '[M+Cl]-': 2}\n"}
+,{"stream_name":"stdout","time":76.23511966,"data":"[isdb     61s] test 0 / 25\n"}
+,{"stream_name":"stdout","time":76.292017295,"data":"[isdb     61s] test: scored 25 skipped (other adducts) 0 | with any in-silico candidate 18 | median window 2.0 | lists with \u003e=1 XR5 candidate in the library 25\n"}
+,{"stream_name":"stdout","time":76.293083069,"data":"[isdb     61s] test best match cos \u003e= 0.2: 1 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 1 (of these in our candidate pool: 1)\n"}
+,{"stream_name":"stdout","time":76.29398027,"data":"[isdb     61s] test best match cos \u003e= 0.3: 0 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 0 (of these in our candidate pool: 0)\n"}
+,{"stream_name":"stdout","time":76.294824663,"data":"[isdb     61s] test best match cos \u003e= 0.4: 0 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 0 (of these in our candidate pool: 0)\n"}
+,{"stream_name":"stdout","time":76.29568548,"data":"[isdb     61s] test best match cos \u003e= 0.5: 0 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 0 (of these in our candidate pool: 0)\n"}
+,{"stream_name":"stdout","time":76.296491606,"data":"[isdb     61s] test best match cos \u003e= 0.6: 0 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 0 (of these in our candidate pool: 0)\n"}
+,{"stream_name":"stdout","time":76.297570656,"data":"[isdb     61s] test best match cos \u003e= 0.7: 0 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 0 (of these in our candidate pool: 0)\n"}
+,{"stream_name":"stdout","time":76.298551076,"data":"[isdb     61s] ISDB1 DONE\n"}
+,{"stream_name":"stderr","time":80.901947332,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":80.901987498,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":81.124582274,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":81.124615476,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":82.166012327,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":82.266433478,"data":"[NbConvertApp] Writing 196046 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":85.626157117,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":86.405881467,"data":"[NbConvertApp] Writing 596210 bytes to __results__.html\n"}
+]

@@ -1,0 +1,93 @@
+11:07 running
+11:08 complete
+MRR 0.574
+[isdb     63s] coh lib=gnps: molecules 110 | truth in library 16 (14.5%) | truth in 10 ppm window 15 | median window size 3 | of those in window: top1 0.267 top3 0.533 top10 0.667 MRR 0.410
+[isdb     63s] coh lib=gnps|pluskal_ms2: molecules 53 | truth in library 3 (5.7%) | truth in 10 ppm window 3 | median window size 3 | of those in window: top1 0.333 top3 1.000 top10 1.000 MRR 0.667
+[isdb     63s] coh lib=pluskal_ms2: molecules 28 | truth in library 3 (10.7%) | truth in 10 ppm window 3 | median window size 5 | of those in window: top1 0.667 top3 0.667 top10 0.667 MRR 0.688
+[isdb     63s] coh lib=spectraverse: molecules 25 | truth in library 14 (56.0%) | truth in 10 ppm window 12 | median window size 17 | of those in window: top1 0.583 top3 0.667 top10 0.917 MRR 0.677
+[isdb     63s] tims best match cos >= 0.2: fired 193 of 225 | best match is the truth 0.378
+[isdb     63s] tims best match cos >= 0.3: fired 158 of 225 | best match is the truth 0.386
+[isdb     63s] tims best match cos >= 0.4: fired 107 of 225 | best match is the truth 0.393
+[isdb     63s] tims best match cos >= 0.5: fired 62 of 225 | best match is the truth 0.435
+[isdb     63s] tims best match cos >= 0.6: fired 33 of 225 | best match is the truth 0.515
+[isdb     63s] tims best match cos >= 0.7: fired 12 of 225 | best match is the truth 0.583
+[isdb     63s] coh best match cos >= 0.2: fired 254 of 435 | best match is the truth 0.280
+[isdb     63s] coh best match cos >= 0.3: fired 180 of 435 | best match is the truth 0.333
+[isdb     63s] coh best match cos >= 0.4: fired 91 of 435 | best match is the truth 0.385
+[isdb     63s] coh best match cos >= 0.5: fired 41 of 435 | best match is the truth 0.439
+[isdb     63s] coh best match cos >= 0.6: fired 14 of 435 | best match is the truth 0.357
+[isdb     63s] coh best match cos >= 0.7: fired 5 of 435 | best match is the truth 0.600
+[isdb     63s] cohort np: n 200 base MRR 0.5184 | truth outside the list 8
+[isdb     63s]   cos >= 0.3 insert2  : fired 19 better 3 worse 12 dMRR +0.0052
+[isdb     63s]   cos >= 0.3 insert3  : fired 19 better 3 worse 11 dMRR +0.0035
+[isdb     63s]   cos >= 0.3 promote2 : fired 46 better 15 worse 15 dMRR +0.0174
+[isdb     63s]   cos >= 0.3 promote1 : fired 60 better 26 worse 25 dMRR +0.0574
+[isdb     63s]   cos >= 0.4 insert2  : fired 10 better 2 worse 6 dMRR +0.0039
+[isdb     63s]   cos >= 0.4 insert3  : fired 10 better 2 worse 6 dMRR +0.0023
+[isdb     63s]   cos >= 0.4 promote2 : fired 22 better 6 worse 9 dMRR +0.0055
+[isdb     63s]   cos >= 0.4 promote1 : fired 29 better 13 worse 12 dMRR +0.0305
+[isdb     63s]   cos >= 0.5 insert2  : fired 4 better 0 worse 3 dMRR -0.0004
+[isdb     63s]   cos >= 0.5 insert3  : fired 4 better 0 worse 3 dMRR -0.0004
+[isdb     63s]   cos >= 0.5 promote2 : fired 10 better 5 worse 2 dMRR +0.0062
+[isdb     63s]   cos >= 0.5 promote1 : fired 15 better 10 worse 3 dMRR +0.0287
+[isdb     63s]   cos >= 0.6 insert2  : fired 1 better 0 worse 0 dMRR +0.0000
+[isdb     63s]   cos >= 0.6 insert3  : fired 1 better 0 worse 0 dMRR +0.0000
+[isdb     63s]   cos >= 0.6 promote2 : fired 2 better 2 worse 0 dMRR +0.0033
+[isdb     63s]   cos >= 0.6 promote1 : fired 3 better 3 worse 0 dMRR +0.0108
+[isdb     63s] cohort hold: n 309 base MRR 0.6757 | truth outside the list 12
+[isdb     63s]   cos >= 0.3 insert2  : fired 29 better 1 worse 20 dMRR -0.0022
+[isdb     63s]   cos >= 0.3 insert3  : fired 29 better 1 worse 16 dMRR -0.0006
+[isdb     63s]   cos >= 0.3 promote2 : fired 33 better 5 worse 16 dMRR +0.0003
+[isdb     63s]   cos >= 0.3 promote1 : fired 40 better 9 worse 21 dMRR +0.0068
+[isdb     63s]   cos >= 0.4 insert2  : fired 12 better 1 worse 6 dMRR +0.0006
+[isdb     63s]   cos >= 0.4 insert3  : fired 12 better 1 worse 5 dMRR +0.0006
+[isdb     63s]   cos >= 0.4 promote2 : fired 19 better 5 worse 7 dMRR +0.0033
+[isdb     63s]   cos >= 0.4 promote1 : fired 25 better 9 worse 11 dMRR +0.0114
+[isdb     63s]   cos >= 0.5 insert2  : fired 2 better 0 worse 2 dMRR -0.0001
+[isdb     63s]   cos >= 0.5 insert3  : fired 2 better 0 worse 2 dMRR -0.0001
+[isdb     63s]   cos >= 0.5 promote2 : fired 9 better 2 worse 3 dMRR +0.0014
+[isdb     63s]   cos >= 0.5 promote1 : fired 13 better 5 worse 5 dMRR +0.0063
+[isdb     63s]   cos >= 0.6 insert2  : fired 0 better 0 worse 0 dMRR +0.0000
+[isdb     63s]   cos >= 0.6 insert3  : fired 0 better 0 worse 0 dMRR +0.0000
+[isdb     63s]   cos >= 0.6 promote2 : fired 5 better 0 worse 3 dMRR -0.0009
+[isdb     63s]   cos >= 0.6 promote1 : fired 7 better 1 worse 5 dMRR -0.0025
+[isdb     63s] cohort all: n 509 base MRR 0.6139 | truth outside the list 20
+[isdb     63s]   cos >= 0.3 insert2  : fired 48 better 4 worse 32 dMRR +0.0007
+[isdb     63s]   cos >= 0.3 insert3  : fired 48 better 4 worse 27 dMRR +0.0010
+[isdb     63s]   cos >= 0.3 promote2 : fired 79 better 20 worse 31 dMRR +0.0070
+[isdb     63s]   cos >= 0.3 promote1 : fired 100 better 35 worse 46 dMRR +0.0267
+[isdb     63s]   cos >= 0.4 insert2  : fired 22 better 3 worse 12 dMRR +0.0019
+[isdb     63s]   cos >= 0.4 insert3  : fired 22 better 3 worse 11 dMRR +0.0013
+[isdb     63s]   cos >= 0.4 promote2 : fired 41 better 11 worse 16 dMRR +0.0042
+[isdb     63s]   cos >= 0.4 promote1 : fired 54 better 22 worse 23 dMRR +0.0189
+[isdb     63s]   cos >= 0.5 insert2  : fired 6 better 0 worse 5 dMRR -0.0002
+[isdb     63s]   cos >= 0.5 insert3  : fired 6 better 0 worse 5 dMRR -0.0002
+[isdb     63s]   cos >= 0.5 promote2 : fired 19 better 7 worse 5 dMRR +0.0033
+[isdb     63s]   cos >= 0.5 promote1 : fired 28 better 15 worse 8 dMRR +0.0151
+[isdb     63s]   cos >= 0.6 insert2  : fired 1 better 0 worse 0 dMRR +0.0000
+[isdb     63s]   cos >= 0.6 insert3  : fired 1 better 0 worse 0 dMRR +0.0000
+[isdb     63s]   cos >= 0.6 promote2 : fired 7 better 2 worse 3 dMRR +0.0008
+[isdb     63s]   cos >= 0.6 promote1 : fired 10 better 4 worse 5 dMRR +0.0027
+[isdb     64s] test molecules 400 adduct rows {'[M+H]+': 959, '[M-H]-': 193, '[M+CH2O2-H]-': 31, '[M+Na]+': 22, '[M+NH4]+': 4, '[M+K]+': 2, '[M+Cl]-': 2}
+[isdb     64s] test 0 / 400
+[isdb     64s] test 100 / 400
+[isdb     64s] test 200 / 400
+[isdb     64s] test 300 / 400
+[isdb     65s] test: scored 391 skipped (other adducts) 9 | with any in-silico candidate 291 | median window 2.0 | lists with >=1 XR5 candidate in the library 391
+[isdb     65s] test best match cos >= 0.2: 31 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 31 (of these in our candidate pool: 31)
+[isdb     65s] test best match cos >= 0.3: 7 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 7 (of these in our candidate pool: 7)
+[isdb     65s] test best match cos >= 0.4: 2 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 2 (of these in our candidate pool: 2)
+[isdb     65s] test best match cos >= 0.5: 1 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 1 (of these in our candidate pool: 1)
+[isdb     65s] test best match cos >= 0.6: 0 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 0 (of these in our candidate pool: 0)
+[isdb     65s] test best match cos >= 0.7: 0 molecules | XR5 rank 1: 0 | rank 2: 0 | ranks 3-25: 0 | not in XR5 top 25: 0 (of these in our candidate pool: 0)
+[isdb     65s] test: XR5 leader is in the library window for 0 molecules | it is the best in-silico match for 0 | keys ok per list (median) 25.0
+[isdb     65s] ISDB1 DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 199836 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 605246 bytes to __results__.html
+

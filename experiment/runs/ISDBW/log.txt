@@ -1,0 +1,38 @@
+[{"stream_name":"stderr","time":9.106982368,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.107034561,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.460333048,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.460372175,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.460377438,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.460381317,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.386832232,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.386874672,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.386880445,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.386884357,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.564995814,"data":"[isdbw      0s] files ['isdb_lotus_neg_energySum.mgf', 'isdb_lotus_pos_energySum.mgf', 'isdb_wikidata_neg_energySum.mgf', 'isdb_wikidata_pos_energySum.mgf']\n"}
+,{"stream_name":"stdout","time":238.304524519,"data":"[isdbw    224s] isdb_lotus_neg_energySum.mgf spectra 148908 peaks 17015048 | with \u003e= 1 fragment 148802 | \u003e= 3 fragments 148589 | mean fragments 113.3\n"}
+,{"stream_name":"stdout","time":238.307698324,"data":"[isdbw    224s] isdb_lotus_pos_energySum.mgf spectra 149176 peaks 22721034 | with \u003e= 1 fragment 149141 | \u003e= 3 fragments 149078 | mean fragments 151.3\n"}
+,{"stream_name":"stdout","time":238.321344463,"data":"[isdbw    224s] isdb_wikidata_neg_energySum.mgf spectra 960007 peaks 78734396 | with \u003e= 1 fragment 952838 | \u003e= 3 fragments 946113 | mean fragments 81.0\n"}
+,{"stream_name":"stdout","time":238.3353501,"data":"[isdbw    224s] isdb_wikidata_pos_energySum.mgf spectra 1002893 peaks 102453755 | with \u003e= 1 fragment 997955 | \u003e= 3 fragments 994371 | mean fragments 101.1\n"}
+,{"stream_name":"stdout","time":241.370648418,"data":"[isdbw    227s] library spectra 2260984 | with \u003e= 1 fragment 2248736 | unique keys (with fragments) 1003756 | lotus keys 150410 | wikidata keys 1003756 | both 150410 | duplicate (key, polarity, source) rows 42\n"}
+,{"stream_name":"stdout","time":269.148070176,"data":"[isdbw    255s] cohort rows 51712 molecules 516\n"}
+,{"stream_name":"stdout","time":269.229985688,"data":"[isdbw    255s] cohort 0 / 516\n"}
+,{"stream_name":"stdout","time":271.334207622,"data":"[isdbw    257s] cohort 100 / 516\n"}
+,{"stream_name":"stdout","time":273.451670711,"data":"[isdbw    259s] cohort 200 / 516\n"}
+,{"stream_name":"stdout","time":275.63615602,"data":"[isdbw    261s] cohort 300 / 516\n"}
+,{"stream_name":"stdout","time":277.578227788,"data":"[isdbw    263s] cohort 400 / 516\n"}
+,{"stream_name":"stdout","time":279.539382428,"data":"[isdbw    265s] cohort 500 / 516\n"}
+,{"stream_name":"stdout","time":279.969291184,"data":"[isdbw    266s] group np dev | molecules 0 | truth in list with an in-silico spectrum None\n"}
+,{"stream_name":"stdout","time":279.970870437,"data":"[isdbw    266s] group hold dev | molecules 0 | truth in list with an in-silico spectrum None\n"}
+,{"stream_name":"stdout","time":279.97185457,"data":"[isdbw    266s] group confirm | molecules 0 | truth in list with an in-silico spectrum None\n"}
+,{"stream_name":"stdout","time":279.975673816,"data":"[isdbw    266s] group all | molecules 509 | truth in list with an in-silico spectrum 0.658\n"}
+,{"stream_name":"stdout","time":279.97686587,"data":"[isdbw    266s] molecules with a usable adduct 509 of 516 | mean share of list candidates with an in-silico spectrum 0.45 | best match from LOTUS 0.169\n"}
+,{"stream_name":"stdout","time":279.977944931,"data":"[isdbw    266s] ISDBW DONE\n"}
+,{"stream_name":"stderr","time":283.989104439,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":283.989140138,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":284.211641168,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":284.211671717,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":285.300245972,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":285.391830447,"data":"[NbConvertApp] Writing 271460 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":288.714689414,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":289.458101277,"data":"[NbConvertApp] Writing 674939 bytes to __results__.html\n"}
+]

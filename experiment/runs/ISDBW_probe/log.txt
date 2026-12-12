@@ -1,0 +1,354 @@
+[{"stream_name":"stderr","time":8.717506641,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.717560536,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.0104473,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.010483721,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.01048995,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.010494881,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.845252504,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.845292881,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.845299342,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.845303871,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.417424308,"data":"[probe      0s] files ['/kaggle/input/datasets/n10705013/casmi26-isdb-predicted-spectra/isdb_lotus_neg_energySum.mgf', '/kaggle/input/datasets/n10705013/casmi26-isdb-predicted-spectra/isdb_lotus_pos_energySum.mgf', '/kaggle/input/datasets/n10705013/casmi26-isdb-predicted-spectra/isdb_wikidata_neg_energySum.mgf', '/kaggle/input/datasets/n10705013/casmi26-isdb-predicted-spectra/isdb_wikidata_pos_energySum.mgf']\n"}
+,{"stream_name":"stdout","time":12.418568499,"data":"[probe      0s] /kaggle/input/datasets/n10705013/casmi26-isdb-predicted-spectra/isdb_lotus_neg_energySum.mgf 724305972\n"}
+,{"stream_name":"stdout","time":12.612452735,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.612490087,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":12.61249598,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":12.612500878,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.612506164,"data":"ADDUCT=[M-H]-\n"}
+,{"stream_name":"stdout","time":12.612510649,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":12.612515746,"data":"MOLECULAR_FORMULA=C21H22N2O3\n"}
+,{"stream_name":"stdout","time":12.612520663,"data":"SMILES=O=C1N2C=3C=CC=CC3C45CC[N+]6([O-])CC7=CCOC(C1)C(C7CC46)C25\n"}
+,{"stream_name":"stdout","time":12.612525588,"data":"INCHI=InChI=1S/C21H22N2O3/c24-18-10-16-19-13-9-17-21(6-7-23(17,25)11-12(13)5-8-26-16)14-3-1-2-4-15(14)22(18)20(19)21/h1-5,13,16-17,19-20H,6-11H2\n"}
+,{"stream_name":"stdout","time":12.612530775,"data":"INCHIKEY=ADTDBAKUQAKBGZ-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":12.612535187,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":12.612539711,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":12.612544432,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":12.612549277,"data":"PARENT_MASS=350.163046\n"}
+,{"stream_name":"stdout","time":12.612554148,"data":"COMPOUND_NAME=ADTDBAKUQAKBGZ\n"}
+,{"stream_name":"stdout","time":12.612558974,"data":"PRECURSOR_MZ=349.15577\n"}
+,{"stream_name":"stdout","time":12.612563893,"data":"349.15576171875 100.0 \n"}
+,{"stream_name":"stdout","time":12.612584574,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":12.612589878,"data":"\n"}
+,{"stream_name":"stdout","time":12.612594341,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.612599195,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":12.612603738,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":12.612607922,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.612612407,"data":"ADDUCT=[M-H]-\n"}
+,{"stream_name":"stdout","time":12.612617132,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":12.612621699,"data":"MOLECULAR_FORMULA=C10H9Br2NO2S2\n"}
+,{"stream_name":"stdout","time":12.612626217999999,"data":"SMILES=[O-][S+](C=1NC=2C=C(Br)C=C(Br)C2C1[S+]([O-])C)C\n"}
+,{"stream_name":"stdout","time":12.612679847999999,"data":"INCHI=InChI=1S/C10H9Br2NO2S2/c1-16(14)9-8-6(12)3-5(11)4-7(8)13-10(9)17(2)15/h3-4,13H,1-2H3\n"}
+,{"stream_name":"stdout","time":12.612690148,"data":"INCHIKEY=AWVBMHXHQPJBDF-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":12.612700471,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":12.612704874,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":12.612709294,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":12.612714163,"data":"PARENT_MASS=396.84414599999997\n"}
+,{"stream_name":"stdout","time":12.612718917,"data":"COMPOUND_NAME=AWVBMHXHQPJBDF\n"}
+,{"stream_name":"stdout","time":12.612723727,"data":"PRECURSOR_MZ=395.83687\n"}
+,{"stream_name":"stdout","time":12.612728739,"data":"395.8368835449219 100.0 \n"}
+,{"stream_name":"stdout","time":12.612734053,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":12.612739456,"data":"\n"}
+,{"stream_name":"stdout","time":12.612744323,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.612749331,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":12.612754154,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":12.612758612,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.612763162,"data":"ADDUCT=[M-H]-\n"}
+,{"stream_name":"stdout","time":12.612767644,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":12.612772234,"data":"MOLECULAR_FORMULA=C18H21NO5\n"}
+,{"stream_name":"stdout","time":12.612776987,"data":"SMILES=[O-][N+]12CCC3=CC=4OCOC4C=C3C5C(O)C(OC)=CC52CCC1\n"}
+,{"stream_name":"stdout","time":12.61278199,"data":"INCHI=InChI=1S/C18H21NO5/c1-22-15-9-18-4-2-5-19(18,21)6-3-11-7-13-14(24-10-23-13)8-12(11)16(18)17(15)20/h7-9,16-17,20H,2-6,10H2,1H3\n"}
+,{"stream_name":"stdout","time":12.612787395,"data":"INCHIKEY=AZWNRVNQMXFTSX-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":12.612792364,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":12.612797094,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":12.612801938,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":12.612806746,"data":"PARENT_MASS=331.141976\n"}
+,{"stream_name":"stdout","time":12.612811098,"data":"COMPOUND_NAME=AZWNRVNQMXFTSX\n"}
+,{"stream_name":"stdout","time":12.612815631,"data":"PRECURSOR_MZ=330.1347\n"}
+,{"stream_name":"stdout","time":12.612820657,"data":"330.13470458984375 100.0 \n"}
+,{"stream_name":"stdout","time":12.612825522,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":12.612830006,"data":"\n"}
+,{"stream_name":"stdout","time":12.612834537,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.612839087,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":12.612843544,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":12.612855089,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.6128598,"data":"ADDUCT=[M-H]-\n"}
+,{"stream_name":"stdout","time":12.612863947,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":12.612868371,"data":"MOLECULAR_FORMULA=C16H10\n"}
+,{"stream_name":"stdout","time":12.612872973,"data":"SMILES=C1=CC2=C3C(=C1)C=CC4=CC=CC(=C43)C=C2\n"}
+,{"stream_name":"stdout","time":12.61287781,"data":"INCHI=InChI=1S/C16H10/c1-3-11-7-9-13-5-2-6-14-10-8-12(4-1)15(11)16(13)14/h1-10H\n"}
+,{"stream_name":"stdout","time":12.612883202,"data":"INCHIKEY=BBEAQIROQSPTKN-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":12.612887762,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":12.61289235,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":12.612897131,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":12.612902322,"data":"PARENT_MASS=202.07824599999998\n"}
+,{"stream_name":"stdout","time":12.612906932,"data":"COMPOUND_NAME=BBEAQIROQSPTKN\n"}
+,{"stream_name":"stdout","time":12.612911724,"data":"PRECURSOR_MZ=201.07097\n"}
+,{"stream_name":"stdout","time":12.612916306,"data":"201.0709686279297 100.0 \n"}
+,{"stream_name":"stdout","time":12.61292108,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":12.612925894,"data":"\n"}
+,{"stream_name":"stdout","time":12.612933473,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.61293853,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":12.612943276,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":12.612948347,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.612953333,"data":"\n"}
+,{"stream_name":"stdout","time":12.613688736,"data":"[probe      0s] /kaggle/input/datasets/n10705013/casmi26-isdb-predicted-spectra/isdb_lotus_pos_energySum.mgf 939416359\n"}
+,{"stream_name":"stdout","time":12.955765412,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.955802165,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":12.955808139,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":12.955813196,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.95581802,"data":"ADDUCT=[M+H]+\n"}
+,{"stream_name":"stdout","time":12.955822836,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":12.955827857,"data":"MOLECULAR_FORMULA=C54H74N16O17S4\n"}
+,{"stream_name":"stdout","time":12.955832299,"data":"SMILES=O=C(NC(C(=S)NC1C(=O)NC2C(=O)NC3C(=O)NC(=C)C(=O)NC(C(=O)N4CCCC4C(=O)NC(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)O)CC(=O)NC(=O)C(C)C2)C)C[S+]([O-])C3)C[S+]([O-])C1C)CC(C)C)CC5=CN=CN5)C=6N=C(SC6)C(NC(=O)C)C\n"}
+,{"stream_name":"stdout","time":12.955857556,"data":"INCHI=InChI=1S/C54H74N16O17S4/c1-22(2)12-32-53(83)70-11-9-10-38(70)49(81)66-37-20-91(87)27(7)40(69-51(88)31(14-29-16-55-21-56-29)61-45(77)34-17-89-52(67-34)26(6)57-28(8)71)50(82)60-30-13-23(3)41(73)68-39(72)15-33(54(84)85)63-43(75)25(5)59-47(79)36(65-48(37)80)19-90(86)18-35(64-44(30)76)46(78)58-24(4)42(74)62-32/h16-17,21-23,25-27,30-33,35-38,40H,4,9-15,18-20H2,1-3,5-8H3,(H,55,56)(H,57,71)(H,58,78)(H,59,79)(H,60,82)(H,61,77)(H,62,74)(H,63,75)(H,64,76)(H,65,80)(H,66,81)(H,69,88)(H,84,85)(H,68,72,73)\n"}
+,{"stream_name":"stdout","time":12.955867729,"data":"INCHIKEY=BOEABHQIUPWVTL-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":12.955872804,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":12.955877631,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":12.955882589,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":12.955887551,"data":"PARENT_MASS=1346.430064\n"}
+,{"stream_name":"stdout","time":12.955905545,"data":"COMPOUND_NAME=BOEABHQIUPWVTL\n"}
+,{"stream_name":"stdout","time":12.955910887,"data":"PRECURSOR_MZ=1347.43734\n"}
+,{"stream_name":"stdout","time":12.955915748,"data":"1347.4373779296875 100.0 \n"}
+,{"stream_name":"stdout","time":12.955920599,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":12.955925525,"data":"\n"}
+,{"stream_name":"stdout","time":12.955930226,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.955934771999999,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":12.955938857,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":12.955943169,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.955947655,"data":"ADDUCT=[M+H]+\n"}
+,{"stream_name":"stdout","time":12.955951909,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":12.955956415,"data":"MOLECULAR_FORMULA=C3H6S6\n"}
+,{"stream_name":"stdout","time":12.955960971,"data":"SMILES=S1SCSSCSSC1\n"}
+,{"stream_name":"stdout","time":12.955965346,"data":"INCHI=InChI=1S/C3H6S6/c1-4-6-2-8-9-3-7-5-1/h1-3H2\n"}
+,{"stream_name":"stdout","time":12.955970193,"data":"INCHIKEY=BWXFNUCDJXXBHX-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":12.955974142,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":12.95597867,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":12.955983298,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":12.955987857,"data":"PARENT_MASS=233.879374\n"}
+,{"stream_name":"stdout","time":12.955992405,"data":"COMPOUND_NAME=BWXFNUCDJXXBHX\n"}
+,{"stream_name":"stdout","time":12.955996915,"data":"PRECURSOR_MZ=234.88665\n"}
+,{"stream_name":"stdout","time":12.95600187,"data":"234.8866424560547 100.0 \n"}
+,{"stream_name":"stdout","time":12.956006251,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":12.956010757,"data":"\n"}
+,{"stream_name":"stdout","time":12.956015139,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.956019658,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":12.956024551,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":12.956029104,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.956033534,"data":"ADDUCT=[M+H]+\n"}
+,{"stream_name":"stdout","time":12.956037855,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":12.956042558,"data":"MOLECULAR_FORMULA=C8Cl4N2\n"}
+,{"stream_name":"stdout","time":12.956047121,"data":"SMILES=C(#N)C1=C(C(=C(C(=C1Cl)Cl)Cl)C#N)Cl\n"}
+,{"stream_name":"stdout","time":12.956051697,"data":"INCHI=InChI=1S/C8Cl4N2/c9-5-3(1-13)6(10)8(12)7(11)4(5)2-14\n"}
+,{"stream_name":"stdout","time":12.956056625,"data":"INCHIKEY=CRQQGFGUEAVUIL-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":12.956061458,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":12.956066043,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":12.956070968,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":12.956075934,"data":"PARENT_MASS=263.881554\n"}
+,{"stream_name":"stdout","time":12.956080926,"data":"COMPOUND_NAME=CRQQGFGUEAVUIL\n"}
+,{"stream_name":"stdout","time":12.956085833,"data":"PRECURSOR_MZ=264.88883\n"}
+,{"stream_name":"stdout","time":12.956090819,"data":"264.88885498046875 100.0 \n"}
+,{"stream_name":"stdout","time":12.956095627,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":12.956100339,"data":"\n"}
+,{"stream_name":"stdout","time":12.956104418,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.956108464,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":12.956117526,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":12.956122184,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.956126359,"data":"ADDUCT=[M+H]+\n"}
+,{"stream_name":"stdout","time":12.956130667,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":12.956135009,"data":"MOLECULAR_FORMULA=CO2\n"}
+,{"stream_name":"stdout","time":12.956139338,"data":"SMILES=C(=O)=O\n"}
+,{"stream_name":"stdout","time":12.956147278,"data":"INCHI=InChI=1S/CO2/c2-1-3\n"}
+,{"stream_name":"stdout","time":12.956152016,"data":"INCHIKEY=CURLTUGMZLYLDI-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":12.956156794,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":12.956161281,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":12.956165993,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":12.956184286,"data":"PARENT_MASS=43.989834\n"}
+,{"stream_name":"stdout","time":12.956188903,"data":"COMPOUND_NAME=CURLTUGMZLYLDI\n"}
+,{"stream_name":"stdout","time":12.956193435,"data":"PRECURSOR_MZ=44.99711\n"}
+,{"stream_name":"stdout","time":12.956198058,"data":"44.997108459472656 100.0 \n"}
+,{"stream_name":"stdout","time":12.956202842,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":12.956207181,"data":"\n"}
+,{"stream_name":"stdout","time":12.956211648,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":12.956216174,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":12.956220809,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":12.956225643,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":12.956230461,"data":"\n"}
+,{"stream_name":"stdout","time":12.957004644,"data":"[probe      1s] /kaggle/input/datasets/n10705013/casmi26-isdb-predicted-spectra/isdb_wikidata_neg_energySum.mgf 3448166394\n"}
+,{"stream_name":"stdout","time":13.130798559,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.130833614,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":13.130839534,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":13.130844129,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.130848668,"data":"ADDUCT=[M-H]-\n"}
+,{"stream_name":"stdout","time":13.130853278,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":13.130857689,"data":"MOLECULAR_FORMULA=C7H2BrF3N2\n"}
+,{"stream_name":"stdout","time":13.13086236,"data":"SMILES=C1=C(C=NC(=C1Br)C#N)C(F)(F)F\n"}
+,{"stream_name":"stdout","time":13.130866812,"data":"INCHI=InChI=1S/C7H2BrF3N2/c8-5-1-4(7(9,10)11)3-13-6(5)2-12/h1,3H\n"}
+,{"stream_name":"stdout","time":13.130871837,"data":"INCHIKEY=AAEOJRPLKSKYLF-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":13.13087637,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":13.130880806,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":13.130885079,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":13.130889342,"data":"PARENT_MASS=249.93534599999998\n"}
+,{"stream_name":"stdout","time":13.130893555,"data":"COMPOUND_NAME=AAEOJRPLKSKYLF\n"}
+,{"stream_name":"stdout","time":13.130897735,"data":"PRECURSOR_MZ=248.92807\n"}
+,{"stream_name":"stdout","time":13.130901887,"data":"248.92807006835938 100.0 \n"}
+,{"stream_name":"stdout","time":13.130906265,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":13.130910334,"data":"\n"}
+,{"stream_name":"stdout","time":13.130914537,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.13091859,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":13.130934548,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":13.130938842,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.130942864,"data":"ADDUCT=[M-H]-\n"}
+,{"stream_name":"stdout","time":13.130946947,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":13.130951347,"data":"MOLECULAR_FORMULA=C72H48\n"}
+,{"stream_name":"stdout","time":13.130956337,"data":"SMILES=c1cc2ccc1=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc=2cc1\n"}
+,{"stream_name":"stdout","time":13.130961578,"data":"INCHI=InChI=1S/C72H48/c1-2-50-4-3-49(1)51-5-7-53(8-6-51)55-13-15-57(16-14-55)59-21-23-61(24-22-59)63-29-31-65(32-30-63)67-37-39-69(40-38-67)71-45-47-72(48-46-71)70-43-41-68(42-44-70)66-35-33-64(34-36-66)62-27-25-60(26-28-62)58-19-17-56(18-20-58)54-11-9-52(50)10-12-54/h1-48H\n"}
+,{"stream_name":"stdout","time":13.130967733,"data":"INCHIKEY=AAFTYBVDGIFJMP-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":13.13097229,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":13.130976459,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":13.130980605,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":13.13098518,"data":"PARENT_MASS=912.3756060000001\n"}
+,{"stream_name":"stdout","time":13.130989717,"data":"COMPOUND_NAME=AAFTYBVDGIFJMP\n"}
+,{"stream_name":"stdout","time":13.130994181,"data":"PRECURSOR_MZ=911.36833\n"}
+,{"stream_name":"stdout","time":13.130998474,"data":"911.3683471679688 100.0 \n"}
+,{"stream_name":"stdout","time":13.131002819,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":13.131006925,"data":"\n"}
+,{"stream_name":"stdout","time":13.131010957,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.131014997,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":13.131019184,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":13.131023824,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.131028024,"data":"ADDUCT=[M-H]-\n"}
+,{"stream_name":"stdout","time":13.131032167,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":13.131036527,"data":"MOLECULAR_FORMULA=C12H2Br8O\n"}
+,{"stream_name":"stdout","time":13.131040935,"data":"SMILES=C1=C(C(=C(C(=C1Br)Br)Br)OC2=C(C(=C(C=C2Br)Br)Br)Br)Br\n"}
+,{"stream_name":"stdout","time":13.131045725,"data":"INCHI=InChI=1S/C12H2Br8O/c13-3-1-5(15)11(9(19)7(3)17)21-12-6(16)2-4(14)8(18)10(12)20/h1-2H\n"}
+,{"stream_name":"stdout","time":13.131050377,"data":"INCHIKEY=AAFUUKPTSPVXJH-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":13.131054732,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":13.131059163,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":13.131063283,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":13.13106765,"data":"PARENT_MASS=793.3572660000001\n"}
+,{"stream_name":"stdout","time":13.131072055,"data":"COMPOUND_NAME=AAFUUKPTSPVXJH\n"}
+,{"stream_name":"stdout","time":13.131076705,"data":"PRECURSOR_MZ=792.34999\n"}
+,{"stream_name":"stdout","time":13.13108099,"data":"792.3499755859375 100.0 \n"}
+,{"stream_name":"stdout","time":13.131085607,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":13.131089612,"data":"\n"}
+,{"stream_name":"stdout","time":13.131093645,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.131097995,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":13.13110228,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":13.131106754,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.131115322,"data":"ADDUCT=[M-H]-\n"}
+,{"stream_name":"stdout","time":13.131119835,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":13.131124174,"data":"MOLECULAR_FORMULA=C6H2BrClN2\n"}
+,{"stream_name":"stdout","time":13.131128617,"data":"SMILES=C1=C(C=NC(=C1Br)C#N)Cl\n"}
+,{"stream_name":"stdout","time":13.13113314,"data":"INCHI=InChI=1S/C6H2BrClN2/c7-5-1-4(8)3-10-6(5)2-9/h1,3H\n"}
+,{"stream_name":"stdout","time":13.131137876,"data":"INCHIKEY=AAGYWTCZOUXEDH-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":13.131142707,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":13.131147012,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":13.131151134,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":13.13115564,"data":"PARENT_MASS=215.908986\n"}
+,{"stream_name":"stdout","time":13.131161907,"data":"COMPOUND_NAME=AAGYWTCZOUXEDH\n"}
+,{"stream_name":"stdout","time":13.131166385,"data":"PRECURSOR_MZ=214.90171\n"}
+,{"stream_name":"stdout","time":13.131182632,"data":"214.90170288085938 100.0 \n"}
+,{"stream_name":"stdout","time":13.131187307,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":13.131191575,"data":"\n"}
+,{"stream_name":"stdout","time":13.131195707,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.13120018,"data":"CHARGE=1-\n"}
+,{"stream_name":"stdout","time":13.131204435,"data":"IONMODE=negative\n"}
+,{"stream_name":"stdout","time":13.131208497,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.131213072,"data":"\n"}
+,{"stream_name":"stdout","time":13.131884619,"data":"[probe      1s] /kaggle/input/datasets/n10705013/casmi26-isdb-predicted-spectra/isdb_wikidata_pos_energySum.mgf 4366337409\n"}
+,{"stream_name":"stdout","time":13.376611661,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.376662864,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":13.376678998,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":13.376684215,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.376689435,"data":"ADDUCT=[M+H]+\n"}
+,{"stream_name":"stdout","time":13.376694065,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":13.376714128,"data":"MOLECULAR_FORMULA=C72H48\n"}
+,{"stream_name":"stdout","time":13.376718895,"data":"SMILES=c1cc2ccc1=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc(cc1)=c1ccc=2cc1\n"}
+,{"stream_name":"stdout","time":13.376724877000001,"data":"INCHI=InChI=1S/C72H48/c1-2-50-4-3-49(1)51-5-7-53(8-6-51)55-13-15-57(16-14-55)59-21-23-61(24-22-59)63-29-31-65(32-30-63)67-37-39-69(40-38-67)71-45-47-72(48-46-71)70-43-41-68(42-44-70)66-35-33-64(34-36-66)62-27-25-60(26-28-62)58-19-17-56(18-20-58)54-11-9-52(50)10-12-54/h1-48H\n"}
+,{"stream_name":"stdout","time":13.376730695,"data":"INCHIKEY=AAFTYBVDGIFJMP-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":13.376735232,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":13.376740181,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":13.376745093,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":13.376749572,"data":"PARENT_MASS=912.375604\n"}
+,{"stream_name":"stdout","time":13.376753913,"data":"COMPOUND_NAME=AAFTYBVDGIFJMP\n"}
+,{"stream_name":"stdout","time":13.376758538,"data":"PRECURSOR_MZ=913.38288\n"}
+,{"stream_name":"stdout","time":13.376762807,"data":"913.3828735351562 100.0 \n"}
+,{"stream_name":"stdout","time":13.376767511,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":13.376772594,"data":"\n"}
+,{"stream_name":"stdout","time":13.376787479,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.376792348,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":13.376796988,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":13.376801628,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.376806269,"data":"ADDUCT=[M+H]+\n"}
+,{"stream_name":"stdout","time":13.376810792,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":13.376815655,"data":"MOLECULAR_FORMULA=C28H18N4O4\n"}
+,{"stream_name":"stdout","time":13.376819071,"data":"SMILES=CC1=CC(=CC(=N1)C2=NC(=CC(=C2)C#CC3=CC=C(C=C3)[N+](=O)[O-])C)C#CC4=CC=C(C=C4)[N+](=O)[O-]\n"}
+,{"stream_name":"stdout","time":13.376822332,"data":"INCHI=InChI=1S/C28H18N4O4/c1-19-15-23(5-3-21-7-11-25(12-8-21)31(33)34)17-27(29-19)28-18-24(16-20(2)30-28)6-4-22-9-13-26(14-10-22)32(35)36/h7-18H,1-2H3\n"}
+,{"stream_name":"stdout","time":13.376825778,"data":"INCHIKEY=AAJIDOFCGVLWKC-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":13.376828783,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":13.376831612,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":13.376834465,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":13.376837322,"data":"PARENT_MASS=474.132804\n"}
+,{"stream_name":"stdout","time":13.376840229,"data":"COMPOUND_NAME=AAJIDOFCGVLWKC\n"}
+,{"stream_name":"stdout","time":13.37684306,"data":"PRECURSOR_MZ=475.14008\n"}
+,{"stream_name":"stdout","time":13.376845902,"data":"475.14007568359375 100.0 \n"}
+,{"stream_name":"stdout","time":13.376848788,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":13.376851662,"data":"\n"}
+,{"stream_name":"stdout","time":13.376854433,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.376857241,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":13.376860046000001,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":13.376862896,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.376865816,"data":"ADDUCT=[M+H]+\n"}
+,{"stream_name":"stdout","time":13.376868639,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":13.376871524,"data":"MOLECULAR_FORMULA=C6H3ClN4\n"}
+,{"stream_name":"stdout","time":13.37687442,"data":"SMILES=C1=C2C(=NC=N1)N=C(C=N2)Cl\n"}
+,{"stream_name":"stdout","time":13.3768776,"data":"INCHI=InChI=1S/C6H3ClN4/c7-5-2-9-4-1-8-3-10-6(4)11-5/h1-3H\n"}
+,{"stream_name":"stdout","time":13.376880648,"data":"INCHIKEY=AANUQVPVSJJCRI-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":13.376883539,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":13.376886336,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":13.37688921,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":13.376892068,"data":"PARENT_MASS=166.004624\n"}
+,{"stream_name":"stdout","time":13.376894906,"data":"COMPOUND_NAME=AANUQVPVSJJCRI\n"}
+,{"stream_name":"stdout","time":13.376897786,"data":"PRECURSOR_MZ=167.0119\n"}
+,{"stream_name":"stdout","time":13.376900601,"data":"167.01190185546875 100.0 \n"}
+,{"stream_name":"stdout","time":13.376903495,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":13.376906325,"data":"\n"}
+,{"stream_name":"stdout","time":13.376909107,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.376911938,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":13.376914745,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":13.376917628,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.376920499,"data":"ADDUCT=[M+H]+\n"}
+,{"stream_name":"stdout","time":13.376925876,"data":"FRAGMENTATION_MODE=in silico\n"}
+,{"stream_name":"stdout","time":13.376928932,"data":"MOLECULAR_FORMULA=C12H6N4O7S\n"}
+,{"stream_name":"stdout","time":13.376931955,"data":"SMILES=O=[N+]([O-])c1ccc2c(c1)S(=O)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1N2\n"}
+,{"stream_name":"stdout","time":13.376936722,"data":"INCHI=InChI=1S/C12H6N4O7S/c17-14(18)6-1-2-8-10(4-6)24(23)11-5-7(15(19)20)3-9(16(21)22)12(11)13-8/h1-5,13H\n"}
+,{"stream_name":"stdout","time":13.376940004,"data":"INCHIKEY=AATMOCYDUWASCO-UHFFFAOYSA-N\n"}
+,{"stream_name":"stdout","time":13.376943028,"data":"SCANS=3\n"}
+,{"stream_name":"stdout","time":13.37694588,"data":"NUM_PEAKS=1\n"}
+,{"stream_name":"stdout","time":13.376953006,"data":"CONFIDENCE=PREDICTED BY CFM-ID 4.4.7\n"}
+,{"stream_name":"stdout","time":13.376956002,"data":"PARENT_MASS=349.995724\n"}
+,{"stream_name":"stdout","time":13.376958884,"data":"COMPOUND_NAME=AATMOCYDUWASCO\n"}
+,{"stream_name":"stdout","time":13.376961818,"data":"PRECURSOR_MZ=351.003\n"}
+,{"stream_name":"stdout","time":13.376964986,"data":"351.00299072265625 100.0 \n"}
+,{"stream_name":"stdout","time":13.376967912,"data":"END IONS\n"}
+,{"stream_name":"stdout","time":13.376970785,"data":"\n"}
+,{"stream_name":"stdout","time":13.376973559,"data":"BEGIN IONS\n"}
+,{"stream_name":"stdout","time":13.376976452,"data":"CHARGE=1+\n"}
+,{"stream_name":"stdout","time":13.376979271,"data":"IONMODE=positive\n"}
+,{"stream_name":"stdout","time":13.376982162000001,"data":"COLLISION_ENERGY=energySum\n"}
+,{"stream_name":"stdout","time":13.376985052,"data":"\n"}
+,{"stream_name":"stdout","time":16.172205255,"data":"[probe      4s] entries isdb_lotus_neg_energySum.mgf 148908 grep s 2.8\n"}
+,{"stream_name":"stdout","time":19.712896631,"data":"[probe      7s] entries isdb_lotus_pos_energySum.mgf 149176 grep s 3.5\n"}
+,{"stream_name":"stdout","time":48.302520354,"data":"[probe     36s] entries isdb_wikidata_neg_energySum.mgf 960007 grep s 28.6\n"}
+,{"stream_name":"stdout","time":63.52545243,"data":"[probe     51s] entries isdb_wikidata_pos_energySum.mgf 1002893 grep s 15.2\n"}
+,{"stream_name":"stdout","time":69.251544311,"data":"[probe     57s] parsed 200000 entries in 5.7 s | mean peaks 31.5 | fields {'CHARGE': 200000, 'IONMODE': 200000, 'COLLISION_ENERGY': 200000, 'ADDUCT': 200000, 'FRAGMENTATION_MODE': 200000, 'MOLECULAR_FORMULA': 200000, 'SMILES': 200000, 'INCHI': 200000, 'INCHIKEY': 200000, 'SCANS': 200000, 'NUM_PEAKS': 200000, 'CONFIDENCE': 200000, 'PARENT_MASS': 200000, 'COMPOUND_NAME': 200000, 'PRECURSOR_MZ': 200000}\n"}
+,{"stream_name":"stdout","time":69.252744388,"data":"[probe     57s] PROBE DONE\n"}
+,{"stream_name":"stderr","time":72.868352961,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":72.868392867,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":73.077863532,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":73.077895968,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":74.005948587,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":74.104366611,"data":"[NbConvertApp] Writing 17510 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":77.511220503,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":78.200825975,"data":"[NbConvertApp] Writing 294126 bytes to __results__.html\n"}
+]

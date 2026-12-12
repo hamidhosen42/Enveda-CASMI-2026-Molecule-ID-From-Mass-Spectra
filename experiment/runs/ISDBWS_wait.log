@@ -1,0 +1,30 @@
+22:42 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[isdbw      0s] files ['isdb_lotus_neg_energySum.mgf', 'isdb_lotus_pos_energySum.mgf', 'isdb_wikidata_neg_energySum.mgf', 'isdb_wikidata_pos_energySum.mgf']
+[isdbw      3s] isdb_lotus_neg_energySum.mgf spectra 20000 peaks 570983
+[isdbw      3s] isdb_lotus_pos_energySum.mgf spectra 20000 peaks 987479
+[isdbw      3s] isdb_wikidata_neg_energySum.mgf spectra 20000 peaks 51471
+[isdbw      3s] isdb_wikidata_pos_energySum.mgf spectra 20000 peaks 94686
+[isdbw      3s] library spectra 80000 | unique keys 54592 | peaks 1704619 | with >= 2 peaks 68069 | lotus keys 27175 | wikidata keys 28398 | both 981
+[isdbw     27s] cohort rows 51712 molecules 516
+[isdbw     27s] cohort 0 / 30
+[isdbw     28s] molecules with a usable adduct 29 of 30 | mean share of list candidates with an in-silico spectrum 0.056 | best match from LOTUS 0.056
+[isdbw     28s] ISDBW DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 268453 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 661100 bytes to __results__.html
+

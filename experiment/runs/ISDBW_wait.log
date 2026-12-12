@@ -1,0 +1,44 @@
+22:44 running
+22:45 running
+22:46 running
+22:47 running
+22:48 running
+22:49 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[isdbw      0s] files ['isdb_lotus_neg_energySum.mgf', 'isdb_lotus_pos_energySum.mgf', 'isdb_wikidata_neg_energySum.mgf', 'isdb_wikidata_pos_energySum.mgf']
+[isdbw    224s] isdb_lotus_neg_energySum.mgf spectra 148908 peaks 17015048 | with >= 1 fragment 148802 | >= 3 fragments 148589 | mean fragments 113.3
+[isdbw    224s] isdb_lotus_pos_energySum.mgf spectra 149176 peaks 22721034 | with >= 1 fragment 149141 | >= 3 fragments 149078 | mean fragments 151.3
+[isdbw    224s] isdb_wikidata_neg_energySum.mgf spectra 960007 peaks 78734396 | with >= 1 fragment 952838 | >= 3 fragments 946113 | mean fragments 81.0
+[isdbw    224s] isdb_wikidata_pos_energySum.mgf spectra 1002893 peaks 102453755 | with >= 1 fragment 997955 | >= 3 fragments 994371 | mean fragments 101.1
+[isdbw    227s] library spectra 2260984 | with >= 1 fragment 2248736 | unique keys (with fragments) 1003756 | lotus keys 150410 | wikidata keys 1003756 | both 150410 | duplicate (key, polarity, source) rows 42
+[isdbw    255s] cohort rows 51712 molecules 516
+[isdbw    255s] cohort 0 / 516
+[isdbw    257s] cohort 100 / 516
+[isdbw    259s] cohort 200 / 516
+[isdbw    261s] cohort 300 / 516
+[isdbw    263s] cohort 400 / 516
+[isdbw    265s] cohort 500 / 516
+[isdbw    266s] group np dev | molecules 0 | truth in list with an in-silico spectrum None
+[isdbw    266s] group hold dev | molecules 0 | truth in list with an in-silico spectrum None
+[isdbw    266s] group confirm | molecules 0 | truth in list with an in-silico spectrum None
+[isdbw    266s] group all | molecules 509 | truth in list with an in-silico spectrum 0.658
+[isdbw    266s] molecules with a usable adduct 509 of 516 | mean share of list candidates with an in-silico spectrum 0.45 | best match from LOTUS 0.169
+[isdbw    266s] ISDBW DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 271460 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 674939 bytes to __results__.html
+

@@ -1,0 +1,46 @@
+22:34 running
+22:35 running
+22:36 running
+22:38 running
+22:39 running
+22:40 complete
+ired_vt_new": 0, "changed": 26, "written": 26, "fallback_unchanged": false, "reason": null, "seconds": 211.3}
+[c2a] {"mid": "UZKQTCBAMSWPJD", "lead": "CCC(C)C(=O)Nc1ncnc2[nH]cnc12", "chal": "CC(=CCNc1ncnc2nc[nH]c12)CO", "rank": 2, "metric": 0.731, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "ZFXYFBGIUFBOJW", "lead": "Cn1cnc2c1c(=O)[nH]c(=O)n2C", "chal": "Cn1c(=O)c2[nH]cnc2n(C)c1=O", "rank": 2, "metric": 0.7038, "second": 0.4298, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "PFTAWBLQPZVEMU", "lead": "Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)CC2O", "chal": "Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2", "rank": 2, "metric": 0.683, "second": 0.5753, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "URFCJEUYXNAHFI", "lead": "O=C1CC(c2ccc(O)cc2)Oc2cc(O)ccc21", "chal": "O=C(C=Cc1ccccc1)c1c(O)cc(O)cc1O", "rank": 2, "metric": 0.6581, "second": 0.2274, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "QANMHLXAZMSUEX", "lead": "CN(c1ccco1)c1ncnc2nc[nH]c12", "chal": "c1coc(CNc2[nH]cnc3ncnc2-3)c1", "rank": 2, "metric": 0.6363, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "UGQMRVRMYYASKQ", "lead": "OCC1OC(n2ncc3c(O)ncnc32)C(O)C1O", "chal": "O=c1nc[nH]c2c1ncn2C1OC(CO)C(O)C1O", "rank": 2, "metric": 0.6283, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "QCHFTSOMWOSFHM", "lead": "CC(C)c1nc2c([nH]1)CC(C(=O)O)CC2", "chal": "CCC1C(=O)OCC1Cc1cncn1C", "rank": 2, "metric": 0.6266, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "ZJTJUVIJVLLGSP", "lead": "Cn1c(=O)[nH]c2[nH]c(-c3ccccc3)nc2c1=O", "chal": "Cc1cc2nc3[nH]c(=O)[nH]c(=O)c3nc2cc1C", "rank": 2, "metric": 0.6237, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "SFUVOLKWTCFJSX", "lead": "COc1cc(O)c2c(=O)cc(-c3ccccc3)oc2c1CC=C(C)C", "chal": "C=C(C)C=CCC(C)=CCOc1c2ccoc2cc2oc(=O)ccc12", "rank": 2, "metric": 0.5622, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "DRGVZVJDZOMQAI", "lead": "COc1ccc(C=CC(=O)c2ccccc2)c(OC)c1OC", "chal": "COc1cc(OC)c(C(=O)C=Cc2ccccc2)c(OC)c1", "rank": 3, "metric": 0.5436, "second": 0.0999, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "ZBHUUXLHDOUMKM", "lead": "CC(C)=CCc1cc(-c2cc(=O)c3cc(CC=C(C)C)c(O)cc3o2)ccc1O", "chal": "CC(C)=CCCC(C)=CCc1cc(-c2coc3cc(O)ccc3c2=O)ccc1O", "rank": 2, "metric": 0.5415, "second": 0.3747, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "YKJYKKNCCRKFSL", "lead": "COc1cc2c(cc1OC)CN(CCC(=O)O)CC2", "chal": "COc1ccc(CC2NCC(O)C2OC(C)=O)cc1", "rank": 2, "metric": 0.5367, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "MVOYJPOZRLFTCP", "lead": "Cn1c(=O)[nH]c(=O)c2[nH]cnc21", "chal": "Cn1c(=O)[nH]c2nc[nH]c2c1=O", "rank": 2, "metric": 0.5281, "second": 0.0989, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "ULGZDMOVFRHVEP", "lead": "CCC1OC(=O)C(C)C(OC2CC(C)(OC)C(O)C(C)O2)C(C)C(OC2OC(C)CC(NC)C2O)C(C)(OC)CC(C)C(=O)C(C)C(O)C1(C)O", "chal": "CCC1OC(=O)C(C)C(OC2CC(C)(OC)C(O)C(C)O2)C(C)C(OC2OC(C)CC(N(C)C)C2O)C(C)(O)CC(C)C(=O)C(C)C(O)C1(C)O", "rank": 2, "metric": 0.5202, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "XMOCLSLCDHWDHP", "lead": "Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2O", "chal": "Oc1cc(O)c2c(c1)OC(c1cc(O)c(O)c(O)c1)C(O)C2", "rank": 3, "metric": 0.4911, "second": 0.3757, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "QYEMUDHNCZHUKC", "lead": "COc1cc2c(cc1OC)C(C)N(C(=O)c1c(OC)cccc1OC)CC2", "chal": "COc1cc2c(cc1OC)C1Cc3ccc(OC)c(OC)c3C[N+]1([O-])CC2", "rank": 3, "metric": 0.4639, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "ORJVQPIHKOARKV", "lead": "COc1ccc2c(c1OC)-c1cccc3c1C(C2)N(C)CC3", "chal": "CNCCc1cc(OC)c(OC)c2c1ccc1ccccc12", "rank": 3, "metric": 0.4636, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "JUVIOZPCNVVQFO", "lead": "CC(=O)OC1C2c3c(ccc4c3OC(c3ccccc3)CC4=O)OC2OC1(C)C", "chal": "COc1cc2c(cc1OC)C1C(=O)c3ccc4c(c3OC1CO2)C=CC(C)(C)O4", "rank": 3, "metric": 0.4546, "second": 0.1839, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "RYMZZMVNJRMUDD", "lead": "CC=C(C)C(=O)OC1CC(C)=CCC2(C)C(OC(=O)C(C)=CC)CC(O)(C(C)C)C12", "chal": "CCC(C)(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C21", "rank": 2, "metric": 0.4114, "second": 0.1256, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "NTDLXWMIWOECHG", "lead": "O=c1cc(-c2ccc(O)cc2)oc2c(C3OCC(O)C(O)C3O)c(O)c(C3OC(CO)C(O)C(O)C3O)c(O)c12", "chal": "O=c1cc(-c2ccc(O)cc2)oc2cc(OC3OC(COC4OCC(O)C(O)C4O)C(O)C(O)C3O)cc(O)c12", "rank": 3, "metric": 0.4111, "second": 0.0915, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "IBRNBCIGVDAWHZ", "lead": "O=C1c2c(O)cc(O)cc2OC(c2ccc(O)c(O)c2)C1O", "chal": "O=C1c2ccc(O)cc2OC(c2cc(O)c(O)c(O)c2)C1O", "rank": 3, "metric": 0.401, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "MALFODICFSIXPO", "lead": "CC1CCC2C(C)c3ccc4c(c3CN2C1)CC1C4CC(O)C2CC(O)CCC21C", "chal": "Cc1c(C(C)C2NCC(C)CC2O)ccc2c1CC1C2CC=C2CC(O)CCC21C", "rank": 2, "metric": 0.3851, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "GZSOSUNBTXMUFQ", "lead": "COc1cc2oc(-c3ccc(O)cc3)cc(=O)c2c(O)c1C1OC(CO)C(O)C(O)C1OC1OC(CO)C(O)C(O)C1O", "chal": "COc1c(OC2OC(CO)C(O)C(O)C2OC2OC(C)C(O)C(O)C2O)cc2oc(-c3ccc(O)cc3)cc(=O)c2c1O", "rank": 3, "metric": 0.3668, "second": 0.033, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "CMKFQVZJOWHHDV", "lead": "COC(=O)C1CC23C=CCN4CCC5(c6ccccc6NC15C2C)C43", "chal": "CCC1=CC2CN3CCc4c([nH]c5ccccc45)C(C(=O)OC)(C2)C13", "rank": 2, "metric": 0.3651, "second": 0.0345, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "XQYZDYMELSJDRZ", "lead": "COc1ccc(-c2cc3cc(OC)c(OC)cc3c(C)n2)cc1OC", "chal": "COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC", "rank": 2, "metric": 0.3423, "second": null, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[c2a] {"mid": "WQMLFJWIKARBFW", "lead": "CC1OC(=O)C(C)C1CC(O)C(C)(O)C1CCC2(O)C3=CC(=O)C4CC(O)C(O)CC4(C)C3CCC12C", "chal": "CC1OC(OC2CCC3(C)C(CCC4C3CCC3(C)C(C5=CC(=O)OC5)CCC43O)C2)C(O)C(O)C1O", "rank": 2, "metric": 0.3362, "second": 0.1549, "n_pos": 4, "lib": 0.0, "branch": "i-pos", "weak": null, "vt_new": []}
+[xis   249s] rule i on the cohort: 211.4 s | {"fired_i": 26, "i_stats": {"lists": 516, "no_neural_challenger": 348, "library_rows": 298084, "library_keys_hit": 1708, "with_library_candidate": 146, "rank_rejected": 34, "below_cos": 62, "leader_close": 20, "no_adduct": 2, "neural_disagree": 4, "eligible": 26, "no_library_candidate": 20}, "reason": null}
+[xis   250s] expected fires 26 | cell fires 26 | missing [] | extra [] | other challenger [] | max |cos diff| 0.0
+[xis   250s] rows changed in the file 26
+[xis   250s] XI SMOKE OK
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 703440 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 2118672 bytes to __results__.html
+

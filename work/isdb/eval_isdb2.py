@@ -10,7 +10,7 @@ import numpy as np
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 AB = json.load(open('experiment/runs/ABCV2/abcv2_scores.json'))['scores']
 DEV = set(json.load(open('experiment/runs/ABCV/abcv_scores.json'))['scores'])
-IS = json.load(open('experiment/runs/ISDB2/isdb2_cohort.json'))
+IS = json.load(open(os.environ.get('ISDB_COHORT', 'experiment/runs/ISDB2/isdb2_cohort.json')))   # override: another library's cohort cosines
 NEU = ('v10', 'v9', 'cp', 'v11'); LAM4 = (0.96, 0.44, 0.32, 0.28)
 
 

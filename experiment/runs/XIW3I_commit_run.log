@@ -1,0 +1,4 @@
+12-13 10:58 try 1: pushed version 1
+12-13 10:59 try 1: run complete 
+12-13 10:59 verify {'version': True, 'code cells identical': True, 'gpu on': True, 'internet off': True, 'datasets': True, 'kernels': True, 'competition': True}
+12-13 10:59 COMMIT OK (not submitted), version 1

@@ -1,0 +1,74 @@
+09:47 running
+09:48 running
+09:49 running
+09:50 running
+09:51 running
+09:52 running
+09:53 complete
+in _ins_dirs
+    raise RuntimeError('library SMILES table not mounted')
+RuntimeError: library SMILES table not mounted
+ | stats None | fired []
+PASS 
+('injected')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: injected\n", "seconds": 0.0}
+cell.py commit boom   changed [] | reason  _boom(*a, **k): raise ValueError('injected')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: injected
+ | stats None | fired []
+PASS 
+timeError('in-silico library not mounted')\nRuntimeError: in-silico library not mounted\n", "seconds": 0.0}
+cell.py commit  nolib  changed [] | reason e 568, in _ins_dirs
+    raise RuntimeError('in-silico library not mounted')
+RuntimeError: in-silico library not mounted
+ | stats None | fired []
+PASS 
+ror('library SMILES table not mounted')\nRuntimeError: library SMILES table not mounted\n", "seconds": 0.0}
+cell.py commit   nosmi changed [] | reason  in _ins_dirs
+    raise RuntimeError('library SMILES table not mounted')
+RuntimeError: library SMILES table not mounted
+ | stats None | fired []
+PASS 
+: 1, 'i_stats': {'lists': 12, 'no_neural_challenger': 1, 'lib_guarded': 1, 'neural_missing': 4, 'library_rows': 5, 'library_keys_hit': 4, 'with_library_candidate': 5, 'eligible': 2, 'below_cos': 2, 'not_isomer': 1, 'no_adduct': 1}} | fired [('i1', 'i-pos', 1.0, 0.0), ('i8', 'i-neg', 1.0, None)]
+PASS 
+tats': {'lists': 12, 'no_neural_challenger': 1, 'neural_missing': 4, 'library_rows': 5, 'library_keys_hit': 4, 'with_library_candidate': 6, 'eligible': 3, 'below_cos': 2, 'not_isomer': 1, 'no_adduct': 1}} | fired [('i1', 'i-pos', 1.0, 0.0), ('i5', 'i-pos', 1.0, 0.0), ('i8', 'i-neg', 1.0, None)]
+PASS 
+C(O)C1O", "chal": "OCC1(O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell.py rerun boom  changed ['m1'] | {'fired_i': 0, 'fired_i_weak': 0, 'i_stats': {'error': "ValueError('injected')"}} | fired []
+PASS 
+O)OCC(O)C(O)C1O", "rank": 2, "metric": 2.368548, "second": 2.368548, "n_agree": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell.py rerun  nolib changed ['m1'] | {'fired_i': 0, 'fired_i_weak': 0, 'i_stats': {'error': "RuntimeError('in-silico library not mounted')"}} | fired []
+PASS 
+[inss    12s] unit cases passed 12 of 12
+[inss    38s] cohort rows 51712 molecules 516
+[ins] inserted: 18 | {"rerun": true, "session_h": 1.0, "cos": 0.4, "margin": 0.2, "kmin": 3, "pos": 3, "cap": 40, "tol": 0.01, "stats": {"lists": 516, "library_rows": 2260984, "window_rows_read": 106405, "read_s": 46.0, "window_spectra": 122679, "below_cos": 355, "list_close": 129, "no_adduct": 7, "passed": 18, "no_library_isomer": 7, "score_s": 9.1}, "eligible": 18, "eligible_list": [["SSVCRPKUKBLUMH", "JGLVCPPKUJLVDK", 0.7544, 3, 0.3236], ["FSNCEEGOMTYXKY", "BGCDZDCVCHZMTE", 0.7409, 23, 0.4795], ["IVOMOUWHDPKRLL", "SIYAAAXVJSXXLU", 0.7364, 22, 0.3032], ["DTEMWHDWCYDLNU", "UQSADMIICVKBRA", 0.7317, 20, 0.4443], ["CJYLPHZWTNERHX", "QYYGAIAXGKYGDW", 0.6477, 14, 0.135], ["MBSXYHXTTHSFQQ", "LBSVJZNADORQET", 0.643, 6, 0.084], ["XTJLAIOQORFEOI", "APDNCRBSYUOIKC", 0.6068, 8, 0.1975], ["LLQCRTZROWMVOL", "ZUFWMVGBPCQMRJ", 0.5843, 86, 0.3842], ["LFKGXUAYGXOIFF", "IWOPODOWUMOAKZ", 0.5158, 19, 0.3029], ["HTSIMFPNXXBLBQ", "SEZSYNGFTGQBEV", 0.5058, 9, 0.2012], ["NBOHEBIKMZEMRV", "KHXHEIMNLBXAKZ", 0.5038, 18, 0.0441], ["WZSXONGRHIREGE", "DYAVFTICFASTKQ", 0.5, 10, 0.0175], ["UPALKCDWIDYZDP", "MWWWAADFUHTTKB", 0.4689, 25, 0.218], ["DPXCHRVXCXHWAD", "SKWWXACONTVUHM", 0.4655, 6, 0.0], ["LSPLTUWJLSTEEH", "NXJWVCHVPUCWJS", 0.4459, 10, 0.064], ["OSNIMTGBTBJCCD", "KHXYMKAYAUKIKZ", 0.4408, 6, 0.0781], ["VZHORWQGTHEOFR", "HCXFZNZKBOAZKG", 0.4238, 18, 0.1625], ["JVLBGBDQWIMMLO", "LEHVOVFBWKETSG", 0.4056, 28, 0.0105]], "changed": 18, "written": 18, "fallback_unchanged": false, "reason": null, "seconds": 292.2}
+[ins] {"mid": "SSVCRPKUKBLUMH", "key": "JGLVCPPKUJLVDK", "cos": 0.7544, "n_match": 3, "inbest": 0.3236, "pol": "pos", "smiles": "CCCCCCN1C=NC2=C(N=CN=C21)N"}
+[ins] {"mid": "FSNCEEGOMTYXKY", "key": "BGCDZDCVCHZMTE", "cos": 0.7409, "n_match": 23, "inbest": 0.4795, "pol": "pos", "smiles": "CONC(=O)NC1=CC=CC2=CC=CC=C21"}
+[ins] {"mid": "IVOMOUWHDPKRLL", "key": "SIYAAAXVJSXXLU", "cos": 0.7364, "n_match": 22, "inbest": 0.3032, "pol": "pos", "smiles": "Nc1ncnc2c1ncn2C1OC2COP(=O)(O)OC1C2O"}
+[ins] {"mid": "DTEMWHDWCYDLNU", "key": "UQSADMIICVKBRA", "cos": 0.7317, "n_match": 20, "inbest": 0.4443, "pol": "neg", "smiles": "C1OC2=C(O1)C=C(C=C2)C(=O)OCCO"}
+[ins] {"mid": "CJYLPHZWTNERHX", "key": "QYYGAIAXGKYGDW", "cos": 0.6477, "n_match": 14, "inbest": 0.135, "pol": "pos", "smiles": "CN(CCN)CC1=CC=CO1"}
+[ins] {"mid": "MBSXYHXTTHSFQQ", "key": "LBSVJZNADORQET", "cos": 0.643, "n_match": 6, "inbest": 0.084, "pol": "neg", "smiles": "CC(C)(C)OC(=O)N1CCC(CC1)OC2=CC=C(C=C2)F"}
+[ins] {"mid": "XTJLAIOQORFEOI", "key": "APDNCRBSYUOIKC", "cos": 0.6068, "n_match": 8, "inbest": 0.1975, "pol": "pos", "smiles": "CCN1C=NC2=C1NC=NC2=S"}
+[ins] {"mid": "LLQCRTZROWMVOL", "key": "ZUFWMVGBPCQMRJ", "cos": 0.5843, "n_match": 86, "inbest": 0.3842, "pol": "pos", "smiles": "O=C(O)C=CC(=CC=CC(=CC(=CC(=O)O)C)C)C"}
+[ins] {"mid": "LFKGXUAYGXOIFF", "key": "IWOPODOWUMOAKZ", "cos": 0.5158, "n_match": 19, "inbest": 0.3029, "pol": "pos", "smiles": "CCC1=CC=C(C=C1)CNCC2=CC3=C(C=C2)OCO3"}
+[ins] {"mid": "HTSIMFPNXXBLBQ", "key": "SEZSYNGFTGQBEV", "cos": 0.5058, "n_match": 9, "inbest": 0.2012, "pol": "pos", "smiles": "CC(C)(C)C(=O)NC1=C(N=C(C=C1)CO)Cl"}
+[ins] {"mid": "NBOHEBIKMZEMRV", "key": "KHXHEIMNLBXAKZ", "cos": 0.5038, "n_match": 18, "inbest": 0.0441, "pol": "pos", "smiles": "C1CCCN(CCC1)S(=O)(=O)C2=CC=CC=C2"}
+[ins] {"mid": "WZSXONGRHIREGE", "key": "DYAVFTICFASTKQ", "cos": 0.5, "n_match": 10, "inbest": 0.0175, "pol": "pos", "smiles": "C[Se]C1=CC=CC=C1C(=O)NC2=CC=CC=C2"}
+[ins] {"mid": "UPALKCDWIDYZDP", "key": "MWWWAADFUHTTKB", "cos": 0.4689, "n_match": 25, "inbest": 0.218, "pol": "pos", "smiles": "CS(=O)(=O)Oc1ccc(C=CC(=O)O)cc1O"}
+[ins] {"mid": "DPXCHRVXCXHWAD", "key": "SKWWXACONTVUHM", "cos": 0.4655, "n_match": 6, "inbest": 0.0, "pol": "pos", "smiles": "C1=CC=C(C=C1)C#CC2=CC=C(C=C2)C(=O)C3=CC=C(C=C3)F"}
+[ins] {"mid": "LSPLTUWJLSTEEH", "key": "NXJWVCHVPUCWJS", "cos": 0.4459, "n_match": 10, "inbest": 0.064, "pol": "pos", "smiles": "CCOC(=O)N1CCC(=O)N(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3"}
+[ins] {"mid": "OSNIMTGBTBJCCD", "key": "KHXYMKAYAUKIKZ", "cos": 0.4408, "n_match": 6, "inbest": 0.0781, "pol": "pos", "smiles": "C1=CC=C2C(=C1)C=C(O2)C(=O)NCC3=CC=CO3"}
+[ins] {"mid": "VZHORWQGTHEOFR", "key": "HCXFZNZKBOAZKG", "cos": 0.4238, "n_match": 18, "inbest": 0.1625, "pol": "pos", "smiles": "CCCCN(CC(C)=NO)Cc1ccco1"}
+[ins] {"mid": "JVLBGBDQWIMMLO", "key": "LEHVOVFBWKETSG", "cos": 0.4056, "n_match": 28, "inbest": 0.0105, "pol": "pos", "smiles": "CC1CCN(C(=O)C(CCCN=CNN)NS(=O)(=O)c2cccc3c(N(C)C)cccc23)CC1"}
+[inss   331s] insertion on the cohort: 292.3 s | {"eligible": 18, "written": 18, "stats": {"lists": 516, "library_rows": 2260984, "window_rows_read": 106405, "read_s": 46.0, "window_spectra": 122679, "below_cos": 355, "list_close": 129, "no_adduct": 7, "passed": 18, "no_library_isomer": 7, "score_s": 9.1}, "reason": null}
+[inss   331s] expected 18 | cell 18 | missing [] | extra [] | other key [] | unknown that fired [] | max |cos diff| 0.0 | max |inbest diff| 0.0
+[inss   331s] written 18 | rows changed 18 | eligible without a usable SMILES 0
+[inss   331s] INS SMOKE OK
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 357277 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 1787331 bytes to __results__.html
+

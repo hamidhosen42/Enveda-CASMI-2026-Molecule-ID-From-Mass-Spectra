@@ -1,0 +1,11 @@
+12-12 23:17 try 1: pushed version 1
+12-12 23:23 try 1: run cancelAcknowledged 
+12-12 23:24 try 2: pushed version 2
+12-12 23:29 try 2: run cancelAcknowledged 
+12-12 23:29 try 3: pushed version 3
+12-12 23:30 try 3: run complete 
+12-12 23:30 verify {'version': True, 'code cells identical': True, 'gpu on': True, 'internet off': True, 'datasets': True, 'kernels': True, 'competition': True}
+12-12 23:30 run complete 
+12-12 23:30 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+12-12 23:30 submit response: {"message":"","ref":59765929}
+12-13 06:56 SCORE complete 0.532 

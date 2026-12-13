@@ -1,0 +1,31 @@
+09:20 running
+09:21 running
+09:22 running
+09:23 running
+09:24 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[smi     64s] isdb_lotus_neg_energySum.mgf entries 148908 with key + SMILES 148908
+[smi     64s] isdb_lotus_pos_energySum.mgf entries 149176 with key + SMILES 149176
+[smi     64s] isdb_wikidata_neg_energySum.mgf entries 960007 with key + SMILES 960007
+[smi     64s] isdb_wikidata_pos_energySum.mgf entries 1002893 with key + SMILES 1002893
+[smi     66s] unique pairs 1008834 | unique keys 1008802
+[smi     82s] sample 20000 | std key == key 19990 | other key 10 | unparsable 0
+[smi     82s] SMI DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 5200 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 291118 bytes to __results__.html
+

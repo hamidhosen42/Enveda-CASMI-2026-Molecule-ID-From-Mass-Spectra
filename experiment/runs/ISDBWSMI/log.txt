@@ -1,0 +1,26 @@
+[{"stream_name":"stderr","time":8.259432138,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.259487121,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.460227979999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.460264345,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.46027071,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.460275945,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.284194325,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.284233255,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.284239812,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.284244714,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":75.173327081,"data":"[smi     64s] isdb_lotus_neg_energySum.mgf entries 148908 with key + SMILES 148908\n"}
+,{"stream_name":"stdout","time":75.29697879,"data":"[smi     64s] isdb_lotus_pos_energySum.mgf entries 149176 with key + SMILES 149176\n"}
+,{"stream_name":"stdout","time":75.418336529,"data":"[smi     64s] isdb_wikidata_neg_energySum.mgf entries 960007 with key + SMILES 960007\n"}
+,{"stream_name":"stdout","time":76.188689046,"data":"[smi     64s] isdb_wikidata_pos_energySum.mgf entries 1002893 with key + SMILES 1002893\n"}
+,{"stream_name":"stdout","time":77.342687262,"data":"[smi     66s] unique pairs 1008834 | unique keys 1008802\n"}
+,{"stream_name":"stdout","time":94.099512932,"data":"[smi     82s] sample 20000 | std key == key 19990 | other key 10 | unparsable 0\n"}
+,{"stream_name":"stdout","time":94.100658696,"data":"[smi     82s] SMI DONE\n"}
+,{"stream_name":"stderr","time":98.399452376,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":98.399490143,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":98.598971158,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":98.599001963,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":99.531721124,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":99.628831776,"data":"[NbConvertApp] Writing 5200 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":103.165083458,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":103.852572497,"data":"[NbConvertApp] Writing 291118 bytes to __results__.html\n"}
+]

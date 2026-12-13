@@ -49,3 +49,4 @@ experiment/runs/FV1_GPU/*
 # XR4 GPU run download (mostly an RDKit library dump, 1.2 GB)
 experiment/runs/XR4_GPU/
 work/elig/*_fulltext.txt
+experiment/public_nb_1213/

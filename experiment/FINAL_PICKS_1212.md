@@ -53,9 +53,9 @@ Common thread: independent spectrum-prediction evidence (forward models / in-sil
 | S3C (59684297) | 0.521 | jnliang-free hedge | - | shares the x1full risk |
 | XI1 (committed v2, not submitted) | - | XR5 + in-silico rank-1 rule i (ISDB-LOTUS / CFM-ID 4), challenger at any rank | cohort C: 40 fires, 22 up / 12 down, +0.020 [+0.011, +0.031]; confirmation +0.015 [+0.004, +0.027]; truth masked −0.004 | as XR5 + ISDB (CC BY 4.0; host: CFM-ID 4 fine) |
 | **XI2** (smoke OK 12-12, not submitted) | - | rule i, challenger already rank ≤ 2 of the final list | cohort C: 18 fires, **17 up / 0 down**, +0.016 [+0.009, +0.024]; np dev +0.035 (14/0), confirmation +0.006 (3/0); truth masked 0.000 | as XI1 |
-| XI3 (smoke OK 12-12, not submitted) | - | rule i, challenger already rank ≤ 3 | cohort C: 26 fires, 21 up / 2 down, +0.021 [+0.012, +0.031]; np dev +0.034 (14/1), confirmation +0.015 (7/1); truth masked −0.001 | as XI1 |
-| **XIW3** (smoke OK 12-12, not submitted) | - | XI3 with ISDB v5 LOTUS + Wikidata (1.0M structures instead of 150k) | cohort C: truth covered 64.9% (LOTUS 43.6%); 30 fires, 23 up / 2 down, **+0.023 [+0.014, +0.033]**; confirmation **+0.020 (9/1)**; masked −0.001 | as XI1; library = Zenodo 14887271 (CC BY 4.0) via our kernel output |
-| XIW2 (smoke OK 12-12, not submitted) | - | XI2 with the same larger library | 20 fires, 18 up / 0 down, +0.017 [+0.010, +0.025]; confirmation +0.008 (4/0); masked 0.000 | as XIW3 |
+| XI3 (59766248, submitted 12-12 23:39) | 0.532 | rule i, challenger already rank ≤ 3 | cohort C: 26 fires, 21 up / 2 down, +0.021 [+0.012, +0.031]; np dev +0.034 (14/1), confirmation +0.015 (7/1); truth masked −0.001 | as XI1 |
+| **XIW3** (59765929, submitted 12-12 23:30) | **0.532** | XI3 with ISDB v5 LOTUS + Wikidata (1.0M structures instead of 150k) | cohort C: truth covered 64.9% (LOTUS 43.6%); 30 fires, 23 up / 2 down, **+0.023 [+0.014, +0.033]**; confirmation **+0.020 (9/1)**; masked −0.001 | as XI1; library = Zenodo 14887271 (CC BY 4.0) via our kernel output |
+| XIW2 (GPU commit v2 OK 12-13 01:35, not submitted) | - | XI2 with the same larger library | 20 fires, 18 up / 0 down, +0.017 [+0.010, +0.025]; confirmation +0.008 (4/0); masked 0.000 | as XIW3 |
 
 Rule i in short: the challenger is the same-formula candidate with the best cosine to its CFM-ID 4 spectrum; it moves to
 rank 1 only if cosine ≥ 0.30, the leader has no in-silico spectrum or one at least 0.10 lower, all 4 neural scorers rank it
@@ -92,6 +92,10 @@ the submission with the best chance of beating XR5 on private.
    below 0.532 removes a variant.
 3. S3C is dropped from the plan: at 0.521 it would not reach a medal even if XR5 were removed, and it shares the x1full risk,
    so it does not protect the silver goal. (Keep it only if the user prefers a "never zero" hedge.)
+
+**Applied 12-13 07:30:** XIW3 scored 0.532 (ties XR5), so **pick 2 = XIW3**. XI3 also 0.532.
+A tie means the rule changed no public rank-1 result, or the changes cancelled out; one rank 2→1 swap would move public by
+about ±0.004. So public neither confirms nor refutes the cohort gain; the choice rests on the leak-free cohort evidence.
 
 ## 5. What would change the plan
 

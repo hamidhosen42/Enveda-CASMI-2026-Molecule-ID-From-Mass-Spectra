@@ -1,0 +1,18 @@
+{
+ "source": "Zenodo 14887271 (ISDB v5), packaged by n10705013/casmi26-isdb-predicted-spectra",
+ "licence": "CC BY 4.0 (Zenodo); packaging CC0",
+ "files": [
+  "isdb_lotus_neg_energySum.mgf",
+  "isdb_lotus_pos_energySum.mgf",
+  "isdb_wikidata_neg_energySum.mgf",
+  "isdb_wikidata_pos_energySum.mgf"
+ ],
+ "unique_pairs": 1008834,
+ "unique_keys": 1008802,
+ "sample": {
+  "n": 20000,
+  "match": 19990,
+  "other": 10,
+  "unparsable": 0
+ }
+}

@@ -1,0 +1,6 @@
+12-13 00:33 try 1: pushed version 1
+12-13 01:34 try 1: run cancelAcknowledged 
+12-13 01:34 try 2: pushed version 2
+12-13 01:35 try 2: run complete 
+12-13 01:35 verify {'version': True, 'code cells identical': True, 'gpu on': True, 'internet off': True, 'datasets': True, 'kernels': True, 'competition': True}
+12-13 01:35 COMMIT OK (not submitted), version 2

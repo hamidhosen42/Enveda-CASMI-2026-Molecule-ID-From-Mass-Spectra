@@ -1,0 +1,79 @@
+[{"stream_name":"stderr","time":10.415471785,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.415529255,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.415538088,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.415547112,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.339111103,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.33918147,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.339189355,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.339280573,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.858092947,"data":"[fio      8s] python 3.13.18 rdkit 2026.03.3 torch 2.11.0+cpu cuda False\n"}
+,{"stream_name":"stdout","time":22.189345004,"data":"[fio      8s] fiora root /kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1\n"}
+,{"stream_name":"stdout","time":25.06810254,"data":"[fio     11s] wheels ['appdirs-1.4.4-py2.py3-none-any.whl', 'lark-1.2.2-py3-none-any.whl', 'pyteomics-4.7.5-py3-none-any.whl', 'spectrum_utils-0.4.2-py3-none-any.whl', 'torch_geometric-2.6.1-py3-none-any.whl', 'treelib-1.7.1-py3-none-any.whl'] rc 0 \n"}
+,{"stream_name":"stdout","time":48.491985379,"data":"[fio     34s] torch_geometric 2.6.1\n"}
+,{"stream_name":"stderr","time":56.706942077,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":56.7078841,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":56.707919083,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":56.707927858,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":56.707934433,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":56.707940073,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":56.707945722,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":56.707950907,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":56.70795616,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":56.707961373,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":56.707966743,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":56.707972379,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":56.707978015,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":56.707983512,"data":"ModuleNotFoundError                       Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":56.707989319,"data":"/tmp/ipykernel_17/2536747461.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":56.708015011,"data":"     43 RDLogger.DisableLog('rdApp.*')\n"}
+,{"stream_name":"stderr","time":56.708019643,"data":"     44 from fiora.GNN.FioraModel import FioraModel\n"}
+,{"stream_name":"stderr","time":56.708024973,"data":"---\u003e 45 from fiora.MS.SimulationFramework import SimulationFramework\n"}
+,{"stream_name":"stderr","time":56.708029984,"data":"     46 from fiora.GNN.AtomFeatureEncoder import AtomFeatureEncoder\n"}
+,{"stream_name":"stderr","time":56.70803503,"data":"     47 from fiora.GNN.BondFeatureEncoder import BondFeatureEncoder\n"}
+,{"stream_name":"stderr","time":56.708039701,"data":"\n"}
+,{"stream_name":"stderr","time":56.708043573,"data":"/kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1/source/fiora/MS/SimulationFramework.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":56.708048027,"data":"      7 from fiora.MOL.Metabolite import Metabolite\n"}
+,{"stream_name":"stderr","time":56.70805233,"data":"      8 from fiora.MS.spectral_scores import *\n"}
+,{"stream_name":"stderr","time":56.708056511,"data":"----\u003e 9 import fiora.visualization.spectrum_visualizer as sv\n"}
+,{"stream_name":"stderr","time":56.70806094,"data":"     10 from fiora.MOL.constants import DEFAULT_MODE_MAP\n"}
+,{"stream_name":"stderr","time":56.708066182,"data":"     11 \n"}
+,{"stream_name":"stderr","time":56.708070559,"data":"\n"}
+,{"stream_name":"stderr","time":56.70807508,"data":"/kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1/source/fiora/visualization/spectrum_visualizer.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":56.708080016,"data":"      1 import matplotlib.pyplot as plt\n"}
+,{"stream_name":"stderr","time":56.708085623,"data":"----\u003e 2 import spectrum_utils.plot as sup\n"}
+,{"stream_name":"stderr","time":56.708090253,"data":"      3 import spectrum_utils.spectrum as sus\n"}
+,{"stream_name":"stderr","time":56.708096699,"data":"      4 import seaborn as sns\n"}
+,{"stream_name":"stderr","time":56.708112898,"data":"      5 from pyteomics import pylab_aux as pa, usi\n"}
+,{"stream_name":"stderr","time":56.708117284,"data":"\n"}
+,{"stream_name":"stderr","time":56.708121302,"data":"/kaggle/working/fiora_site/spectrum_utils/plot.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":56.708126353,"data":"      7 import matplotlib.ticker as mticker\n"}
+,{"stream_name":"stderr","time":56.708131242,"data":"      8 \n"}
+,{"stream_name":"stderr","time":56.708136015,"data":"----\u003e 9 import spectrum_utils.fragment_annotation as fa\n"}
+,{"stream_name":"stderr","time":56.708141032,"data":"     10 from spectrum_utils.spectrum import MsmsSpectrum\n"}
+,{"stream_name":"stderr","time":56.708145628,"data":"     11 \n"}
+,{"stream_name":"stderr","time":56.708149833,"data":"\n"}
+,{"stream_name":"stderr","time":56.708154042,"data":"/kaggle/working/fiora_site/spectrum_utils/fragment_annotation.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":56.708158573,"data":"      8     import pyteomics.mass as pmass\n"}
+,{"stream_name":"stderr","time":56.708163025,"data":"      9 \n"}
+,{"stream_name":"stderr","time":56.708166984,"data":"---\u003e 10 from spectrum_utils import proforma\n"}
+,{"stream_name":"stderr","time":56.70817105,"data":"     11 \n"}
+,{"stream_name":"stderr","time":56.708177139,"data":"     12 \n"}
+,{"stream_name":"stderr","time":56.708181313,"data":"\n"}
+,{"stream_name":"stderr","time":56.708192328,"data":"/kaggle/working/fiora_site/spectrum_utils/proforma.py in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":56.708195647,"data":"     26 \n"}
+,{"stream_name":"stderr","time":56.708204319000004,"data":"     27 import appdirs\n"}
+,{"stream_name":"stderr","time":56.708207421,"data":"---\u003e 28 import fastobo\n"}
+,{"stream_name":"stderr","time":56.70821035,"data":"     29 import lark\n"}
+,{"stream_name":"stderr","time":56.708213314,"data":"     30 \n"}
+,{"stream_name":"stderr","time":56.708216118,"data":"\n"}
+,{"stream_name":"stderr","time":56.708219122,"data":"ModuleNotFoundError: No module named 'fastobo'\n"}
+,{"stream_name":"stderr","time":56.708222107,"data":"\n"}
+,{"stream_name":"stderr","time":59.709590723,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":59.709630474,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":59.906340894,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":59.906373977,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":60.946518549,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":61.043712751,"data":"[NbConvertApp] Writing 148853 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":64.585899891,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":65.322461834,"data":"[NbConvertApp] Writing 956251 bytes to __results__.html\n"}
+]

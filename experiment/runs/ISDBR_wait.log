@@ -1,0 +1,51 @@
+08:55 running
+08:56 running
+08:57 running
+08:58 running
+08:59 running
+09:00 running
+09:01 running
+09:02 running
+09:03 running
+09:04 running
+09:05 running
+09:07 running
+09:08 running
+09:09 running
+09:10 complete
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[isdbr      0s] library dir /kaggle/input/notebooks/hosen42/casmi26-isdbw/isdbw
+[isdbr      2s] library spectra 2260984
+[isdbr      6s] train columns ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']
+[isdbr     37s] cohort rows 51712 molecules 516
+[isdbr     66s] cohort 0 / 516 | median isomer spectra so far 199.0
+[isdbr    508s] cohort 50 / 516 | median isomer spectra so far 126.0
+[isdbr    620s] cohort 100 / 516 | median isomer spectra so far 192.0
+[isdbr    670s] cohort 150 / 516 | median isomer spectra so far 180.0
+[isdbr    707s] cohort 200 / 516 | median isomer spectra so far 175.0
+[isdbr    724s] cohort 250 / 516 | median isomer spectra so far 177.0
+[isdbr    740s] cohort 300 / 516 | median isomer spectra so far 177.0
+[isdbr    749s] cohort 350 / 516 | median isomer spectra so far 180.0
+[isdbr    760s] cohort 400 / 516 | median isomer spectra so far 188.0
+[isdbr    768s] cohort 450 / 516 | median isomer spectra so far 198.0
+[isdbr    778s] cohort 500 / 516 | median isomer spectra so far 196.0
+[isdbr    780s] molecules 509 | truth among library isomers 0.637 | truth = top library hit 0.216 | isomer spectra per query: median 198.5 max 1022
+[isdbr    780s] ISDBR DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 267211 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 651599 bytes to __results__.html
+

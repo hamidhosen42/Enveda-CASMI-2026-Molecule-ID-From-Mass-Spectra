@@ -1,0 +1,62 @@
+23:42 running
+23:43 running
+23:44 running
+23:45 complete
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[xlib     5s] train structures 275810 cohort 516
+[xlib     5s] APEX library structures (XR5 already searches them at its c17 stage): 164138
+[xlib     6s] novel.parquet rows kept for parsing 5311
+[xlib     6s] zenodo128 {'rows': 5311, 'kept': 5253, 'too_few_peaks': 58, 'kept_structures': 1326, 'licence': 'CC BY 4.0'}
+[xlib     7s] fraghub sources {'Metaboanalyst_POS.csv': np.int64(158348), 'Metaboanalyst_NEG.csv': np.int64(131726), 'ALL_GNPS.json': np.int64(91843), 'MoNA-export-Experimental_Spectra.msp': np.int64(2409), '20250828_mcediv_50k_sub_pos_ms2.json': np.int64(98), 'MassBank_RIKENformat.msp': np.int64(58), '20241003_enamdisc_pos_ms2.json': np.int64(47), '20241003_nihnp_neg_ms2.json': np.int64(47), '20241003_mcebio_pos_ms2.json': np.int64(44), '20241003_enammol_pos_ms2.json': np.int64(40), 'MassBank_NISTformat.msp': np.int64(39), '20241003_nihnp_pos_ms2.json': np.int64(34), '20241003_otavapep_neg_ms2.json': np.int64(23), '20241003_otavapep_pos_ms2.json': np.int64(19), '20241003_mcescaf_pos_ms2.json': np.int64(17), '20241003_mcescaf_neg_ms2.json': np.int64(17), '20241003_mcebio_neg_ms2.json': np.int64(12), '20241003_enammol_neg_ms2.json': np.int64(9), '20250828_mcediv_50k_sub_neg_ms2.json': np.int64(3)}
+[xlib     8s] fraghub {'rows': 384833, 'kept': 3768, 'train_structure_skipped': 90869, 'too_few_peaks': 399, 'nist_or_insilico_dropped': 289797, 'kept_structures': 1168, 'licence': 'CC BY 4.0'}
+[xlib    12s] public_spectra.parquet rows kept for parsing 9786
+[xlib    12s] openmsms {'rows': 9786, 'too_few_peaks': 1065, 'kept': 8721, 'kept_structures': 696, 'licence': 'per row'}
+[xlib   113s] gnps_cc0_trainschema.parquet rows kept for parsing 9768
+[xlib   113s] gnpscc0 {'rows': 9768, 'kept': 9206, 'too_few_peaks': 550, 'no_key_or_smiles': 12, 'kept_structures': 674, 'licence': 'CC0'}
+[xlib   128s] spectra.parquet rows kept for parsing 7443
+[xlib   129s] extclean {'rows': 7443, 'too_few_peaks': 1056, 'kept': 5991, 'no_polarity_or_mz': 322, 'no_key_or_smiles': 74, 'kept_structures': 318, 'licence': 'per row'}
+[xlib   129s] records 32939 structures 3199
+[xlib   130s] structures with a SMILES matching its key 3199 of 3199
+[xlib   130s] exact duplicates dropped 8876
+[xlib   130s] library rows 24063 | novel rows 10665 novel structures 2740 | cohort-structure rows 13398
+[xlib   157s] cohort rows with a supported adduct 51333 molecules 516 {'[M+H]+': np.int64(28558), '[M+Na]+': np.int64(10487), '[M-H]-': np.int64(8753), '[M+CH2O2-H]-': np.int64(1089), '[M+NH4]+': np.int64(896), '[M+K]+': np.int64(635), '[M-H2O+H]+': np.int64(492), '[M+Cl]-': np.int64(330), '[M-2H2O+H]+': np.int64(59), '[M]+': np.int64(25), '[M-H2O-H]-': np.int64(9)}
+[xlib   160s] cohort search done: molecules 516 pairs scored 23059
+[xlib   160s] FALSE fires on novel structures (cohort molecules with a novel-structure hit >= t): {0.6: 2, 0.7: 2, 0.75: 2, 0.8: 2, 0.85: 1, 0.9: 1} of 516 | timsTOF queries only: True
+[xlib   160s] kmin 4 | molecules with a FALSE novel hit {0.7: 2, 0.75: 2, 0.8: 2, 0.85: 1, 0.9: 1} | molecules whose TRUTH matches {0.7: 164, 0.75: 158, 0.8: 149, 0.85: 128, 0.9: 86} | truth in library 180 of 516
+[xlib   160s] kmin 6 | molecules with a FALSE novel hit {0.7: 2, 0.75: 2, 0.8: 2, 0.85: 1, 0.9: 1} | molecules whose TRUTH matches {0.7: 154, 0.75: 148, 0.8: 139, 0.85: 118, 0.9: 76} | truth in library 180 of 516
+[xlib   160s] kmin 8 | molecules with a FALSE novel hit {0.7: 1, 0.75: 1, 0.8: 1, 0.85: 1, 0.9: 1} | molecules whose TRUTH matches {0.7: 143, 0.75: 138, 0.8: 130, 0.85: 109, 0.9: 69} | truth in library 180 of 516
+[xlib   160s] kmin 10 | molecules with a FALSE novel hit {0.7: 1, 0.75: 1, 0.8: 1, 0.85: 1, 0.9: 1} | molecules whose TRUTH matches {0.7: 132, 0.75: 128, 0.8: 122, 0.85: 101, 0.9: 63} | truth in library 180 of 516
+[xlib   160s] timsTOF queries n 189 truth in library 180 | t 0.7 fires 165 top hit = truth 164
+[xlib   160s] timsTOF queries n 189 truth in library 180 | t 0.8 fires 150 top hit = truth 149
+[xlib   160s] timsTOF queries n 189 truth in library 180 | t 0.9 fires 86 top hit = truth 86
+[xlib   160s] other queries n 327 truth in library 0 | t 0.7 fires 0 top hit = truth 0
+[xlib   160s] other queries n 327 truth in library 0 | t 0.8 fires 0 top hit = truth 0
+[xlib   160s] other queries n 327 truth in library 0 | t 0.9 fires 0 top hit = truth 0
+[xlib   160s] XLIB DONE {"rows": 10665, "structures": 2740, "peaks": 327288, "rows_by_source": {"extclean": 1353, "zenodo128": 4923, "fraghub": 3690, "openmsms": 606, "gnpscc0": 93}, "rows_by_licence": {"CC BY": 108, "CC BY 4.0": 8613, "CC0-1.0": 406, "CC0": 93, "CC BY-SA": 1245, "CC0 (GNPS)": 200}, "rows_by_polarity": {"pos": 9103, "neg": 1562}, "missing_values": {"key": 0, "pmz_nan": 0, "mono_nan": 0}}
+it.npy 1.3 MB
+key_smiles.tsv 0.2 MB
+keys.npy 0.1 MB
+manifest.json 0.0 MB
+mono.npy 0.1 MB
+mz.npy 1.3 MB
+off.npy 0.1 MB
+pmz.npy 0.1 MB
+pol.npy 0.0 MB
+src.npy 0.0 MB
+xlib_cohort.json 0.1 MB
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 36210 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 451189 bytes to __results__.html
+

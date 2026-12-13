@@ -1,0 +1,57 @@
+23:46 running
+23:47 complete
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[xls     4s] python 3.13.18 rdkit 2026.03.3
+, "in_list": null, "tier": 2}
+case ['x1,x2,x6'] changed ['x1', 'x2', 'x6'] stats {'lists': 9, 'lib_guarded': 1, 'with_query': 8, 'pairs': 11, 'hits_t2': 4, 'hits_t1': 3, 't1_formula_rejected': 1} PASS 
+e 3 | reason None
+case ['x1,x2,x6', '--commit'] changed ['x1', 'x2', 'x6'] stats {'lists': 9, 'lib_guarded': 1, 'with_query': 8, 'pairs': 11, 'hits_t2': 4, 'hits_t1': 3, 't1_formula_rejected': 1} PASS 
+t_xl.py", line 60, in _boom
+    def _boom(*a, **k): raise ValueError('injected')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: injected
+
+case ['', '--boom'] changed [] stats {} PASS 
+"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp9dpac10l/missing/keys.npy'
+
+case ['', '--nolib'] changed [] stats {} PASS 
+ne 60, in _boom
+    def _boom(*a, **k): raise ValueError('injected')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: injected
+
+case ['', '--commit', '--boom'] changed [] stats {} PASS 
+rary_rows': 5, 'library_keys_hit': 4, 'with_library_candidate': 5, 'eligible': 2, 'below_cos': 2, 'not_isomer': 1, 'no_adduct': 1}} | fired [('i1', 'i-pos', 1.0, 0.0), ('i8', 'i-neg', 1.0, None)]
+PASS 
+e": 1, "lib": 0.0, "branch": "blind", "weak": true, "vt_new": []}
+cell.py rerun boom  changed ['m1'] | {'fired_i': 0, 'fired_i_weak': 0, 'i_stats': {'error': "ValueError('injected')"}} | fired []
+PASS 
+[xls    11s] unit cases passed 7 of 7
+[xls    33s] cohort timsTOF rows 954 molecules 189
+[xl] overlay written: 2 | {"rule": "xlib", "rerun": true, "session_h": 1.0, "t1": 0.85, "t2": 0.75, "kmin": 6, "cap": 20, "lib_tau": 0.9, "molecules": 516, "stats": {"lists": 516, "with_query": 189, "pairs": 309, "hits_t2": 2, "hits_t1": 1}, "eligible": 2, "changed": 2, "written": 2, "fallback_unchanged": false, "reason": null, "seconds": 1.5}
+[xl] {"mid": "LZFZMUMEGBBDTC", "cos": 0.905, "n_match": 16, "key": "VPHZAKHKNGOIBF", "adduct": "[M+H]+", "smiles": "CC(NC(CCc1ccccc1)C(=O)O)C(=O)C1CCCN1C(=O)O", "in_list": null, "tier": 1}
+[xl] {"mid": "UZKQTCBAMSWPJD", "cos": 0.8462, "n_match": 6, "key": "UZNXSBPBWFLVDK", "adduct": "[M+H]+", "smiles": "Nc1ncnc2c1ncn2C1CCC(O)C1", "in_list": null, "tier": 2}
+[xls    35s] XL on the cohort: 1.6 s | {"eligible": 2, "written": 2, "stats": {"lists": 516, "with_query": 189, "pairs": 309, "hits_t2": 2, "hits_t1": 1}, "reason": null}
+[xls    35s]   fired LZFZMUMEGBBDTC tier 1 cos 0.905 n 16 key VPHZAKHKNGOIBF in_list None | kernel best novel [['VPHZAKHKNGOIBF', 0.905, 16, 'zenodo128:MassSpecGym', False, '[M+H]+']] | truth LZFZMUMEGBBDTC
+[xls    35s]   fired UZKQTCBAMSWPJD tier 2 cos 0.8462 n 6 key UZNXSBPBWFLVDK in_list None | kernel best novel [['UZNXSBPBWFLVDK', 0.8462, 6, 'zenodo128:GNPS', False, '[M+H]+']] | truth UZKQTCBAMSWPJD
+[xls    35s] kernel search: molecules with a novel hit >= 0.75 and >= 6 peaks ['LZFZMUMEGBBDTC', 'UZKQTCBAMSWPJD'] | cell fired ['LZFZMUMEGBBDTC', 'UZKQTCBAMSWPJD']
+[xls    35s] rows changed 2 written 2 | every cohort fire is a FALSE fire (cohort truths are not in the library)
+[xls    35s] XL SMOKE DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 340526 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 1745774 bytes to __results__.html
+

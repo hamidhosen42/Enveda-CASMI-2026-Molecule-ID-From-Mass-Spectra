@@ -1,0 +1,57 @@
+[{"stream_name":"stderr","time":10.137196112,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.137258982,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.137264222,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.137267382,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.868057619,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.868095219,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.868099739,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.868103249,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.372000652,"data":"63.7 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/it.npy\n"}
+,{"stream_name":"stdout","time":14.372035741,"data":"63.7 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/mz.npy\n"}
+,{"stream_name":"stdout","time":14.372041021,"data":"5.2 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/off.npy\n"}
+,{"stream_name":"stdout","time":14.372045072,"data":"5.2 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/pmz.npy\n"}
+,{"stream_name":"stdout","time":14.372048712,"data":"1.3 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/src.npy\n"}
+,{"stream_name":"stdout","time":14.372052152,"data":"9.1 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/keys.npy\n"}
+,{"stream_name":"stdout","time":14.372055762,"data":"5.2 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/mono.npy\n"}
+,{"stream_name":"stdout","time":14.372059342,"data":"29.0 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/key_smiles.tsv\n"}
+,{"stream_name":"stdout","time":14.372062882,"data":"101.7 MB /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_in.npy\n"}
+,{"stream_name":"stdout","time":14.372066722,"data":"101.7 MB /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_mz.npy\n"}
+,{"stream_name":"stdout","time":14.372070402,"data":"7.6 MB /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_meta.parquet\n"}
+,{"stream_name":"stdout","time":14.372074092,"data":"43.9 MB /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet\n"}
+,{"stream_name":"stdout","time":14.372077842,"data":"3.0 MB /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/structures_with_fingerprints.parquet\n"}
+,{"stream_name":"stdout","time":14.636888301,"data":"/kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_meta.parquet 198581 ['inchikey14', 'normalized_smiles', 'adduct', 'ionization_mode', 'instrument_type', 'precursor_mz', 'source_library', 'source_id', 'licence']\n"}
+,{"stream_name":"stdout","time":15.0673722,"data":"  key column inchikey14 structures 147414\n"}
+,{"stream_name":"stdout","time":15.0674073,"data":"/kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet 139744 ['spectrum_id', 'source', 'source_institution', 'name', 'smiles', 'inchikey', 'formula', 'exact_mass', 'precursor_mz', 'adduct', 'ion_mode', 'ms_type', 'instrument_type', 'collision_energy', 'resolution', 'retention_time_min', 'num_peaks', 'mzs', 'intensities', 'license', 'authors', 'publication', 'copyright', 'is_casmi_subset']\n"}
+,{"stream_name":"stdout","time":15.06741323,"data":"  key column inchikey structures 18316\n"}
+,{"stream_name":"stdout","time":15.06743405,"data":"APEX structures 164138\n"}
+,{"stream_name":"stdout","time":16.291899597,"data":"XLIB rows 651777 structures 285883 | rows new vs APEX 276088 structures new vs APEX 144081\n"}
+,{"stream_name":"stdout","time":16.977997078,"data":"   ('extclean', 'in_apex', 'neg') 273\n"}
+,{"stream_name":"stdout","time":16.978022938,"data":"   ('extclean', 'in_apex', 'pos') 281419\n"}
+,{"stream_name":"stdout","time":16.978027218,"data":"   ('extclean', 'new', 'neg') 445\n"}
+,{"stream_name":"stdout","time":16.978030628,"data":"   ('extclean', 'new', 'pos') 908\n"}
+,{"stream_name":"stdout","time":16.978033718,"data":"   ('fraghub', 'in_apex', 'neg') 283\n"}
+,{"stream_name":"stdout","time":16.978037038,"data":"   ('fraghub', 'in_apex', 'pos') 88499\n"}
+,{"stream_name":"stdout","time":16.978040408,"data":"   ('fraghub', 'new', 'neg') 124200\n"}
+,{"stream_name":"stdout","time":16.978043418,"data":"   ('fraghub', 'new', 'pos') 144913\n"}
+,{"stream_name":"stdout","time":16.978046418,"data":"   ('gnpscc0', 'in_apex', 'neg') 17\n"}
+,{"stream_name":"stdout","time":16.978049358,"data":"   ('gnpscc0', 'in_apex', 'pos') 233\n"}
+,{"stream_name":"stdout","time":16.978052288,"data":"   ('gnpscc0', 'new', 'neg') 16\n"}
+,{"stream_name":"stdout","time":16.978055348,"data":"   ('gnpscc0', 'new', 'pos') 77\n"}
+,{"stream_name":"stdout","time":16.978058268,"data":"   ('openmsms', 'in_apex', 'neg') 645\n"}
+,{"stream_name":"stdout","time":16.978068968,"data":"   ('openmsms', 'in_apex', 'pos') 2579\n"}
+,{"stream_name":"stdout","time":16.978071988,"data":"   ('openmsms', 'new', 'neg') 206\n"}
+,{"stream_name":"stdout","time":16.978074998,"data":"   ('openmsms', 'new', 'pos') 400\n"}
+,{"stream_name":"stdout","time":16.978077898,"data":"   ('zenodo128', 'in_apex', 'neg') 5\n"}
+,{"stream_name":"stdout","time":16.978081057,"data":"   ('zenodo128', 'in_apex', 'pos') 1736\n"}
+,{"stream_name":"stdout","time":16.978084457,"data":"   ('zenodo128', 'new', 'neg') 619\n"}
+,{"stream_name":"stdout","time":16.978087517,"data":"   ('zenodo128', 'new', 'pos') 4304\n"}
+,{"stream_name":"stdout","time":16.978090597,"data":"new structures by source {'extclean': 118, 'zenodo128': 1314, 'fraghub': 142494, 'openmsms': 146, 'gnpscc0': 62}\n"}
+,{"stream_name":"stderr","time":20.040877055,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20.040913384,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.229013037,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.229047537,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20.992391285,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":21.055411665,"data":"[NbConvertApp] Writing 6723 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23.623483593,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":24.118968102,"data":"[NbConvertApp] Writing 291186 bytes to __results__.html\n"}
+]

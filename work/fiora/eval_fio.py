@@ -27,30 +27,46 @@ for m in mols:
     fio = [F[m].get(k2s.get(k)) for k in order]
     neu = [[P(AB[m][s]).get(k2s.get(k)) for s in ('v10', 'v9', 'cp', 'v11')] for k in order]
     tr = next((i for i, k in enumerate(order) if k in (m, t)), None)
-    data[m] = dict(order=order, fio=fio, neu=neu, tr=tr, dev=R[m]['dev'], grp=R[m]['group'])
+    libs = AB[m]['libs'].split('|')
+    # FIORA OS v1.0.0 was trained on MSnLib v7 = the Pluskal-lab library (train.parquet ingest_lib 'pluskal_ms2'); GNPS also
+    # hosts MSnLib. 'unseen' = no pluskal_ms2 spectra; 'strict' = no pluskal_ms2 and no gnps spectra for this structure.
+    data[m] = dict(order=order, fio=fio, neu=neu, tr=tr, dev=R[m]['dev'], grp=R[m]['group'],
+                   seen='pluskal_ms2' in libs, strict=('pluskal_ms2' not in libs and 'gnps' not in libs))
 out('molecules with FIORA scores', len(mols), '| scored candidates', sum(sum(v is not None for v in d['fio']) for d in data.values()))
 
 def rr(pos):
     return 0.0 if pos is None or pos >= 25 else 1.0 / (pos + 1)
 
-# FIORA-only quality inside the scored top-K
-k_tr = [d for d in data.values() if d['tr'] is not None and d['tr'] < len(d['fio']) and d['fio'][d['tr']] is not None]
-fr = [1 + sum((v or -1) > d['fio'][d['tr']] for v in d['fio']) for d in k_tr]
-out('truth inside scored top-K:', len(k_tr), '| FIORA-only top1', round(np.mean([x == 1 for x in fr]), 3), 'MRR', round(np.mean([1 / x for x in fr]), 3),
-    '| XIW3 order top1 on same', round(np.mean([d['tr'] == 0 for d in k_tr]), 3), 'MRR', round(np.mean([1 / (d['tr'] + 1) for d in k_tr]), 3))
+# FIORA-only quality inside the scored top-K, per leak subset
+SUB = {'all': lambda d: True, 'seen': lambda d: d['seen'], 'unseen': lambda d: not d['seen'], 'strict': lambda d: d['strict'],
+       'dev': lambda d: d['dev'] == 1, 'conf': lambda d: d['dev'] != 1}
+for name in ('all', 'seen', 'unseen', 'strict'):
+    k_tr = [d for d in data.values() if SUB[name](d) and d['tr'] is not None and d['tr'] < len(d['fio']) and d['fio'][d['tr']] is not None]
+    if not k_tr: continue
+    fr = [1 + sum((v if v is not None else -1) > d['fio'][d['tr']] for v in d['fio']) for d in k_tr]
+    out(f'{name:7s} n={sum(SUB[name](d) for d in data.values())} truth inside scored top-K: {len(k_tr)} | FIORA-only top1', round(np.mean([x == 1 for x in fr]), 3),
+        'MRR', round(np.mean([1 / x for x in fr]), 3), '| XIW3 order top1 on same', round(np.mean([d['tr'] == 0 for d in k_tr]), 3),
+        'MRR', round(np.mean([1 / (d['tr'] + 1) for d in k_tr]), 3))
+
+RNG = np.random.default_rng(0)
+def ci(deltas):
+    a = np.asarray(deltas, float)
+    if len(a) < 5: return (float('nan'), float('nan'))
+    b = a[RNG.integers(0, len(a), (2000, len(a)))].mean(1)
+    return (np.percentile(b, 2.5), np.percentile(b, 97.5))
 
 def evaluate(newpos_fn, label):
     res = {}
-    for split in ('dev', 'conf', 'all'):
-        ds = [d for d in data.values() if split == 'all' or (d['dev'] == 1) == (split == 'dev')]
-        dm, up, dn, fires = 0.0, 0, 0, 0
+    for split in ('unseen', 'strict', 'seen', 'all'):
+        ds = [d for d in data.values() if SUB[split](d)]
+        deltas, fires = [], 0
         for d in ds:
             npos, fired = newpos_fn(d)
             fires += fired
-            delta = rr(npos) - rr(d['tr'])
-            dm += delta; up += delta > 1e-12; dn += delta < -1e-12
-        res[split] = (len(ds), fires, up, dn, dm / max(1, len(ds)))
-    out(f'{label:42s}', ' | '.join(f'{s}: n{v[0]} fire{v[1]} +{v[2]}/-{v[3]} d{v[4]:+.4f}' for s, v in res.items()))
+            deltas.append(rr(npos) - rr(d['tr']))
+        lo, hi = ci(deltas)
+        res[split] = (len(ds), fires, sum(x > 1e-12 for x in deltas), sum(x < -1e-12 for x in deltas), float(np.mean(deltas)) if deltas else 0.0, lo, hi)
+    out(f'{label:20s}', ' | '.join(f'{s_}: n{v[0]} f{v[1]} +{v[2]}/-{v[3]} d{v[4]:+.4f} [{v[5]:+.3f},{v[6]:+.3f}]' for s_, v in res.items()))
     return res
 
 def swap_rule(J, margin, npos):

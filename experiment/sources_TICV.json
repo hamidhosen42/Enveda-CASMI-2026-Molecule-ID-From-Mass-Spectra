@@ -1,0 +1,1 @@
+{"datasetDataSources": ["hjyact/casmi26-timstof-iceberg"], "competitionDataSources": ["enveda-CASMI26-molecule-id-mass-spectra"], "kernelDataSources": ["hosen42/casmi26-abcv2"], "machineShape": "NvidiaTeslaT4"}

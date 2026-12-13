@@ -1,0 +1,42 @@
+[{"stream_name":"stderr","time":9.587180895,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.587245302,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.587250857,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.587253688,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.417498153,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.417544181,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.417550774,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.41755499,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.707677996,"data":"Metaboanalyst                      rows  290074 structures  148473 new  148384 | rows/structure/pol {1: np.int64(121421), 2: np.int64(63705), 3: np.int64(13276), 9: np.int64(21)} | median peaks 5 | mean m/z decimals 5.88 | distinct-intensity share 0.68\n"}
+,{"stream_name":"stdout","time":18.96113081,"data":"ALL_GNPS.json                      rows   91843 structures   36620 new     820 | rows/structure/pol {1: np.int64(20096), 2: np.int64(8496), 3: np.int64(3419), 4: np.int64(1785)} | median peaks 36 | mean m/z decimals 5.87 | distinct-intensity share 0.65\n"}
+,{"stream_name":"stdout","time":18.96116684,"data":"MoNA-export-Experimental_Spectra.m rows    2409 structures     429 new     340 | rows/structure/pol {1: np.int64(242), 2: np.int64(101), 6: np.int64(35), 3: np.int64(27)} | median peaks 7 | mean m/z decimals 5.89 | distinct-intensity share 0.92\n"}
+,{"stream_name":"stdout","time":18.961171378,"data":"mcediv_50k_sub_pos_ms2.json        rows      98 structures      17 new      17 | rows/structure/pol {5: np.int64(7), 8: np.int64(4), 4: np.int64(3), 6: np.int64(2)} | median peaks 26 | mean m/z decimals 5.89 | distinct-intensity share 0.90\n"}
+,{"stream_name":"stdout","time":18.961174555,"data":"MassBank_RIKENformat.msp           rows      58 structures      15 new       1 | rows/structure/pol {1: np.int64(7), 2: np.int64(3), 10: np.int64(2), 4: np.int64(1)} | median peaks 26 | mean m/z decimals 5.48 | distinct-intensity share 0.85\n"}
+,{"stream_name":"stdout","time":18.961177563,"data":"enamdisc_pos_ms2.json              rows      47 structures       7 new       2 | rows/structure/pol {8: np.int64(3), 5: np.int64(2), 6: np.int64(1), 7: np.int64(1)} | median peaks 45 | mean m/z decimals 5.93 | distinct-intensity share 0.82\n"}
+,{"stream_name":"stdout","time":18.961180413,"data":"nihnp_neg_ms2.json                 rows      47 structures       8 new       1 | rows/structure/pol {5: np.int64(3), 4: np.int64(2), 11: np.int64(1), 3: np.int64(1)} | median peaks 18 | mean m/z decimals 5.87 | distinct-intensity share 0.96\n"}
+,{"stream_name":"stdout","time":18.961183427,"data":"mcebio_pos_ms2.json                rows      44 structures       5 new       2 | rows/structure/pol {5: np.int64(1), 6: np.int64(1), 11: np.int64(1), 4: np.int64(1)} | median peaks 51 | mean m/z decimals 5.92 | distinct-intensity share 0.92\n"}
+,{"stream_name":"stdout","time":18.961186546,"data":"enammol_pos_ms2.json               rows      40 structures       6 new       1 | rows/structure/pol {8: np.int64(2), 6: np.int64(2), 5: np.int64(1), 7: np.int64(1)} | median peaks 48 | mean m/z decimals 5.89 | distinct-intensity share 0.77\n"}
+,{"stream_name":"stdout","time":18.961190261,"data":"MassBank_NISTformat.msp            rows      39 structures      17 new       1 | rows/structure/pol {1: np.int64(12), 3: np.int64(2), 6: np.int64(1), 8: np.int64(1)} | median peaks 32 | mean m/z decimals 5.37 | distinct-intensity share 0.72\n"}
+,{"stream_name":"stdout","time":18.961209233,"data":"nihnp_pos_ms2.json                 rows      34 structures       5 new       0 | rows/structure/pol {6: np.int64(2), 10: np.int64(1), 5: np.int64(1), 7: np.int64(1)} | median peaks 23 | mean m/z decimals 5.93 | distinct-intensity share 0.95\n"}
+,{"stream_name":"stdout","time":18.961212336,"data":"otavapep_neg_ms2.json              rows      23 structures       4 new       0 | rows/structure/pol {5: np.int64(3), 8: np.int64(1)} | median peaks 17 | mean m/z decimals 5.90 | distinct-intensity share 0.93\n"}
+,{"stream_name":"stdout","time":18.961215067,"data":"otavapep_pos_ms2.json              rows      19 structures       3 new       0 | rows/structure/pol {7: np.int64(2), 5: np.int64(1)} | median peaks 42 | mean m/z decimals 5.89 | distinct-intensity share 0.82\n"}
+,{"stream_name":"stdout","time":18.961217724,"data":"mcescaf_neg_ms2.json               rows      17 structures       1 new       0 | rows/structure/pol {17: np.int64(1)} | median peaks 6 | mean m/z decimals 5.85 | distinct-intensity share 1.00\n"}
+,{"stream_name":"stdout","time":19.397383618,"data":"\n"}
+,{"stream_name":"stdout","time":19.397431152,"data":"MetaboAnalyst sample (first 3 structures with 3 rows in one polarity):\n"}
+,{"stream_name":"stdout","time":20.148546059,"data":"  AAAAJZXUELYQDP negative 666.5103 10 [113.0972, 174.14999, 445.3714, 462.37411, 488.38931, 504.38419, 572.4837, 588.47858] [0.3, 0.05, 0.2, 0.1, 0.4, 0.3, 0.2, 0.3]\n"}
+,{"stream_name":"stdout","time":20.148591421,"data":"  AAAAJZXUELYQDP negative 680.5259 10 [113.0972, 174.14999, 445.3714, 462.37411, 488.38931, 504.38419, 572.4837, 588.47858] [0.3, 0.05, 0.2, 0.1, 0.4, 0.3, 0.2, 0.3]\n"}
+,{"stream_name":"stdout","time":20.148596194,"data":"  AAAAJZXUELYQDP negative 620.5048 9 [113.0972, 174.14999, 445.3714, 462.37411, 488.38931, 504.38419, 572.4837, 588.47858] [0.3, 0.05, 0.2, 0.1, 0.4, 0.3, 0.2, 0.3]\n"}
+,{"stream_name":"stdout","time":20.148600238,"data":"  AAADTJFHWPTGQO negative 612.4845 6 [183.1754, 229.18089, 263.23691, 284.22198, 566.479, 612.4845] [0.2, 0.4, 0.2, 0.1, 1.0, 0.01]\n"}
+,{"stream_name":"stdout","time":20.148604564,"data":"  AAADTJFHWPTGQO negative 626.5001 6 [183.1754, 229.18089, 263.23691, 284.22198, 566.479, 626.50012] [0.2, 0.4, 0.2, 0.1, 1.0, 0.01]\n"}
+,{"stream_name":"stdout","time":20.148608599,"data":"  AAADTJFHWPTGQO negative 566.479 5 [183.1754, 229.18089, 263.23691, 284.22198, 566.479] [0.2, 0.4, 0.2, 0.1, 1.0]\n"}
+,{"stream_name":"stdout","time":20.148612331,"data":"  AABNHJVQDZDBMS negative 670.4536 7 [125.121, 168.1389, 179.0556, 275.23801, 462.39529, 624.44812, 670.45361] [0.2, 0.2, 0.2, 0.2, 0.501, 1.0, 0.01]\n"}
+,{"stream_name":"stdout","time":20.148616538,"data":"  AABNHJVQDZDBMS negative 684.4692 7 [125.121, 168.1389, 179.0556, 275.23801, 462.39529, 624.44812, 684.46918] [0.2, 0.2, 0.2, 0.2, 0.501, 1.0, 0.01]\n"}
+,{"stream_name":"stdout","time":20.148620685,"data":"  AABNHJVQDZDBMS negative 624.4481 6 [125.121, 168.1389, 179.0556, 275.23801, 462.39529, 624.44812] [0.2, 0.2, 0.2, 0.2, 0.501, 1.0]\n"}
+,{"stream_name":"stderr","time":23.935323296,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":23.935364631,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":24.1236181,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":24.123647835,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":25.117527928,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":25.209010454,"data":"[NbConvertApp] Writing 9098 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":28.580689446,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29.237144508,"data":"[NbConvertApp] Writing 297765 bytes to __results__.html\n"}
+]

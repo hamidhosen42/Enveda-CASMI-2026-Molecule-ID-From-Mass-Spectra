@@ -1,0 +1,59 @@
+23:29 running
+23:30 complete
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+63.7 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/it.npy
+63.7 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/mz.npy
+5.2 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/off.npy
+5.2 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/pmz.npy
+1.3 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/src.npy
+9.1 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/keys.npy
+5.2 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/mono.npy
+29.0 MB /kaggle/input/notebooks/hosen42/casmi26-xlib/xlib/key_smiles.tsv
+101.7 MB /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_in.npy
+101.7 MB /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_mz.npy
+7.6 MB /kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_meta.parquet
+43.9 MB /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet
+3.0 MB /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/structures_with_fingerprints.parquet
+/kaggle/input/datasets/taeyangg4/casmi26-extlib-gnps-full/ext_meta.parquet 198581 ['inchikey14', 'normalized_smiles', 'adduct', 'ionization_mode', 'instrument_type', 'precursor_mz', 'source_library', 'source_id', 'licence']
+  key column inchikey14 structures 147414
+/kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet 139744 ['spectrum_id', 'source', 'source_institution', 'name', 'smiles', 'inchikey', 'formula', 'exact_mass', 'precursor_mz', 'adduct', 'ion_mode', 'ms_type', 'instrument_type', 'collision_energy', 'resolution', 'retention_time_min', 'num_peaks', 'mzs', 'intensities', 'license', 'authors', 'publication', 'copyright', 'is_casmi_subset']
+  key column inchikey structures 18316
+APEX structures 164138
+XLIB rows 651777 structures 285883 | rows new vs APEX 276088 structures new vs APEX 144081
+   ('extclean', 'in_apex', 'neg') 273
+   ('extclean', 'in_apex', 'pos') 281419
+   ('extclean', 'new', 'neg') 445
+   ('extclean', 'new', 'pos') 908
+   ('fraghub', 'in_apex', 'neg') 283
+   ('fraghub', 'in_apex', 'pos') 88499
+   ('fraghub', 'new', 'neg') 124200
+   ('fraghub', 'new', 'pos') 144913
+   ('gnpscc0', 'in_apex', 'neg') 17
+   ('gnpscc0', 'in_apex', 'pos') 233
+   ('gnpscc0', 'new', 'neg') 16
+   ('gnpscc0', 'new', 'pos') 77
+   ('openmsms', 'in_apex', 'neg') 645
+   ('openmsms', 'in_apex', 'pos') 2579
+   ('openmsms', 'new', 'neg') 206
+   ('openmsms', 'new', 'pos') 400
+   ('zenodo128', 'in_apex', 'neg') 5
+   ('zenodo128', 'in_apex', 'pos') 1736
+   ('zenodo128', 'new', 'neg') 619
+   ('zenodo128', 'new', 'pos') 4304
+new structures by source {'extclean': 118, 'zenodo128': 1314, 'fraghub': 142494, 'openmsms': 146, 'gnpscc0': 62}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 6723 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 291186 bytes to __results__.html
+

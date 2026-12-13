@@ -1,0 +1,32 @@
+[{"stream_name":"stderr","time":8.16424429,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.164294138,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.164300762,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.164305111000001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.797846178,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.797895206,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.797901887,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.797906697,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":23.250355996,"data":"[ticv     12s] wheels 8 6\n"}
+,{"stream_name":"stdout","time":25.309169087,"data":"[ticv     14s] train columns ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']\n"}
+,{"stream_name":"stdout","time":56.390058932,"data":"[ticv     45s] cohort query rows 191 molecules 16 {'[M+H]+': np.int64(41), '[M+Na]+': np.int64(28), '[M-H]-': np.int64(28), '[M-H2O+H]+': np.int64(22), '[M+K]+': np.int64(18), '[M+CH2O2-H]-': np.int64(18), '[M+NH4]+': np.int64(17), '[M+Cl]-': np.int64(12), '[M]+': np.int64(7)} timsTOF rows 23\n"}
+,{"stream_name":"stdout","time":210.584594005,"data":"ice_rerank: test spectra 191, queries 50, molecules 16, candidates 157/157\n"}
+,{"stream_name":"stdout","time":210.584625725,"data":"ice_rerank: ICE predicted 157/157 candidates (tims_ft3+tims_ft2) in 143s\n"}
+,{"stream_name":"stdout","time":210.584631189,"data":"ice_rerank: sub_safe_w0.25.csv lists re-ordered 13/16, leaders changed 0\n"}
+,{"stream_name":"stdout","time":210.584635622,"data":"ice_rerank: sub_free_w0.25.csv lists re-ordered 13/16, leaders changed 0\n"}
+,{"stream_name":"stdout","time":210.584640005,"data":"ice_rerank: sub_safe_w0.5.csv lists re-ordered 16/16, leaders changed 0\n"}
+,{"stream_name":"stdout","time":210.584644296,"data":"ice_rerank: sub_free_w0.5.csv lists re-ordered 16/16, leaders changed 1\n"}
+,{"stream_name":"stdout","time":210.584648787,"data":"ice_rerank: sub_safe_w1.csv lists re-ordered 16/16, leaders changed 0\n"}
+,{"stream_name":"stdout","time":210.584653537,"data":"ice_rerank: sub_free_w1.csv lists re-ordered 16/16, leaders changed 5\n"}
+,{"stream_name":"stdout","time":210.58465796,"data":"ice_rerank:ok 143s\n"}
+,{"stream_name":"stdout","time":210.584662527,"data":"/kaggle/input/datasets/hjyact/casmi26-timstof-iceberg/ice_tree/sota/ms-pred/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stdout","time":210.585973876,"data":"\n"}
+,{"stream_name":"stdout","time":210.587097621,"data":"[ticv    200s] TICV DONE ['cohort_sub.csv', 'ice_scores.parquet', 'sub_free_w0.25.csv', 'sub_free_w0.5.csv', 'sub_free_w1.csv', 'sub_safe_w0.25.csv', 'sub_safe_w0.5.csv', 'sub_safe_w1.csv']\n"}
+,{"stream_name":"stderr","time":213.592999903,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":213.593048788,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":213.74336609,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":213.743392425,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":214.594894591,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":214.679881086,"data":"[NbConvertApp] Writing 139575 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":217.51318612,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":218.107646543,"data":"[NbConvertApp] Writing 934328 bytes to __results__.html\n"}
+]

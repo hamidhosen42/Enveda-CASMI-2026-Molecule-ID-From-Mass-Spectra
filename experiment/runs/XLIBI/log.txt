@@ -1,0 +1,458 @@
+[{"stream_name":"stderr","time":9.125396821,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.125502136,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.125509628,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.125513993,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.916691577,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.916729848,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.916736543,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.916740933,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.225560532,"data":"10.3 MB /kaggle/input/datasets/arsen123/casmi26-fraghub-novel-refs/meta.parquet\n"}
+,{"stream_name":"stdout","time":13.225616919,"data":"37.7 MB /kaggle/input/datasets/arsen123/casmi26-fraghub-novel-refs/peaks.npz\n"}
+,{"stream_name":"stdout","time":13.225625653,"data":"0.0 MB /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/75_gnps_convert.py\n"}
+,{"stream_name":"stdout","time":13.22563423,"data":"0.0 MB /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/convert_report.json\n"}
+,{"stream_name":"stdout","time":13.22563741,"data":"425.0 MB /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/gnps_cc0_trainschema.parquet\n"}
+,{"stream_name":"stdout","time":13.225640427,"data":"0.0 MB /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/manifest.json\n"}
+,{"stream_name":"stdout","time":13.225643253,"data":"88.4 MB /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/spectra.parquet\n"}
+,{"stream_name":"stdout","time":13.225646042,"data":"217.2 MB /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_spectra.parquet\n"}
+,{"stream_name":"stdout","time":13.225648836,"data":"0.0 MB /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_summary.json\n"}
+,{"stream_name":"stdout","time":13.225651697,"data":"0.0 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/README.md\n"}
+,{"stream_name":"stdout","time":13.225654521,"data":"0.0 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/extract_zenodo_top128_novel.py\n"}
+,{"stream_name":"stdout","time":13.225657362,"data":"0.0 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.audit.json\n"}
+,{"stream_name":"stdout","time":13.225660156,"data":"5.5 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.parquet\n"}
+,{"stream_name":"stdout","time":13.225663042,"data":"0.0 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/profile_zenodo_top128.py\n"}
+,{"stream_name":"stdout","time":13.58867057,"data":"\n"}
+,{"stream_name":"stdout","time":13.588704569,"data":"== /kaggle/input/datasets/arsen123/casmi26-fraghub-novel-refs/meta.parquet | rows 384833\n"}
+,{"stream_name":"stdout","time":13.588709913,"data":"inchikey14: string\n"}
+,{"stream_name":"stdout","time":13.588713951999999,"data":"smiles: string\n"}
+,{"stream_name":"stdout","time":13.588717611,"data":"precursor_mz: float\n"}
+,{"stream_name":"stdout","time":13.588721563,"data":"ionmode: string\n"}
+,{"stream_name":"stdout","time":13.588725952,"data":"npeaks: int32\n"}
+,{"stream_name":"stdout","time":13.588730143,"data":"source: string\n"}
+,{"stream_name":"stdout","time":13.588750939,"data":"-- schema metadata --\n"}
+,{"stream_name":"stdout","time":13.588756096000001,"data":"pandas: '{\"index_columns\": [{\"kind\": \"range\", \"name\": null, \"start\": 0, \"' + 956\n"}
+,{"stream_name":"stdout","time":13.813724211,"data":"   inchikey14 | 'AVVUVGNOUBNZKQ'\n"}
+,{"stream_name":"stdout","time":13.813762465,"data":"   smiles | 'CC[C@@]1(O[C@@H]2C[C@@H](OC)[C@H](O)[C@@H](C)O2)[C@H](O[C@@H]2C[C@H](O)[C@@H](N(C)C)[C@H](C)O2)C2=C(C(=O)[C@@H]1[C@H]1C(O)=C3C(=Cc4c(O)c5c(c(O)c43)C(\n"}
+,{"stream_name":"stdout","time":13.813769198,"data":"   precursor_mz | np.float32(670.274)\n"}
+,{"stream_name":"stdout","time":13.813773809,"data":"   ionmode | 'positive'\n"}
+,{"stream_name":"stdout","time":13.813812281,"data":"   npeaks | np.int32(150)\n"}
+,{"stream_name":"stdout","time":13.813859795,"data":"   source | 'ALL_GNPS.json'\n"}
+,{"stream_name":"stdout","time":13.813864855,"data":"   values ionmode {'positive': np.int64(2000)}\n"}
+,{"stream_name":"stdout","time":13.81386966,"data":"   values source {'ALL_GNPS.json': np.int64(2000)}\n"}
+,{"stream_name":"stdout","time":13.813873975,"data":"\n"}
+,{"stream_name":"stdout","time":13.813890458,"data":"== /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/gnps_cc0_trainschema.parquet | rows 506939\n"}
+,{"stream_name":"stdout","time":13.813904344000001,"data":"inchikey14: string\n"}
+,{"stream_name":"stdout","time":13.813909086,"data":"normalized_smiles: string\n"}
+,{"stream_name":"stdout","time":13.813949473,"data":"molecular_formula: string\n"}
+,{"stream_name":"stdout","time":13.813955344,"data":"adduct: large_string\n"}
+,{"stream_name":"stdout","time":13.81395978,"data":"ionization_mode: large_string\n"}
+,{"stream_name":"stdout","time":13.813964277,"data":"instrument_type: large_string\n"}
+,{"stream_name":"stdout","time":13.813981491,"data":"precursor_mz: double\n"}
+,{"stream_name":"stdout","time":13.813986667,"data":"collision_energy_ev: double\n"}
+,{"stream_name":"stdout","time":13.813991383,"data":"ms2_mzs: list\u003celement: double\u003e\n"}
+,{"stream_name":"stdout","time":13.81399664,"data":"  child 0, element: double\n"}
+,{"stream_name":"stdout","time":13.814001402,"data":"ms2_normalized_intensities: list\u003celement: double\u003e\n"}
+,{"stream_name":"stdout","time":13.814005675,"data":"  child 0, element: double\n"}
+,{"stream_name":"stdout","time":13.814010267,"data":"library: large_string\n"}
+,{"stream_name":"stdout","time":13.814014598,"data":"spectrum_id: large_string\n"}
+,{"stream_name":"stdout","time":13.81401906,"data":"-- schema metadata --\n"}
+,{"stream_name":"stdout","time":13.814032152,"data":"pandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1611\n"}
+,{"stream_name":"stdout","time":16.053639192,"data":"   inchikey14 | 'IYDKWWDUBYWQGF'\n"}
+,{"stream_name":"stdout","time":16.053683003,"data":"   normalized_smiles | 'C=C1C(=O)NC(C)C(=O)NC(CC(C)C)C(=O)NC(C(=O)O)C(C)C(=O)NC(CCCNC(=N)N)C(=O)NC(C=CC(C)=CC(C)C(O)Cc2ccccc2)C(C)C(=O)NC(C(=O)O)CCC(=O)N1C'\n"}
+,{"stream_name":"stdout","time":16.053710332,"data":"   molecular_formula | 'C48H72N10O12'\n"}
+,{"stream_name":"stdout","time":16.053716045,"data":"   adduct | '[M+H]+'\n"}
+,{"stream_name":"stdout","time":16.053720625,"data":"   ionization_mode | 'positive'\n"}
+,{"stream_name":"stdout","time":16.05372475,"data":"   instrument_type | 'qTof'\n"}
+,{"stream_name":"stdout","time":16.053729236,"data":"   precursor_mz | np.float64(981.54)\n"}
+,{"stream_name":"stdout","time":16.05373383,"data":"   collision_energy_ev | np.float64(nan)\n"}
+,{"stream_name":"stdout","time":16.053766912,"data":"   ms2_mzs | ('ndarray', 218, '[np.float64(289.286377), np.float64(295.545288), np.float64(298.489624), np.float64(317.324951)]')\n"}
+,{"stream_name":"stdout","time":16.053770544,"data":"   ms2_normalized_intensities | ('ndarray', 218, '[np.float64(0.010552985325490535), np.float64(0.029439271284186348), np.float64(0.005133920104431129), np.float64(0.0245')\n"}
+,{"stream_name":"stdout","time":16.053773515,"data":"   library | 'GNPS-LIBRARY'\n"}
+,{"stream_name":"stdout","time":16.053786077,"data":"   spectrum_id | 'CCMSLIB00000001547'\n"}
+,{"stream_name":"stdout","time":16.053789748,"data":"   values adduct {'[M+H]+': np.int64(1243), '[M+Na]+': np.int64(349), '[M-H]-': np.int64(259), '[M-H2O+H]+': np.int64(39), '[M+2H]2+': np.int64(37), '[2M+H]+': np.int64(27), '[M+K]+': np.int64(21), '[M+NH4]+': np.int64(9), '[2M+Na]+': np.int64(8), '[2M-H]-': np.int64(5), '[M-2H2O+H]+': np.int64(3)}\n"}
+,{"stream_name":"stdout","time":16.053794156,"data":"   values ionization_mode {'positive': np.int64(1739), 'negative': np.int64(261)}\n"}
+,{"stream_name":"stdout","time":16.053797887,"data":"   values instrument_type {'qTof': np.int64(1182), 'Orbitrap': np.int64(495), 'qToF': np.int64(183), 'Hybrid FT': np.int64(96), 'Ion Trap': np.int64(28), 'Q-TOF': np.int64(16)}\n"}
+,{"stream_name":"stdout","time":16.053814257,"data":"   values library {'GNPS-LIBRARY': np.int64(2000)}\n"}
+,{"stream_name":"stdout","time":16.279769806,"data":"\n"}
+,{"stream_name":"stdout","time":16.279811587,"data":"== /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/spectra.parquet | rows 589203\n"}
+,{"stream_name":"stdout","time":16.279816231,"data":"source: large_string\n"}
+,{"stream_name":"stdout","time":16.279820125,"data":"accession: large_string\n"}
+,{"stream_name":"stdout","time":16.279840553,"data":"licence: large_string\n"}
+,{"stream_name":"stdout","time":16.279845092,"data":"file: large_string\n"}
+,{"stream_name":"stdout","time":16.279849714,"data":"file_sha256: large_string\n"}
+,{"stream_name":"stdout","time":16.279854402,"data":"smiles_in: large_string\n"}
+,{"stream_name":"stdout","time":16.279858984,"data":"inchi_in: large_string\n"}
+,{"stream_name":"stdout","time":16.279863473,"data":"precursor_mz: double\n"}
+,{"stream_name":"stdout","time":16.279882639,"data":"adduct: large_string\n"}
+,{"stream_name":"stdout","time":16.279886556,"data":"ion_mode: large_string\n"}
+,{"stream_name":"stdout","time":16.279890411,"data":"instrument_type: large_string\n"}
+,{"stream_name":"stdout","time":16.279894277,"data":"instrument: large_string\n"}
+,{"stream_name":"stdout","time":16.279898116,"data":"collision_energy: large_string\n"}
+,{"stream_name":"stdout","time":16.279901998,"data":"isomers_known: int32\n"}
+,{"stream_name":"stdout","time":16.279905857,"data":"library_quality: large_string\n"}
+,{"stream_name":"stdout","time":16.279909728,"data":"mz: large_list\u003celement: float\u003e\n"}
+,{"stream_name":"stdout","time":16.279918165,"data":"  child 0, element: float\n"}
+,{"stream_name":"stdout","time":16.279921079,"data":"intensity: large_list\u003celement: float\u003e\n"}
+,{"stream_name":"stdout","time":16.279923994,"data":"  child 0, element: float\n"}
+,{"stream_name":"stdout","time":16.279927244,"data":"inchikey14: large_string\n"}
+,{"stream_name":"stdout","time":16.279941211,"data":"smiles: large_string\n"}
+,{"stream_name":"stdout","time":16.279945691,"data":"in_holdout: bool\n"}
+,{"stream_name":"stdout","time":16.27995012,"data":"in_excl: bool\n"}
+,{"stream_name":"stdout","time":16.279954607,"data":"in_fpval: bool\n"}
+,{"stream_name":"stdout","time":16.279959099,"data":"n_peaks: uint64\n"}
+,{"stream_name":"stdout","time":17.569852854,"data":"   source | 'MassBank'\n"}
+,{"stream_name":"stdout","time":17.569894811,"data":"   accession | 'MSBNK-AAFC-AC000509'\n"}
+,{"stream_name":"stdout","time":17.56990101,"data":"   licence | 'CC BY-SA'\n"}
+,{"stream_name":"stdout","time":17.569905896,"data":"   file | 'MassBank.msp'\n"}
+,{"stream_name":"stdout","time":17.569910663,"data":"   file_sha256 | '436efa9197ba7e255f6da0822fe2172f47422c3529d63df5afc607cdb012d236'\n"}
+,{"stream_name":"stdout","time":17.569914738,"data":"   smiles_in | 'C[C@@H]1CC(=O)C=C([C@]12C(=O)C3=C(O2)C(=C(C=C3OC)OC)Cl)OC'\n"}
+,{"stream_name":"stdout","time":17.569919873,"data":"   inchi_in | 'InChI=1S/C17H17ClO6/c1-8-5-9(19)6-12(23-4)17(8)16(20)13-10(21-2)7-11(22-3)14(18)15(13)24-17/h6-8H,5H2,1-4H3/t8-,17+/m1/s1'\n"}
+,{"stream_name":"stdout","time":17.569924611,"data":"   precursor_mz | np.float64(353.0781)\n"}
+,{"stream_name":"stdout","time":17.569928554,"data":"   adduct | '[M+H]+'\n"}
+,{"stream_name":"stdout","time":17.569932516,"data":"   ion_mode | 'POS'\n"}
+,{"stream_name":"stdout","time":17.569936275,"data":"   instrument_type | 'LC-ESI-ITFT'\n"}
+,{"stream_name":"stdout","time":17.569940245,"data":"   instrument | 'Q-Exactive Orbitrap Thermo Scientific'\n"}
+,{"stream_name":"stdout","time":17.569944141,"data":"   collision_energy | '20(NCE)'\n"}
+,{"stream_name":"stdout","time":17.569947989,"data":"   isomers_known | np.float64(nan)\n"}
+,{"stream_name":"stdout","time":17.569951806,"data":"   library_quality | None\n"}
+,{"stream_name":"stdout","time":17.569955691,"data":"   mz | ('ndarray', 6, '[np.float32(69.0335), np.float32(165.0546), np.float32(215.0106), np.float32(285.0524)]')\n"}
+,{"stream_name":"stdout","time":17.569959748,"data":"   intensity | ('ndarray', 6, '[np.float32(250.0), np.float32(711.0), np.float32(649.0), np.float32(552.0)]')\n"}
+,{"stream_name":"stdout","time":17.569963901,"data":"   inchikey14 | 'DDUHZTYCFQRHIY'\n"}
+,{"stream_name":"stdout","time":17.569967596,"data":"   smiles | 'COC1=CC(=O)CC(C)C12Oc1c(Cl)c(OC)cc(OC)c1C2=O'\n"}
+,{"stream_name":"stdout","time":17.569976783,"data":"   in_holdout | np.False_\n"}
+,{"stream_name":"stdout","time":17.569980397,"data":"   in_excl | np.False_\n"}
+,{"stream_name":"stdout","time":17.570000831,"data":"   in_fpval | np.False_\n"}
+,{"stream_name":"stdout","time":17.570005687,"data":"   n_peaks | np.uint64(6)\n"}
+,{"stream_name":"stdout","time":17.570010117,"data":"   values source {'MassBank': np.int64(2000)}\n"}
+,{"stream_name":"stdout","time":17.570014986,"data":"   values licence {'CC BY': np.int64(1050), 'CC BY-SA': np.int64(950)}\n"}
+,{"stream_name":"stdout","time":17.570019834,"data":"   values file {'MassBank.msp': np.int64(2000)}\n"}
+,{"stream_name":"stdout","time":17.570024171,"data":"   values file_sha256 {'436efa9197ba7e255f6da0822fe2172f47422c3529d63df5afc607cdb012d236': np.int64(2000)}\n"}
+,{"stream_name":"stdout","time":17.570029352,"data":"   values adduct {'[M+H]+': np.int64(1259), '[M-H]-': np.int64(468), '[M+Na]+': np.int64(190), '[M-H2O+H]+': np.int64(35), '[M]+': np.int64(17), '[M+NH4]+': np.int64(11), '[M-2H2O+H]+': np.int64(5), '[M+HCOO]-': np.int64(5), '[M-2H]2-': np.int64(4), '[M+2H]2+': np.int64(4), '[M]2+': np.int64(2)}\n"}
+,{"stream_name":"stdout","time":17.570035218,"data":"   values ion_mode {'POS': np.int64(1523), 'NEG': np.int64(477)}\n"}
+,{"stream_name":"stdout","time":17.570039243,"data":"   values instrument_type {'LC-ESI-QFT': np.int64(983), 'LC-ESI-ITFT': np.int64(910), 'LC-APCI-QFT': np.int64(67), 'LC-APCI-ITFT': np.int64(40)}\n"}
+,{"stream_name":"stdout","time":17.570045003,"data":"   values instrument {'Q-Exactive Orbitrap Thermo Scientific': np.int64(950), 'Exploris 480 Orbitrap (Thermo Scientific)': np.int64(898), 'QExactive Orbitrap HF-X (Thermo Scientific)': np.int64(152)}\n"}
+,{"stream_name":"stdout","time":17.570065138,"data":"   values collision_energy {'Ramp 20%-70% (nominal)': np.int64(1042), '30(NCE)': np.int64(201), '20(NCE)': np.int64(188), '10(NCE)': np.int64(172), '40(NCE)': np.int64(108), '35(NCE)': np.int64(101), '55(NCE)': np.int64(91), '50(NCE)': np.int64(85), '40': np.int64(8), '45(NCE)': np.int64(3), '25(NCE)': np.int64(1)}\n"}
+,{"stream_name":"stdout","time":17.992237605,"data":"\n"}
+,{"stream_name":"stdout","time":17.992278951,"data":"== /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_spectra.parquet | rows 421671\n"}
+,{"stream_name":"stdout","time":17.992283758,"data":"source: string\n"}
+,{"stream_name":"stdout","time":17.992286747,"data":"library: string\n"}
+,{"stream_name":"stdout","time":17.992289911,"data":"accession: string\n"}
+,{"stream_name":"stdout","time":17.992292741,"data":"licence: string\n"}
+,{"stream_name":"stdout","time":17.992295375,"data":"clean: bool\n"}
+,{"stream_name":"stdout","time":17.992298097,"data":"inchikey14: string\n"}
+,{"stream_name":"stdout","time":17.992300758,"data":"smiles: string\n"}
+,{"stream_name":"stdout","time":17.992303385,"data":"formula: string\n"}
+,{"stream_name":"stdout","time":17.992306015,"data":"exact_mass: double\n"}
+,{"stream_name":"stdout","time":17.992308711,"data":"adduct: string\n"}
+,{"stream_name":"stdout","time":17.992311339,"data":"ionization_mode: string\n"}
+,{"stream_name":"stdout","time":17.992314064,"data":"instrument_type: string\n"}
+,{"stream_name":"stdout","time":17.992316698,"data":"precursor_mz: double\n"}
+,{"stream_name":"stdout","time":17.992319389,"data":"precursor_error_ppm: double\n"}
+,{"stream_name":"stdout","time":17.99232204,"data":"collision_energy_ev: double\n"}
+,{"stream_name":"stdout","time":17.992324688,"data":"ms2_mzs: list\u003celement: float\u003e\n"}
+,{"stream_name":"stdout","time":17.992327768,"data":"  child 0, element: float\n"}
+,{"stream_name":"stdout","time":17.992330716,"data":"ms2_normalized_intensities: list\u003celement: float\u003e\n"}
+,{"stream_name":"stdout","time":17.99233435,"data":"  child 0, element: float\n"}
+,{"stream_name":"stdout","time":17.99233811,"data":"canon_ik14: string\n"}
+,{"stream_name":"stdout","time":17.992342104,"data":"-- schema metadata --\n"}
+,{"stream_name":"stdout","time":17.992344843,"data":"pandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 2296\n"}
+,{"stream_name":"stdout","time":20.123270941,"data":"   source | 'massbank'\n"}
+,{"stream_name":"stdout","time":20.123309509,"data":"   library | 'AAFC'\n"}
+,{"stream_name":"stdout","time":20.123319386,"data":"   accession | 'MSBNK-AAFC-AC000001'\n"}
+,{"stream_name":"stdout","time":20.123322488,"data":"   licence | 'https://creativecommons.org/licenses/by-sa/4.0'\n"}
+,{"stream_name":"stdout","time":20.123325507,"data":"   clean | np.True_\n"}
+,{"stream_name":"stdout","time":20.123328219,"data":"   inchikey14 | 'KWILGNNWGSNMPA'\n"}
+,{"stream_name":"stdout","time":20.123330977,"data":"   smiles | 'CC1Cc2cccc(O)c2C(=O)O1'\n"}
+,{"stream_name":"stdout","time":20.123333748,"data":"   formula | 'C10H10O3'\n"}
+,{"stream_name":"stdout","time":20.123336397,"data":"   exact_mass | np.float64(178.06299418)\n"}
+,{"stream_name":"stdout","time":20.12333911,"data":"   adduct | '[M+H]+'\n"}
+,{"stream_name":"stdout","time":20.123341742,"data":"   ionization_mode | 'positive'\n"}
+,{"stream_name":"stdout","time":20.123344646,"data":"   instrument_type | 'LC-ESI-ITFT Q-Exactive Orbitrap Thermo Scientific'\n"}
+,{"stream_name":"stdout","time":20.12336491,"data":"   precursor_mz | np.float64(179.0697)\n"}
+,{"stream_name":"stdout","time":20.123367918,"data":"   precursor_error_ppm | np.float64(-3.186721044914452)\n"}
+,{"stream_name":"stdout","time":20.123370667,"data":"   collision_energy_ev | np.float64(3.5813940000000004)\n"}
+,{"stream_name":"stdout","time":20.123373485,"data":"   ms2_mzs | ('ndarray', 5, '[np.float32(133.0648), np.float32(151.0754), np.float32(155.9743), np.float32(161.0597)]')\n"}
+,{"stream_name":"stdout","time":20.123376493,"data":"   ms2_normalized_intensities | ('ndarray', 5, '[np.float32(0.22522523), np.float32(0.0940941), np.float32(0.11211211), np.float32(1.0)]')\n"}
+,{"stream_name":"stdout","time":20.123379527,"data":"   canon_ik14 | 'KWILGNNWGSNMPA'\n"}
+,{"stream_name":"stdout","time":20.123382228,"data":"   values source {'massbank': np.int64(2000)}\n"}
+,{"stream_name":"stdout","time":20.123385041,"data":"   values library {'ACES_SU': np.int64(1212), 'AAFC': np.int64(788)}\n"}
+,{"stream_name":"stdout","time":20.123387845,"data":"   values licence {'https://creativecommons.org/licenses/by/4.0/': np.int64(1212), 'https://creativecommons.org/licenses/by-sa/4.0': np.int64(788)}\n"}
+,{"stream_name":"stdout","time":20.123390788,"data":"   values adduct {'[M+H]+': np.int64(1408), '[M-H]-': np.int64(392), '[M+Na]+': np.int64(166), '[M-H2O+H]+': np.int64(18), '[M+NH4]+': np.int64(12), '[M-2H2O+H]+': np.int64(4)}\n"}
+,{"stream_name":"stdout","time":20.123393781,"data":"   values ionization_mode {'positive': np.int64(1608), 'negative': np.int64(392)}\n"}
+,{"stream_name":"stdout","time":20.123396698,"data":"   values instrument_type {'LC-ESI-QFT Exploris 480 Orbitrap (Thermo Scientific)': np.int64(1163), 'LC-ESI-ITFT Q-Exactive Orbitrap Thermo Scientific': np.int64(788), 'LC-ESI-QFT QExactive Orbitrap HF-X (Thermo Scientific)': np.int64(49)}\n"}
+,{"stream_name":"stdout","time":20.34207547,"data":"\n"}
+,{"stream_name":"stdout","time":20.342110023,"data":"== /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.parquet | rows 11561\n"}
+,{"stream_name":"stdout","time":20.342120366,"data":"inchikey14: string\n"}
+,{"stream_name":"stdout","time":20.342123482,"data":"smiles: string\n"}
+,{"stream_name":"stdout","time":20.34212618,"data":"precursor_mz: double\n"}
+,{"stream_name":"stdout","time":20.34212887,"data":"adduct: string\n"}
+,{"stream_name":"stdout","time":20.342131478,"data":"mzs: list\u003celement: double\u003e\n"}
+,{"stream_name":"stdout","time":20.342134563,"data":"  child 0, element: double\n"}
+,{"stream_name":"stdout","time":20.342137416,"data":"intensities: list\u003celement: double\u003e\n"}
+,{"stream_name":"stdout","time":20.342140204,"data":"  child 0, element: double\n"}
+,{"stream_name":"stdout","time":20.34214276,"data":"source: string\n"}
+,{"stream_name":"stdout","time":20.342145286,"data":"quality: string\n"}
+,{"stream_name":"stdout","time":20.34214785,"data":"source_record_id: string\n"}
+,{"stream_name":"stdout","time":20.342150491,"data":"   inchikey14 | 'LTSUOBBLDXXDGS'\n"}
+,{"stream_name":"stdout","time":20.342153198,"data":"   smiles | 'CCCCCC/C=C\\\\CC(=O)N[C@@H](Cc1ccccc1)[C@@H](O)CC(=O)NC(C(=O)N[C@@H](CO)[C@@H](O)CC(=O)NC(C(=O)N[C@@H]1CCC(=O)N=C(C(C)C)C(=O)N(C)C(Cc2ccc(O)cc2)C(=O)OC\n"}
+,{"stream_name":"stdout","time":20.342156198,"data":"   precursor_mz | np.float64(1062.6099853515625)\n"}
+,{"stream_name":"stdout","time":20.342158812,"data":"   adduct | '[M+H]+'\n"}
+,{"stream_name":"stdout","time":20.342161497,"data":"   mzs | ('ndarray', 128, '[np.float64(150.08990478515625), np.float64(174.09339904785156), np.float64(189.9136199951172), np.float64(195.107467651')\n"}
+,{"stream_name":"stdout","time":20.342177141,"data":"   intensities | ('ndarray', 128, '[np.float64(21.204410552978516), np.float64(28.802919387817383), np.float64(54.100830078125), np.float64(93.495697021484')\n"}
+,{"stream_name":"stdout","time":20.342183708,"data":"   source | 'GNPS'\n"}
+,{"stream_name":"stdout","time":20.342186338,"data":"   quality | '1'\n"}
+,{"stream_name":"stdout","time":20.342188999,"data":"   source_record_id | 'CCMSLIB00000001602'\n"}
+,{"stream_name":"stdout","time":20.342191642,"data":"   values adduct {'[M+H]+': np.int64(1288), '[M-H]-': np.int64(400), '[M+Na]+': np.int64(177), '[M+NH4]+': np.int64(135)}\n"}
+,{"stream_name":"stdout","time":20.342194423,"data":"   values source {'GNPS': np.int64(2000)}\n"}
+,{"stream_name":"stdout","time":20.342197019,"data":"   values quality {'1': np.int64(1871), '3': np.int64(129)}\n"}
+,{"stream_name":"stdout","time":20.804967038,"data":"\n"}
+,{"stream_name":"stdout","time":20.805030109,"data":"== /kaggle/input/datasets/arsen123/casmi26-fraghub-novel-refs/peaks.npz\n"}
+,{"stream_name":"stdout","time":21.521363777,"data":"   flat_mz (7040258,) float32 [58.065224 59.050903 65.038765 69.0338   69.06983  70.03555 ]\n"}
+,{"stream_name":"stdout","time":22.004905882,"data":"   flat_it (7040258,) float32 [0.01532824 0.1104512  0.0152563  0.11578027 0.02694815 0.01828087]\n"}
+,{"stream_name":"stdout","time":22.004969809,"data":"   offsets (384834,) int64 [   0  150  234  491  649 1136]\n"}
+,{"stream_name":"stdout","time":22.004976151,"data":"\n"}
+,{"stream_name":"stdout","time":22.004981054,"data":"== /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/convert_report.json\n"}
+,{"stream_name":"stdout","time":22.209713459,"data":"{\n"}
+,{"stream_name":"stdout","time":22.209747343,"data":" \"rows\": 581722,\n"}
+,{"stream_name":"stdout","time":22.209752457,"data":" \"after_drop_nist14_matches\": 575959,\n"}
+,{"stream_name":"stdout","time":22.209757385,"data":" \"after_adduct_smiles\": 519090,\n"}
+,{"stream_name":"stdout","time":22.209762312,"data":" \"after_rdkit\": 519022,\n"}
+,{"stream_name":"stdout","time":22.209767092,"data":" \"after_precursor_check_0.02Da\": 506949,\n"}
+,{"stream_name":"stdout","time":22.209771755,"data":" \"after_peaks\": 506939,\n"}
+,{"stream_name":"stdout","time":22.209776354,"data":" \"final\": 506939,\n"}
+,{"stream_name":"stdout","time":22.209780314,"data":" \"structures\": 59039,\n"}
+,{"stream_name":"stdout","time":22.209784237,"data":" \"adducts\": {\n"}
+,{"stream_name":"stdout","time":22.209788073,"data":"  \"[M+H]+\": 282238,\n"}
+,{"stream_name":"stdout","time":22.209792057,"data":"  \"[M-H]-\": 112210,\n"}
+,{"stream_name":"stdout","time":22.209795851,"data":"  \"[M+CH2O2-H]-\": 37053,\n"}
+,{"stream_name":"stdout","time":22.209799782,"data":"  \"[M+Na]+\": 22451,\n"}
+,{"stream_name":"stdout","time":22.209803654,"data":"  \"[M+Cl]-\": 16250,\n"}
+,{"stream_name":"stdout","time":22.209807501,"data":"  \"[M-H2O+H]+\": 13436,\n"}
+,{"stream_name":"stdout","time":22.209811364,"data":"  \"[M+NH4]+\": 10670,\n"}
+,{"stream_name":"stdout","time":22.209815269,"data":"  \"[M]+\": 3371,\n"}
+,{"stream_name":"stdout","time":22.2098192,"data":"  \"[2M-H]-\": 2488,\n"}
+,{"stream_name":"stdout","time":22.209822987,"data":"  \"[M-2H2O+H]+\": 1911,\n"}
+,{"stream_name":"stdout","time":22.209828713,"data":"  \"[M+K]+\": 1838,\n"}
+,{"stream_name":"stdout","time":22.209837515,"data":"  \"[2M+H]+\": 1627,\n"}
+,{"stream_name":"stdout","time":22.209859472,"data":"  \"[2M+Na]+\": 874,\n"}
+,{"stream_name":"stdout","time":22.20986426,"data":"  \"[M-H2O]+\": 284,\n"}
+,{"stream_name":"stdout","time":22.20988458,"data":"  \"[M+2H]2+\": 238\n"}
+,{"stream_name":"stdout","time":22.209889015,"data":" },\n"}
+,{"stream_name":"stdout","time":22.209892872,"data":" \"top_libraries\": {\n"}
+,{"stream_name":"stdout","time":22.209896774,"data":"  \"MSNLIB-POSITIVE\": 208346,\n"}
+,{"stream_name":"stdout","time":22.209900661,"data":"  \"MSNLIB-NEGATIVE\": 148853,\n"}
+,{"stream_name":"stdout","time":22.209904512,"data":"  \"BERKELEY-LAB\": 24349,\n"}
+,{"stream_name":"stdout","time":22.209908346,"data":"  \"GNPS-ION-MOBILITY-LIBRARY\": 20714,\n"}
+,{"stream_name":"stdout","time":22.209912365,"data":"  \"MCE-DRUG\": 20684,\n"}
+,{"stream_name":"stdout","time":22.209916304,"data":"  \"GNPS-ALKYLAMINES-LIBRARY\": 13847,\n"}
+,{"stream_name":"stdout","time":22.20992018,"data":"  \"GNPS-LIBRARY\": 9879,\n"}
+,{"stream_name":"stdout","time":22.209924032,"data":"  \"GNPS-REFRAME-DRUG-CCS-LIBRARY\": 7219,\n"}
+,{"stream_name":"stdout","time":22.209927906,"data":"  \"GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE\": 6940,\n"}
+,{"stream_name":"stdout","time":22.20993228,"data":"  \"WFSR-LIBRARY\": 6916,\n"}
+,{"stream_name":"stdout","time":22.209936325,"data":"  \"BILELIB19\": 4820,\n"}
+,{"stream_name":"stdout","time":22.209946277,"data":"  \"DMIM-DRUG-METABOLITE-LIBRARY\": 4557,\n"}
+,{"stream_name":"stdout","time":22.209963649,"data":"  \"ECG-ACYL-AMIDES-C4-C24-LIBRARY\": 3141,\n"}
+,{"stream_name":"stdout","time":22.209968311,"data":"  \"GNPS-N-ACYL-LIPIDS-MASSQL\": 3019,\n"}
+,{"stream_name":"stdout","time":22.209972943,"data":"  \"GNPS-NUTRI-METAB-FEM-POS\": 2519\n"}
+,{"stream_name":"stdout","time":22.209977731,"data":" },\n"}
+,{"stream_name":"stdout","time":22.20998234,"data":" \"source_md5\": \"22d30be090f0b088082f5fa23de0c06e\"\n"}
+,{"stream_name":"stdout","time":22.209987088,"data":"}\n"}
+,{"stream_name":"stdout","time":22.20999084,"data":"\n"}
+,{"stream_name":"stdout","time":22.20999462,"data":"== /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/manifest.json\n"}
+,{"stream_name":"stdout","time":22.209998722999998,"data":"{\n"}
+,{"stream_name":"stdout","time":22.21000242,"data":" \"built_utc\": \"2026-11-28T15:27:21Z\",\n"}
+,{"stream_name":"stdout","time":22.210006456,"data":" \"owner_decision\": \"28-11 14:40Z: commercially usable per record and NIST-free\",\n"}
+,{"stream_name":"stdout","time":22.210010574000002,"data":" \"allowed_licences\": [\n"}
+,{"stream_name":"stdout","time":22.210014457,"data":"  \"CC BY\",\n"}
+,{"stream_name":"stdout","time":22.210018255,"data":"  \"CC BY-SA\",\n"}
+,{"stream_name":"stdout","time":22.210022314,"data":"  \"CC0\",\n"}
+,{"stream_name":"stdout","time":22.210026219,"data":"  \"dl-de/by-2-0\"\n"}
+,{"stream_name":"stdout","time":22.210030105,"data":" ],\n"}
+,{"stream_name":"stdout","time":22.210033903,"data":" \"sources\": [\n"}
+,{"stream_name":"stdout","time":22.210037809,"data":"  \"https://github.com/MassBank/MassBank-data/releases/download/2026.11/MassBank.json\",\n"}
+,{"stream_name":"stdout","time":22.210042075,"data":"  \"https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-1.mgf\",\n"}
+,{"stream_name":"stdout","time":22.210052432,"data":"  \"https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2.mgf\",\n"}
+,{"stream_name":"stdout","time":22.210070672,"data":"  \"https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3.mgf\",\n"}
+,{"stream_name":"stdout","time":22.210075655,"data":"  \"https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-4.mgf\",\n"}
+,{"stream_name":"stdout","time":22.210097054,"data":"  \"https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-5.mgf\",\n"}
+,{"stream_name":"stdout","time":22.210101592,"data":"  \"https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-6.mgf\",\n"}
+,{"stream_name":"stdout","time":22.210107274,"data":"  \"https://github.com/MassBank/MassBank-data/releases/download/2026.11/MassBank_NISTformat.msp\"\n"}
+,{"stream_name":"stdout","time":22.210111489,"data":" ],\n"}
+,{"stream_name":"stdout","time":22.210115165,"data":" \"sha256\": {\n"}
+,{"stream_name":"stdout","time":22.210118994,"data":"  \"MassBank.json\": \"293e4738173558c3c344b7eb9ecb05187ada8e99922c65d216060f7b981e472d\",\n"}
+,{"stream_name":"stdout","time":22.210123172,"data":"  \"MULTIPLEX-1.mgf\": \"c5cc2e3669e2f5e8b5ce26481af5842070596b91464b399615ee71503ef7e022\",\n"}
+,{"stream_name":"stdout","time":22.210127292,"data":"  \"MULTIPLEX-2.mgf\": \"81f5347e32844e2077e428f8c94e8623e8067165543cb737ce02d60d26d3d175\",\n"}
+,{"stream_name":"stdout","time":22.210131443,"data":"  \"MULTIPLEX-3.mgf\": \"b2bfff57cbf41dbfac6114c4ad148fdd25f8749d32f6623fa3ec75e5db677d3d\",\n"}
+,{"stream_name":"stdout","time":22.210135587,"data":"  \"MULTIPLEX-4.mgf\": \"1b2996468fe9a37b9bf58345ae14d71bb66eda9edbeb646263da24a540d220ca\",\n"}
+,{"stream_name":"stdout","time":22.21013968,"data":"  \"MULTIPLEX-5.mgf\": \"b32bb35f3ea5ec0dd5c9a57c9a3e964b86f0468663b16a7b5468a996604f8682\",\n"}
+,{"stream_name":"stdout","time":22.210143879,"data":"  \"MULTIPLEX-6.mgf\": \"41a8a2742c5e6418b07b672796b22b36d98a2827056bb741ebfcd04aed28032c\",\n"}
+,{"stream_name":"stdout","time":22.210154457,"data":"  \"MassBank.msp\": \"436efa9197ba7e255f6da0822fe2172f47422c3529d63df5afc607cdb012d236\"\n"}
+,{"stream_name":"stdout","time":22.210177926,"data":" },\n"}
+,{"stream_name":"stdout","time":22.210182603,"data":" \"rows\": 589203,\n"}
+,{"stream_name":"stdout","time":22.210187183,"data":" \"identities\": 152847,\n"}
+,{"stream_name":"stdout","time":22.210191354,"data":" \"by_source_licence\": [\n"}
+,{"stream_name":"stdout","time":22.210196146,"data":"  {\n"}
+,{"stream_name":"stdout","time":22.210199753,"data":"   \"source\": \"GNPS-MULTIPLEX\",\n"}
+,{"stream_name":"stdout","time":22.21020428,"data":"   \"licence\": \"CC0\",\n"}
+,{"stream_name":"stdout","time":22.210208777,"data":"   \"spectra\": 492373,\n"}
+,{"stream_name":"stdout","time":22.210212566,"data":"   \"identities\": 144424\n"}
+,{"stream_name":"stdout","time":22.210216474,"data":"  },\n"}
+,{"stream_name":"stdout","time":22.210220245,"data":"  {\n"}
+,{"stream_name":"stdout","time":22.210223969,"data":"   \"source\": \"MassBank\",\n"}
+,{"stream_name":"stdout","time":22.210227848,"data":"   \"licence\": \"CC BY\",\n"}
+,{"stream_name":"stdout","time":22.210231791,"data":"   \"spectra\": 69659,\n"}
+,{"stream_name":"stdout","time":22.210235609,"data":"   \"identities\": 7014\n"}
+,{"stream_name":"stdout","time":22.210239768,"data":"  },\n"}
+,{"stream_name":"stdout","time":22.210243475,"data":"  {\n"}
+,{"stream_name":"stdout","time":22.210247231,"data":"   \"source\": \"MassBank\",\n"}
+,{"stream_name":"stdout","time":22.210251103,"data":"   \"licence\": \"CC BY-SA\",\n"}
+,{"stream_name":"stdout","time":22.210255026,"data":"   \"spectra\": 20176,\n"}
+,{"stream_name":"stdout","time":22.210258836,"data":"   \"identities\": 2728\n"}
+,{"stream_name":"stdout","time":22.210262603,"data":"  },\n"}
+,{"stream_name":"stdout","time":22.210268159,"data":"  {\n"}
+,{"stream_name":"stdout","time":22.210272056,"data":"   \"source\": \"MassBank\",\n"}
+,{"stream_name":"stdout","time":22.210282817,"data":"   \"licence\": \"CC0\",\n"}
+,{"stream_name":"stdout","time":22.210287373,"data":"   \"spectra\": 6995,\n"}
+,{"stream_name":"stdout","time":22.210292026,"data":"   \"identities\": 596\n"}
+,{"stream_name":"stdout","time":22.21029704,"data":"  }\n"}
+,{"stream_name":"stdout","time":22.210301517,"data":" ],\n"}
+,{"stream_name":"stdout","time":22.21030522,"data":" \"flags\": {\n"}
+,{"stream_name":"stdout","time":22.210308986,"data":"  \"in_holdout\": 3315,\n"}
+,{"stream_name":"stdout","time":22.2103129,"data":"  \"in_excl\": 14991,\n"}
+,{"stream_name":"stdout","time":22.210316761,"data":"  \"in_fpval\": 18147\n"}
+,{"stream_name":"stdout","time":22.210320951,"data":" },\n"}
+,{"stream_name":"stdout","time":22.210324614,"data":" \"training_usable_rows\": 556424,\n"}
+,{"stream_name":"stdout","time":22.210328556,"data":" \"training_usable_identities\": 147308,\n"}
+,{"stream_name":"stdout","time":22.21033242,"data":" \"esi_rows\": 588360,\n"}
+,{"stream_name":"stdout","time":22.210336271,"data":" \"excluded\": {\n"}
+,{"stream_name":"stdout","time":22.210340068,"data":"  \"massbank_licence:CC BY-NC-SA\": 33476,\n"}
+,{"stream_name":"stdout","time":22.210344286,"data":"  \"massbank_licence:CC BY-NC\": 8432,\n"}
+,{"stream_name":"stdout","time":22.210348161,"data":"  \"massbank_not_ms2\": 5320,\n"}
+,{"stream_name":"stdout","time":22.210352314,"data":"  \"MassBank_unparsable_structure\": 301,\n"}
+,{"stream_name":"stdout","time":22.210356234,"data":"  \"massbank_nist_tex\n"}
+,{"stream_name":"stdout","time":22.210360423,"data":"\n"}
+,{"stream_name":"stdout","time":22.210364009,"data":"== /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_summary.json\n"}
+,{"stream_name":"stdout","time":22.210367906,"data":"{\n"}
+,{"stream_name":"stdout","time":22.210391702,"data":" \"n_spectra\": 421671,\n"}
+,{"stream_name":"stdout","time":22.210396399,"data":" \"n_structures\": 60517,\n"}
+,{"stream_name":"stdout","time":22.210401232,"data":" \"per_source\": {\n"}
+,{"stream_name":"stdout","time":22.210405892,"data":"  \"gnps\": {\n"}
+,{"stream_name":"stdout","time":22.210434494,"data":"   \"spectra\": 344179,\n"}
+,{"stream_name":"stdout","time":22.210438503,"data":"   \"structures\": 57026\n"}
+,{"stream_name":"stdout","time":22.210442356,"data":"  },\n"}
+,{"stream_name":"stdout","time":22.210446337,"data":"  \"massbank\": {\n"}
+,{"stream_name":"stdout","time":22.210450117,"data":"   \"spectra\": 58948,\n"}
+,{"stream_name":"stdout","time":22.21045401,"data":"   \"structures\": 6802\n"}
+,{"stream_name":"stdout","time":22.2104579,"data":"  },\n"}
+,{"stream_name":"stdout","time":22.21046167,"data":"  \"multims2\": {\n"}
+,{"stream_name":"stdout","time":22.210471,"data":"   \"spectra\": 18544,\n"}
+,{"stream_name":"stdout","time":22.210475293000002,"data":"   \"structures\": 2521\n"}
+,{"stream_name":"stdout","time":22.210493728,"data":"  }\n"}
+,{"stream_name":"stdout","time":22.210498297,"data":" },\n"}
+,{"stream_name":"stdout","time":22.210502593,"data":" \"per_licence\": {\n"}
+,{"stream_name":"stdout","time":22.210506922,"data":"  \"CC0 (GNPS)\": 344179,\n"}
+,{"stream_name":"stdout","time":22.210512599,"data":"  \"https://creativecommons.org/licenses/by/4.0/\": 30116,\n"}
+,{"stream_name":"stdout","time":22.210516696,"data":"  \"CC0-1.0\": 18544,\n"}
+,{"stream_name":"stdout","time":22.210520519,"data":"  \"https://www.govdata.de/dl-de/by-2-0\": 13654,\n"}
+,{"stream_name":"stdout","time":22.210524474,"data":"  \"https://creativecommons.org/licenses/by-sa/4.0\": 12036,\n"}
+,{"stream_name":"stdout","time":22.210533282,"data":"  \"https://creativecommons.org/publicdomain/zero/1.0/\": 3142\n"}
+,{"stream_name":"stdout","time":22.210537549,"data":" },\n"}
+,{"stream_name":"stdout","time":22.210541233,"data":" \"per_adduct\": {\n"}
+,{"stream_name":"stdout","time":22.210545053,"data":"  \"[M+H]+\": 234300,\n"}
+,{"stream_name":"stdout","time":22.210548877,"data":"  \"[M-H]-\": 103860,\n"}
+,{"stream_name":"stdout","time":22.210552726,"data":"  \"[M+CH2O2-H]-\": 25521,\n"}
+,{"stream_name":"stdout","time":22.210556578,"data":"  \"[M+Na]+\": 20744,\n"}
+,{"stream_name":"stdout","time":22.210560536,"data":"  \"[M+Cl]-\": 13547,\n"}
+,{"stream_name":"stdout","time":22.210564196,"data":"  \"[M-H2O+H]+\": 11745,\n"}
+,{"stream_name":"stdout","time":22.210570271,"data":"  \"[M+NH4]+\": 8311,\n"}
+,{"stream_name":"stdout","time":22.210615853,"data":"  \"[M+K]+\": 1800,\n"}
+,{"stream_name":"stdout","time":22.210620799,"data":"  \"[M-2H2O+H]+\": 1734,\n"}
+,{"stream_name":"stdout","time":22.210624721,"data":"  \"[M-H2O-H]-\": 109\n"}
+,{"stream_name":"stdout","time":22.210628632,"data":" },\n"}
+,{"stream_name":"stdout","time":22.210632289,"data":" \"per_library\": {\n"}
+,{"stream_name":"stdout","time":22.210636165,"data":"  \"gnps:MSNLIB-POSITIVE\": 127504,\n"}
+,{"stream_name":"stdout","time":22.210640043,"data":"  \"gnps:MSNLIB-NEGATIVE\": 103932,\n"}
+,{"stream_name":"stdout","time":22.210647615,"data":"  \"multims2:NEXUS\": 17945,\n"}
+,{"stream_name":"stdout","time":22.210651487,"data":"  \"gnps:BERKELEY-LAB\": 16975,\n"}
+,{"stream_name":"stdout","time":22.210655603,"data":"  \"gnps:GNPS-ION-MOBILITY-LIBRARY\": 15696,\n"}
+,{"stream_name":"stdout","time":22.210659576,"data":"  \"massbank:BAFG\": 13654,\n"}
+,{"stream_name":"stdout","time":22.210663512,"data":"  \"gnps:MCE-DRUG\": 12854,\n"}
+,{"stream_name":"stdout","time":22.210673591,"data":"  \"gnps:GNPS-ALKYLAMINES-LIBRARY\": 11765,\n"}
+,{"stream_name":"stdout","time":22.210677416,"data":"  \"massbank:Eawag\": 11456,\n"}
+,{"stream_name":"stdout","time":22.210695274,"data":"  \"gnps:GNPS-LIBRARY\": 7039,\n"}
+,{"stream_name":"stdout","time":22.210700229,"data":"  \"gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE\": 6874,\n"}
+,{"stream_name":"stdout","time":22.210704842,"data":"  \"massbank:mFam\": 6567,\n"}
+,{"stream_name":"stdout","time":22.210709443,"data":"  \"gnps:WFSR-LIBRARY\": 4692,\n"}
+,{"stream_name":"stdout","time":22.210714103,"data":"  \"gnps:DMIM-DRUG-METABOLITE-LIBRARY\": 4426,\n"}
+,{"stream_name":"stdout","time":22.210718274,"data":"  \"massbank:Athens_Univ\": 4370,\n"}
+,{"stream_name":"stdout","time":22.21072216,"data":"  \"massbank:LCSB\": 3585,\n"}
+,{"stream_name":"stdout","time":22.210726026,"data":"  \"gnps:ECG-ACYL-AMIDES-C4-C24-LIBRARY\": 2954,\n"}
+,{"stream_name":"stdout","time":22.210729987,"data":"  \"gnps:BILELIB19\": 2698,\n"}
+,{"stream_name":"stdout","time":22.210734033,"data":"  \"gnps:BIRMINGHAM-UHPLC-MS-NEG\": 2646,\n"}
+,{"stream_name":"stdout","time":22.210737979,"data":"  \"gnps:BIRMINGHAM-UHPLC-MS-POS\": 2605,\n"}
+,{"stream_name":"stdout","time":22.210741844,"data":"  \"massbank:EPA\": 2187,\n"}
+,{"stream_name":"stdout","time":22.210745726,"data":"  \"gnps:GNPS-REFRAME-DRUG-CCS-LIBRARY\": 2131,\n"}
+,{"stream_name":"stdout","time":22.210749715,"data":"  \"gnps:GNPS-ALKYLAMINES-BILE-ACIDS-LIBRARY\": 1935,\n"}
+,{"stream_name":"stdout","time":22.210753702,"data":"  \"massbank:EAWAG\": 1861,\n"}
+,{"stream_name":"stdout","time":22.210757546,"data":"  \"gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_NEGATIVE\": 1847,\n"}
+,{"stream_name":"stdout","time":22.210766403,"data":"  \"massbank:UFZ\": 1569,\n"}
+,{"stream_name":"stdout","time":22.210772542,"data":"  \"gnps:GNPS-NUTRI-METAB-FEM-POS\": 1522,\n"}
+,{"stream_name":"stdout","time":22.21078065,"data":"  \"massbank:HBM4EU\": 1477,\n"}
+,{"stream_name":"stdout","time":22.210798907,"data":"  \"massbank:MSSJ\": 1475,\n"}
+,{"stream_name":"stdout","time":22.210803655,"data":"  \"massbank:ACES_SU\": 1444,\n"}
+,{"stream_name":"stdout","time":22.210808236,"data":"  \"massbank:Antwerp_Univ\": 1374,\n"}
+,{"stream_name":"stdout","time":22.210812966,"data":"  \"gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY\": 1234,\n"}
+,{"stream_name":"stdout","time":22.210817752,"data":"  \"massbank:NaToxAq\": 1227,\n"}
+,{"stream_name":"stdout","time":22.210821666,"data":"  \"massbank:Washington_State_Univ\": 1096,\n"}
+,{"stream_name":"stdout","time":22.210825644,"data":"  \"gnps:GNPS-NIH-SMALLMOLECULEPHARMACOLOGICALLYACTIVE\": 1063,\n"}
+,{"stream_name":"stdout","time":22.210829563,"data":"  \"gnps:WINE-DB-QTOF\": 1057,\n"}
+,{"stream_name":"stdout","time":22.210833429,"data":"  \"massbank:BGC_Munich\": 821,\n"}
+,{"stream_name":"stdout","time":22.21083733,"data":"  \"gnps:TUEBINGEN-NATURAL-PRODUCT-COLLECTION\": 819,\n"}
+,{"stream_name":"stdout","time":22.210841242,"data":"  \"massbank:RIKEN\": 814,\n"}
+,{"stream_name":"stdout","time":22.210845072,"data":"  \"massbank:AAFC\": 788,\n"}
+,{"stream_name":"stdout","time":22.210848928,"data":"  \"gnps:GNPS-NUTRI-METAB-FEM-NEG\": 757,\n"}
+,{"stream_name":"stdout","time":22.21085286,"data":"  \"gnps:3-HYDROXY-ACYL-AMIDES-LIBRARY\": 725,\n"}
+,{"stream_name":"stdout","time":22.210856812,"data":"  \"gnps:GNPS-SELLECKCHEM-FDA-PART1\": 598,\n"}
+,{"stream_name":"stdout","time":22.21086162,"data":"  \"gnps:GNPS-MSMLS\": 541,\n"}
+,{"stream_name":"stdout","time":22.21086554,"data":"  \"massbank:Eawag_Additional_Specs\": 539,\n"}
+,{"stream_name":"stdout","time":22.210869414,"data":"  \"multims2:SELLECK\": 523,\n"}
+,{"stream_name":"stdout","time":22.210875276,"data":"  \"gnps:GNPS-SELLECKCHEM-FDA-PART2\": 509,\n"}
+,{"stream_name":"stdout","time":22.210884669,"data":"  \"massbank:MLU\": \n"}
+,{"stream_name":"stdout","time":22.210901986,"data":"\n"}
+,{"stream_name":"stdout","time":22.210907123,"data":"== /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.audit.json\n"}
+,{"stream_name":"stdout","time":22.210911437,"data":"{\n"}
+,{"stream_name":"stdout","time":22.210915371,"data":"  \"source_sha256\": \"aee5a595960ef1284fe9977b6560a1ff771c07bb28c4a8e2e2ef47020b35724e\",\n"}
+,{"stream_name":"stdout","time":22.210920058,"data":"  \"output_sha256\": \"a265a56584801750fa2900d053fe7c58e2e2d2a1d081222a2df526e88b5e8b04\",\n"}
+,{"stream_name":"stdout","time":22.210924909,"data":"  \"spectra\": 11561,\n"}
+,{"stream_name":"stdout","time":22.210929428,"data":"  \"unique_keys\": 3782,\n"}
+,{"stream_name":"stdout","time":22.210933889,"data":"  \"source_counts\": {\n"}
+,{"stream_name":"stdout","time":22.210937775,"data":"    \"GNPS\": 9103,\n"}
+,{"stream_name":"stdout","time":22.210941634,"data":"    \"MassSpecGym\": 2458\n"}
+,{"stream_name":"stdout","time":22.210945609,"data":"  },\n"}
+,{"stream_name":"stdout","time":22.210949286,"data":"  \"rejected\": {\n"}
+,{"stream_name":"stdout","time":22.210953119,"data":"    \"adduct\": 38912,\n"}
+,{"stream_name":"stdout","time":22.210957025,"data":"    \"train_pair\": 302409,\n"}
+,{"stream_name":"stdout","time":22.210960994,"data":"    \"few_peaks\": 82839,\n"}
+,{"stream_name":"stdout","time":22.210964769,"data":"    \"charge\": 687,\n"}
+,{"stream_name":"stdout","time":22.210972673,"data":"    \"formula\": 7497\n"}
+,{"stream_name":"stdout","time":22.210976847,"data":"  }\n"}
+,{"stream_name":"stdout","time":22.210980648,"data":"}\n"}
+,{"stream_name":"stdout","time":22.210984363,"data":"\n"}
+,{"stream_name":"stdout","time":22.210988048,"data":"\n"}
+,{"stream_name":"stdout","time":22.210998407,"data":"== /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/README.md\n"}
+,{"stream_name":"stdout","time":22.271512842,"data":"# CASMI 2026 novel spectral references\n"}
+,{"stream_name":"stdout","time":22.271563814,"data":"\n"}
+,{"stream_name":"stdout","time":22.271591508,"data":"Derived from Luca Cappelletti, “Harmonized GNPS + MassSpecGym MS/MS spectra with NPClassifier and ChemOnt labels, top128 release,” Zenodo v3, DOI 10.5281/zenodo.20042904 (CC BY 4.0). Source: https://zenodo.org/records/20042904. Original compressed MGF SHA-256: `aee5a595960ef1284fe9977b6560a1ff771c07bb28c4a8e2e2ef47020b35724e`.\n"}
+,{"stream_name":"stdout","time":22.271599596,"data":"\n"}
+,{"stream_name":"stdout","time":22.271609961,"data":"`novel.parquet` contains 11,561 spectra for 3,782 unique InChIKey14 structures, including 9,103 GNPS and 2,458 MassSpecGym spectra. Each record has at least eight peaks, a single charge, an adduct reconciled to the formula and precursor mass within 20 ppm or 0.005 Da, and an RDKit-valid neutral single-component SMILES. Structure–adduct pairs already in the CASMI 2026 `train.parquet` were removed. The remaining fields are `inchikey14`, `smiles`, `precursor_mz`, `adduct`, `mzs`, `intensities`, `source`, `quality`, and `source_record_id`.\n"}
+,{"stream_name":"stdout","time":22.271619291,"data":"\n"}
+,{"stream_name":"stdout","time":22.271623898,"data":"The scripts reproduce the extract from the original Zenodo file and competition train data. `novel.audit.json` records counts and SHA-256 of the Parquet output. GNPS and MassSpecGym are credited through the Zenodo source record.\n"}
+,{"stream_name":"stdout","time":22.271629186,"data":"\n"}
+,{"stream_name":"stderr","time":25.613435131,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":25.613471381,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25.802012401,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25.802060612,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26.686318537,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26.772924901,"data":"[NbConvertApp] Writing 27396 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":29.817734077,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":30.415899609,"data":"[NbConvertApp] Writing 306517 bytes to __results__.html\n"}
+]

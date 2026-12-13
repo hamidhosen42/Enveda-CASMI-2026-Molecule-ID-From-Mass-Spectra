@@ -1,0 +1,441 @@
+10.3 MB /kaggle/input/datasets/arsen123/casmi26-fraghub-novel-refs/meta.parquet
+37.7 MB /kaggle/input/datasets/arsen123/casmi26-fraghub-novel-refs/peaks.npz
+0.0 MB /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/75_gnps_convert.py
+0.0 MB /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/convert_report.json
+425.0 MB /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/gnps_cc0_trainschema.parquet
+0.0 MB /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/manifest.json
+88.4 MB /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/spectra.parquet
+217.2 MB /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_spectra.parquet
+0.0 MB /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_summary.json
+0.0 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/README.md
+0.0 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/extract_zenodo_top128_novel.py
+0.0 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.audit.json
+5.5 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.parquet
+0.0 MB /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/profile_zenodo_top128.py
+
+== /kaggle/input/datasets/arsen123/casmi26-fraghub-novel-refs/meta.parquet | rows 384833
+inchikey14: string
+smiles: string
+precursor_mz: float
+ionmode: string
+npeaks: int32
+source: string
+-- schema metadata --
+pandas: '{"index_columns": [{"kind": "range", "name": null, "start": 0, "' + 956
+   inchikey14 | 'AVVUVGNOUBNZKQ'
+   smiles | 'CC[C@@]1(O[C@@H]2C[C@@H](OC)[C@H](O)[C@@H](C)O2)[C@H](O[C@@H]2C[C@H](O)[C@@H](N(C)C)[C@H](C)O2)C2=C(C(=O)[C@@H]1[C@H]1C(O)=C3C(=Cc4c(O)c5c(c(O)c43)C(
+   precursor_mz | np.float32(670.274)
+   ionmode | 'positive'
+   npeaks | np.int32(150)
+   source | 'ALL_GNPS.json'
+   values ionmode {'positive': np.int64(2000)}
+   values source {'ALL_GNPS.json': np.int64(2000)}
+
+== /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/gnps_cc0_trainschema.parquet | rows 506939
+inchikey14: string
+normalized_smiles: string
+molecular_formula: string
+adduct: large_string
+ionization_mode: large_string
+instrument_type: large_string
+precursor_mz: double
+collision_energy_ev: double
+ms2_mzs: list<element: double>
+  child 0, element: double
+ms2_normalized_intensities: list<element: double>
+  child 0, element: double
+library: large_string
+spectrum_id: large_string
+-- schema metadata --
+pandas: '{"index_columns": [], "column_indexes": [], "columns": [{"name":' + 1611
+   inchikey14 | 'IYDKWWDUBYWQGF'
+   normalized_smiles | 'C=C1C(=O)NC(C)C(=O)NC(CC(C)C)C(=O)NC(C(=O)O)C(C)C(=O)NC(CCCNC(=N)N)C(=O)NC(C=CC(C)=CC(C)C(O)Cc2ccccc2)C(C)C(=O)NC(C(=O)O)CCC(=O)N1C'
+   molecular_formula | 'C48H72N10O12'
+   adduct | '[M+H]+'
+   ionization_mode | 'positive'
+   instrument_type | 'qTof'
+   precursor_mz | np.float64(981.54)
+   collision_energy_ev | np.float64(nan)
+   ms2_mzs | ('ndarray', 218, '[np.float64(289.286377), np.float64(295.545288), np.float64(298.489624), np.float64(317.324951)]')
+   ms2_normalized_intensities | ('ndarray', 218, '[np.float64(0.010552985325490535), np.float64(0.029439271284186348), np.float64(0.005133920104431129), np.float64(0.0245')
+   library | 'GNPS-LIBRARY'
+   spectrum_id | 'CCMSLIB00000001547'
+   values adduct {'[M+H]+': np.int64(1243), '[M+Na]+': np.int64(349), '[M-H]-': np.int64(259), '[M-H2O+H]+': np.int64(39), '[M+2H]2+': np.int64(37), '[2M+H]+': np.int64(27), '[M+K]+': np.int64(21), '[M+NH4]+': np.int64(9), '[2M+Na]+': np.int64(8), '[2M-H]-': np.int64(5), '[M-2H2O+H]+': np.int64(3)}
+   values ionization_mode {'positive': np.int64(1739), 'negative': np.int64(261)}
+   values instrument_type {'qTof': np.int64(1182), 'Orbitrap': np.int64(495), 'qToF': np.int64(183), 'Hybrid FT': np.int64(96), 'Ion Trap': np.int64(28), 'Q-TOF': np.int64(16)}
+   values library {'GNPS-LIBRARY': np.int64(2000)}
+
+== /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/spectra.parquet | rows 589203
+source: large_string
+accession: large_string
+licence: large_string
+file: large_string
+file_sha256: large_string
+smiles_in: large_string
+inchi_in: large_string
+precursor_mz: double
+adduct: large_string
+ion_mode: large_string
+instrument_type: large_string
+instrument: large_string
+collision_energy: large_string
+isomers_known: int32
+library_quality: large_string
+mz: large_list<element: float>
+  child 0, element: float
+intensity: large_list<element: float>
+  child 0, element: float
+inchikey14: large_string
+smiles: large_string
+in_holdout: bool
+in_excl: bool
+in_fpval: bool
+n_peaks: uint64
+   source | 'MassBank'
+   accession | 'MSBNK-AAFC-AC000509'
+   licence | 'CC BY-SA'
+   file | 'MassBank.msp'
+   file_sha256 | '436efa9197ba7e255f6da0822fe2172f47422c3529d63df5afc607cdb012d236'
+   smiles_in | 'C[C@@H]1CC(=O)C=C([C@]12C(=O)C3=C(O2)C(=C(C=C3OC)OC)Cl)OC'
+   inchi_in | 'InChI=1S/C17H17ClO6/c1-8-5-9(19)6-12(23-4)17(8)16(20)13-10(21-2)7-11(22-3)14(18)15(13)24-17/h6-8H,5H2,1-4H3/t8-,17+/m1/s1'
+   precursor_mz | np.float64(353.0781)
+   adduct | '[M+H]+'
+   ion_mode | 'POS'
+   instrument_type | 'LC-ESI-ITFT'
+   instrument | 'Q-Exactive Orbitrap Thermo Scientific'
+   collision_energy | '20(NCE)'
+   isomers_known | np.float64(nan)
+   library_quality | None
+   mz | ('ndarray', 6, '[np.float32(69.0335), np.float32(165.0546), np.float32(215.0106), np.float32(285.0524)]')
+   intensity | ('ndarray', 6, '[np.float32(250.0), np.float32(711.0), np.float32(649.0), np.float32(552.0)]')
+   inchikey14 | 'DDUHZTYCFQRHIY'
+   smiles | 'COC1=CC(=O)CC(C)C12Oc1c(Cl)c(OC)cc(OC)c1C2=O'
+   in_holdout | np.False_
+   in_excl | np.False_
+   in_fpval | np.False_
+   n_peaks | np.uint64(6)
+   values source {'MassBank': np.int64(2000)}
+   values licence {'CC BY': np.int64(1050), 'CC BY-SA': np.int64(950)}
+   values file {'MassBank.msp': np.int64(2000)}
+   values file_sha256 {'436efa9197ba7e255f6da0822fe2172f47422c3529d63df5afc607cdb012d236': np.int64(2000)}
+   values adduct {'[M+H]+': np.int64(1259), '[M-H]-': np.int64(468), '[M+Na]+': np.int64(190), '[M-H2O+H]+': np.int64(35), '[M]+': np.int64(17), '[M+NH4]+': np.int64(11), '[M-2H2O+H]+': np.int64(5), '[M+HCOO]-': np.int64(5), '[M-2H]2-': np.int64(4), '[M+2H]2+': np.int64(4), '[M]2+': np.int64(2)}
+   values ion_mode {'POS': np.int64(1523), 'NEG': np.int64(477)}
+   values instrument_type {'LC-ESI-QFT': np.int64(983), 'LC-ESI-ITFT': np.int64(910), 'LC-APCI-QFT': np.int64(67), 'LC-APCI-ITFT': np.int64(40)}
+   values instrument {'Q-Exactive Orbitrap Thermo Scientific': np.int64(950), 'Exploris 480 Orbitrap (Thermo Scientific)': np.int64(898), 'QExactive Orbitrap HF-X (Thermo Scientific)': np.int64(152)}
+   values collision_energy {'Ramp 20%-70% (nominal)': np.int64(1042), '30(NCE)': np.int64(201), '20(NCE)': np.int64(188), '10(NCE)': np.int64(172), '40(NCE)': np.int64(108), '35(NCE)': np.int64(101), '55(NCE)': np.int64(91), '50(NCE)': np.int64(85), '40': np.int64(8), '45(NCE)': np.int64(3), '25(NCE)': np.int64(1)}
+
+== /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_spectra.parquet | rows 421671
+source: string
+library: string
+accession: string
+licence: string
+clean: bool
+inchikey14: string
+smiles: string
+formula: string
+exact_mass: double
+adduct: string
+ionization_mode: string
+instrument_type: string
+precursor_mz: double
+precursor_error_ppm: double
+collision_energy_ev: double
+ms2_mzs: list<element: float>
+  child 0, element: float
+ms2_normalized_intensities: list<element: float>
+  child 0, element: float
+canon_ik14: string
+-- schema metadata --
+pandas: '{"index_columns": [], "column_indexes": [], "columns": [{"name":' + 2296
+   source | 'massbank'
+   library | 'AAFC'
+   accession | 'MSBNK-AAFC-AC000001'
+   licence | 'https://creativecommons.org/licenses/by-sa/4.0'
+   clean | np.True_
+   inchikey14 | 'KWILGNNWGSNMPA'
+   smiles | 'CC1Cc2cccc(O)c2C(=O)O1'
+   formula | 'C10H10O3'
+   exact_mass | np.float64(178.06299418)
+   adduct | '[M+H]+'
+   ionization_mode | 'positive'
+   instrument_type | 'LC-ESI-ITFT Q-Exactive Orbitrap Thermo Scientific'
+   precursor_mz | np.float64(179.0697)
+   precursor_error_ppm | np.float64(-3.186721044914452)
+   collision_energy_ev | np.float64(3.5813940000000004)
+   ms2_mzs | ('ndarray', 5, '[np.float32(133.0648), np.float32(151.0754), np.float32(155.9743), np.float32(161.0597)]')
+   ms2_normalized_intensities | ('ndarray', 5, '[np.float32(0.22522523), np.float32(0.0940941), np.float32(0.11211211), np.float32(1.0)]')
+   canon_ik14 | 'KWILGNNWGSNMPA'
+   values source {'massbank': np.int64(2000)}
+   values library {'ACES_SU': np.int64(1212), 'AAFC': np.int64(788)}
+   values licence {'https://creativecommons.org/licenses/by/4.0/': np.int64(1212), 'https://creativecommons.org/licenses/by-sa/4.0': np.int64(788)}
+   values adduct {'[M+H]+': np.int64(1408), '[M-H]-': np.int64(392), '[M+Na]+': np.int64(166), '[M-H2O+H]+': np.int64(18), '[M+NH4]+': np.int64(12), '[M-2H2O+H]+': np.int64(4)}
+   values ionization_mode {'positive': np.int64(1608), 'negative': np.int64(392)}
+   values instrument_type {'LC-ESI-QFT Exploris 480 Orbitrap (Thermo Scientific)': np.int64(1163), 'LC-ESI-ITFT Q-Exactive Orbitrap Thermo Scientific': np.int64(788), 'LC-ESI-QFT QExactive Orbitrap HF-X (Thermo Scientific)': np.int64(49)}
+
+== /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.parquet | rows 11561
+inchikey14: string
+smiles: string
+precursor_mz: double
+adduct: string
+mzs: list<element: double>
+  child 0, element: double
+intensities: list<element: double>
+  child 0, element: double
+source: string
+quality: string
+source_record_id: string
+   inchikey14 | 'LTSUOBBLDXXDGS'
+   smiles | 'CCCCCC/C=C\\CC(=O)N[C@@H](Cc1ccccc1)[C@@H](O)CC(=O)NC(C(=O)N[C@@H](CO)[C@@H](O)CC(=O)NC(C(=O)N[C@@H]1CCC(=O)N=C(C(C)C)C(=O)N(C)C(Cc2ccc(O)cc2)C(=O)OC
+   precursor_mz | np.float64(1062.6099853515625)
+   adduct | '[M+H]+'
+   mzs | ('ndarray', 128, '[np.float64(150.08990478515625), np.float64(174.09339904785156), np.float64(189.9136199951172), np.float64(195.107467651')
+   intensities | ('ndarray', 128, '[np.float64(21.204410552978516), np.float64(28.802919387817383), np.float64(54.100830078125), np.float64(93.495697021484')
+   source | 'GNPS'
+   quality | '1'
+   source_record_id | 'CCMSLIB00000001602'
+   values adduct {'[M+H]+': np.int64(1288), '[M-H]-': np.int64(400), '[M+Na]+': np.int64(177), '[M+NH4]+': np.int64(135)}
+   values source {'GNPS': np.int64(2000)}
+   values quality {'1': np.int64(1871), '3': np.int64(129)}
+
+== /kaggle/input/datasets/arsen123/casmi26-fraghub-novel-refs/peaks.npz
+   flat_mz (7040258,) float32 [58.065224 59.050903 65.038765 69.0338   69.06983  70.03555 ]
+   flat_it (7040258,) float32 [0.01532824 0.1104512  0.0152563  0.11578027 0.02694815 0.01828087]
+   offsets (384834,) int64 [   0  150  234  491  649 1136]
+
+== /kaggle/input/datasets/aryanawasthiteykik/casmi26-gnps-community-cc0/convert_report.json
+{
+ "rows": 581722,
+ "after_drop_nist14_matches": 575959,
+ "after_adduct_smiles": 519090,
+ "after_rdkit": 519022,
+ "after_precursor_check_0.02Da": 506949,
+ "after_peaks": 506939,
+ "final": 506939,
+ "structures": 59039,
+ "adducts": {
+  "[M+H]+": 282238,
+  "[M-H]-": 112210,
+  "[M+CH2O2-H]-": 37053,
+  "[M+Na]+": 22451,
+  "[M+Cl]-": 16250,
+  "[M-H2O+H]+": 13436,
+  "[M+NH4]+": 10670,
+  "[M]+": 3371,
+  "[2M-H]-": 2488,
+  "[M-2H2O+H]+": 1911,
+  "[M+K]+": 1838,
+  "[2M+H]+": 1627,
+  "[2M+Na]+": 874,
+  "[M-H2O]+": 284,
+  "[M+2H]2+": 238
+ },
+ "top_libraries": {
+  "MSNLIB-POSITIVE": 208346,
+  "MSNLIB-NEGATIVE": 148853,
+  "BERKELEY-LAB": 24349,
+  "GNPS-ION-MOBILITY-LIBRARY": 20714,
+  "MCE-DRUG": 20684,
+  "GNPS-ALKYLAMINES-LIBRARY": 13847,
+  "GNPS-LIBRARY": 9879,
+  "GNPS-REFRAME-DRUG-CCS-LIBRARY": 7219,
+  "GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE": 6940,
+  "WFSR-LIBRARY": 6916,
+  "BILELIB19": 4820,
+  "DMIM-DRUG-METABOLITE-LIBRARY": 4557,
+  "ECG-ACYL-AMIDES-C4-C24-LIBRARY": 3141,
+  "GNPS-N-ACYL-LIPIDS-MASSQL": 3019,
+  "GNPS-NUTRI-METAB-FEM-POS": 2519
+ },
+ "source_md5": "22d30be090f0b088082f5fa23de0c06e"
+}
+
+== /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/manifest.json
+{
+ "built_utc": "2026-11-28T15:27:21Z",
+ "owner_decision": "28-11 14:40Z: commercially usable per record and NIST-free",
+ "allowed_licences": [
+  "CC BY",
+  "CC BY-SA",
+  "CC0",
+  "dl-de/by-2-0"
+ ],
+ "sources": [
+  "https://github.com/MassBank/MassBank-data/releases/download/2026.11/MassBank.json",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-1.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-4.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-5.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-6.mgf",
+  "https://github.com/MassBank/MassBank-data/releases/download/2026.11/MassBank_NISTformat.msp"
+ ],
+ "sha256": {
+  "MassBank.json": "293e4738173558c3c344b7eb9ecb05187ada8e99922c65d216060f7b981e472d",
+  "MULTIPLEX-1.mgf": "c5cc2e3669e2f5e8b5ce26481af5842070596b91464b399615ee71503ef7e022",
+  "MULTIPLEX-2.mgf": "81f5347e32844e2077e428f8c94e8623e8067165543cb737ce02d60d26d3d175",
+  "MULTIPLEX-3.mgf": "b2bfff57cbf41dbfac6114c4ad148fdd25f8749d32f6623fa3ec75e5db677d3d",
+  "MULTIPLEX-4.mgf": "1b2996468fe9a37b9bf58345ae14d71bb66eda9edbeb646263da24a540d220ca",
+  "MULTIPLEX-5.mgf": "b32bb35f3ea5ec0dd5c9a57c9a3e964b86f0468663b16a7b5468a996604f8682",
+  "MULTIPLEX-6.mgf": "41a8a2742c5e6418b07b672796b22b36d98a2827056bb741ebfcd04aed28032c",
+  "MassBank.msp": "436efa9197ba7e255f6da0822fe2172f47422c3529d63df5afc607cdb012d236"
+ },
+ "rows": 589203,
+ "identities": 152847,
+ "by_source_licence": [
+  {
+   "source": "GNPS-MULTIPLEX",
+   "licence": "CC0",
+   "spectra": 492373,
+   "identities": 144424
+  },
+  {
+   "source": "MassBank",
+   "licence": "CC BY",
+   "spectra": 69659,
+   "identities": 7014
+  },
+  {
+   "source": "MassBank",
+   "licence": "CC BY-SA",
+   "spectra": 20176,
+   "identities": 2728
+  },
+  {
+   "source": "MassBank",
+   "licence": "CC0",
+   "spectra": 6995,
+   "identities": 596
+  }
+ ],
+ "flags": {
+  "in_holdout": 3315,
+  "in_excl": 14991,
+  "in_fpval": 18147
+ },
+ "training_usable_rows": 556424,
+ "training_usable_identities": 147308,
+ "esi_rows": 588360,
+ "excluded": {
+  "massbank_licence:CC BY-NC-SA": 33476,
+  "massbank_licence:CC BY-NC": 8432,
+  "massbank_not_ms2": 5320,
+  "MassBank_unparsable_structure": 301,
+  "massbank_nist_tex
+
+== /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_summary.json
+{
+ "n_spectra": 421671,
+ "n_structures": 60517,
+ "per_source": {
+  "gnps": {
+   "spectra": 344179,
+   "structures": 57026
+  },
+  "massbank": {
+   "spectra": 58948,
+   "structures": 6802
+  },
+  "multims2": {
+   "spectra": 18544,
+   "structures": 2521
+  }
+ },
+ "per_licence": {
+  "CC0 (GNPS)": 344179,
+  "https://creativecommons.org/licenses/by/4.0/": 30116,
+  "CC0-1.0": 18544,
+  "https://www.govdata.de/dl-de/by-2-0": 13654,
+  "https://creativecommons.org/licenses/by-sa/4.0": 12036,
+  "https://creativecommons.org/publicdomain/zero/1.0/": 3142
+ },
+ "per_adduct": {
+  "[M+H]+": 234300,
+  "[M-H]-": 103860,
+  "[M+CH2O2-H]-": 25521,
+  "[M+Na]+": 20744,
+  "[M+Cl]-": 13547,
+  "[M-H2O+H]+": 11745,
+  "[M+NH4]+": 8311,
+  "[M+K]+": 1800,
+  "[M-2H2O+H]+": 1734,
+  "[M-H2O-H]-": 109
+ },
+ "per_library": {
+  "gnps:MSNLIB-POSITIVE": 127504,
+  "gnps:MSNLIB-NEGATIVE": 103932,
+  "multims2:NEXUS": 17945,
+  "gnps:BERKELEY-LAB": 16975,
+  "gnps:GNPS-ION-MOBILITY-LIBRARY": 15696,
+  "massbank:BAFG": 13654,
+  "gnps:MCE-DRUG": 12854,
+  "gnps:GNPS-ALKYLAMINES-LIBRARY": 11765,
+  "massbank:Eawag": 11456,
+  "gnps:GNPS-LIBRARY": 7039,
+  "gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE": 6874,
+  "massbank:mFam": 6567,
+  "gnps:WFSR-LIBRARY": 4692,
+  "gnps:DMIM-DRUG-METABOLITE-LIBRARY": 4426,
+  "massbank:Athens_Univ": 4370,
+  "massbank:LCSB": 3585,
+  "gnps:ECG-ACYL-AMIDES-C4-C24-LIBRARY": 2954,
+  "gnps:BILELIB19": 2698,
+  "gnps:BIRMINGHAM-UHPLC-MS-NEG": 2646,
+  "gnps:BIRMINGHAM-UHPLC-MS-POS": 2605,
+  "massbank:EPA": 2187,
+  "gnps:GNPS-REFRAME-DRUG-CCS-LIBRARY": 2131,
+  "gnps:GNPS-ALKYLAMINES-BILE-ACIDS-LIBRARY": 1935,
+  "massbank:EAWAG": 1861,
+  "gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_NEGATIVE": 1847,
+  "massbank:UFZ": 1569,
+  "gnps:GNPS-NUTRI-METAB-FEM-POS": 1522,
+  "massbank:HBM4EU": 1477,
+  "massbank:MSSJ": 1475,
+  "massbank:ACES_SU": 1444,
+  "massbank:Antwerp_Univ": 1374,
+  "gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY": 1234,
+  "massbank:NaToxAq": 1227,
+  "massbank:Washington_State_Univ": 1096,
+  "gnps:GNPS-NIH-SMALLMOLECULEPHARMACOLOGICALLYACTIVE": 1063,
+  "gnps:WINE-DB-QTOF": 1057,
+  "massbank:BGC_Munich": 821,
+  "gnps:TUEBINGEN-NATURAL-PRODUCT-COLLECTION": 819,
+  "massbank:RIKEN": 814,
+  "massbank:AAFC": 788,
+  "gnps:GNPS-NUTRI-METAB-FEM-NEG": 757,
+  "gnps:3-HYDROXY-ACYL-AMIDES-LIBRARY": 725,
+  "gnps:GNPS-SELLECKCHEM-FDA-PART1": 598,
+  "gnps:GNPS-MSMLS": 541,
+  "massbank:Eawag_Additional_Specs": 539,
+  "multims2:SELLECK": 523,
+  "gnps:GNPS-SELLECKCHEM-FDA-PART2": 509,
+  "massbank:MLU": 
+
+== /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.audit.json
+{
+  "source_sha256": "aee5a595960ef1284fe9977b6560a1ff771c07bb28c4a8e2e2ef47020b35724e",
+  "output_sha256": "a265a56584801750fa2900d053fe7c58e2e2d2a1d081222a2df526e88b5e8b04",
+  "spectra": 11561,
+  "unique_keys": 3782,
+  "source_counts": {
+    "GNPS": 9103,
+    "MassSpecGym": 2458
+  },
+  "rejected": {
+    "adduct": 38912,
+    "train_pair": 302409,
+    "few_peaks": 82839,
+    "charge": 687,
+    "formula": 7497
+  }
+}
+
+
+== /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/README.md
+# CASMI 2026 novel spectral references
+
+Derived from Luca Cappelletti, “Harmonized GNPS + MassSpecGym MS/MS spectra with NPClassifier and ChemOnt labels, top128 release,” Zenodo v3, DOI 10.5281/zenodo.20042904 (CC BY 4.0). Source: https://zenodo.org/records/20042904. Original compressed MGF SHA-256: `aee5a595960ef1284fe9977b6560a1ff771c07bb28c4a8e2e2ef47020b35724e`.
+
+`novel.parquet` contains 11,561 spectra for 3,782 unique InChIKey14 structures, including 9,103 GNPS and 2,458 MassSpecGym spectra. Each record has at least eight peaks, a single charge, an adduct reconciled to the formula and precursor mass within 20 ppm or 0.005 Da, and an RDKit-valid neutral single-component SMILES. Structure–adduct pairs already in the CASMI 2026 `train.parquet` were removed. The remaining fields are `inchikey14`, `smiles`, `precursor_mz`, `adduct`, `mzs`, `intensities`, `source`, `quality`, and `source_record_id`.
+
+The scripts reproduce the extract from the original Zenodo file and competition train data. `novel.audit.json` records counts and SHA-256 of the Parquet output. GNPS and MassSpecGym are credited through the Zenodo source record.
+

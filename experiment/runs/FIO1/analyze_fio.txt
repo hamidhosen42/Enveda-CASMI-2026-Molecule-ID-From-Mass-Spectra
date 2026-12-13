@@ -1,0 +1,75 @@
+
+A1 XF3 (rank<=3, 4/4, margin 0.10, cap 30): 30 fires
+  all          n 509 fires  30  up  20 down  3 neutral  7  dMRR +0.0193  95% CI [+0.0105, +0.0291]
+  unseen       n 204 fires   8  up   7 down  1 neutral  0  dMRR +0.0172  95% CI [+0.0049, +0.0319]
+  seen         n 305 fires  22  up  13 down  2 neutral  7  dMRR +0.0208  95% CI [+0.0087, +0.0344]
+  strict       n  53 fires   4  up   3 down  1 neutral  0  dMRR +0.0283  95% CI [-0.0031, +0.0692]
+  np           n 200 fires  13  up   8 down  2 neutral  3  dMRR +0.0192  95% CI [+0.0042, +0.0367]
+  hold         n 309 fires  17  up  12 down  1 neutral  4  dMRR +0.0194  95% CI [+0.0092, +0.0313]
+  np-unseen    n  23 fires   0  up   0 down  0 neutral  0  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  tims         n 177 fires  12  up   7 down  2 neutral  3  dMRR +0.0188  95% CI [+0.0028, +0.0367]
+  tims-unseen  n  12 fires   0  up   0 down  0 neutral  0  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  dev          n 250 fires  17  up  10 down  3 neutral  4  dMRR +0.0187  95% CI [+0.0053, +0.0333]
+  conf         n 259 fires  13  up  10 down  0 neutral  3  dMRR +0.0199  95% CI [+0.0084, +0.0328]
+
+A2 XFG (rank 2, >=3/4, margin 0.08, gap3 0.04, cap 12): 12 fires
+  all          n 509 fires  12  up   9 down  0 neutral  3  dMRR +0.0088  95% CI [+0.0039, +0.0147]
+  unseen       n 204 fires   4  up   3 down  0 neutral  1  dMRR +0.0074  95% CI [+0.0000, +0.0172]
+  seen         n 305 fires   8  up   6 down  0 neutral  2  dMRR +0.0098  95% CI [+0.0033, +0.0180]
+  strict       n  53 fires   2  up   1 down  0 neutral  1  dMRR +0.0094  95% CI [+0.0000, +0.0283]
+  np           n 200 fires   5  up   3 down  0 neutral  2  dMRR +0.0075  95% CI [+0.0000, +0.0175]
+  hold         n 309 fires   7  up   6 down  0 neutral  1  dMRR +0.0097  95% CI [+0.0032, +0.0178]
+  np-unseen    n  23 fires   0  up   0 down  0 neutral  0  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  tims         n 177 fires   5  up   3 down  0 neutral  2  dMRR +0.0085  95% CI [+0.0000, +0.0198]
+  tims-unseen  n  12 fires   0  up   0 down  0 neutral  0  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  dev          n 250 fires   8  up   5 down  0 neutral  3  dMRR +0.0100  95% CI [+0.0020, +0.0200]
+  conf         n 259 fires   4  up   4 down  0 neutral  0  dMRR +0.0077  95% CI [+0.0019, +0.0154]
+
+  XF3 losses: [('JYXSWDCPHRTYGU', 3, -0.5, 'seen', 'np'), ('BCXXBFMWUYYHIF', 3, -0.167, 'unseen', 'hold'), ('ANJTVLIZGCUXLD', 3, -0.167, 'seen', 'np')]
+
+B overlap
+  both      all     fires 10 up  8 down  0 sum dRR +4.000
+  both      unseen  fires  3 up  3 down  0 sum dRR +1.500
+  both      np      fires  4 up  2 down  0 sum dRR +1.000
+  XF3 only  all     fires 20 up 12 down  3 sum dRR +5.833
+  XF3 only  unseen  fires  5 up  4 down  1 sum dRR +2.000
+  XF3 only  np      fires  9 up  6 down  2 sum dRR +2.833
+  XFG only  all     fires  2 up  1 down  0 sum dRR +0.500
+  XFG only  unseen  fires  1 up  0 down  0 sum dRR +0.000
+  XFG only  np      fires  1 up  1 down  0 sum dRR +0.500
+  on shared molecules the same challenger: 10 of 10
+
+C interaction with rule i (XIW3 changed rank 1 on the cohort list)
+  rule i changed 30 lists; XF3 fires there 0, XFG 0
+  XF3 on rule-i lists: up 0 down 0 (a down here reverses a rule-i swap)
+  XFG on rule-i lists: up 0 down 0 (a down here reverses a rule-i swap)
+
+D FIORA + ISDB consensus (rank<=3, >=3/4, FIORA +0.10, ISDB >=0.30 and +0.10, cap 30): 9 fires
+  all          n 509 fires   9  up   3 down  1 neutral  5  dMRR +0.0029  95% CI [-0.0003, +0.0072]
+  unseen       n 204 fires   0  up   0 down  0 neutral  0  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  seen         n 305 fires   9  up   3 down  1 neutral  5  dMRR +0.0049  95% CI [-0.0005, +0.0115]
+  strict       n  53 fires   0  up   0 down  0 neutral  0  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  np           n 200 fires   6  up   3 down  1 neutral  2  dMRR +0.0075  95% CI [-0.0008, +0.0183]
+  hold         n 309 fires   3  up   0 down  0 neutral  3  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  np-unseen    n  23 fires   0  up   0 down  0 neutral  0  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  tims         n 177 fires   5  up   2 down  1 neutral  2  dMRR +0.0056  95% CI [-0.0019, +0.0160]
+  tims-unseen  n  12 fires   0  up   0 down  0 neutral  0  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  dev          n 250 fires   7  up   3 down  1 neutral  3  dMRR +0.0060  95% CI [-0.0007, +0.0147]
+  conf         n 259 fires   2  up   0 down  0 neutral  2  dMRR +0.0000  95% CI [+0.0000, +0.0000]
+  overlap with XF3: 8 | new vs XF3: 1 | up/down of new: 0 0
+
+E pairwise accuracy: same-formula pairs (leader, challenger at rank 2-5) where exactly one is the truth
+  seen         pairs 541  FIORA picks truth 0.773  | neural >=3/4 picks truth 0.787 (pairs 541)
+  unseen       pairs 316  FIORA picks truth 0.791  | neural >=3/4 picks truth 0.804 (pairs 316)
+  np           pairs 330  FIORA picks truth 0.709  | neural >=3/4 picks truth 0.718 (pairs 330)
+  np-unseen    pairs  31  FIORA picks truth 0.742  | neural >=3/4 picks truth 0.806 (pairs 31)
+  hold         pairs 527  FIORA picks truth 0.824  | neural >=3/4 picks truth 0.841 (pairs 527)
+  tims         pairs 299  FIORA picks truth 0.726  | neural >=3/4 picks truth 0.732 (pairs 299)
+  tims-unseen  pairs  15  FIORA picks truth 0.733  | neural >=3/4 picks truth 0.733 (pairs 15)
+
+F error independence on the same pairs: does FIORA fix the pairs the neural vote gets wrong?
+  all     pairs 857 | both right 582 | both wrong 91 | neural wrong, FIORA right 86 | neural right, FIORA wrong 98 | accuracy when they agree 0.865 | both-wrong observed 91 vs 39.0 if independent
+  unseen  pairs 316 | both right 221 | both wrong 33 | neural wrong, FIORA right 29 | neural right, FIORA wrong 33 | accuracy when they agree 0.870 | both-wrong observed 33 vs 12.9 if independent
+  seen    pairs 541 | both right 361 | both wrong 58 | neural wrong, FIORA right 57 | neural right, FIORA wrong 65 | accuracy when they agree 0.862 | both-wrong observed 58 vs 26.1 if independent
+  np      pairs 330 | both right 185 | both wrong 44 | neural wrong, FIORA right 49 | neural right, FIORA wrong 52 | accuracy when they agree 0.808 | both-wrong observed 44 vs 27.1 if independent
+  hold    pairs 527 | both right 397 | both wrong 47 | neural wrong, FIORA right 37 | neural right, FIORA wrong 46 | accuracy when they agree 0.894 | both-wrong observed 47 vs 14.8 if independent

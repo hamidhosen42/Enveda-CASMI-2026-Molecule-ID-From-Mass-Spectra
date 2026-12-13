@@ -1,0 +1,57 @@
+[{"stream_name":"stderr","time":9.818634427,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.818693446,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.818700625,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.818704759,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.626772609,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.626821726,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.626852844,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.626859176,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.374276224,"data":"[xlib     5s] train structures 275810 cohort 516\n"}
+,{"stream_name":"stdout","time":18.948355165,"data":"[xlib     5s] novel.parquet rows kept for parsing 7053\n"}
+,{"stream_name":"stdout","time":19.385756361,"data":"[xlib     6s] zenodo128 {'rows': 7053, 'kept': 6994, 'too_few_peaks': 59, 'kept_structures': 2235, 'licence': 'CC BY 4.0'}\n"}
+,{"stream_name":"stdout","time":21.125906106,"data":"[xlib     8s] fraghub sources {'Metaboanalyst_POS.csv': np.int64(158348), 'Metaboanalyst_NEG.csv': np.int64(131726), 'ALL_GNPS.json': np.int64(91843), 'MoNA-export-Experimental_Spectra.msp': np.int64(2409), '20250828_mcediv_50k_sub_pos_ms2.json': np.int64(98), 'MassBank_RIKENformat.msp': np.int64(58), '20241003_enamdisc_pos_ms2.json': np.int64(47), '20241003_nihnp_neg_ms2.json': np.int64(47), '20241003_mcebio_pos_ms2.json': np.int64(44), '20241003_enammol_pos_ms2.json': np.int64(40), 'MassBank_NISTformat.msp': np.int64(39), '20241003_nihnp_pos_ms2.json': np.int64(34), '20241003_otavapep_neg_ms2.json': np.int64(23), '20241003_otavapep_pos_ms2.json': np.int64(19), '20241003_mcescaf_pos_ms2.json': np.int64(17), '20241003_mcescaf_neg_ms2.json': np.int64(17), '20241003_mcebio_neg_ms2.json': np.int64(12), '20241003_enammol_neg_ms2.json': np.int64(9), '20250828_mcediv_50k_sub_neg_ms2.json': np.int64(3)}\n"}
+,{"stream_name":"stdout","time":25.291303053,"data":"[xlib    12s] fraghub {'rows': 384833, 'kept': 93946, 'too_few_peaks': 774, 'nist_or_insilico_dropped': 290113, 'kept_structures': 37014, 'licence': 'CC BY 4.0'}\n"}
+,{"stream_name":"stdout","time":86.643844433,"data":"[xlib    73s] public_spectra.parquet rows kept for parsing 13415\n"}
+,{"stream_name":"stdout","time":87.406920954,"data":"[xlib    74s] openmsms {'rows': 13415, 'too_few_peaks': 1376, 'kept': 12039, 'kept_structures': 1698, 'licence': 'per row'}\n"}
+,{"stream_name":"stdout","time":206.829087344,"data":"[xlib   193s] gnps_cc0_trainschema.parquet rows kept for parsing 11845\n"}
+,{"stream_name":"stdout","time":207.483619147,"data":"[xlib   194s] gnpscc0 {'rows': 11845, 'kept': 11265, 'too_few_peaks': 568, 'no_key_or_smiles': 12, 'kept_structures': 1567, 'licence': 'CC0'}\n"}
+,{"stream_name":"stdout","time":228.142103669,"data":"[xlib   215s] spectra.parquet rows kept for parsing 431547\n"}
+,{"stream_name":"stdout","time":253.20561906,"data":"[xlib   240s] extclean {'rows': 431547, 'too_few_peaks': 3752, 'kept': 427356, 'no_polarity_or_mz': 365, 'no_key_or_smiles': 74, 'kept_structures': 141037, 'licence': 'per row'}\n"}
+,{"stream_name":"stdout","time":253.304749078,"data":"[xlib   240s] records 551600 structures 144993\n"}
+,{"stream_name":"stdout","time":359.815351352,"data":"[xlib   346s] structures with a SMILES matching its key 144993 of 144993\n"}
+,{"stream_name":"stdout","time":364.623093068,"data":"[xlib   351s] exact duplicates dropped 152077\n"}
+,{"stream_name":"stdout","time":364.812383029,"data":"[xlib   351s] library rows 399523 | novel rows 386125 novel structures 144534 | cohort-structure rows 13398\n"}
+,{"stream_name":"stdout","time":388.52306385,"data":"[xlib   375s] cohort rows with a supported adduct 51333 molecules 516 {'[M+H]+': np.int64(28558), '[M+Na]+': np.int64(10487), '[M-H]-': np.int64(8753), '[M+CH2O2-H]-': np.int64(1089), '[M+NH4]+': np.int64(896), '[M+K]+': np.int64(635), '[M-H2O+H]+': np.int64(492), '[M+Cl]-': np.int64(330), '[M-2H2O+H]+': np.int64(59), '[M]+': np.int64(25), '[M-H2O-H]-': np.int64(9)}\n"}
+,{"stream_name":"stdout","time":393.65188309,"data":"[xlib   380s] cohort search done: molecules 516 pairs scored 35947\n"}
+,{"stream_name":"stdout","time":393.654528906,"data":"[xlib   380s] FALSE fires on novel structures (cohort molecules with a novel-structure hit \u003e= t): {0.6: 9, 0.7: 6, 0.75: 5, 0.8: 3, 0.85: 1, 0.9: 1} of 516 | timsTOF queries only: True\n"}
+,{"stream_name":"stdout","time":393.658553036,"data":"[xlib   380s] kmin 4 | molecules with a FALSE novel hit {0.7: 6, 0.75: 5, 0.8: 3, 0.85: 1, 0.9: 1} | molecules whose TRUTH matches {0.7: 164, 0.75: 158, 0.8: 149, 0.85: 128, 0.9: 86} | truth in library 180 of 516\n"}
+,{"stream_name":"stdout","time":393.66287611,"data":"[xlib   380s] kmin 6 | molecules with a FALSE novel hit {0.7: 5, 0.75: 4, 0.8: 3, 0.85: 1, 0.9: 1} | molecules whose TRUTH matches {0.7: 154, 0.75: 148, 0.8: 139, 0.85: 118, 0.9: 76} | truth in library 180 of 516\n"}
+,{"stream_name":"stdout","time":393.663961412,"data":"[xlib   380s] kmin 8 | molecules with a FALSE novel hit {0.7: 3, 0.75: 2, 0.8: 2, 0.85: 1, 0.9: 1} | molecules whose TRUTH matches {0.7: 143, 0.75: 138, 0.8: 130, 0.85: 109, 0.9: 69} | truth in library 180 of 516\n"}
+,{"stream_name":"stdout","time":393.668645532,"data":"[xlib   380s] kmin 10 | molecules with a FALSE novel hit {0.7: 3, 0.75: 2, 0.8: 2, 0.85: 1, 0.9: 1} | molecules whose TRUTH matches {0.7: 132, 0.75: 128, 0.8: 122, 0.85: 101, 0.9: 63} | truth in library 180 of 516\n"}
+,{"stream_name":"stdout","time":393.669733628,"data":"[xlib   380s] timsTOF queries n 189 truth in library 180 | t 0.7 fires 165 top hit = truth 164\n"}
+,{"stream_name":"stdout","time":393.670846231,"data":"[xlib   380s] timsTOF queries n 189 truth in library 180 | t 0.8 fires 150 top hit = truth 149\n"}
+,{"stream_name":"stdout","time":393.672004041,"data":"[xlib   380s] timsTOF queries n 189 truth in library 180 | t 0.9 fires 86 top hit = truth 86\n"}
+,{"stream_name":"stdout","time":393.67318943,"data":"[xlib   380s] other queries n 327 truth in library 0 | t 0.7 fires 0 top hit = truth 0\n"}
+,{"stream_name":"stdout","time":393.674382327,"data":"[xlib   380s] other queries n 327 truth in library 0 | t 0.8 fires 0 top hit = truth 0\n"}
+,{"stream_name":"stdout","time":393.675469713,"data":"[xlib   380s] other queries n 327 truth in library 0 | t 0.9 fires 0 top hit = truth 0\n"}
+,{"stream_name":"stdout","time":395.505212144,"data":"[xlib   382s] XLIB DONE {\"rows\": 386125, \"structures\": 144534, \"peaks\": 14243038, \"rows_by_source\": {\"extclean\": 283045, \"zenodo128\": 6664, \"fraghub\": 92243, \"openmsms\": 3830, \"gnpscc0\": 343}, \"rows_by_licence\": {\"CC BY-SA\": 1903, \"CC BY\": 934, \"CC BY 4.0\": 98907, \"CC0 (GNPS)\": 1865, \"https://creativecommons.org/licenses/by/4.0/\": 14, \"CC0-1.0\": 427, \"CC0\": 280551, \"https://creativecommons.org/licenses/by-sa/4.0\": 1524}, \"rows_by_polarity\": {\"pos\": 383387, \"neg\": 2738}, \"missing_values\": {\"key\": 0, \"pmz_nan\": 0, \"mono_nan\": 0}}\n"}
+,{"stream_name":"stdout","time":395.507703951,"data":"it.npy 57.0 MB\n"}
+,{"stream_name":"stdout","time":395.507733761,"data":"key_smiles.tsv 12.3 MB\n"}
+,{"stream_name":"stdout","time":395.507755479,"data":"keys.npy 5.4 MB\n"}
+,{"stream_name":"stdout","time":395.507759818,"data":"manifest.json 0.0 MB\n"}
+,{"stream_name":"stdout","time":395.507763707,"data":"mono.npy 3.1 MB\n"}
+,{"stream_name":"stdout","time":395.507767563,"data":"mz.npy 57.0 MB\n"}
+,{"stream_name":"stdout","time":395.507771295,"data":"off.npy 3.1 MB\n"}
+,{"stream_name":"stdout","time":395.507775055,"data":"pmz.npy 3.1 MB\n"}
+,{"stream_name":"stdout","time":395.507779486,"data":"pol.npy 0.4 MB\n"}
+,{"stream_name":"stdout","time":395.507785178,"data":"src.npy 0.8 MB\n"}
+,{"stream_name":"stdout","time":395.507789082,"data":"xlib_cohort.json 0.1 MB\n"}
+,{"stream_name":"stderr","time":399.803467686,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":399.80351337,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":399.992583107,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":399.992616627,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":400.989157153,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":401.109802317,"data":"[NbConvertApp] Writing 35676 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":404.283046748,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":405.003747254,"data":"[NbConvertApp] Writing 448524 bytes to __results__.html\n"}
+]

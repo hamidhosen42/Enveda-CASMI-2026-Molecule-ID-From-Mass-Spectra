@@ -1,0 +1,79 @@
+[{"stream_name":"stderr","time":9.866323319,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.866405401,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.86643557,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.866441326,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.718023938,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.718067656,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.718074051,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.718078936,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.73660415,"data":"[fio      8s] python 3.13.18 rdkit 2026.03.3 torch 2.11.0+cpu cuda False\n"}
+,{"stream_name":"stdout","time":22.101052369,"data":"[fio      8s] fiora root /kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1\n"}
+,{"stream_name":"stdout","time":24.801652362,"data":"[fio     11s] wheels ['appdirs-1.4.4-py2.py3-none-any.whl', 'lark-1.2.2-py3-none-any.whl', 'pyteomics-4.7.5-py3-none-any.whl', 'spectrum_utils-0.4.2-py3-none-any.whl', 'torch_geometric-2.6.1-py3-none-any.whl', 'treelib-1.7.1-py3-none-any.whl'] rc 0 \n"}
+,{"stream_name":"stdout","time":51.036823596,"data":"[fio     37s] torch_geometric 2.6.1\n"}
+,{"stream_name":"stdout","time":59.784676931999996,"data":"[fio     46s] FIORA ready FIORA OS v1.0.0 on cpu\n"}
+,{"stream_name":"stdout","time":84.095134288,"data":"[fio     70s] cohort rows 51712 molecules 516 of 516\n"}
+,{"stream_name":"stdout","time":85.114459256,"data":"[fio     71s] query rows 2174 ce_ev usable 1356 rejected 818 range (5.0, 100.0)\n"}
+,{"stream_name":"stdout","time":85.115572803,"data":"[fio     71s] candidates 4933\n"}
+,{"stream_name":"stdout","time":104.81741103,"data":"FIORA 10 / 516 molecules; 246 predictions; 96 scores; 19.7 s\n"}
+,{"stream_name":"stdout","time":120.82906583,"data":"FIORA 20 / 516 molecules; 506 predictions; 186 scores; 35.7 s\n"}
+,{"stream_name":"stdout","time":138.318634283,"data":"FIORA 30 / 516 molecules; 756 predictions; 286 scores; 53.2 s\n"}
+,{"stream_name":"stdout","time":155.646112976,"data":"FIORA 40 / 516 molecules; 986 predictions; 386 scores; 70.5 s\n"}
+,{"stream_name":"stdout","time":169.080175247,"data":"FIORA 50 / 516 molecules; 1196 predictions; 486 scores; 84.0 s\n"}
+,{"stream_name":"stdout","time":188.779669847,"data":"FIORA 60 / 516 molecules; 1565 predictions; 575 scores; 103.7 s\n"}
+,{"stream_name":"stdout","time":199.684534289,"data":"FIORA 70 / 516 molecules; 1704 predictions; 664 scores; 114.6 s\n"}
+,{"stream_name":"stdout","time":221.842769778,"data":"FIORA 80 / 516 molecules; 2096 predictions; 759 scores; 136.7 s\n"}
+,{"stream_name":"stdout","time":242.404298101,"data":"FIORA 90 / 516 molecules; 2401 predictions; 854 scores; 157.3 s\n"}
+,{"stream_name":"stdout","time":257.532350103,"data":"FIORA 100 / 516 molecules; 2678 predictions; 951 scores; 172.4 s\n"}
+,{"stream_name":"stdout","time":267.032929418,"data":"FIORA 110 / 516 molecules; 2816 predictions; 1039 scores; 181.9 s\n"}
+,{"stream_name":"stdout","time":289.773559985,"data":"FIORA 120 / 516 molecules; 3244 predictions; 1132 scores; 204.7 s\n"}
+,{"stream_name":"stdout","time":308.374070155,"data":"FIORA 130 / 516 molecules; 3534 predictions; 1232 scores; 223.3 s\n"}
+,{"stream_name":"stdout","time":339.178405827,"data":"FIORA 140 / 516 molecules; 3801 predictions; 1325 scores; 254.1 s\n"}
+,{"stream_name":"stdout","time":362.275736791,"data":"FIORA 150 / 516 molecules; 4129 predictions; 1419 scores; 277.2 s\n"}
+,{"stream_name":"stdout","time":377.744235767,"data":"FIORA 160 / 516 molecules; 4319 predictions; 1519 scores; 292.6 s\n"}
+,{"stream_name":"stdout","time":396.545878419,"data":"FIORA 170 / 516 molecules; 4585 predictions; 1605 scores; 311.4 s\n"}
+,{"stream_name":"stdout","time":412.83693698,"data":"FIORA 180 / 516 molecules; 4869 predictions; 1696 scores; 327.7 s\n"}
+,{"stream_name":"stdout","time":431.829871609,"data":"FIORA 190 / 516 molecules; 5095 predictions; 1792 scores; 346.7 s\n"}
+,{"stream_name":"stdout","time":453.482531242,"data":"FIORA 200 / 516 molecules; 5369 predictions; 1890 scores; 368.4 s\n"}
+,{"stream_name":"stdout","time":468.583243893,"data":"FIORA 210 / 516 molecules; 5597 predictions; 1988 scores; 383.5 s\n"}
+,{"stream_name":"stdout","time":487.073511093,"data":"FIORA 220 / 516 molecules; 5853 predictions; 2084 scores; 401.9 s\n"}
+,{"stream_name":"stdout","time":499.624969812,"data":"FIORA 230 / 516 molecules; 6048 predictions; 2175 scores; 414.5 s\n"}
+,{"stream_name":"stdout","time":515.955004889,"data":"FIORA 240 / 516 molecules; 6298 predictions; 2265 scores; 430.8 s\n"}
+,{"stream_name":"stdout","time":528.60092435,"data":"FIORA 250 / 516 molecules; 6461 predictions; 2358 scores; 443.5 s\n"}
+,{"stream_name":"stdout","time":544.58832737,"data":"FIORA 260 / 516 molecules; 6738 predictions; 2433 scores; 459.5 s\n"}
+,{"stream_name":"stdout","time":566.176849586,"data":"FIORA 270 / 516 molecules; 7052 predictions; 2527 scores; 481.1 s\n"}
+,{"stream_name":"stdout","time":582.341183151,"data":"FIORA 280 / 516 molecules; 7260 predictions; 2625 scores; 497.2 s\n"}
+,{"stream_name":"stdout","time":606.378509244,"data":"FIORA 290 / 516 molecules; 7618 predictions; 2724 scores; 521.3 s\n"}
+,{"stream_name":"stdout","time":618.556685641,"data":"FIORA 300 / 516 molecules; 7798 predictions; 2822 scores; 533.4 s\n"}
+,{"stream_name":"stdout","time":638.727651258,"data":"FIORA 310 / 516 molecules; 8143 predictions; 2919 scores; 553.6 s\n"}
+,{"stream_name":"stdout","time":650.360314429,"data":"FIORA 320 / 516 molecules; 8309 predictions; 3009 scores; 565.2 s\n"}
+,{"stream_name":"stdout","time":665.704215747,"data":"FIORA 330 / 516 molecules; 8573 predictions; 3101 scores; 580.6 s\n"}
+,{"stream_name":"stdout","time":682.427599676,"data":"FIORA 340 / 516 molecules; 8863 predictions; 3191 scores; 597.3 s\n"}
+,{"stream_name":"stdout","time":700.692126484,"data":"FIORA 350 / 516 molecules; 9149 predictions; 3287 scores; 615.6 s\n"}
+,{"stream_name":"stdout","time":721.836004666,"data":"FIORA 360 / 516 molecules; 9449 predictions; 3387 scores; 636.7 s\n"}
+,{"stream_name":"stdout","time":738.35430288,"data":"FIORA 370 / 516 molecules; 9729 predictions; 3487 scores; 653.2 s\n"}
+,{"stream_name":"stdout","time":756.052607077,"data":"FIORA 380 / 516 molecules; 10004 predictions; 3582 scores; 670.9 s\n"}
+,{"stream_name":"stdout","time":770.083253357,"data":"FIORA 390 / 516 molecules; 10232 predictions; 3665 scores; 685.0 s\n"}
+,{"stream_name":"stdout","time":790.578172471,"data":"FIORA 400 / 516 molecules; 10482 predictions; 3765 scores; 705.5 s\n"}
+,{"stream_name":"stdout","time":808.038268162,"data":"FIORA 410 / 516 molecules; 10722 predictions; 3860 scores; 722.9 s\n"}
+,{"stream_name":"stdout","time":823.755862234,"data":"FIORA 420 / 516 molecules; 10970 predictions; 3958 scores; 738.6 s\n"}
+,{"stream_name":"stdout","time":840.897403961,"data":"FIORA 430 / 516 molecules; 11172 predictions; 4050 scores; 755.8 s\n"}
+,{"stream_name":"stdout","time":854.786876751,"data":"FIORA 440 / 516 molecules; 11372 predictions; 4150 scores; 769.7 s\n"}
+,{"stream_name":"stdout","time":875.295256304,"data":"FIORA 450 / 516 molecules; 11716 predictions; 4244 scores; 790.2 s\n"}
+,{"stream_name":"stdout","time":890.969146469,"data":"FIORA 460 / 516 molecules; 11948 predictions; 4336 scores; 805.8 s\n"}
+,{"stream_name":"stdout","time":911.18680517,"data":"FIORA 470 / 516 molecules; 12238 predictions; 4436 scores; 826.1 s\n"}
+,{"stream_name":"stdout","time":928.12520385,"data":"FIORA 480 / 516 molecules; 12503 predictions; 4531 scores; 843.0 s\n"}
+,{"stream_name":"stdout","time":948.399786657,"data":"FIORA 490 / 516 molecules; 12803 predictions; 4621 scores; 863.3 s\n"}
+,{"stream_name":"stdout","time":964.444945451,"data":"FIORA 500 / 516 molecules; 13025 predictions; 4713 scores; 879.3 s\n"}
+,{"stream_name":"stdout","time":978.542771564,"data":"FIORA 510 / 516 molecules; 13277 predictions; 4806 scores; 893.4 s\n"}
+,{"stream_name":"stdout","time":988.602507476,"data":"FIORA_DONE {'predictions': 13427, 'candidates': 4866, 'valid_scores': 4866, 'unsupported_rows': 0, 'energy_rejected_rows': 0, 'empty_spectra_rows': 6, 'errors': [], 'timed_out': False, 'finished_molecules': 509, 'selected_molecules': 516, 'seconds': 903.364}\n"}
+,{"stream_name":"stdout","time":988.638250886,"data":"[fio    975s] truth scored for 472 molecules; FIORA-only top1 0.47 MRR 0.631\n"}
+,{"stream_name":"stdout","time":988.641644724,"data":"[fio    975s] FIO DONE {\"predictions\": 13427, \"candidates\": 4866, \"valid_scores\": 4866, \"unsupported_rows\": 0, \"energy_rejected_rows\": 0, \"empty_spectra_rows\": 6, \"timed_out\": false, \"finished_molecules\": 509, \"seconds\": 903.364} errors []\n"}
+,{"stream_name":"stderr","time":995.322080302,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":995.322123252,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":995.550399398,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":995.550430179,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":996.659495006,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":996.765951716,"data":"[NbConvertApp] Writing 147267 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1000.297501924,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1001.136597802,"data":"[NbConvertApp] Writing 956663 bytes to __results__.html\n"}
+]

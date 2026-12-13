@@ -1,0 +1,219 @@
+23:05 running
+23:06 complete
+LIB-NEGATIVE": 148853,
+  "BERKELEY-LAB": 24349,
+  "GNPS-ION-MOBILITY-LIBRARY": 20714,
+  "MCE-DRUG": 20684,
+  "GNPS-ALKYLAMINES-LIBRARY": 13847,
+  "GNPS-LIBRARY": 9879,
+  "GNPS-REFRAME-DRUG-CCS-LIBRARY": 7219,
+  "GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE": 6940,
+  "WFSR-LIBRARY": 6916,
+  "BILELIB19": 4820,
+  "DMIM-DRUG-METABOLITE-LIBRARY": 4557,
+  "ECG-ACYL-AMIDES-C4-C24-LIBRARY": 3141,
+  "GNPS-N-ACYL-LIPIDS-MASSQL": 3019,
+  "GNPS-NUTRI-METAB-FEM-POS": 2519
+ },
+ "source_md5": "22d30be090f0b088082f5fa23de0c06e"
+}
+
+== /kaggle/input/datasets/develuse/casmi26-own-extclean-primary/manifest.json
+{
+ "built_utc": "2026-11-28T15:27:21Z",
+ "owner_decision": "28-11 14:40Z: commercially usable per record and NIST-free",
+ "allowed_licences": [
+  "CC BY",
+  "CC BY-SA",
+  "CC0",
+  "dl-de/by-2-0"
+ ],
+ "sources": [
+  "https://github.com/MassBank/MassBank-data/releases/download/2026.11/MassBank.json",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-1.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-2.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-3.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-4.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-5.mgf",
+  "https://external.gnps2.org/gnpslibrary/MULTIPLEX-SYNTHESIS-LIBRARY-ALL-PARTITION-6.mgf",
+  "https://github.com/MassBank/MassBank-data/releases/download/2026.11/MassBank_NISTformat.msp"
+ ],
+ "sha256": {
+  "MassBank.json": "293e4738173558c3c344b7eb9ecb05187ada8e99922c65d216060f7b981e472d",
+  "MULTIPLEX-1.mgf": "c5cc2e3669e2f5e8b5ce26481af5842070596b91464b399615ee71503ef7e022",
+  "MULTIPLEX-2.mgf": "81f5347e32844e2077e428f8c94e8623e8067165543cb737ce02d60d26d3d175",
+  "MULTIPLEX-3.mgf": "b2bfff57cbf41dbfac6114c4ad148fdd25f8749d32f6623fa3ec75e5db677d3d",
+  "MULTIPLEX-4.mgf": "1b2996468fe9a37b9bf58345ae14d71bb66eda9edbeb646263da24a540d220ca",
+  "MULTIPLEX-5.mgf": "b32bb35f3ea5ec0dd5c9a57c9a3e964b86f0468663b16a7b5468a996604f8682",
+  "MULTIPLEX-6.mgf": "41a8a2742c5e6418b07b672796b22b36d98a2827056bb741ebfcd04aed28032c",
+  "MassBank.msp": "436efa9197ba7e255f6da0822fe2172f47422c3529d63df5afc607cdb012d236"
+ },
+ "rows": 589203,
+ "identities": 152847,
+ "by_source_licence": [
+  {
+   "source": "GNPS-MULTIPLEX",
+   "licence": "CC0",
+   "spectra": 492373,
+   "identities": 144424
+  },
+  {
+   "source": "MassBank",
+   "licence": "CC BY",
+   "spectra": 69659,
+   "identities": 7014
+  },
+  {
+   "source": "MassBank",
+   "licence": "CC BY-SA",
+   "spectra": 20176,
+   "identities": 2728
+  },
+  {
+   "source": "MassBank",
+   "licence": "CC0",
+   "spectra": 6995,
+   "identities": 596
+  }
+ ],
+ "flags": {
+  "in_holdout": 3315,
+  "in_excl": 14991,
+  "in_fpval": 18147
+ },
+ "training_usable_rows": 556424,
+ "training_usable_identities": 147308,
+ "esi_rows": 588360,
+ "excluded": {
+  "massbank_licence:CC BY-NC-SA": 33476,
+  "massbank_licence:CC BY-NC": 8432,
+  "massbank_not_ms2": 5320,
+  "MassBank_unparsable_structure": 301,
+  "massbank_nist_tex
+
+== /kaggle/input/datasets/sergiomalv/casmi-open-msms-spectra/public_summary.json
+{
+ "n_spectra": 421671,
+ "n_structures": 60517,
+ "per_source": {
+  "gnps": {
+   "spectra": 344179,
+   "structures": 57026
+  },
+  "massbank": {
+   "spectra": 58948,
+   "structures": 6802
+  },
+  "multims2": {
+   "spectra": 18544,
+   "structures": 2521
+  }
+ },
+ "per_licence": {
+  "CC0 (GNPS)": 344179,
+  "https://creativecommons.org/licenses/by/4.0/": 30116,
+  "CC0-1.0": 18544,
+  "https://www.govdata.de/dl-de/by-2-0": 13654,
+  "https://creativecommons.org/licenses/by-sa/4.0": 12036,
+  "https://creativecommons.org/publicdomain/zero/1.0/": 3142
+ },
+ "per_adduct": {
+  "[M+H]+": 234300,
+  "[M-H]-": 103860,
+  "[M+CH2O2-H]-": 25521,
+  "[M+Na]+": 20744,
+  "[M+Cl]-": 13547,
+  "[M-H2O+H]+": 11745,
+  "[M+NH4]+": 8311,
+  "[M+K]+": 1800,
+  "[M-2H2O+H]+": 1734,
+  "[M-H2O-H]-": 109
+ },
+ "per_library": {
+  "gnps:MSNLIB-POSITIVE": 127504,
+  "gnps:MSNLIB-NEGATIVE": 103932,
+  "multims2:NEXUS": 17945,
+  "gnps:BERKELEY-LAB": 16975,
+  "gnps:GNPS-ION-MOBILITY-LIBRARY": 15696,
+  "massbank:BAFG": 13654,
+  "gnps:MCE-DRUG": 12854,
+  "gnps:GNPS-ALKYLAMINES-LIBRARY": 11765,
+  "massbank:Eawag": 11456,
+  "gnps:GNPS-LIBRARY": 7039,
+  "gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE": 6874,
+  "massbank:mFam": 6567,
+  "gnps:WFSR-LIBRARY": 4692,
+  "gnps:DMIM-DRUG-METABOLITE-LIBRARY": 4426,
+  "massbank:Athens_Univ": 4370,
+  "massbank:LCSB": 3585,
+  "gnps:ECG-ACYL-AMIDES-C4-C24-LIBRARY": 2954,
+  "gnps:BILELIB19": 2698,
+  "gnps:BIRMINGHAM-UHPLC-MS-NEG": 2646,
+  "gnps:BIRMINGHAM-UHPLC-MS-POS": 2605,
+  "massbank:EPA": 2187,
+  "gnps:GNPS-REFRAME-DRUG-CCS-LIBRARY": 2131,
+  "gnps:GNPS-ALKYLAMINES-BILE-ACIDS-LIBRARY": 1935,
+  "massbank:EAWAG": 1861,
+  "gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_NEGATIVE": 1847,
+  "massbank:UFZ": 1569,
+  "gnps:GNPS-NUTRI-METAB-FEM-POS": 1522,
+  "massbank:HBM4EU": 1477,
+  "massbank:MSSJ": 1475,
+  "massbank:ACES_SU": 1444,
+  "massbank:Antwerp_Univ": 1374,
+  "gnps:GNPS-NIH-NATURALPRODUCTSLIBRARY": 1234,
+  "massbank:NaToxAq": 1227,
+  "massbank:Washington_State_Univ": 1096,
+  "gnps:GNPS-NIH-SMALLMOLECULEPHARMACOLOGICALLYACTIVE": 1063,
+  "gnps:WINE-DB-QTOF": 1057,
+  "massbank:BGC_Munich": 821,
+  "gnps:TUEBINGEN-NATURAL-PRODUCT-COLLECTION": 819,
+  "massbank:RIKEN": 814,
+  "massbank:AAFC": 788,
+  "gnps:GNPS-NUTRI-METAB-FEM-NEG": 757,
+  "gnps:3-HYDROXY-ACYL-AMIDES-LIBRARY": 725,
+  "gnps:GNPS-SELLECKCHEM-FDA-PART1": 598,
+  "gnps:GNPS-MSMLS": 541,
+  "massbank:Eawag_Additional_Specs": 539,
+  "multims2:SELLECK": 523,
+  "gnps:GNPS-SELLECKCHEM-FDA-PART2": 509,
+  "massbank:MLU": 
+
+== /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/novel.audit.json
+{
+  "source_sha256": "aee5a595960ef1284fe9977b6560a1ff771c07bb28c4a8e2e2ef47020b35724e",
+  "output_sha256": "a265a56584801750fa2900d053fe7c58e2e2d2a1d081222a2df526e88b5e8b04",
+  "spectra": 11561,
+  "unique_keys": 3782,
+  "source_counts": {
+    "GNPS": 9103,
+    "MassSpecGym": 2458
+  },
+  "rejected": {
+    "adduct": 38912,
+    "train_pair": 302409,
+    "few_peaks": 82839,
+    "charge": 687,
+    "formula": 7497
+  }
+}
+
+
+== /kaggle/input/datasets/yehudaitkin/casmi-zenodo-top128-novel-spectra/README.md
+# CASMI 2026 novel spectral references
+
+Derived from Luca Cappelletti, “Harmonized GNPS + MassSpecGym MS/MS spectra with NPClassifier and ChemOnt labels, top128 release,” Zenodo v3, DOI 10.5281/zenodo.20042904 (CC BY 4.0). Source: https://zenodo.org/records/20042904. Original compressed MGF SHA-256: `aee5a595960ef1284fe9977b6560a1ff771c07bb28c4a8e2e2ef47020b35724e`.
+
+`novel.parquet` contains 11,561 spectra for 3,782 unique InChIKey14 structures, including 9,103 GNPS and 2,458 MassSpecGym spectra. Each record has at least eight peaks, a single charge, an adduct reconciled to the formula and precursor mass within 20 ppm or 0.005 Da, and an RDKit-valid neutral single-component SMILES. Structure–adduct pairs already in the CASMI 2026 `train.parquet` were removed. The remaining fields are `inchikey14`, `smiles`, `precursor_mz`, `adduct`, `mzs`, `intensities`, `source`, `quality`, and `source_record_id`.
+
+The scripts reproduce the extract from the original Zenodo file and competition train data. `novel.audit.json` records counts and SHA-256 of the Parquet output. GNPS and MassSpecGym are credited through the Zenodo source record.
+
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 27396 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 306517 bytes to __results__.html
+

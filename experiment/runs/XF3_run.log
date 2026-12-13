@@ -1,0 +1,6 @@
+12-13 23:39 try 1: pushed version 1
+12-13 23:40 try 1: run complete 
+12-13 23:40 verify {'version': True, 'code cells identical': True, 'gpu on': True, 'internet off': True, 'datasets': True, 'kernels': True, 'competition': True}
+12-13 23:40 run complete 
+12-13 23:40 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+12-13 23:41 submit response: {"message":"","ref":59821847}

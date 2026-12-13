@@ -1,0 +1,37 @@
+00:00 running
+00:01 running
+00:02 running
+00:03 running
+00:04 complete
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[ticv     12s] wheels 8 6
+[ticv     14s] train columns ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']
+[ticv     45s] cohort query rows 191 molecules 16 {'[M+H]+': np.int64(41), '[M+Na]+': np.int64(28), '[M-H]-': np.int64(28), '[M-H2O+H]+': np.int64(22), '[M+K]+': np.int64(18), '[M+CH2O2-H]-': np.int64(18), '[M+NH4]+': np.int64(17), '[M+Cl]-': np.int64(12), '[M]+': np.int64(7)} timsTOF rows 23
+ice_rerank: test spectra 191, queries 50, molecules 16, candidates 157/157
+ice_rerank: ICE predicted 157/157 candidates (tims_ft3+tims_ft2) in 143s
+ice_rerank: sub_safe_w0.25.csv lists re-ordered 13/16, leaders changed 0
+ice_rerank: sub_free_w0.25.csv lists re-ordered 13/16, leaders changed 0
+ice_rerank: sub_safe_w0.5.csv lists re-ordered 16/16, leaders changed 0
+ice_rerank: sub_free_w0.5.csv lists re-ordered 16/16, leaders changed 1
+ice_rerank: sub_safe_w1.csv lists re-ordered 16/16, leaders changed 0
+ice_rerank: sub_free_w1.csv lists re-ordered 16/16, leaders changed 5
+ice_rerank:ok 143s
+/kaggle/input/datasets/hjyact/casmi26-timstof-iceberg/ice_tree/sota/ms-pred/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+
+[ticv    200s] TICV DONE ['cohort_sub.csv', 'ice_scores.parquet', 'sub_free_w0.25.csv', 'sub_free_w0.5.csv', 'sub_free_w1.csv', 'sub_safe_w0.25.csv', 'sub_safe_w0.5.csv', 'sub_safe_w1.csv']
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 139575 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 934328 bytes to __results__.html
+

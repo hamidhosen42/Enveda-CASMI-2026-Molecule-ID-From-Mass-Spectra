@@ -1,0 +1,55 @@
+[{"stream_name":"stderr","time":10.21049729,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.210547415,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.210554277,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.210558467,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.101027044,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.101066532,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.10107214,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.101074843,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.912379298,"data":"[xls     4s] python 3.13.18 rdkit 2026.03.3\n"}
+,{"stream_name":"stdout","time":19.225447351,"data":", \"in_list\": null, \"tier\": 2}\n"}
+,{"stream_name":"stdout","time":19.225482371,"data":"case ['x1,x2,x6'] changed ['x1', 'x2', 'x6'] stats {'lists': 9, 'lib_guarded': 1, 'with_query': 8, 'pairs': 11, 'hits_t2': 4, 'hits_t1': 3, 't1_formula_rejected': 1} PASS \n"}
+,{"stream_name":"stdout","time":20.182298908,"data":"e 3 | reason None\n"}
+,{"stream_name":"stdout","time":20.182333697,"data":"case ['x1,x2,x6', '--commit'] changed ['x1', 'x2', 'x6'] stats {'lists': 9, 'lib_guarded': 1, 'with_query': 8, 'pairs': 11, 'hits_t2': 4, 'hits_t1': 3, 't1_formula_rejected': 1} PASS \n"}
+,{"stream_name":"stdout","time":21.108661967,"data":"t_xl.py\", line 60, in _boom\n"}
+,{"stream_name":"stdout","time":21.108698129,"data":"    def _boom(*a, **k): raise ValueError('injected')\n"}
+,{"stream_name":"stdout","time":21.108703301,"data":"                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":21.108707031,"data":"ValueError: injected\n"}
+,{"stream_name":"stdout","time":21.108710706,"data":"\n"}
+,{"stream_name":"stdout","time":21.108713953,"data":"case ['', '--boom'] changed [] stats {} PASS \n"}
+,{"stream_name":"stdout","time":22.015976133,"data":"\"))\n"}
+,{"stream_name":"stdout","time":22.016009747,"data":"                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":22.016014536,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp9dpac10l/missing/keys.npy'\n"}
+,{"stream_name":"stdout","time":22.01601866,"data":"\n"}
+,{"stream_name":"stdout","time":22.016022309,"data":"case ['', '--nolib'] changed [] stats {} PASS \n"}
+,{"stream_name":"stdout","time":22.895126283,"data":"ne 60, in _boom\n"}
+,{"stream_name":"stdout","time":22.895162309,"data":"    def _boom(*a, **k): raise ValueError('injected')\n"}
+,{"stream_name":"stdout","time":22.895167146,"data":"                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":22.895171147,"data":"ValueError: injected\n"}
+,{"stream_name":"stdout","time":22.895174876,"data":"\n"}
+,{"stream_name":"stdout","time":22.89517809,"data":"case ['', '--commit', '--boom'] changed [] stats {} PASS \n"}
+,{"stream_name":"stdout","time":23.803653595,"data":"rary_rows': 5, 'library_keys_hit': 4, 'with_library_candidate': 5, 'eligible': 2, 'below_cos': 2, 'not_isomer': 1, 'no_adduct': 1}} | fired [('i1', 'i-pos', 1.0, 0.0), ('i8', 'i-neg', 1.0, None)]\n"}
+,{"stream_name":"stdout","time":23.803694572,"data":"PASS \n"}
+,{"stream_name":"stdout","time":24.668666333,"data":"e\": 1, \"lib\": 0.0, \"branch\": \"blind\", \"weak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":24.668708293,"data":"cell.py rerun boom  changed ['m1'] | {'fired_i': 0, 'fired_i_weak': 0, 'i_stats': {'error': \"ValueError('injected')\"}} | fired []\n"}
+,{"stream_name":"stdout","time":24.668714801,"data":"PASS \n"}
+,{"stream_name":"stdout","time":24.669643689,"data":"[xls    11s] unit cases passed 7 of 7\n"}
+,{"stream_name":"stdout","time":47.168045648,"data":"[xls    33s] cohort timsTOF rows 954 molecules 189\n"}
+,{"stream_name":"stdout","time":48.92122901,"data":"[xl] overlay written: 2 | {\"rule\": \"xlib\", \"rerun\": true, \"session_h\": 1.0, \"t1\": 0.85, \"t2\": 0.75, \"kmin\": 6, \"cap\": 20, \"lib_tau\": 0.9, \"molecules\": 516, \"stats\": {\"lists\": 516, \"with_query\": 189, \"pairs\": 309, \"hits_t2\": 2, \"hits_t1\": 1}, \"eligible\": 2, \"changed\": 2, \"written\": 2, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 1.5}\n"}
+,{"stream_name":"stdout","time":48.922144108,"data":"[xl] {\"mid\": \"LZFZMUMEGBBDTC\", \"cos\": 0.905, \"n_match\": 16, \"key\": \"VPHZAKHKNGOIBF\", \"adduct\": \"[M+H]+\", \"smiles\": \"CC(NC(CCc1ccccc1)C(=O)O)C(=O)C1CCCN1C(=O)O\", \"in_list\": null, \"tier\": 1}\n"}
+,{"stream_name":"stdout","time":48.923242753,"data":"[xl] {\"mid\": \"UZKQTCBAMSWPJD\", \"cos\": 0.8462, \"n_match\": 6, \"key\": \"UZNXSBPBWFLVDK\", \"adduct\": \"[M+H]+\", \"smiles\": \"Nc1ncnc2c1ncn2C1CCC(O)C1\", \"in_list\": null, \"tier\": 2}\n"}
+,{"stream_name":"stdout","time":48.92413872,"data":"[xls    35s] XL on the cohort: 1.6 s | {\"eligible\": 2, \"written\": 2, \"stats\": {\"lists\": 516, \"with_query\": 189, \"pairs\": 309, \"hits_t2\": 2, \"hits_t1\": 1}, \"reason\": null}\n"}
+,{"stream_name":"stdout","time":48.925665853,"data":"[xls    35s]   fired LZFZMUMEGBBDTC tier 1 cos 0.905 n 16 key VPHZAKHKNGOIBF in_list None | kernel best novel [['VPHZAKHKNGOIBF', 0.905, 16, 'zenodo128:MassSpecGym', False, '[M+H]+']] | truth LZFZMUMEGBBDTC\n"}
+,{"stream_name":"stdout","time":48.927059397,"data":"[xls    35s]   fired UZKQTCBAMSWPJD tier 2 cos 0.8462 n 6 key UZNXSBPBWFLVDK in_list None | kernel best novel [['UZNXSBPBWFLVDK', 0.8462, 6, 'zenodo128:GNPS', False, '[M+H]+']] | truth UZKQTCBAMSWPJD\n"}
+,{"stream_name":"stdout","time":48.92787888,"data":"[xls    35s] kernel search: molecules with a novel hit \u003e= 0.75 and \u003e= 6 peaks ['LZFZMUMEGBBDTC', 'UZKQTCBAMSWPJD'] | cell fired ['LZFZMUMEGBBDTC', 'UZKQTCBAMSWPJD']\n"}
+,{"stream_name":"stdout","time":48.939940269,"data":"[xls    35s] rows changed 2 written 2 | every cohort fire is a FALSE fire (cohort truths are not in the library)\n"}
+,{"stream_name":"stdout","time":48.940851752,"data":"[xls    35s] XL SMOKE DONE\n"}
+,{"stream_name":"stderr","time":52.425125889,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":52.425161867,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":52.629864408,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":52.629898732,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":53.716062872,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":53.806725341,"data":"[NbConvertApp] Writing 340526 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":57.042409828,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":57.803676843,"data":"[NbConvertApp] Writing 1745774 bytes to __results__.html\n"}
+]

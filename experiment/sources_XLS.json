@@ -1,0 +1,1 @@
+{"datasetDataSources": ["metric/rdkit-2026-3-3-wheel"], "competitionDataSources": ["enveda-CASMI26-molecule-id-mass-spectra"], "kernelDataSources": ["hosen42/casmi26-abcv2", "hosen42/casmi26-xlib", "hosen42/casmi26-isdbw"]}

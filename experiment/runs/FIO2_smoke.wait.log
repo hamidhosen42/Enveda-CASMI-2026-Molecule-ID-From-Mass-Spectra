@@ -1,0 +1,37 @@
+23:58 running
+23:59 running
+00:00 running
+00:01 complete
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[fio      8s] python 3.13.18 rdkit 2026.03.3 torch 2.11.0+cpu cuda False
+[fio      8s] fiora root /kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1
+[fio     11s] wheels ['appdirs-1.4.4-py2.py3-none-any.whl', 'lark-1.2.2-py3-none-any.whl', 'pyteomics-4.7.5-py3-none-any.whl', 'spectrum_utils-0.4.2-py3-none-any.whl', 'torch_geometric-2.6.1-py3-none-any.whl', 'treelib-1.7.1-py3-none-any.whl'] rc 0 
+[fio     33s] torch_geometric 2.6.1
+[fio     42s] FIORA ready FIORA OS v1.0.0 on cpu
+[fio     71s] cohort rows 864 molecules 12 of 12
+[fio     71s] query rows 77 ce_ev usable 49 rejected 28 range (10.0, 83.7)
+[fio     71s] pseudo-molecules (molecule x adduct x energy x instrument) 51
+[fio     71s] candidates 410
+FIORA 10 / 51 molecules; 85 predictions; 85 scores; 7.0 s
+FIORA 20 / 51 molecules; 160 predictions; 160 scores; 20.6 s
+FIORA 30 / 51 molecules; 190 predictions; 190 scores; 30.1 s
+FIORA 40 / 51 molecules; 290 predictions; 290 scores; 37.4 s
+FIORA 50 / 51 molecules; 390 predictions; 390 scores; 49.6 s
+FIORA_DONE {'predictions': 400, 'candidates': 410, 'valid_scores': 400, 'unsupported_rows': 0, 'energy_rejected_rows': 0, 'empty_spectra_rows': 1, 'errors': [], 'timed_out': False, 'finished_molecules': 51, 'selected_molecules': 51, 'seconds': 50.731}
+[fio    122s] FIO DONE {"predictions": 400, "candidates": 410, "valid_scores": 400, "unsupported_rows": 0, "energy_rejected_rows": 0, "empty_spectra_rows": 1, "timed_out": false, "finished_molecules": 51, "seconds": 50.731} errors []
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 143165 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 949092 bytes to __results__.html
+

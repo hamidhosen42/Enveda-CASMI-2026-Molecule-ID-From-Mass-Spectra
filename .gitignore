@@ -50,3 +50,5 @@ experiment/runs/FV1_GPU/*
 experiment/runs/XR4_GPU/
 work/elig/*_fulltext.txt
 experiment/public_nb_1213/
+share/*.zip
+gpt/*.zip

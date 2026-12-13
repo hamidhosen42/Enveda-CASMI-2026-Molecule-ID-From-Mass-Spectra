@@ -1,0 +1,62 @@
+[{"stream_name":"stderr","time":7.233583463,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.233639413,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.233644148,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.233664629,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.829111695,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.829142008,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.829145465,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.829148043,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.923270852,"data":"[xfs     8s] python 3.13.16 rdkit 2026.03.3 torch 2.11.0+cu130 cuda True\n"}
+,{"stream_name":"stdout","time":18.867087447,"data":"s': 9, 'no_neural_challenger': 2, 'lib_guarded': 1, 'prefiltered': 6, 'query_rows': 5, 'with_query': 5, 'score_s': 0.1, 'eligible': 2, 'below_margin': 2, 'leader_unscored': 1, 'gap3_rejected': 1} PASS \n"}
+,{"stream_name":"stdout","time":19.596070098,"data":"'f5'] stats {'lists': 9, 'no_neural_challenger': 2, 'prefiltered': 7, 'query_rows': 6, 'with_query': 6, 'score_s': 0.0, 'eligible': 3, 'below_margin': 2, 'leader_unscored': 1, 'gap3_rejected': 1} PASS \n"}
+,{"stream_name":"stdout","time":20.32810275,"data":"ing/xfs/test_fio.py\", line 46, in scorer\n"}
+,{"stream_name":"stdout","time":20.328135638,"data":"    if boom: raise ValueError('injected')\n"}
+,{"stream_name":"stdout","time":20.328140852,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":20.328144391,"data":"ValueError: injected\n"}
+,{"stream_name":"stdout","time":20.328147589,"data":"\n"}
+,{"stream_name":"stdout","time":20.328150718,"data":"case ['', '--boom', '--xfg'] changed [] stats {} PASS \n"}
+,{"stream_name":"stdout","time":21.07862915,"data":"_fio.py\", line 46, in scorer\n"}
+,{"stream_name":"stdout","time":21.078660949,"data":"    if boom: raise ValueError('injected')\n"}
+,{"stream_name":"stdout","time":21.078667248,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":21.078672291,"data":"ValueError: injected\n"}
+,{"stream_name":"stdout","time":21.078676703,"data":"\n"}
+,{"stream_name":"stdout","time":21.078680743,"data":"case ['', '--commit', '--boom', '--xfg'] changed [] stats {} PASS \n"}
+,{"stream_name":"stdout","time":21.875217595,"data":"rary_rows': 5, 'library_keys_hit': 4, 'with_library_candidate': 5, 'eligible': 2, 'below_cos': 2, 'not_isomer': 1, 'no_adduct': 1}} | fired [('i1', 'i-pos', 1.0, 0.0), ('i8', 'i-neg', 1.0, None)]\n"}
+,{"stream_name":"stdout","time":21.875254123,"data":"PASS \n"}
+,{"stream_name":"stdout","time":22.639994001,"data":"s_hit': 4, 'with_library_candidate': 6, 'eligible': 3, 'below_cos': 2, 'not_isomer': 1, 'no_adduct': 1}} | fired [('i1', 'i-pos', 1.0, 0.0), ('i5', 'i-pos', 1.0, 0.0), ('i8', 'i-neg', 1.0, None)]\n"}
+,{"stream_name":"stdout","time":22.640029127,"data":"PASS \n"}
+,{"stream_name":"stdout","time":23.384975805,"data":"e\": 1, \"lib\": 0.0, \"branch\": \"blind\", \"weak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":23.385012218,"data":"cell.py rerun boom  changed ['m1'] | {'fired_i': 0, 'fired_i_weak': 0, 'i_stats': {'error': \"ValueError('injected')\"}} | fired []\n"}
+,{"stream_name":"stdout","time":23.385032298,"data":"PASS \n"}
+,{"stream_name":"stdout","time":24.098224558,"data":"ch\": \"blind\", \"weak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":24.098258426,"data":"cell.py rerun  nolib changed ['m1'] | {'fired_i': 0, 'fired_i_weak': 0, 'i_stats': {'error': \"RuntimeError('in-silico library not mounted')\"}} | fired []\n"}
+,{"stream_name":"stdout","time":24.098265685,"data":"PASS \n"}
+,{"stream_name":"stdout","time":24.100959416,"data":"[xfs    14s] unit cases passed 8 of 8\n"}
+,{"stream_name":"stdout","time":47.402074696,"data":"[xfs    38s] cohort rows 51712 molecules 516\n"}
+,{"stream_name":"stdout","time":171.156068163,"data":"FIORA_DONE {'predictions': 1239, 'candidates': 420, 'valid_scores': 420, 'unsupported_rows': 0, 'energy_rejected_rows': 0, 'empty_spectra_rows': 3, 'errors': [], 'timed_out': False, 'finished_molecules': 140, 'selected_molecules': 140, 'seconds': 63.97}\n"}
+,{"stream_name":"stdout","time":171.21573936,"data":"[fio] swap written: fires 12 | {\"rule\": \"fiora\", \"rerun\": true, \"session_h\": 1.0, \"margin\": 0.08, \"npos\": 3, \"maxrank\": 2, \"cap\": 12, \"gap3\": 0.04, \"molecules\": 516, \"stats\": {\"lists\": 516, \"no_neural_challenger\": 374, \"prefiltered\": 142, \"query_rows\": 614, \"with_query\": 140, \"setup_s\": 27.4, \"predictions\": 1239, \"valid_scores\": 420, \"fiora_errors\": 0, \"score_s\": 64.0, \"eligible\": 22, \"below_margin\": 118, \"gap3_rejected\": 12}, \"eligible\": 22, \"changed\": 12, \"written\": 12, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 123.0}\n"}
+,{"stream_name":"stdout","time":171.216711408,"data":"[fio] {\"mid\": \"RJRCPPMAUQEZKX\", \"lead\": \"CC1CN(C(=O)Nc2ncc(C(C)C)s2)CC(C)(C)O1\", \"chal\": \"CC(C)(C)c1cnc(NC(=O)NC2CC(O)C2(C)C)s1\", \"rank\": 2, \"f_lead\": 0.133979, \"f_chal\": 0.699631, \"margin\": 0.565652, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.2176296,"data":"[fio] {\"mid\": \"RCFGIEPQSDGMJJ\", \"lead\": \"COc1cc(C2OC(c3cc(OC)c(OC)c(OC)c3)C(C)C2C)cc(OC)c1OC\", \"chal\": \"COCC(Cc1ccc(OC)c(OC)c1)C(COC)Cc1cc(OC)c2c(c1)OCO2\", \"rank\": 2, \"f_lead\": 0.075392, \"f_chal\": 0.544647, \"margin\": 0.469255, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.218535633,"data":"[fio] {\"mid\": \"JMHHZLGZPSVVMC\", \"lead\": \"CC1CC2(O)C(=O)C3(C)C4OC4C(C)(C)C(O)CCC3(C)C(O)C2C1OC(=O)C=Cc1ccccc1\", \"chal\": \"CCc1oc(=O)c(Cc2c(O)c(CC=C(C)CCC=C(C)C)c(O)c(C(=O)C(C)C)c2O)c(O)c1C\", \"rank\": 2, \"f_lead\": 0.0, \"f_chal\": 0.424075, \"margin\": 0.424075, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.219475735,"data":"[fio] {\"mid\": \"LEMAQJDUGZQGKW\", \"lead\": \"CC(=O)NCCCCNCCCNC(=O)CCCC(=O)O\", \"chal\": \"CC(=O)NCCCNCCCCNC(=O)CCCC(=O)O\", \"rank\": 2, \"f_lead\": 0.282647, \"f_chal\": 0.686474, \"margin\": 0.403827, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.220366727,"data":"[fio] {\"mid\": \"VPGMCCIECGDASG\", \"lead\": \"COc1cc(OC)c2c(c1O)OC(c1ccccc1)CC2=O\", \"chal\": \"COc1cc(O)c(O)c(OC)c1C(=O)C=Cc1ccccc1\", \"rank\": 2, \"f_lead\": 0.178257, \"f_chal\": 0.524784, \"margin\": 0.346527, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.221204346,"data":"[fio] {\"mid\": \"CKEXCBVNKRHAMX\", \"lead\": \"COc1cc(O)c(C(=O)C=Cc2ccc(O)cc2)c(OC)c1\", \"chal\": \"COc1ccc(C=CC(=O)c2c(O)cc(O)cc2OC)cc1\", \"rank\": 2, \"f_lead\": 0.036733, \"f_chal\": 0.375499, \"margin\": 0.338766, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.222030805,"data":"[fio] {\"mid\": \"BBMULGJBVDDDNI\", \"lead\": \"CC(=O)OC1(C)CCC2OC(C)(C)C(=O)CCC2(C)C1CCC1C(C)(OC(C)=O)CCC2OC(C)(C)C(=O)CCC21C\", \"chal\": \"CCC(C(=O)C(C)C(O)C(C)CCc1ccc(C)c(O)c1C(=O)O)C1(C)CCC(CC)(C2CCC(O)(CC)C(C)O2)O1\", \"rank\": 2, \"f_lead\": 0.094339, \"f_chal\": 0.42634, \"margin\": 0.332001, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.222906933,"data":"[fio] {\"mid\": \"PHLBKPHSAVXXEF\", \"lead\": \"O=C(c1cccnc1N1CCCC1)N1CCN(c2ccncc2Cl)CC1\", \"chal\": \"O=c1n(CCCN2CCN(c3cccc(Cl)c3)CC2)nc2ccccn12\", \"rank\": 2, \"f_lead\": 0.182376, \"f_chal\": 0.504898, \"margin\": 0.322522, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.223737598,"data":"[fio] {\"mid\": \"DYSJPBQVTKGEGK\", \"lead\": \"Cc1cc(Cl)ccc1C(=O)N=c1ccnc2n(C)[nH]cc1-2\", \"chal\": \"N#CC1(CC(=O)Nc2ccn(-c3ccccc3Cl)n2)CC1\", \"rank\": 2, \"f_lead\": 0.259143, \"f_chal\": 0.579448, \"margin\": 0.320305, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.224572039,"data":"[fio] {\"mid\": \"QNPHGVIATXDDBA\", \"lead\": \"CC1CN(C(C(=O)NCC(=O)O)C(C)C)CC(C)O1\", \"chal\": \"CC(=O)CC(C)NCCCCC(NC(C)=O)C(=O)O\", \"rank\": 2, \"f_lead\": 0.062167, \"f_chal\": 0.299392, \"margin\": 0.237225, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.225576927,"data":"[fio] {\"mid\": \"LNPMJXXMXILJHR\", \"lead\": \"CCCN(C1CCNC1)S(=O)(=O)c1c(C)noc1C\", \"chal\": \"O=C(C1CCCN1S(=O)(=O)C1CC1)N1CCNCC1\", \"rank\": 2, \"f_lead\": 0.457721, \"f_chal\": 0.693538, \"margin\": 0.235818, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.226550045,"data":"[fio] {\"mid\": \"KKRXDNYRUZGPFM\", \"lead\": \"CCCCCCCCc1cc(=O)c2ccccc2n1C\", \"chal\": \"CCCCCCCCCc1cc(=O)c2ccccc2[nH]1\", \"rank\": 2, \"f_lead\": 0.545198, \"f_chal\": 0.7305, \"margin\": 0.185302, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":171.229890286,"data":"[xfs   161s] FIORA rule on the cohort: 123.1 s | {\"eligible\": 22, \"written\": 12, \"stats\": {\"lists\": 516, \"no_neural_challenger\": 374, \"prefiltered\": 142, \"query_rows\": 614, \"with_query\": 140, \"setup_s\": 27.4, \"predictions\": 1239, \"valid_scores\": 420, \"fiora_errors\": 0, \"score_s\": 64.0, \"eligible\": 22, \"below_margin\": 118, \"gap3_rejected\": 12}, \"reason\": null}\n"}
+,{"stream_name":"stdout","time":171.230665308,"data":"[xfs   161s] parity: expected 12 cell 12 | missing [] | extra [] | other challenger [] | max margin diff 0.0\n"}
+,{"stream_name":"stdout","time":171.241094063,"data":"[xfs   161s] rows changed 12 written 12\n"}
+,{"stream_name":"stdout","time":171.242384421,"data":"[xfs   161s] XF SMOKE OK | setup+score 91.4 s for 142 prefiltered lists of 516\n"}
+,{"stream_name":"stderr","time":176.611137843,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":176.611165342,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":176.744335578,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":176.744361869,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":177.549638634,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":177.625846609,"data":"[NbConvertApp] Writing 356985 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":180.206786182,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":180.83332339,"data":"[NbConvertApp] Writing 1796831 bytes to __results__.html\n"}
+]

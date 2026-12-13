@@ -1,0 +1,1 @@
+{"predictions": 360, "candidates": 192, "valid_scores": 120, "unsupported_rows": 0, "energy_rejected_rows": 25, "empty_spectra_rows": 0, "errors": [], "timed_out": false, "finished_molecules": 20, "selected_molecules": 20, "seconds": 22.167}

@@ -39,7 +39,7 @@ root = [r for r in find('casmi26-fiora-os-v1') if os.path.isdir(r)]
 root = root[0] if root else os.path.dirname(os.path.dirname(find('fiora_OS_v1.0.0_state.pt')[0]))
 log('fiora root', root)
 whls = [w for w in sorted(glob.glob(os.path.join(root, '**', '*.whl'), recursive=True)) if 'none-any' in w]
-site = '/kaggle/working/fiora_site'; os.makedirs(site, exist_ok=True)
+site = '/tmp/fiora_site'; os.makedirs(site, exist_ok=True)
 try:
     import torch_geometric
     log('torch_geometric preinstalled', torch_geometric.__version__)
@@ -55,6 +55,14 @@ sys.path.insert(0, src)
 sc = glob.glob(os.path.join(root, '**', 'scorer', 'fiora_score.py'), recursive=True)[0]
 sys.path.insert(0, os.path.dirname(sc))
 warnings.filterwarnings('ignore')
+import types
+# fastobo (cp312-only wheel) is imported by spectrum_utils.proforma, which FIORA pulls in only through its plotting
+# module (fiora.visualization); scoring never calls it, so an empty stub module is enough
+if 'fastobo' not in sys.modules:
+    try:
+        import fastobo
+    except ImportError:
+        sys.modules['fastobo'] = types.ModuleType('fastobo')
 import torch_geometric
 log('torch_geometric', torch_geometric.__version__)
 import fiora_score as fs
@@ -83,6 +91,9 @@ fs._S.update(torch=torch, model=model, sim=SimulationFramework(None, dev=DEV), M
              bond=BondFeatureEncoder(feature_list=['bond_type', 'ring_type']), setup_enc=setup_enc, rt_enc=rt_enc)
 log('FIORA ready', params.get('version'), 'on', DEV)
 torch.set_num_threads(max(1, os.cpu_count() or 1))
+FALLBACK_EV = 35.0                       # rows without a usable energy get one fixed condition instead of being dropped
+_energy_ev = fs.energy_ev
+fs.energy_ev = lambda v: _energy_ev(v) or FALLBACK_EV
 
 # ---------------- cohort queries (same selection as the XIW3I smoke) + candidates
 AB = json.load(open(find('abcv2_scores.json')[0]))['scores']
@@ -109,7 +120,8 @@ for m, d in coh.groupby('inchikey14'):
         rows.append(dict(molecule_id=m, adduct=a, precursor_mz=float(rr.precursor_mz), collision_energy_ev=rr.collision_energy_ev,
                          instrument_type=rr.instrument_type, ms2_mzs=rr.ms2_mzs, ms2_normalized_intensities=rr.ms2_normalized_intensities))
 Q = pd.DataFrame(rows)
-log('query rows', len(Q), 'ce_ev missing', int(Q.collision_energy_ev.isna().sum()), 'ce_ev range', Q.collision_energy_ev.min(), Q.collision_energy_ev.max())
+_ev = [_energy_ev(v) for v in Q.collision_energy_ev]; _evv = [v for v in _ev if v is not None]
+log('query rows', len(Q), 'ce_ev usable', len(_evv), 'rejected', len(_ev) - len(_evv), 'range', (min(_evv), max(_evv)) if _evv else None)
 cands = {{}}
 for m in mols:
     k2s = dict(zip(AB[m]['keys'], AB[m]['smiles']))

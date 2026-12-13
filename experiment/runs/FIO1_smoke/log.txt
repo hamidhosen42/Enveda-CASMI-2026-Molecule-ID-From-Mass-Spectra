@@ -1,0 +1,30 @@
+[{"stream_name":"stderr","time":10.953002041,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.95304482,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.953050691,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.953054568,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.79826036,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.798293377,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.798299772,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.798304921,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":23.18449346,"data":"[fio      8s] python 3.13.18 rdkit 2026.03.3 torch 2.11.0+cpu cuda False\n"}
+,{"stream_name":"stdout","time":23.51066958,"data":"[fio      9s] fiora root /kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1\n"}
+,{"stream_name":"stdout","time":25.853962561,"data":"[fio     11s] wheels ['appdirs-1.4.4-py2.py3-none-any.whl', 'lark-1.2.2-py3-none-any.whl', 'pyteomics-4.7.5-py3-none-any.whl', 'spectrum_utils-0.4.2-py3-none-any.whl', 'torch_geometric-2.6.1-py3-none-any.whl', 'treelib-1.7.1-py3-none-any.whl'] rc 0 \n"}
+,{"stream_name":"stdout","time":54.545362916,"data":"[fio     40s] torch_geometric 2.6.1\n"}
+,{"stream_name":"stdout","time":63.873111941,"data":"[fio     49s] FIORA ready FIORA OS v1.0.0 on cpu\n"}
+,{"stream_name":"stdout","time":85.054435344,"data":"[fio     70s] cohort rows 2420 molecules 20 of 20\n"}
+,{"stream_name":"stdout","time":85.101348737,"data":"[fio     70s] query rows 65 ce_ev usable 40 rejected 25 range (12.0, 80.0)\n"}
+,{"stream_name":"stdout","time":85.102100696,"data":"[fio     70s] candidates 192\n"}
+,{"stream_name":"stdout","time":95.371463425,"data":"FIORA 10 / 20 molecules; 190 predictions; 60 scores; 10.3 s\n"}
+,{"stream_name":"stdout","time":107.270257997,"data":"FIORA 20 / 20 molecules; 360 predictions; 120 scores; 22.2 s\n"}
+,{"stream_name":"stdout","time":107.274794836,"data":"FIORA_DONE {'predictions': 360, 'candidates': 192, 'valid_scores': 120, 'unsupported_rows': 0, 'energy_rejected_rows': 25, 'empty_spectra_rows': 0, 'errors': [], 'timed_out': False, 'finished_molecules': 20, 'selected_molecules': 20, 'seconds': 22.167}\n"}
+,{"stream_name":"stdout","time":107.280918377,"data":"[fio     92s] truth scored for 10 molecules; FIORA-only top1 0.3 MRR 0.537\n"}
+,{"stream_name":"stdout","time":107.281988478,"data":"[fio     92s] FIO DONE {\"predictions\": 360, \"candidates\": 192, \"valid_scores\": 120, \"unsupported_rows\": 0, \"energy_rejected_rows\": 25, \"empty_spectra_rows\": 0, \"timed_out\": false, \"finished_molecules\": 20, \"seconds\": 22.167} errors []\n"}
+,{"stream_name":"stderr","time":111.413575969,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":111.413604786,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":111.621846189,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":111.621875141,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":112.502180057,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":112.576428885,"data":"[NbConvertApp] Writing 143245 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":115.254576383,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":115.848647438,"data":"[NbConvertApp] Writing 952748 bytes to __results__.html\n"}
+]

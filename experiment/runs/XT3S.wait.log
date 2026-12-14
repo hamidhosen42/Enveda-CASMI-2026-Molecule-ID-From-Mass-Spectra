@@ -1,0 +1,57 @@
+04:57 running
+04:58 running
+04:59 running
+05:00 running
+05:01 running
+05:02 running
+05:03 running
+05:04 running
+05:05 running
+05:06 running
+05:07 running
+05:08 running
+05:09 complete
+changed 0 | ice_rerank:ok 377s
+[ti] swap written: fires 30 | {"rule": "tims-ice triple", "rerun": true, "session_h": 1.033, "npos": 3, "maxrank": 3, "cap": 30, "molecules": 516, "skipped_fiora_lists": 30, "free_gb": 28.28, "stats": {"lists": 486, "prefiltered": 173, "fiora_scored": 170, "ice_scored": 170, "no_agreement": 107}, "eligible": 63, "changed": 30, "written": 30, "fallback_unchanged": false, "reason": null, "seconds": 503.4}
+[ti] {"mid": "IYGYMKDQCDOMRE", "lead": "CC(N)C(=O)Oc1ccc2c(=O)c(-c3ccc4c(c3)OCCO4)coc2c1", "chal": "CN1CCc2cc3c(cc2C1C1OC(=O)c2c1ccc1c2OCO1)OCO3", "rank": 3, "ice_margin": 0.417208, "fiora_margin": 0.044856, "lib": 0.0}
+[ti] {"mid": "OGMMHVDSLPLLTH", "lead": "NNc1ccc(C(=O)OC(CO)C(O)C(O)C(O)C=O)cc1", "chal": "Cc1ccc([N+](=O)[O-])cc1NC1OC(CO)C(O)C(O)C1O", "rank": 3, "ice_margin": 0.282352, "fiora_margin": 0.025916, "lib": 0.0}
+[ti] {"mid": "XZTUSOXSLKTKJQ", "lead": "CCC1C2CCCCC3C(C4CC(C)C(=O)O4)CC(C32)C2C(C)C(=O)OC12", "chal": "C=C1C(=CC=C2CCCC3(C)C2CCC3C(C)CC(=O)O)CC(O)CC1O", "rank": 2, "ice_margin": 0.249921, "fiora_margin": 0.00513, "lib": 0.0}
+[ti] {"mid": "AIONOLUJZLIMTK", "lead": "Oc1cc2c(cc1O)C1c3ccc(O)c(O)c3OCC1(O)C2", "chal": "COc1cc(C2CC(=O)c3c(O)cc(O)cc3O2)ccc1O", "rank": 3, "ice_margin": 0.244787, "fiora_margin": 0.034314, "lib": 0.0}
+[ti] {"mid": "VDOSGJCSBVSXDK", "lead": "C=C1CCC2CCC(=O)C(O)(C(=O)CC(C)=CC(OC(C)=O)C1)C2(C)C", "chal": "CC(=O)OC1CC(=O)OC(CCC2C(C)C=CC3=CC(C)CC(O)C32)C1", "rank": 2, "ice_margin": 0.24429, "fiora_margin": 0.015186, "lib": 0.0}
+[ti] {"mid": "WWYQJKVSCKMFCP", "lead": "COc1cc(-c2oc3cc(O)c(OC)c(O)c3c(=O)c2OC)ccc1O", "chal": "COc1cc(C2Oc3cc(O)cc(O)c3C(=O)C2OC(C)=O)ccc1O", "rank": 3, "ice_margin": 0.211785, "fiora_margin": 0.063593, "lib": 0.0}
+[ti] {"mid": "JBGSWIBJAGBGOP", "lead": "CC1(C)c2ccccc2-c2c3c(cc4c2C1NCC4)OCO3", "chal": "COc1cc2c3c(cc4ccccc4c3c1OC)N(C)CC2", "rank": 2, "ice_margin": 0.204593, "fiora_margin": 0.006486, "lib": 0.0}
+[ti] {"mid": "DEXCTPMEHCPESZ", "lead": "CCCCCCCC(C)NC(=N)NOCCC(N)C(=O)O", "chal": "CCCCCCCCCNC(CCONC(=N)N)C(=O)O", "rank": 2, "ice_margin": 0.20329, "fiora_margin": 0.068878, "lib": 0.0}
+[ti] {"mid": "DMUAPQTXSSNEDD", "lead": "COC1CC(OC2C(C)C(=O)OC(C)C(C)C(OC(C)=O)C(C)C(=O)C3(CO3)CC(C)C(OC3OC(C)CC(N(C)C)C3OC(C)=O)C2C)OC(C)C1OC(C)=O", "chal": "CCC(=O)OC1CC(=O)OC(C)CC=CC=CC(O)C(C)CC(CC=O)C(OC2OC(C)C(OC3CC(C)(O)C(OC(=O)CC)C(C)O3)C(N(C)C)C2O)C1OC", "rank": 2, "ice_margin": 0.203185, "fiora_margin": 0.101704, "lib": 0.0}
+[ti] {"mid": "ASUTZQLVASHGKV", "lead": "COc1ccc(C23CCC(=O)C=C2N(C)CC3)cc1OC", "chal": "COc1ccc2c3c1OC1CC(O)C=CC31CCN(C)C2", "rank": 2, "ice_margin": 0.201243, "fiora_margin": 0.036728, "lib": 0.0}
+[ti] {"mid": "OIGNJSKKLXVSLS", "lead": "CC12CCC(=O)C=C1CCC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO", "chal": "CC12CCC(=O)C=C1CCC1C2C(O)CC2(C=O)C(C(=O)CO)CCC12", "rank": 2, "ice_margin": 0.189911, "fiora_margin": 0.024614, "lib": 0.0}
+[ti] {"mid": "CEIUIHOQDSVZJQ", "lead": "CCCCCc1cc(=O)c2cccc(OC)c2n1C", "chal": "CCCCCCCc1[nH]c2ccccc2c(=O)c1O", "rank": 2, "ice_margin": 0.17253, "fiora_margin": 0.158396, "lib": 0.0}
+[ti] {"mid": "ATBZZQPALSPNMF", "lead": "CCCc1cc2c(=O)c(-c3ccon3)coc2cc1OC", "chal": "COc1cc2c(=O)c3ccccc3n(C)c2c(OC)c1O", "rank": 3, "ice_margin": 0.159226, "fiora_margin": 0.073053, "lib": 0.0}
+[ti] {"mid": "NTBUBTCXACOEEC", "lead": "COc1ccc2c(=O)c(O)c(-c3ccccc3)oc2c1", "chal": "COc1ccc2c(=O)cc(-c3ccccc3)oc2c1O", "rank": 3, "ice_margin": 0.156409, "fiora_margin": 0.014758, "lib": 0.0}
+[ti] {"mid": "CGKWSLSAYABZTL", "lead": "CC(C)=CCc1c(O)cc(O)c2c1OC(c1ccc(O)cc1)CC2=O", "chal": "CC(C)=CCc1cc(C2CC(=O)c3c(O)cc(O)cc3O2)ccc1O", "rank": 2, "ice_margin": 0.151922, "fiora_margin": 0.01499, "lib": 0.0}
+[ti] {"mid": "YZMKFMIZNSOPSN", "lead": "C=C1CCC2(C)C3=C(C(=O)C4(CC4COC(C)=O)C(OC(C)=O)C3=O)C(OC(C)=O)C(O)C2C1=C", "chal": "C=C1C2C(OC3CC(=O)OC4(C)COC(=O)CC4C32C)C(O)C2(C)C(c3ccoc3)CC(=O)C12O", "rank": 2, "ice_margin": 0.148243, "fiora_margin": 0.090248, "lib": 0.0}
+[ti] {"mid": "VPGMCCIECGDASG", "lead": "COc1cc(OC)c2c(c1O)OC(c1ccccc1)CC2=O", "chal": "COc1cc(O)c(O)c(OC)c1C(=O)C=Cc1ccccc1", "rank": 2, "ice_margin": 0.146353, "fiora_margin": 0.346527, "lib": 0.0}
+[ti] {"mid": "KKRXDNYRUZGPFM", "lead": "CCCCCCCCc1cc(=O)c2ccccc2n1C", "chal": "CCCCCCCCCc1cc(=O)c2ccccc2[nH]1", "rank": 2, "ice_margin": 0.123761, "fiora_margin": 0.185302, "lib": 0.0}
+[ti] {"mid": "JQWFJSITMYCDOV", "lead": "COc1ccc(C2CC(=O)c3ccccc3O2)cc1OC", "chal": "COc1ccc(C=CC(=O)c2ccccc2O)c(OC)c1", "rank": 3, "ice_margin": 0.122203, "fiora_margin": 0.306273, "lib": 0.0}
+[ti] {"mid": "WLTYMLUGXVMIBT", "lead": "O=C(C=CCCc1ccc(O)c(O)c1)CCc1ccc(O)c(O)c1", "chal": "CC(=O)c1c(O)cc(O)cc1CCCCc1ccc2c(c1)OCO2", "rank": 3, "ice_margin": 0.109053, "fiora_margin": 0.055724, "lib": 0.0}
+[ti] {"mid": "CTRLABGOLIVAIY", "lead": "NC(=O)N1c2ccccc2C2OC2c2ccccc21", "chal": "NC(=O)N1c2ccccc2C=Cc2ccc(O)cc21", "rank": 2, "ice_margin": 0.10302, "fiora_margin": 0.013571, "lib": 0.0}
+[ti] {"mid": "QJKZQZYKOMVBQO", "lead": "COc1ccc(-c2oc3ccccc3c(=O)c2O)cc1OC", "chal": "COc1ccc(-c2coc3cc(OC)c(O)cc3c2=O)cc1", "rank": 3, "ice_margin": 0.102748, "fiora_margin": 0.037906, "lib": 0.0}
+[ti] {"mid": "UGQMRVRMYYASKQ", "lead": "OCC1OC(n2ncc3c(O)ncnc32)C(O)C1O", "chal": "O=c1nc[nH]c2c1ncn2C1OC(CO)C(O)C1O", "rank": 2, "ice_margin": 0.089485, "fiora_margin": 0.00045, "lib": 0.0}
+[ti] {"mid": "VMMBHAPOTZQXCR", "lead": "CCC(C)C(C)NC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccccc1", "chal": "CCCCCCNC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccccc1", "rank": 2, "ice_margin": 0.087938, "fiora_margin": 0.001602, "lib": 0.0}
+[ti] {"mid": "DVSZTYJRXBBIFA", "lead": "COC(CC1CCC(C)C(O)(C(=O)C(=O)N2CCCCC2C(=O)O)O1)C(C)=CC=CC=CC(C)CC(C)C(=O)C(OC)C(O)C(C)=CC(C)C(=O)C=CC(C)CC1CCC(O)C(OC)C1", "chal": "COC1CC2CCC(C)C(O)(O2)C(=O)C(=O)N2CCCC(C2)C(=O)OC(C(C)CC2CCC(O)C(OC)C2)CC(=O)C(C)C=C(C)C(O)C(OC)C(=O)C(C)CC(C)C=CC=CC=C1C", "rank": 2, "ice_margin": 0.083645, "fiora_margin": 0.003367, "lib": 0.0}
+[ti] {"mid": "UYQMTWMXBKEHJQ", "lead": "COC1CC(OC2CCC3(C)C(CCC4C3CCC3(C)C(C5=CC(=O)OC5)C(OC(C)=O)CC43O)C2)OC(C)C1O", "chal": "COC1C(O)C(OC2CCC3(C)C(CCC4C3CCC3(C)C(C5=CC(=O)OC5)CCC43O)C2)OC(C)C1OC(C)=O", "rank": 2, "ice_margin": 0.083625, "fiora_margin": 0.029435, "lib": 0.0}
+[ti] {"mid": "DZNNIRHFSWTOJH", "lead": "O=C(O)Cn1ccc(=O)c2ccccc21", "chal": "Cn1c(=O)cc(C(=O)O)c2ccccc21", "rank": 3, "ice_margin": 0.083562, "fiora_margin": 0.009472, "lib": 0.0}
+[ti] {"mid": "DVGGLGXQSFURLP", "lead": "O=C(C=Cc1ccc(O)cc1)OCC1OC(Oc2ccc3c(=O)cc(-c4ccc(O)c(O)c4)oc3c2O)C(O)C(O)C1O", "chal": "O=C(C=Cc1ccc(O)cc1)OCC1OC(Oc2c(-c3ccc(O)cc3)oc3cc(O)cc(O)c3c2=O)C(O)C(O)C1O", "rank": 3, "ice_margin": 0.075065, "fiora_margin": 0.003549, "lib": 0.0}
+[ti] {"mid": "BZCALJIHZVNMGJ", "lead": "COc1ccc(C=CC(=O)OC2CC(C)(O)C3C(OC4OC(CO)C(O)C(O)C4O)OC=CC23O)cc1", "chal": "CC1CC2OC(=O)C(COC3OC(COC(=O)C=Cc4ccc(O)cc4)C(O)C(O)C3O)C2C1(O)CO", "rank": 2, "ice_margin": 0.074372, "fiora_margin": 0.071886, "lib": 0.0}
+[ti] {"mid": "RHVWQVSLVMXMBR", "lead": "CCC=CCC=CC=CC(=O)CCCCCCCC(=O)O", "chal": "CCC=CCC1C=CC(=O)C1CCCCCCCC(=O)O", "rank": 2, "ice_margin": 0.069202, "fiora_margin": 0.046944, "lib": 0.0}
+[xts   670s] ICE rule: 503.5 s | {"eligible": 63, "written": 30, "stats": {"lists": 486, "prefiltered": 173, "fiora_scored": 170, "ice_scored": 170, "no_agreement": 107}, "reason": null, "skipped_fiora_lists": 30, "free_gb": 28.28}
+[xts   670s] ICE parity: expected 30 cell 30 | missing [] | extra [] | other challenger []
+[xts   670s] XT SMOKE OK
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 391808 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 1884294 bytes to __results__.html
+

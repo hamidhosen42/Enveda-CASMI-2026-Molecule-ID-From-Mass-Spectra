@@ -1,0 +1,57 @@
+15:55 running
+15:57 running
+15:58 running
+15:59 running
+16:00 running
+16:01 running
+16:02 running
+16:03 running
+16:04 running
+16:05 running
+16:06 running
+16:07 complete
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[fio      8s] python 3.13.18 rdkit 2026.03.3 torch 2.11.0+cpu cuda False
+[fio      8s] fiora root /kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1
+[fio     11s] wheels ['appdirs-1.4.4-py2.py3-none-any.whl', 'lark-1.2.2-py3-none-any.whl', 'pyteomics-4.7.5-py3-none-any.whl', 'spectrum_utils-0.4.2-py3-none-any.whl', 'torch_geometric-2.6.1-py3-none-any.whl', 'treelib-1.7.1-py3-none-any.whl'] rc 0 
+[fio     37s] torch_geometric 2.6.1
+[fio     47s] FIORA ready FIORA OS v1.0.0 on cpu
+[fio     68s] cohort rows 51712 molecules 516 of 516
+[fio     69s] mol 0 preds 0 errors 0 sec/pred 0.346
+[fio     98s] mol 25 preds 580 errors 0 sec/pred 0.052
+[fio    135s] mol 50 preds 1332 errors 0 sec/pred 0.05
+[fio    168s] mol 75 preds 2016 errors 0 sec/pred 0.049
+[fio    201s] mol 100 preds 2700 errors 0 sec/pred 0.049
+[fio    234s] mol 125 preds 3398 errors 0 sec/pred 0.049
+[fio    285s] mol 150 preds 4158 errors 0 sec/pred 0.052
+[fio    316s] mol 175 preds 4714 errors 0 sec/pred 0.053
+[fio    353s] mol 200 preds 5318 errors 0 sec/pred 0.054
+[fio    375s] mol 225 preds 5750 errors 0 sec/pred 0.053
+[fio    401s] mol 250 preds 6210 errors 0 sec/pred 0.054
+[fio    445s] mol 275 preds 6986 errors 0 sec/pred 0.054
+[fio    473s] mol 300 preds 7462 errors 0 sec/pred 0.054
+[fio    504s] mol 325 preds 8070 errors 0 sec/pred 0.054
+[fio    544s] mol 350 preds 8946 errors 0 sec/pred 0.053
+[fio    578s] mol 375 preds 9682 errors 0 sec/pred 0.053
+[fio    609s] mol 400 preds 10222 errors 0 sec/pred 0.053
+[fio    636s] mol 425 preds 10826 errors 0 sec/pred 0.052
+[fio    668s] mol 450 preds 11510 errors 0 sec/pred 0.052
+[fio    704s] mol 475 preds 12078 errors 0 sec/pred 0.053
+[fio    744s] mol 500 preds 12878 errors 0 sec/pred 0.052
+[fio    762s] FIO3 DONE molecules 516 predictions 13262 errors 0
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 74728 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 618012 bytes to __results__.html
+

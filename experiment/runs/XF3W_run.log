@@ -1,0 +1,9 @@
+12-14 18:08 try 1: pushed version 1
+12-14 18:37 status error The read operation timed out
+12-14 18:45 try 1: run cancelAcknowledged 
+12-14 18:45 try 2: pushed version 2
+12-14 18:46 try 2: run complete 
+12-14 18:46 verify {'version': True, 'code cells identical': True, 'gpu on': True, 'internet off': True, 'datasets': True, 'kernels': True, 'competition': True}
+12-14 18:46 run complete 
+12-14 18:46 validate: rows=400 unique=400 guesses min/max=25/25 -> OK
+12-14 18:46 submit response: {"message":"","ref":59867314}

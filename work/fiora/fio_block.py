@@ -12,6 +12,8 @@ FIO_NPOS = 4
 FIO_MAXRANK = 3
 FIO_CAP = 30
 FIO_GAP3 = None              # GPT's F3 variant: a rank-2 challenger must also beat the rank-3 candidate's FIORA score by this (None = off)
+FIO_W2 = None                # union mode (XFU): (margin2, cap2) adds the XF2W rule (rank-2 challenger, FIO_NPOS neural, FIORA >= leader + margin2,
+                             # top cap2 by margin, chosen on the same scores) on lists the main rule did not take (None = off)
 FIO_EV_FALLBACK = 35.0       # spectra without a usable collision energy get this one condition (as in the cohort run)
 FIO_MAX_SPECTRA = 8
 FIO_START_MAX_H = 8.60       # session hours: later -> list kept unchanged
@@ -164,7 +166,7 @@ def _fio_select(final, S, lib, guard, formula, key, deadline, g):
     else:
         res = scorer(Q, C)
     st['score_s'] = round(_c2t.time() - t1, 1)
-    out = []
+    out, out2 = [], []
     for mid, cs in C.items():
         if _c2t.time() > deadline:
             raise TimeoutError('time guard in the FIORA rule')
@@ -174,6 +176,9 @@ def _fio_select(final, S, lib, guard, formula, key, deadline, g):
         if f0 is None:
             st['leader_unscored'] += 1
             continue
+        if FIO_W2 is not None and L[1] in cand[mid][1][1:] and r.get(L[1]) is not None and r.get(L[1]) - f0 >= FIO_W2[0]:
+            out2.append(dict(mid=mid, lead=lead, chal=L[1], rank=2, f_lead=round(float(f0), 6), f_chal=round(float(r.get(L[1])), 6),
+                             margin=round(float(r.get(L[1]) - f0), 6), lib=round(lib.get(mid, 0.0), 4), tier='w2'))
         best = None
         for c in cand[mid][1][1:]:
             fc = r.get(c)
@@ -191,6 +196,10 @@ def _fio_select(final, S, lib, guard, formula, key, deadline, g):
         out.append(dict(mid=mid, lead=lead, chal=best[0], rank=L.index(best[0]) + 1, f_lead=round(float(f0), 6), f_chal=round(float(best[1]), 6),
                         margin=round(float(best[1] - f0), 6), lib=round(lib.get(mid, 0.0), 4)))
     out.sort(key=lambda e: (-e['margin'], e['mid']))
+    if FIO_W2 is not None:
+        out2.sort(key=lambda e: (-e['margin'], e['mid']))
+        st['w2_eligible'] = len(out2)
+        g['_FIO_W2_SEL'] = out2[:FIO_W2[1]]
     return out, st
 
 
@@ -216,9 +225,15 @@ def _fio_run(work='/kaggle/working', g=None):
         formula, key = _c2_chem()
         lib = _c2_libmax(work, g)
         guard = C2_LIB_GUARD if rerun else None
+        g.pop('_FIO_W2_SEL', None)
         el_, st = _fio_select(final, S, lib, guard, formula, key, deadline, g)
         audit.update(stats=dict(st), eligible=len(el_))
         sel = el_ if FIO_CAP is None else el_[:FIO_CAP]
+        if FIO_W2 is not None:
+            taken = {e['mid'] for e in sel}
+            add = [e for e in g.get('_FIO_W2_SEL') or [] if e['mid'] not in taken]
+            audit['w2'] = list(FIO_W2); audit['w2_added'] = len(add)
+            sel = sel + add
         audit['fired'] = [dict(e) for e in sel]
         if not sel:
             raise _C2Abort('fiora rule: no molecule fired')

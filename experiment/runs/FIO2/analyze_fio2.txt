@@ -1,0 +1,60 @@
+molecules with FIO2 groups 509 | groups 2239 | both polarities 275
+
+P0: 24 fires
+  all     n 509 fires  24 up  19 down  2  dMRR +0.0183 [+0.0098, +0.0278]
+  unseen  n 204 fires   8 up   7 down  1  dMRR +0.0172 [+0.0049, +0.0310]
+  seen    n 305 fires  16 up  12 down  1  dMRR +0.0191 [+0.0082, +0.0322]
+  np      n 200 fires   8 up   6 down  1  dMRR +0.0142 [+0.0008, +0.0292]
+  tims    n 177 fires   7 up   5 down  1  dMRR +0.0132 [+0.0000, +0.0292]
+  conf    n 259 fires  12 up  11 down  0  dMRR +0.0219 [+0.0097, +0.0354]
+  dev     n 250 fires  12 up   8 down  2  dMRR +0.0147 [+0.0027, +0.0280]
+
+P1: 23 fires
+  all     n 509 fires  23 up  19 down  1  dMRR +0.0187 [+0.0102, +0.0282]
+  unseen  n 204 fires   7 up   7 down  0  dMRR +0.0180 [+0.0057, +0.0319]
+  seen    n 305 fires  16 up  12 down  1  dMRR +0.0191 [+0.0071, +0.0322]
+  np      n 200 fires   8 up   6 down  1  dMRR +0.0142 [+0.0008, +0.0284]
+  tims    n 177 fires   7 up   5 down  1  dMRR +0.0132 [+0.0000, +0.0292]
+  conf    n 259 fires  12 up  11 down  0  dMRR +0.0219 [+0.0103, +0.0354]
+  dev     n 250 fires  11 up   8 down  1  dMRR +0.0153 [+0.0040, +0.0280]
+
+P2: 22 fires
+  all     n 509 fires  22 up  10 down  3  dMRR +0.0088 [+0.0026, +0.0160]
+  unseen  n 204 fires   1 up   1 down  0  dMRR +0.0025 [+0.0000, +0.0074]
+  seen    n 305 fires  21 up   9 down  3  dMRR +0.0131 [+0.0033, +0.0246]
+  np      n 200 fires   9 up   3 down  2  dMRR +0.0058 [-0.0050, +0.0183]
+  tims    n 177 fires   9 up   3 down  2  dMRR +0.0066 [-0.0056, +0.0207]
+  conf    n 259 fires  12 up   7 down  1  dMRR +0.0129 [+0.0039, +0.0232]
+  dev     n 250 fires  10 up   3 down  2  dMRR +0.0047 [-0.0040, +0.0147]
+
+E1: 39 fires
+  all     n 509 fires  39 up  20 down  6  dMRR +0.0177 [+0.0082, +0.0278]
+  unseen  n 204 fires   3 up   3 down  0  dMRR +0.0082 [+0.0000, +0.0188]
+  seen    n 305 fires  36 up  17 down  6  dMRR +0.0240 [+0.0098, +0.0393]
+  np      n 200 fires  21 up   8 down  6  dMRR +0.0142 [-0.0025, +0.0317]
+  tims    n 177 fires  19 up   7 down  5  dMRR +0.0141 [-0.0038, +0.0339]
+  conf    n 259 fires  15 up  11 down  0  dMRR +0.0219 [+0.0097, +0.0348]
+  dev     n 250 fires  24 up   9 down  6  dMRR +0.0133 [-0.0000, +0.0287]
+
+E2: 28 fires
+  all     n 509 fires  28 up  15 down  2  dMRR +0.0147 [+0.0069, +0.0236]
+  unseen  n 204 fires   6 up   4 down  0  dMRR +0.0106 [+0.0025, +0.0229]
+  seen    n 305 fires  22 up  11 down  2  dMRR +0.0175 [+0.0060, +0.0301]
+  np      n 200 fires  13 up   6 down  2  dMRR +0.0142 [+0.0000, +0.0308]
+  tims    n 177 fires  10 up   4 down  2  dMRR +0.0094 [-0.0038, +0.0254]
+  conf    n 259 fires  12 up   8 down  0  dMRR +0.0161 [+0.0058, +0.0277]
+  dev     n 250 fires  16 up   7 down  2  dMRR +0.0133 [+0.0020, +0.0267]
+
+U: 40 fires
+  all     n 509 fires  40 up  24 down  4  dMRR +0.0229 [+0.0134, +0.0334]
+  unseen  n 204 fires   9 up   8 down  1  dMRR +0.0196 [+0.0065, +0.0343]
+  seen    n 305 fires  31 up  16 down  3  dMRR +0.0251 [+0.0120, +0.0404]
+  np      n 200 fires  16 up   8 down  2  dMRR +0.0192 [+0.0042, +0.0367]
+  tims    n 177 fires  14 up   6 down  2  dMRR +0.0151 [+0.0000, +0.0320]
+  conf    n 259 fires  19 up  14 down  1  dMRR +0.0270 [+0.0142, +0.0431]
+  dev     n 250 fires  21 up  10 down  3  dMRR +0.0187 [+0.0053, +0.0333]
+
+overlap with the submitted XF3 (FIO1 scores): {'P0': 23, 'P1': 22, 'P2': 14, 'E1': 23, 'E2': 15, 'U': 27} | new vs XF3: {'P0': 1, 'P1': 1, 'P2': 8, 'E1': 16, 'E2': 13, 'U': 13}
+  P2 fires outside XF3: 8 up 3 down 1
+  E2 fires outside XF3: 13 up 5 down 1
+  U fires outside XF3: 13 up 6 down 1

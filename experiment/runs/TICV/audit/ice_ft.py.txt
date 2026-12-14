@@ -1,0 +1,93 @@
+"""10-22 ICE_FT: ICEBERG matched-peak cosine with the timsTOF fine-tuned intensity model (ice_ckpt/tims_ft/best.ckpt, msg_all gen).
+Same logic as ice_fix/build.py (the ruler judge): every ICEBERG adduct (the v18 block only did [M+H]+/[M-H]-, so other adducts had no ICE),
+instrument Orbitrap-family -> Orbitrap else QTOF (test = timsTOF -> QTOF), and each query spectrum is compared with the prediction merged
+over that spectrum's own collision energies. Returns ice (NaN where no prediction) and the number of predicted candidates."""
+import os, re, numpy as np, polars as pl, torch
+SHIFT = {"[M+H]+": 1.007276, "[M-H]-": -1.007276, "[M+CH2O2-H]-": 44.998201, "[M+Na]+": 22.989218, "[M+NH4]+": 18.033823, "[M+K]+": 38.963158,
+         "[M+Cl]-": 34.969402, "[M]+": -0.000549, "[M-H2O+H]+": -17.003289}
+AMAP = {"[M+CH2O2-H]-": "[M+CHO2]-"}
+ORBI = re.compile(r"orbi|q-?exactive|ft|hcd|lumos|fusion|exploris", re.I)
+def _ces(s):
+    v = [float(x) for x in re.findall(r"\d+\.?\d*", s or "") if 0 < float(x) < 300]; return tuple(sorted(set(v))) or (40.0,)
+def score(cand, mm, IM, canon, ion_ok, dev="cuda", K=128, KM=64, B=64):
+    qa = pl.read_parquet("work_queries.parquet", columns=["sid", "qmol", "adduct", "collision_energy_orig"]).with_columns(pl.col("qmol").str.split("@").list.first().alias("mol"))
+    qa = qa.join(mm.select("mol").with_row_index("mi"), on="mol").filter(pl.col("adduct").is_in(list(SHIFT)))
+    if os.path.exists("spec/meta.parquet"): qa = qa.join(pl.read_parquet("spec/meta.parquet", columns=["sid", "instrument_type"]), on="sid", how="left")
+    else: qa = qa.with_columns(pl.lit(None, dtype=pl.Utf8).alias("instrument_type"))
+    qa = qa.with_columns(pl.col("adduct").replace(AMAP).alias("ad"), pl.col("instrument_type").fill_null("").map_elements(lambda t: "Orbitrap" if t and ORBI.search(t) else "QTOF", return_dtype=pl.Utf8).alias("inst"),
+                         pl.col("collision_energy_orig").fill_null("").map_elements(lambda s: list(_ces(s)), return_dtype=pl.List(pl.Float64)).alias("ces"))
+    qa = qa.filter(pl.col("ad").map_elements(ion_ok, return_dtype=pl.Boolean)).sort("sid")
+    need = {}; shift_of = {AMAP.get(k, k): v for k, v in SHIFT.items()}
+    for mi_, ad, ins, cs in zip(qa["mi"].to_list(), qa["ad"].to_list(), qa["inst"].to_list(), qa["ces"].to_list()): need.setdefault(mi_, set()).update((ad, ins, c) for c in cs)
+    cmi = cand["mi"].to_numpy(); csm = cand["smiles"].to_list(); mass = mm["m"].to_numpy(); n_c = cand.height; can = {}
+    jobs = {}
+    for i in range(n_c):
+        if int(cmi[i]) not in need: continue
+        if i not in can: can[i] = canon(csm[i]) if csm[i] else None
+        if can[i] is None: continue
+        for key in need[int(cmi[i])]: jobs.setdefault(key, []).append(i)
+    RAW = {}
+    if os.environ.get('ICE_DEBUG'): print('ice_ft debug: qa', qa.height, 'need', len(need), 'canon ok', sum(v is not None for v in can.values()), 'of', len(can), 'jobs', len(jobs), flush=True)
+    for (ad, ins, ce), idx in jobs.items():
+        sh = shift_of[ad]; D = RAW.setdefault((ad, ins, ce), {})
+        def one(b):
+            with torch.no_grad(): return IM.predict_mol([can[i] for i in b], collision_eng=[ce] * len(b), precursor_mz=[float(mass[cmi[i]]) + sh for i in b], adduct=[ad] * len(b), threshold=0.0, device=dev, max_nodes=100, instrument=[ins] * len(b), canonical_root_smi=True)["spec"]
+        def _single(b, tries=5):   # 10-22: retry a lone candidate (OOM from other GPU users) before giving up
+            import time
+            for _ in range(tries):
+                try: return one(b)
+                except Exception: torch.cuda.empty_cache(); time.sleep(2)
+            return [None]
+        def rec(b):   # halve on failure (OOM) instead of dropping the batch
+            try: return one(b)
+            except Exception:
+                torch.cuda.empty_cache()
+                return _single(b) if len(b) == 1 else rec(b[:len(b) // 2]) + rec(b[len(b) // 2:])
+        for a in range(0, len(idx), B):
+            bt = idx[a:a + B]
+            for i, sp in zip(bt, rec(bt)):
+                if sp is None: continue
+                s = sp[(sp[:, 1] > 0) & (sp[:, 0] < float(mass[cmi[i]]) + sh + 0.5)]
+                if len(s) == 0: continue
+                k4 = torch.round(s[:, 0] * 1e4).long(); u, inv = torch.unique(k4, return_inverse=True)
+                it = torch.zeros(len(u), dtype=torch.float64, device=s.device).index_add_(0, inv, s[:, 1].double()); o = torch.argsort(-it)[:K]
+                D[i] = (u[o].cpu().numpy(), (it[o] / it[o].max()).cpu().numpy())
+    def merged(i, ad, ins, cs):
+        ks, vs = [], []
+        for ce in cs:
+            r = RAW.get((ad, ins, ce), {}).get(i)
+            if r is not None: ks.append(r[0]); vs.append(r[1])
+        if not ks: return None
+        k = np.concatenate(ks); v = np.concatenate(vs); u, inv = np.unique(k, return_inverse=True); it = np.zeros(len(u)); np.add.at(it, inv, v); o = np.argsort(-it)[:KM]
+        if len(o) < 3: return None
+        x = np.sqrt(it[o]); return u[o] / 1e4, x / np.linalg.norm(x)
+    MZ = np.load("spec/mz.npy", mmap_mode="r"); IT = np.load("spec/it.npy", mmap_mode="r"); sids = qa["sid"].to_numpy()
+    QM = torch.from_numpy(np.asarray(MZ[sids], np.float32)).to(dev); QI = torch.from_numpy(np.asarray(IT[sids], np.float32)).to(dev)
+    byq = {}
+    for i in range(n_c): byq.setdefault(int(cmi[i]), []).append(i)
+    ice = np.full(n_c, np.nan); cache = {}; ext = {k: np.full(n_c, np.nan) for k in ("ice_q", "ice_p", "ice_e")}   # 10-23 same as ice_fix/build.py EXTRA
+    for j, (mi_, ad, ins, cs) in enumerate(zip(qa["mi"].to_list(), qa["ad"].to_list(), qa["inst"].to_list(), qa["ces"].to_list())):
+        sel = byq.get(mi_, [])
+        if not sel: continue
+        PMs = np.zeros((len(sel), KM), np.float32); PIs = np.zeros((len(sel), KM), np.float32); hv = np.zeros(len(sel), bool)
+        for r, i in enumerate(sel):
+            key = (i, ad, ins, tuple(cs))
+            if key not in cache: cache[key] = merged(i, ad, ins, cs)
+            t = cache[key]
+            if t is not None: PMs[r, :len(t[0])] = t[0]; PIs[r, :len(t[0])] = t[1]; hv[r] = True
+        if not hv.any(): continue
+        b_m = torch.from_numpy(PMs).to(dev); b_i = torch.from_numpy(PIs).to(dev); a_m, a_i = QM[j], QI[j]
+        mt = ((a_m[None, :, None] - b_m[:, None, :]).abs() <= 0.01) & (a_m[None, :, None] > 0) & (b_m[:, None, :] > 0)
+        v = (mt * a_i[None, :, None] * b_i[:, None, :]).sum((1, 2)).cpu().numpy(); sel = np.array(sel)
+        cur = ice[sel[hv]]; ice[sel[hv]] = np.where(np.isnan(cur), v[hv], np.maximum(cur, v[hv]))
+        Pq = a_i.double() ** 2; Pq = Pq / Pq.sum().clamp_min(1e-12); Qp = b_i.double() ** 2; Qp = Qp / Qp.sum(1, keepdim=True).clamp_min(1e-12)
+        mf = mt.double(); qm = mf.amax(2); pm = mf.amax(1)
+        f_q = (Pq[None, :] * qm).sum(1); f_p = (Qp * pm).sum(1)
+        xlx = lambda x: torch.where(x > 0, -x * torch.log(x.clamp_min(1e-300)), torch.zeros_like(x))
+        ci = mf.sum(2).clamp_min(1); rj = mf.sum(1).clamp_min(1)
+        pair = (Pq[None, :, None] / ci[:, :, None] + Qp[:, None, :] / rj[:, None, :]) / 2 * mf
+        H_pq = xlx(pair).sum((1, 2)) + xlx(Pq[None, :] * (1 - qm) / 2).sum(1) + xlx(Qp * (1 - pm) / 2).sum(1)
+        f_e = 1 - (2 * H_pq - xlx(Pq).sum() - xlx(Qp).sum(1)) / np.log(4)
+        for k_, v_ in (("ice_q", f_q), ("ice_p", f_p), ("ice_e", f_e)):
+            v_ = v_.cpu().numpy(); cur_ = ext[k_][sel[hv]]; ext[k_][sel[hv]] = np.where(np.isnan(cur_), v_[hv], np.maximum(cur_, v_[hv]))
+    return ice, int(np.isfinite(ice).sum()), ext

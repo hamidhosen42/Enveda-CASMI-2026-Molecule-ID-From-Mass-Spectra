@@ -1,0 +1,205 @@
+subset sizes: {'all': 516, 'fiora-unseen': 210, 'np': 201, 'tims': 177, 'no-tims': 339, 'overlap': 318, 'clean': 198, 'scaf-disjoint': 137, 'conf': 265}
+
+================ base XF3: pool (rank 1 unchanged by rule i and by XF3) 456 lists
+
+XF3 + XG-A (PRIMARY) >=3 of FISN, r2-5: eligible 88, swaps 30
+  all           n 516 swaps 30 up 13 down  5 neutral 12 sum dRR +7.100 dMRR +0.0138 [+0.0060, +0.0231]
+  fiora-unseen  n 210 swaps  8 up  3 down  2 neutral  3 sum dRR +1.550 dMRR +0.0074 [-0.0012, +0.0187]
+  np            n 201 swaps 17 up  6 down  3 neutral  8 sum dRR +3.300 dMRR +0.0164 [+0.0025, +0.0330]
+  tims          n 177 swaps 17 up  6 down  3 neutral  8 sum dRR +3.300 dMRR +0.0186 [+0.0028, +0.0365]
+  no-tims       n 339 swaps 13 up  7 down  2 neutral  4 sum dRR +3.800 dMRR +0.0112 [+0.0034, +0.0208]
+  overlap       n 318 swaps 23 up 10 down  4 neutral  9 sum dRR +5.383 dMRR +0.0169 [+0.0058, +0.0292]
+  clean         n 198 swaps  7 up  3 down  1 neutral  3 sum dRR +1.717 dMRR +0.0087 [-0.0004, +0.0203]
+  scaf-disjoint n 137 swaps 10 up  4 down  1 neutral  5 sum dRR +2.467 dMRR +0.0180 [+0.0012, +0.0394]
+  conf          n 265 swaps 11 up  7 down  2 neutral  2 sum dRR +3.800 dMRR +0.0143 [+0.0038, +0.0277]
+   by rank: r2: 12 (7 up / 0 down) | r3: 6 (3 up / 1 down) | r4: 9 (1 up / 4 down) | r5: 3 (2 up / 0 down)
+   by evidence: FIN: 16 (8/3) | FIS: 2 (0/0) | FISN: 12 (5/2)
+   ACCEPTANCE BAR (frozen): PASS
+
+XF3 + XG-B all 4 FISN, r2-5: eligible 12, swaps 12
+  all           n 516 swaps 12 up  5 down  2 neutral  5 sum dRR +3.133 dMRR +0.0061 [+0.0010, +0.0126]
+  fiora-unseen  n 210 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0012, +0.0000]
+  np            n 201 swaps  8 up  3 down  1 neutral  4 sum dRR +1.967 dMRR +0.0098 [-0.0008, +0.0231]
+  tims          n 177 swaps  8 up  3 down  1 neutral  4 sum dRR +1.967 dMRR +0.0111 [-0.0009, +0.0260]
+  no-tims       n 339 swaps  4 up  2 down  1 neutral  1 sum dRR +1.167 dMRR +0.0034 [-0.0005, +0.0096]
+  overlap       n 318 swaps 10 up  5 down  1 neutral  4 sum dRR +3.217 dMRR +0.0101 [+0.0020, +0.0201]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0013, +0.0000]
+  scaf-disjoint n 137 swaps  4 up  1 down  0 neutral  3 sum dRR +0.667 dMRR +0.0049 [+0.0000, +0.0146]
+  conf          n 265 swaps  3 up  2 down  1 neutral  0 sum dRR +1.167 dMRR +0.0044 [-0.0006, +0.0123]
+   by rank: r2: 2 (1 up / 0 down) | r3: 2 (2 up / 0 down) | r4: 6 (1 up / 2 down) | r5: 2 (1 up / 0 down)
+   by evidence: FISN: 12 (5/2)
+
+XF3 + XG-C >=3 of FISN, r4-5 only: eligible 54, swaps 30
+  all           n 516 swaps 30 up  5 down 14 neutral 11 sum dRR +1.867 dMRR +0.0036 [-0.0027, +0.0115]
+  fiora-unseen  n 210 swaps 10 up  2 down  3 neutral  5 sum dRR +1.183 dMRR +0.0056 [-0.0032, +0.0183]
+  np            n 201 swaps 16 up  3 down  6 neutral  7 sum dRR +1.567 dMRR +0.0078 [-0.0046, +0.0226]
+  tims          n 177 swaps 14 up  2 down  6 neutral  6 sum dRR +0.767 dMRR +0.0043 [-0.0066, +0.0188]
+  no-tims       n 339 swaps 16 up  3 down  8 neutral  5 sum dRR +1.100 dMRR +0.0032 [-0.0039, +0.0126]
+  overlap       n 318 swaps 21 up  3 down 12 neutral  6 sum dRR +0.517 dMRR +0.0016 [-0.0066, +0.0115]
+  clean         n 198 swaps  9 up  2 down  2 neutral  5 sum dRR +1.350 dMRR +0.0068 [-0.0021, +0.0198]
+  scaf-disjoint n 137 swaps 10 up  1 down  4 neutral  5 sum dRR +0.300 dMRR +0.0022 [-0.0067, +0.0163]
+  conf          n 265 swaps 13 up  2 down  8 neutral  3 sum dRR +0.300 dMRR +0.0011 [-0.0063, +0.0107]
+   by rank: r2: 0 (0 up / 0 down) | r3: 0 (0 up / 0 down) | r4: 17 (1 up / 10 down) | r5: 13 (4 up / 4 down)
+   by evidence: FIN: 19 (3/10) | FIS: 1 (0/0) | FISN: 9 (2/3) | ISN: 1 (0/1)
+
+XF3 + XG-D F and I and S, r2-5: eligible 15, swaps 15
+  all           n 516 swaps 15 up  6 down  2 neutral  7 sum dRR +3.883 dMRR +0.0075 [+0.0019, +0.0146]
+  fiora-unseen  n 210 swaps  3 up  0 down  1 neutral  2 sum dRR -0.083 dMRR -0.0004 [-0.0012, +0.0000]
+  np            n 201 swaps 10 up  4 down  1 neutral  5 sum dRR +2.717 dMRR +0.0135 [+0.0017, +0.0287]
+  tims          n 177 swaps 10 up  4 down  1 neutral  5 sum dRR +2.717 dMRR +0.0153 [+0.0019, +0.0329]
+  no-tims       n 339 swaps  5 up  2 down  1 neutral  2 sum dRR +1.167 dMRR +0.0034 [-0.0005, +0.0096]
+  overlap       n 318 swaps 12 up  6 down  1 neutral  5 sum dRR +3.967 dMRR +0.0125 [+0.0031, +0.0238]
+  clean         n 198 swaps  3 up  0 down  1 neutral  2 sum dRR -0.083 dMRR -0.0004 [-0.0013, +0.0000]
+  scaf-disjoint n 137 swaps  5 up  1 down  0 neutral  4 sum dRR +0.667 dMRR +0.0049 [+0.0000, +0.0146]
+  conf          n 265 swaps  4 up  2 down  1 neutral  1 sum dRR +1.167 dMRR +0.0044 [-0.0006, +0.0126]
+   by rank: r2: 3 (1 up / 0 down) | r3: 2 (2 up / 0 down) | r4: 8 (2 up / 2 down) | r5: 2 (1 up / 0 down)
+   by evidence: FIS: 3 (1/0) | FISN: 12 (5/2)
+
+XF3 + XG-E XG-A and energy/polarity E: eligible 68, swaps 30
+  all           n 516 swaps 30 up 13 down  5 neutral 12 sum dRR +7.017 dMRR +0.0136 [+0.0057, +0.0225]
+  fiora-unseen  n 210 swaps 10 up  4 down  1 neutral  5 sum dRR +2.300 dMRR +0.0110 [+0.0008, +0.0241]
+  np            n 201 swaps 15 up  5 down  3 neutral  7 sum dRR +2.633 dMRR +0.0131 [+0.0007, +0.0287]
+  tims          n 177 swaps 14 up  5 down  3 neutral  6 sum dRR +2.633 dMRR +0.0149 [+0.0009, +0.0324]
+  no-tims       n 339 swaps 16 up  8 down  2 neutral  6 sum dRR +4.383 dMRR +0.0129 [+0.0039, +0.0233]
+  overlap       n 318 swaps 21 up  9 down  5 neutral  7 sum dRR +4.550 dMRR +0.0143 [+0.0037, +0.0265]
+  clean         n 198 swaps  9 up  4 down  0 neutral  5 sum dRR +2.467 dMRR +0.0125 [+0.0025, +0.0256]
+  scaf-disjoint n 137 swaps 10 up  4 down  1 neutral  5 sum dRR +2.467 dMRR +0.0180 [+0.0024, +0.0397]
+  conf          n 265 swaps 13 up  8 down  2 neutral  3 sum dRR +4.383 dMRR +0.0165 [+0.0047, +0.0303]
+   by rank: r2: 12 (7 up / 0 down) | r3: 5 (3 up / 1 down) | r4: 9 (1 up / 4 down) | r5: 4 (2 up / 0 down)
+   by evidence: FIN: 19 (9/4) | FIS: 2 (0/0) | FISN: 9 (4/1)
+
+================ base XT3: pool (rank 1 unchanged by rule i and by XT3) 426 lists
+
+XT3 + XG-A (PRIMARY) >=3 of FISN, r2-5: eligible 58, swaps 30
+  all           n 516 swaps 30 up  7 down 10 neutral 13 sum dRR +2.550 dMRR +0.0049 [-0.0018, +0.0124]
+  fiora-unseen  n 210 swaps 10 up  2 down  4 neutral  4 sum dRR +0.083 dMRR +0.0004 [-0.0075, +0.0091]
+  np            n 201 swaps 14 up  3 down  4 neutral  7 sum dRR +1.550 dMRR +0.0077 [-0.0033, +0.0227]
+  tims          n 177 swaps 13 up  3 down  4 neutral  6 sum dRR +1.550 dMRR +0.0088 [-0.0038, +0.0253]
+  no-tims       n 339 swaps 17 up  4 down  6 neutral  7 sum dRR +1.000 dMRR +0.0029 [-0.0042, +0.0108]
+  overlap       n 318 swaps 20 up  5 down  6 neutral  9 sum dRR +2.467 dMRR +0.0078 [-0.0010, +0.0189]
+  clean         n 198 swaps 10 up  2 down  4 neutral  4 sum dRR +0.083 dMRR +0.0004 [-0.0084, +0.0093]
+  scaf-disjoint n 137 swaps 10 up  1 down  2 neutral  7 sum dRR +0.167 dMRR +0.0012 [-0.0049, +0.0109]
+  conf          n 265 swaps 13 up  4 down  6 neutral  3 sum dRR +1.000 dMRR +0.0038 [-0.0050, +0.0142]
+   by rank: r2: 3 (3 up / 0 down) | r3: 6 (1 up / 2 down) | r4: 15 (2 up / 6 down) | r5: 6 (1 up / 2 down)
+   by evidence: FIN: 20 (5/9) | FIS: 1 (0/0) | FISN: 7 (2/1) | ISN: 2 (0/0)
+   ACCEPTANCE BAR (frozen): FAIL
+
+XT3 + XG-B all 4 FISN, r2-5: eligible 7, swaps 7
+  all           n 516 swaps  7 up  2 down  1 neutral  4 sum dRR +1.333 dMRR +0.0026 [-0.0003, +0.0068]
+  fiora-unseen  n 210 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0012, +0.0000]
+  np            n 201 swaps  4 up  1 down  0 neutral  3 sum dRR +0.667 dMRR +0.0033 [+0.0000, +0.0100]
+  tims          n 177 swaps  4 up  1 down  0 neutral  3 sum dRR +0.667 dMRR +0.0038 [+0.0000, +0.0113]
+  no-tims       n 339 swaps  3 up  1 down  1 neutral  1 sum dRR +0.667 dMRR +0.0020 [-0.0007, +0.0066]
+  overlap       n 318 swaps  5 up  2 down  0 neutral  3 sum dRR +1.417 dMRR +0.0045 [+0.0000, +0.0115]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0013, +0.0000]
+  scaf-disjoint n 137 swaps  2 up  0 down  0 neutral  2 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  2 up  1 down  1 neutral  0 sum dRR +0.667 dMRR +0.0025 [-0.0009, +0.0085]
+   by rank: r2: 0 (0 up / 0 down) | r3: 1 (1 up / 0 down) | r4: 5 (1 up / 1 down) | r5: 1 (0 up / 0 down)
+   by evidence: FISN: 7 (2/1)
+
+XT3 + XG-C >=3 of FISN, r4-5 only: eligible 36, swaps 30
+  all           n 516 swaps 30 up  7 down 10 neutral 13 sum dRR +3.883 dMRR +0.0075 [+0.0005, +0.0158]
+  fiora-unseen  n 210 swaps 10 up  2 down  3 neutral  5 sum dRR +1.133 dMRR +0.0054 [-0.0032, +0.0176]
+  np            n 201 swaps 17 up  3 down  6 neutral  8 sum dRR +1.417 dMRR +0.0070 [-0.0046, +0.0225]
+  tims          n 177 swaps 16 up  3 down  6 neutral  7 sum dRR +1.417 dMRR +0.0080 [-0.0052, +0.0246]
+  no-tims       n 339 swaps 14 up  4 down  4 neutral  6 sum dRR +2.467 dMRR +0.0073 [-0.0005, +0.0168]
+  overlap       n 318 swaps 21 up  5 down  8 neutral  8 sum dRR +2.583 dMRR +0.0081 [-0.0014, +0.0196]
+  clean         n 198 swaps  9 up  2 down  2 neutral  5 sum dRR +1.300 dMRR +0.0066 [-0.0021, +0.0189]
+  scaf-disjoint n 137 swaps 10 up  1 down  3 neutral  6 sum dRR +0.367 dMRR +0.0027 [-0.0056, +0.0157]
+  conf          n 265 swaps 11 up  3 down  4 neutral  4 sum dRR +1.717 dMRR +0.0065 [-0.0022, +0.0183]
+   by rank: r2: 0 (0 up / 0 down) | r3: 0 (0 up / 0 down) | r4: 20 (5 up / 7 down) | r5: 10 (2 up / 3 down)
+   by evidence: FIN: 20 (5/9) | FIS: 2 (1/0) | FISN: 6 (1/1) | ISN: 2 (0/0)
+
+XT3 + XG-D F and I and S, r2-5: eligible 9, swaps 9
+  all           n 516 swaps  9 up  3 down  1 neutral  5 sum dRR +2.083 dMRR +0.0040 [-0.0002, +0.0095]
+  fiora-unseen  n 210 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0012, +0.0000]
+  np            n 201 swaps  6 up  2 down  0 neutral  4 sum dRR +1.417 dMRR +0.0070 [+0.0000, +0.0178]
+  tims          n 177 swaps  6 up  2 down  0 neutral  4 sum dRR +1.417 dMRR +0.0080 [+0.0000, +0.0202]
+  no-tims       n 339 swaps  3 up  1 down  1 neutral  1 sum dRR +0.667 dMRR +0.0020 [-0.0007, +0.0066]
+  overlap       n 318 swaps  7 up  3 down  0 neutral  4 sum dRR +2.167 dMRR +0.0068 [+0.0000, +0.0157]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0013, +0.0000]
+  scaf-disjoint n 137 swaps  3 up  0 down  0 neutral  3 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  2 up  1 down  1 neutral  0 sum dRR +0.667 dMRR +0.0025 [-0.0009, +0.0085]
+   by rank: r2: 0 (0 up / 0 down) | r3: 1 (1 up / 0 down) | r4: 7 (2 up / 1 down) | r5: 1 (0 up / 0 down)
+   by evidence: FIS: 2 (1/0) | FISN: 7 (2/1)
+
+XT3 + XG-E XG-A and energy/polarity E: eligible 41, swaps 30
+  all           n 516 swaps 30 up  7 down  9 neutral 14 sum dRR +2.533 dMRR +0.0049 [-0.0015, +0.0123]
+  fiora-unseen  n 210 swaps 12 up  4 down  3 neutral  5 sum dRR +1.417 dMRR +0.0067 [-0.0044, +0.0194]
+  np            n 201 swaps 13 up  2 down  5 neutral  6 sum dRR +0.533 dMRR +0.0027 [-0.0052, +0.0134]
+  tims          n 177 swaps 12 up  2 down  5 neutral  5 sum dRR +0.533 dMRR +0.0030 [-0.0059, +0.0143]
+  no-tims       n 339 swaps 18 up  5 down  4 neutral  9 sum dRR +2.000 dMRR +0.0059 [-0.0020, +0.0155]
+  overlap       n 318 swaps 18 up  3 down  6 neutral  9 sum dRR +1.117 dMRR +0.0035 [-0.0030, +0.0120]
+  clean         n 198 swaps 12 up  4 down  3 neutral  5 sum dRR +1.417 dMRR +0.0072 [-0.0042, +0.0202]
+  scaf-disjoint n 137 swaps 10 up  3 down  3 neutral  4 sum dRR +1.367 dMRR +0.0100 [-0.0032, +0.0273]
+  conf          n 265 swaps 14 up  5 down  4 neutral  5 sum dRR +2.000 dMRR +0.0075 [-0.0025, +0.0195]
+   by rank: r2: 5 (4 up / 0 down) | r3: 6 (0 up / 2 down) | r4: 14 (3 up / 5 down) | r5: 5 (0 up / 2 down)
+   by evidence: FIN: 24 (5/9) | FIS: 2 (1/0) | FISN: 4 (1/0)
+
+================ base XTU: pool (rank 1 unchanged by rule i and by XTU) 410 lists
+
+XTU + XG-A (PRIMARY) >=3 of FISN, r2-5: eligible 44, swaps 30
+  all           n 516 swaps 30 up  7 down  7 neutral 16 sum dRR +3.583 dMRR +0.0069 [+0.0007, +0.0144]
+  fiora-unseen  n 210 swaps 11 up  3 down  3 neutral  5 sum dRR +1.333 dMRR +0.0063 [-0.0020, +0.0179]
+  np            n 201 swaps 17 up  4 down  4 neutral  9 sum dRR +2.250 dMRR +0.0112 [-0.0008, +0.0266]
+  tims          n 177 swaps 16 up  4 down  4 neutral  8 sum dRR +2.250 dMRR +0.0127 [-0.0012, +0.0301]
+  no-tims       n 339 swaps 14 up  3 down  3 neutral  8 sum dRR +1.333 dMRR +0.0039 [-0.0012, +0.0106]
+  overlap       n 318 swaps 20 up  4 down  5 neutral 11 sum dRR +2.083 dMRR +0.0066 [-0.0012, +0.0167]
+  clean         n 198 swaps 10 up  3 down  2 neutral  5 sum dRR +1.500 dMRR +0.0076 [-0.0013, +0.0194]
+  scaf-disjoint n 137 swaps 11 up  2 down  3 neutral  6 sum dRR +0.867 dMRR +0.0063 [-0.0044, +0.0213]
+  conf          n 265 swaps 12 up  3 down  3 neutral  6 sum dRR +1.333 dMRR +0.0050 [-0.0016, +0.0142]
+   by rank: r2: 4 (3 up / 0 down) | r3: 3 (0 up / 0 down) | r4: 16 (3 up / 5 down) | r5: 7 (1 up / 2 down)
+   by evidence: FIN: 20 (6/6) | FIS: 2 (1/0) | FISN: 5 (0/1) | ISN: 3 (0/0)
+   ACCEPTANCE BAR (frozen): FAIL
+
+XTU + XG-B all 4 FISN, r2-5: eligible 5, swaps 5
+  all           n 516 swaps  5 up  0 down  1 neutral  4 sum dRR -0.083 dMRR -0.0002 [-0.0005, +0.0000]
+  fiora-unseen  n 210 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0016, +0.0000]
+  np            n 201 swaps  3 up  0 down  0 neutral  3 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  tims          n 177 swaps  3 up  0 down  0 neutral  3 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0002 [-0.0007, +0.0000]
+  overlap       n 318 swaps  3 up  0 down  0 neutral  3 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0013, +0.0000]
+  scaf-disjoint n 137 swaps  2 up  0 down  0 neutral  2 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  1 up  0 down  1 neutral  0 sum dRR -0.083 dMRR -0.0003 [-0.0009, +0.0000]
+   by rank: r2: 0 (0 up / 0 down) | r3: 0 (0 up / 0 down) | r4: 4 (0 up / 1 down) | r5: 1 (0 up / 0 down)
+   by evidence: FISN: 5 (0/1)
+
+XTU + XG-C >=3 of FISN, r4-5 only: eligible 29, swaps 29
+  all           n 516 swaps 29 up  7 down 10 neutral 12 sum dRR +3.967 dMRR +0.0077 [+0.0006, +0.0163]
+  fiora-unseen  n 210 swaps 11 up  2 down  5 neutral  4 sum dRR +0.800 dMRR +0.0038 [-0.0052, +0.0157]
+  np            n 201 swaps 19 up  4 down  7 neutral  8 sum dRR +2.083 dMRR +0.0104 [-0.0033, +0.0271]
+  tims          n 177 swaps 17 up  4 down  6 neutral  7 sum dRR +2.250 dMRR +0.0127 [-0.0026, +0.0318]
+  no-tims       n 339 swaps 12 up  3 down  4 neutral  5 sum dRR +1.717 dMRR +0.0051 [-0.0017, +0.0138]
+  overlap       n 318 swaps 20 up  5 down  7 neutral  8 sum dRR +2.833 dMRR +0.0089 [-0.0008, +0.0207]
+  clean         n 198 swaps  9 up  2 down  3 neutral  4 sum dRR +1.133 dMRR +0.0057 [-0.0034, +0.0182]
+  scaf-disjoint n 137 swaps 12 up  2 down  5 neutral  5 sum dRR +0.783 dMRR +0.0057 [-0.0073, +0.0237]
+  conf          n 265 swaps  9 up  3 down  3 neutral  3 sum dRR +1.883 dMRR +0.0071 [-0.0016, +0.0186]
+   by rank: r2: 0 (0 up / 0 down) | r3: 0 (0 up / 0 down) | r4: 19 (5 up / 6 down) | r5: 10 (2 up / 4 down)
+   by evidence: FIN: 18 (6/7) | FIS: 2 (1/0) | FISN: 5 (0/1) | FSN: 1 (0/1) | ISN: 3 (0/1)
+
+XTU + XG-D F and I and S, r2-5: eligible 7, swaps 7
+  all           n 516 swaps  7 up  1 down  1 neutral  5 sum dRR +0.667 dMRR +0.0013 [-0.0005, +0.0044]
+  fiora-unseen  n 210 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0012, +0.0000]
+  np            n 201 swaps  5 up  1 down  0 neutral  4 sum dRR +0.750 dMRR +0.0037 [+0.0000, +0.0112]
+  tims          n 177 swaps  5 up  1 down  0 neutral  4 sum dRR +0.750 dMRR +0.0042 [+0.0000, +0.0127]
+  no-tims       n 339 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0002 [-0.0007, +0.0000]
+  overlap       n 318 swaps  5 up  1 down  0 neutral  4 sum dRR +0.750 dMRR +0.0024 [+0.0000, +0.0071]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 sum dRR -0.083 dMRR -0.0004 [-0.0013, +0.0000]
+  scaf-disjoint n 137 swaps  3 up  0 down  0 neutral  3 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  1 up  0 down  1 neutral  0 sum dRR -0.083 dMRR -0.0003 [-0.0009, +0.0000]
+   by rank: r2: 0 (0 up / 0 down) | r3: 0 (0 up / 0 down) | r4: 6 (1 up / 1 down) | r5: 1 (0 up / 0 down)
+   by evidence: FIS: 2 (1/0) | FISN: 5 (0/1)
+
+XTU + XG-E XG-A and energy/polarity E: eligible 29, swaps 29
+  all           n 516 swaps 29 up  8 down  7 neutral 14 sum dRR +3.533 dMRR +0.0068 [+0.0005, +0.0145]
+  fiora-unseen  n 210 swaps 12 up  4 down  3 neutral  5 sum dRR +1.750 dMRR +0.0083 [-0.0016, +0.0206]
+  np            n 201 swaps 18 up  5 down  5 neutral  8 sum dRR +2.117 dMRR +0.0105 [-0.0033, +0.0269]
+  tims          n 177 swaps 14 up  3 down  4 neutral  7 sum dRR +1.117 dMRR +0.0063 [-0.0069, +0.0212]
+  no-tims       n 339 swaps 15 up  5 down  3 neutral  7 sum dRR +2.417 dMRR +0.0071 [-0.0000, +0.0157]
+  overlap       n 318 swaps 17 up  4 down  4 neutral  9 sum dRR +1.783 dMRR +0.0056 [-0.0024, +0.0153]
+  clean         n 198 swaps 12 up  4 down  3 neutral  5 sum dRR +1.750 dMRR +0.0088 [-0.0017, +0.0223]
+  scaf-disjoint n 137 swaps  9 up  3 down  3 neutral  3 sum dRR +1.617 dMRR +0.0118 [-0.0028, +0.0304]
+  conf          n 265 swaps 10 up  3 down  2 neutral  5 sum dRR +1.417 dMRR +0.0053 [-0.0013, +0.0142]
+   by rank: r2: 8 (4 up / 0 down) | r3: 5 (1 up / 2 down) | r4: 12 (3 up / 3 down) | r5: 4 (0 up / 2 down)
+   by evidence: FIN: 22 (6/7) | FIS: 2 (1/0) | FISN: 3 (0/0) | FSN: 2 (1/0)

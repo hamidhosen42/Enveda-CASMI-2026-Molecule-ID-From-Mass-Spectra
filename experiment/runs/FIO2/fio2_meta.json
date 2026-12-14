@@ -1,0 +1,1 @@
+{"stats": {"predictions": 21614, "candidates": 21644, "valid_scores": 21604, "unsupported_rows": 0, "energy_rejected_rows": 0, "empty_spectra_rows": 6, "errors": [], "timed_out": false, "finished_molecules": 2239, "selected_molecules": 2239, "seconds": 2498.398}, "device": "cpu"}

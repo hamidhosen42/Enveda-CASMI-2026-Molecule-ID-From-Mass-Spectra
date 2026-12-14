@@ -1,0 +1,185 @@
+{
+ "rule": "XT3 cell v1 on Kaggle T4 (smoke 12-14 01:07), 30 ICE fires after the FIORA rule",
+ "fires": [
+  {
+   "mid": "IYGYMKDQCDOMRE",
+   "chal": "IYGYMKDQCDOMRE",
+   "in_xf3": false,
+   "ice_margin": 0.417208
+  },
+  {
+   "mid": "OGMMHVDSLPLLTH",
+   "chal": "ZRDULDSITSDCQB",
+   "in_xf3": false,
+   "ice_margin": 0.282352
+  },
+  {
+   "mid": "XZTUSOXSLKTKJQ",
+   "chal": "MBLYZRMZFUWLOZ",
+   "in_xf3": false,
+   "ice_margin": 0.249921
+  },
+  {
+   "mid": "AIONOLUJZLIMTK",
+   "chal": "FTODBIPDTXRIGS",
+   "in_xf3": false,
+   "ice_margin": 0.244787
+  },
+  {
+   "mid": "VDOSGJCSBVSXDK",
+   "chal": "VDOSGJCSBVSXDK",
+   "in_xf3": false,
+   "ice_margin": 0.24429
+  },
+  {
+   "mid": "WWYQJKVSCKMFCP",
+   "chal": "GOPRNCJZASYCJQ",
+   "in_xf3": false,
+   "ice_margin": 0.211785
+  },
+  {
+   "mid": "JBGSWIBJAGBGOP",
+   "chal": "JBGSWIBJAGBGOP",
+   "in_xf3": false,
+   "ice_margin": 0.204593
+  },
+  {
+   "mid": "DEXCTPMEHCPESZ",
+   "chal": "DEXCTPMEHCPESZ",
+   "in_xf3": false,
+   "ice_margin": 0.20329
+  },
+  {
+   "mid": "DMUAPQTXSSNEDD",
+   "chal": "DMUAPQTXSSNEDD",
+   "in_xf3": false,
+   "ice_margin": 0.203185
+  },
+  {
+   "mid": "ASUTZQLVASHGKV",
+   "chal": "ASUTZQLVASHGKV",
+   "in_xf3": false,
+   "ice_margin": 0.201243
+  },
+  {
+   "mid": "OIGNJSKKLXVSLS",
+   "chal": "PQSUYGKTWSAVDQ",
+   "in_xf3": false,
+   "ice_margin": 0.189911
+  },
+  {
+   "mid": "CEIUIHOQDSVZJQ",
+   "chal": "CEIUIHOQDSVZJQ",
+   "in_xf3": false,
+   "ice_margin": 0.17253
+  },
+  {
+   "mid": "ATBZZQPALSPNMF",
+   "chal": "DKOHTXXPZMLFIV",
+   "in_xf3": false,
+   "ice_margin": 0.159226
+  },
+  {
+   "mid": "NTBUBTCXACOEEC",
+   "chal": "YUFKWMXGTOJNRX",
+   "in_xf3": false,
+   "ice_margin": 0.156409
+  },
+  {
+   "mid": "CGKWSLSAYABZTL",
+   "chal": "CGKWSLSAYABZTL",
+   "in_xf3": false,
+   "ice_margin": 0.151922
+  },
+  {
+   "mid": "YZMKFMIZNSOPSN",
+   "chal": "YNHDEFLYCIPDBN",
+   "in_xf3": false,
+   "ice_margin": 0.148243
+  },
+  {
+   "mid": "VPGMCCIECGDASG",
+   "chal": "VMTHPSSNJFUGBF",
+   "in_xf3": false,
+   "ice_margin": 0.146353
+  },
+  {
+   "mid": "KKRXDNYRUZGPFM",
+   "chal": "KKRXDNYRUZGPFM",
+   "in_xf3": false,
+   "ice_margin": 0.123761
+  },
+  {
+   "mid": "JQWFJSITMYCDOV",
+   "chal": "ORIBPRISLKRPRQ",
+   "in_xf3": false,
+   "ice_margin": 0.122203
+  },
+  {
+   "mid": "WLTYMLUGXVMIBT",
+   "chal": "WLTYMLUGXVMIBT",
+   "in_xf3": false,
+   "ice_margin": 0.109053
+  },
+  {
+   "mid": "CTRLABGOLIVAIY",
+   "chal": "QQCFBZCATDIWTH",
+   "in_xf3": false,
+   "ice_margin": 0.10302
+  },
+  {
+   "mid": "QJKZQZYKOMVBQO",
+   "chal": "CQULNEWSZBPFNL",
+   "in_xf3": false,
+   "ice_margin": 0.102748
+  },
+  {
+   "mid": "UGQMRVRMYYASKQ",
+   "chal": "UGQMRVRMYYASKQ",
+   "in_xf3": false,
+   "ice_margin": 0.089485
+  },
+  {
+   "mid": "VMMBHAPOTZQXCR",
+   "chal": "VMMBHAPOTZQXCR",
+   "in_xf3": false,
+   "ice_margin": 0.087938
+  },
+  {
+   "mid": "DVSZTYJRXBBIFA",
+   "chal": "NKWNFIPVJTZRHI",
+   "in_xf3": false,
+   "ice_margin": 0.083645
+  },
+  {
+   "mid": "UYQMTWMXBKEHJQ",
+   "chal": "WSAWDNPGMCYQEI",
+   "in_xf3": false,
+   "ice_margin": 0.083625
+  },
+  {
+   "mid": "DZNNIRHFSWTOJH",
+   "chal": "FPUDHXQUWBZZMY",
+   "in_xf3": false,
+   "ice_margin": 0.083562
+  },
+  {
+   "mid": "DVGGLGXQSFURLP",
+   "chal": "DVGGLGXQSFURLP",
+   "in_xf3": false,
+   "ice_margin": 0.075065
+  },
+  {
+   "mid": "BZCALJIHZVNMGJ",
+   "chal": "IWCWCYABXSEJSH",
+   "in_xf3": false,
+   "ice_margin": 0.074372
+  },
+  {
+   "mid": "RHVWQVSLVMXMBR",
+   "chal": "GNSHTSGCUGMNBL",
+   "in_xf3": false,
+   "ice_margin": 0.069202
+  }
+ ]
+}

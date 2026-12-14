@@ -1,0 +1,68 @@
+molecules 516 | candidates 4933 | ICE finite 4933
+
+F05 author fusion free w0.5
+  all              n 516 changed 119 up  65 down  54  dMRR +0.0225 [+0.0114, +0.0341]
+  tims(seen?)      n 177 changed  52 up  32 down  20  dMRR +0.0303 [+0.0129, +0.0500]
+  no-tims(unseen)  n 339 changed  67 up  33 down  34  dMRR +0.0185 [+0.0049, +0.0330]
+  np               n 201 changed  63 up  36 down  27  dMRR +0.0266 [+0.0097, +0.0454]
+  hold             n 315 changed  56 up  29 down  27  dMRR +0.0200 [+0.0060, +0.0349]
+  conf             n 265 changed  47 up  25 down  22  dMRR +0.0187 [+0.0027, +0.0353]
+
+F10 author fusion free w1.0
+  all              n 516 changed 165 up  81 down  84  dMRR +0.0181 [+0.0011, +0.0356]
+  tims(seen?)      n 177 changed  67 up  37 down  30  dMRR +0.0325 [+0.0045, +0.0607]
+  no-tims(unseen)  n 339 changed  98 up  44 down  54  dMRR +0.0107 [-0.0118, +0.0317]
+  np               n 201 changed  84 up  44 down  40  dMRR +0.0307 [+0.0041, +0.0582]
+  hold             n 315 changed  81 up  37 down  44  dMRR +0.0101 [-0.0118, +0.0321]
+  conf             n 265 changed  66 up  32 down  34  dMRR +0.0108 [-0.0118, +0.0339]
+
+author fusion safe (rank 1 kept) w1.0
+  all              n 516 changed 113 up  45 down  68  dMRR -0.0025 [-0.0087, +0.0035]
+  tims(seen?)      n 177 changed  52 up  24 down  28  dMRR +0.0014 [-0.0116, +0.0146]
+  no-tims(unseen)  n 339 changed  61 up  21 down  40  dMRR -0.0046 [-0.0113, +0.0025]
+  np               n 201 changed  66 up  29 down  37  dMRR -0.0016 [-0.0141, +0.0108]
+  hold             n 315 changed  47 up  16 down  31  dMRR -0.0031 [-0.0095, +0.0034]
+  conf             n 265 changed  38 up  14 down  24  dMRR -0.0037 [-0.0107, +0.0032]
+
+T1 rank<=3, 4/4 neural, ICE +0.05
+  all              n 516 changed  27 up  21 down   6  dMRR +0.0197 [+0.0110, +0.0294]
+  tims(seen?)      n 177 changed  10 up   7 down   3  dMRR +0.0198 [+0.0047, +0.0377]
+  no-tims(unseen)  n 339 changed  17 up  14 down   3  dMRR +0.0197 [+0.0093, +0.0315]
+  np               n 201 changed  12 up   8 down   4  dMRR +0.0191 [+0.0041, +0.0357]
+  hold             n 315 changed  15 up  13 down   2  dMRR +0.0201 [+0.0095, +0.0323]
+  conf             n 265 changed  12 up  10 down   2  dMRR +0.0182 [+0.0069, +0.0314]
+
+T2 rank<=3, >=3/4 neural, FIORA and ICE both prefer the challenger
+  all              n 516 changed  25 up  21 down   4  dMRR +0.0197 [+0.0113, +0.0294]
+  tims(seen?)      n 177 changed   9 up   7 down   2  dMRR +0.0198 [+0.0056, +0.0377]
+  no-tims(unseen)  n 339 changed  16 up  14 down   2  dMRR +0.0197 [+0.0093, +0.0310]
+  np               n 201 changed  11 up   8 down   3  dMRR +0.0191 [+0.0050, +0.0348]
+  hold             n 315 changed  14 up  13 down   1  dMRR +0.0201 [+0.0101, +0.0317]
+  conf             n 265 changed  11 up  10 down   1  dMRR +0.0182 [+0.0075, +0.0302]
+
+T3 = XF3 | T2
+  all              n 516 changed  35 up  29 down   6  dMRR +0.0271 [+0.0168, +0.0388]
+  tims(seen?)      n 177 changed  14 up  10 down   4  dMRR +0.0264 [+0.0066, +0.0471]
+  no-tims(unseen)  n 339 changed  21 up  19 down   2  dMRR +0.0275 [+0.0157, +0.0408]
+  np               n 201 changed  16 up  11 down   5  dMRR +0.0249 [+0.0075, +0.0456]
+  hold             n 315 changed  19 up  18 down   1  dMRR +0.0286 [+0.0159, +0.0423]
+  conf             n 265 changed  16 up  16 down   0  dMRR +0.0308 [+0.0170, +0.0459]
+
+XF3 alone (same molecules)
+  all              n 516 changed  23 up  20 down   3  dMRR +0.0191 [+0.0103, +0.0287]
+  tims(seen?)      n 177 changed   9 up   7 down   2  dMRR +0.0188 [+0.0028, +0.0377]
+  no-tims(unseen)  n 339 changed  14 up  13 down   1  dMRR +0.0192 [+0.0093, +0.0300]
+  np               n 201 changed  10 up   8 down   2  dMRR +0.0191 [+0.0033, +0.0365]
+  hold             n 315 changed  13 up  12 down   1  dMRR +0.0190 [+0.0090, +0.0307]
+  conf             n 265 changed  10 up  10 down   0  dMRR +0.0195 [+0.0082, +0.0327]
+
+T2 overlap with XF3: 19 | T2 new: 21 up 9 down 3
+XF3 fires where ICE disagrees (ICE challenger <= leader): [('JYXSWDCPHRTYGU', -0.5), ('ZTNYRNGTBAGYIZ', 0.0), ('QNPHGVIATXDDBA', 0.5), ('LYRUNHNPCAIEDW', 0.5)]
+
+pairwise accuracy (leader vs same-formula challenger at rank 2-5, exactly one true)
+  all              pairs 883 ICE picks truth 0.848
+  tims(seen?)      pairs 305 ICE picks truth 0.823
+  no-tims(unseen)  pairs 578 ICE picks truth 0.862
+  np               pairs 337 ICE picks truth 0.810
+  hold             pairs 546 ICE picks truth 0.872
+  conf             pairs 476 ICE picks truth 0.882

@@ -1,0 +1,115 @@
+[{"stream_name":"stderr","time":12.067670686,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.067733801,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.067739562,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.067742448,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.981712683,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.981753145999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.981758574,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.981762543,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":24.982327282,"data":"[xts     9s] python 3.13.18 rdkit 2026.03.3 cuda False\n"}
+,{"stream_name":"stdout","time":26.359920202,"data":"}\n"}
+,{"stream_name":"stdout","time":26.359963943,"data":"case ['p1,e1,b1'] changed ['b1', 'e1', 'p1'] stats {'lists': 8, 'lib_guarded': 1, 'prefiltered': 6, 'query_rows': 17, 'with_groups': 6, 'p2': 2, 'e2': 2} PASS \n"}
+,{"stream_name":"stdout","time":27.338525639,"data":"ase ['p1,e1,b1,l1', '--commit'] changed ['b1', 'e1', 'l1', 'p1'] stats {'lists': 8, 'prefiltered': 7, 'query_rows': 19, 'with_groups': 7, 'p2': 3, 'e2': 2} PASS \n"}
+,{"stream_name":"stdout","time":28.287625242,"data":"2, in fsc\n"}
+,{"stream_name":"stdout","time":28.287662447,"data":"    if boom: raise ValueError('injected')\n"}
+,{"stream_name":"stdout","time":28.287667305,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":28.287671958,"data":"ValueError: injected\n"}
+,{"stream_name":"stdout","time":28.287675642,"data":"\n"}
+,{"stream_name":"stdout","time":28.287679264,"data":"case ['', '--boom'] changed [] stats {} PASS \n"}
+,{"stream_name":"stdout","time":29.253628305,"data":"  if boom: raise ValueError('injected')\n"}
+,{"stream_name":"stdout","time":29.253664662,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":29.253669922,"data":"ValueError: injected\n"}
+,{"stream_name":"stdout","time":29.253673524,"data":"\n"}
+,{"stream_name":"stdout","time":29.253676982,"data":"case ['', '--commit', '--boom'] changed [] stats {} PASS \n"}
+,{"stream_name":"stdout","time":30.199612846,"data":"allenger': 3, 'lib_guarded': 1, 'prefiltered': 5, 'query_rows': 4, 'with_query': 4, 'score_s': 0.0, 'eligible': 2, 'below_margin': 1, 'leader_unscored': 1} PASS \n"}
+,{"stream_name":"stdout","time":31.240872357,"data":"in scorer\n"}
+,{"stream_name":"stdout","time":31.240912036,"data":"    if boom: raise ValueError('injected')\n"}
+,{"stream_name":"stdout","time":31.240917157,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":31.240921154,"data":"ValueError: injected\n"}
+,{"stream_name":"stdout","time":31.240925382,"data":"\n"}
+,{"stream_name":"stdout","time":31.24092913,"data":"case ['', '--boom'] changed [] stats {} PASS \n"}
+,{"stream_name":"stdout","time":32.245882509,"data":"ith_library_candidate': 5, 'eligible': 2, 'below_cos': 2, 'not_isomer': 1, 'no_adduct': 1}} | fired [('i1', 'i-pos', 1.0, 0.0), ('i8', 'i-neg', 1.0, None)]\n"}
+,{"stream_name":"stdout","time":32.245918086,"data":"PASS \n"}
+,{"stream_name":"stdout","time":33.190979685,"data":"eak\": true, \"vt_new\": []}\n"}
+,{"stream_name":"stdout","time":33.191048053,"data":"cell.py rerun boom  changed ['m1'] | {'fired_i': 0, 'fired_i_weak': 0, 'i_stats': {'error': \"ValueError('injected')\"}} | fired []\n"}
+,{"stream_name":"stdout","time":33.191053229,"data":"PASS \n"}
+,{"stream_name":"stdout","time":33.194705323,"data":"[xts    17s] unit cases passed 8 of 8\n"}
+,{"stream_name":"stdout","time":67.478414762,"data":"[xts    51s] cohort query rows 6779 molecules 516\n"}
+,{"stream_name":"stdout","time":204.514521104,"data":"FIORA_DONE {'predictions': 714, 'candidates': 238, 'valid_scores': 238, 'unsupported_rows': 0, 'energy_rejected_rows': 0, 'empty_spectra_rows': 3, 'errors': [], 'timed_out': False, 'finished_molecules': 102, 'selected_molecules': 102, 'seconds': 43.063}\n"}
+,{"stream_name":"stdout","time":204.572832176,"data":"[fio] swap written: fires 30 | {\"rule\": \"fiora\", \"rerun\": true, \"session_h\": 1.0, \"margin\": 0.1, \"npos\": 4, \"maxrank\": 3, \"cap\": 30, \"gap3\": null, \"molecules\": 516, \"stats\": {\"lists\": 516, \"no_neural_challenger\": 413, \"prefiltered\": 103, \"query_rows\": 440, \"with_query\": 102, \"setup_s\": 39.1, \"predictions\": 714, \"valid_scores\": 238, \"fiora_errors\": 0, \"score_s\": 43.1, \"eligible\": 31, \"below_margin\": 71}, \"eligible\": 31, \"changed\": 30, \"written\": 30, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 137.0}\n"}
+,{"stream_name":"stdout","time":204.574025465,"data":"[fio] {\"mid\": \"RJRCPPMAUQEZKX\", \"lead\": \"CC1CN(C(=O)Nc2ncc(C(C)C)s2)CC(C)(C)O1\", \"chal\": \"CC(C)(C)c1cnc(NC(=O)NC2CC(O)C2(C)C)s1\", \"rank\": 2, \"f_lead\": 0.133979, \"f_chal\": 0.699631, \"margin\": 0.565652, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.575390068,"data":"[fio] {\"mid\": \"RCFGIEPQSDGMJJ\", \"lead\": \"COc1cc(C2OC(c3cc(OC)c(OC)c(OC)c3)C(C)C2C)cc(OC)c1OC\", \"chal\": \"COCC(Cc1ccc(OC)c(OC)c1)C(COC)Cc1cc(OC)c2c(c1)OCO2\", \"rank\": 2, \"f_lead\": 0.075392, \"f_chal\": 0.544647, \"margin\": 0.469255, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.576177621,"data":"[fio] {\"mid\": \"JMHHZLGZPSVVMC\", \"lead\": \"CC1CC2(O)C(=O)C3(C)C4OC4C(C)(C)C(O)CCC3(C)C(O)C2C1OC(=O)C=Cc1ccccc1\", \"chal\": \"CCc1oc(=O)c(Cc2c(O)c(CC=C(C)CCC=C(C)C)c(O)c(C(=O)C(C)C)c2O)c(O)c1C\", \"rank\": 2, \"f_lead\": 0.0, \"f_chal\": 0.424075, \"margin\": 0.424075, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.577246206,"data":"[fio] {\"mid\": \"LEMAQJDUGZQGKW\", \"lead\": \"CC(=O)NCCCCNCCCNC(=O)CCCC(=O)O\", \"chal\": \"CC(=O)NCCCNCCCCNC(=O)CCCC(=O)O\", \"rank\": 2, \"f_lead\": 0.282647, \"f_chal\": 0.686474, \"margin\": 0.403827, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.57831999,"data":"[fio] {\"mid\": \"JYXSWDCPHRTYGU\", \"lead\": \"CC1OC(Oc2cc(O)c3c(=O)c(OC4OC(CO)C(O)C(O)C4O)c(-c4ccc(O)cc4)oc3c2)C(O)C(O)C1O\", \"chal\": \"CC1OC(OCC2OC(Oc3c(-c4ccc(O)cc4)oc4cc(O)cc(O)c4c3=O)C(O)C(O)C2O)C(O)C(O)C1O\", \"rank\": 3, \"f_lead\": 0.0, \"f_chal\": 0.394159, \"margin\": 0.394159, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.579366729,"data":"[fio] {\"mid\": \"MATGKVZWFZHCLI\", \"lead\": \"COc1ccc(C2OCC3C(c4ccc(OC)c(O)c4)OCC23)cc1O\", \"chal\": \"COc1cc(CC2COC(=O)C2Cc2ccc(O)c(OC)c2)ccc1O\", \"rank\": 3, \"f_lead\": 0.109839, \"f_chal\": 0.466136, \"margin\": 0.356297, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.580412477,"data":"[fio] {\"mid\": \"BCXXBFMWUYYHIF\", \"lead\": \"CC=CC=CC(=O)C1C(=O)C(C)C(=O)C2(C)OC(=O)C(C)(NC(=O)C=CC(=O)O)C12\", \"chal\": \"CC=CC(O)C(O)C1=C(C)C(=O)C2(O1)C(=O)NC(OC)(C(=O)c1ccccc1)C2O\", \"rank\": 3, \"f_lead\": 0.053639, \"f_chal\": 0.394725, \"margin\": 0.341086, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.581369982,"data":"[fio] {\"mid\": \"CKEXCBVNKRHAMX\", \"lead\": \"COc1cc(O)c(C(=O)C=Cc2ccc(O)cc2)c(OC)c1\", \"chal\": \"COc1ccc(C=CC(=O)c2c(O)cc(O)cc2OC)cc1\", \"rank\": 2, \"f_lead\": 0.036733, \"f_chal\": 0.375499, \"margin\": 0.338766, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.582454461,"data":"[fio] {\"mid\": \"BBMULGJBVDDDNI\", \"lead\": \"CC(=O)OC1(C)CCC2OC(C)(C)C(=O)CCC2(C)C1CCC1C(C)(OC(C)=O)CCC2OC(C)(C)C(=O)CCC21C\", \"chal\": \"CCC(C(=O)C(C)C(O)C(C)CCc1ccc(C)c(O)c1C(=O)O)C1(C)CCC(CC)(C2CCC(O)(CC)C(C)O2)O1\", \"rank\": 2, \"f_lead\": 0.094339, \"f_chal\": 0.42634, \"margin\": 0.332001, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.583472621,"data":"[fio] {\"mid\": \"PHLBKPHSAVXXEF\", \"lead\": \"O=C(c1cccnc1N1CCCC1)N1CCN(c2ccncc2Cl)CC1\", \"chal\": \"O=c1n(CCCN2CCN(c3cccc(Cl)c3)CC2)nc2ccccn12\", \"rank\": 2, \"f_lead\": 0.182376, \"f_chal\": 0.504898, \"margin\": 0.322522, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.584508986,"data":"[fio] {\"mid\": \"DYSJPBQVTKGEGK\", \"lead\": \"Cc1cc(Cl)ccc1C(=O)N=c1ccnc2n(C)[nH]cc1-2\", \"chal\": \"N#CC1(CC(=O)Nc2ccn(-c3ccccc3Cl)n2)CC1\", \"rank\": 2, \"f_lead\": 0.259143, \"f_chal\": 0.579448, \"margin\": 0.320305, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.585579784,"data":"[fio] {\"mid\": \"KUASSSAVQTUJGE\", \"lead\": \"COc1ccc(C(=O)c2cc(OC)c(OC)cc2[N+](=O)[O-])cc1\", \"chal\": \"COc1c(OC)c(O)c2c(c1O)c(=O)c1cccc(O)c1n2C\", \"rank\": 3, \"f_lead\": 0.097595, \"f_chal\": 0.358089, \"margin\": 0.260494, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.586531202,"data":"[fio] {\"mid\": \"ZTNYRNGTBAGYIZ\", \"lead\": \"COc1cc(C2c3cc(O)c(OC)cc3CC3C(=O)OCC32)ccc1O\", \"chal\": \"COc1cc(C(=O)C2=Cc3cc(O)c(OC)cc3CC2CO)ccc1O\", \"rank\": 3, \"f_lead\": 0.183811, \"f_chal\": 0.422334, \"margin\": 0.238522, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.587594335,"data":"[fio] {\"mid\": \"QNPHGVIATXDDBA\", \"lead\": \"CC1CN(C(C(=O)NCC(=O)O)C(C)C)CC(C)O1\", \"chal\": \"CC(=O)CC(C)NCCCCC(NC(C)=O)C(=O)O\", \"rank\": 2, \"f_lead\": 0.062167, \"f_chal\": 0.299392, \"margin\": 0.237225, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.588612537,"data":"[fio] {\"mid\": \"LNPMJXXMXILJHR\", \"lead\": \"CCCN(C1CCNC1)S(=O)(=O)c1c(C)noc1C\", \"chal\": \"O=C(C1CCCN1S(=O)(=O)C1CC1)N1CCNCC1\", \"rank\": 2, \"f_lead\": 0.457721, \"f_chal\": 0.693538, \"margin\": 0.235818, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.589640629,"data":"[fio] {\"mid\": \"OZWKMVRBQXNZKK\", \"lead\": \"Nc1c(CC(=O)O)cccc1C(=O)c1ccccc1\", \"chal\": \"O=C(c1ccccc1)c1ccc2n1CCC2C(=O)O\", \"rank\": 3, \"f_lead\": 0.337755, \"f_chal\": 0.53241, \"margin\": 0.194655, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.590577022,"data":"[fio] {\"mid\": \"JLQSXXWTCJPCBC\", \"lead\": \"NC(C(=O)O)c1cccnc1\", \"chal\": \"COc1ccc(C(N)=O)cn1\", \"rank\": 3, \"f_lead\": 0.211367, \"f_chal\": 0.395686, \"margin\": 0.184319, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.59157634,"data":"[fio] {\"mid\": \"CLKIYIWKKBDFBS\", \"lead\": \"CC(=O)c1ccc2c(c1)[nH]c1cc(C(C)=O)ccc12\", \"chal\": \"Cn1c(=O)c(-c2ccccc2)c(O)c2ccccc21\", \"rank\": 3, \"f_lead\": 0.30359, \"f_chal\": 0.480529, \"margin\": 0.176939, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.592570338,"data":"[fio] {\"mid\": \"TWDKBDSVUUKABK\", \"lead\": \"COC(=O)c1ccccc1NC(=O)CSc1nc2c(cc1C#N)CCCCC2\", \"chal\": \"COC(=O)C(CCSC)NC(=O)c1cc(-c2ccccn2)nc2ccccc12\", \"rank\": 2, \"f_lead\": 0.104881, \"f_chal\": 0.279837, \"margin\": 0.174956, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.59358914,"data":"[fio] {\"mid\": \"LYRUNHNPCAIEDW\", \"lead\": \"O=C(O)C1CC2CCCCC2N1C(=O)c1ncc(F)cc1F\", \"chal\": \"CCCNc1c(F)cc2c(=O)c(C(=O)O)cn(CC)c2c1F\", \"rank\": 2, \"f_lead\": 0.287656, \"f_chal\": 0.450819, \"margin\": 0.163162, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.594605388,"data":"[fio] {\"mid\": \"FBCOVOMFRMPLAX\", \"lead\": \"CCC=CCC=CCC=CCC=CCC=CCCCC(=O)OC(CCCCCCCC)CC(=O)O\", \"chal\": \"CCC=CCC=CCC=CCC=CCC=CCCCCCC(=O)OC(CCCCCC)CC(=O)O\", \"rank\": 2, \"f_lead\": 0.102307, \"f_chal\": 0.25671, \"margin\": 0.154403, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.595614357,"data":"[fio] {\"mid\": \"MBSXYHXTTHSFQQ\", \"lead\": \"Cc1cc(NC(=O)NCCCC(=O)OC2CCCC2)no1\", \"chal\": \"COC1CCCC(NC(=O)CCn2cc[nH]c(=O)c2=O)C1\", \"rank\": 2, \"f_lead\": 0.078786, \"f_chal\": 0.231759, \"margin\": 0.152973, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.596628871,"data":"[fio] {\"mid\": \"ANJTVLIZGCUXLD\", \"lead\": \"COc1ccc2[nH]cc(CCN)c2c1\", \"chal\": \"CC(N)Cc1c[nH]c2ccc(O)cc12\", \"rank\": 3, \"f_lead\": 0.198329, \"f_chal\": 0.342502, \"margin\": 0.144172, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.597656062,"data":"[fio] {\"mid\": \"NQIGVOXZWAROOG\", \"lead\": \"O=C(O)Cn1ccccc1=O\", \"chal\": \"Cn1ccc(C(=O)O)cc1=O\", \"rank\": 3, \"f_lead\": 0.274448, \"f_chal\": 0.418389, \"margin\": 0.143942, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.598615254,"data":"[fio] {\"mid\": \"HYFHYPWGAURHIV\", \"lead\": \"COC1=CC23CCCN2CCc2cc4c(cc2C3(C)C1OC(=O)C(O)(CCCC(C)(C)O)CC(=O)O)OCO4\", \"chal\": \"COC(=O)CC(O)(CCCC(C)(C)O)C(=O)OC1C(OC)=CC23CCCN2CCc2cc4c(cc2C13)OCO4\", \"rank\": 2, \"f_lead\": 0.025607, \"f_chal\": 0.165102, \"margin\": 0.139495, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.599647076,"data":"[fio] {\"mid\": \"FYJKTYLNKCUCLP\", \"lead\": \"CCn1c(=O)n(CC)c2nc(NC(=O)CCC(=O)O)ccc21\", \"chal\": \"COc1cc(Cc2c(N)nc(N)nc2O)cc(OC)c1OC\", \"rank\": 2, \"f_lead\": 0.001472, \"f_chal\": 0.135802, \"margin\": 0.13433, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.600680767,"data":"[fio] {\"mid\": \"XQYZDYMELSJDRZ\", \"lead\": \"COc1ccc(-c2cc3cc(OC)c(OC)cc3c(C)n2)cc1OC\", \"chal\": \"COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC\", \"rank\": 2, \"f_lead\": 0.181048, \"f_chal\": 0.305299, \"margin\": 0.124251, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.601583616,"data":"[fio] {\"mid\": \"XFZJEEAOWLFHDH\", \"lead\": \"Oc1ccc(C2Oc3c(O)c(O)cc(-c4cc(O)c(O)c5c4CC(O)C(c4ccc(O)c(O)c4)O5)c3CC2O)cc1O\", \"chal\": \"Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2c1c(O)cc(O)c2c1OC(c1ccc(O)c(O)c1)C(O)C2\", \"rank\": 3, \"f_lead\": 0.095573, \"f_chal\": 0.216013, \"margin\": 0.120439, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.602591644,"data":"[fio] {\"mid\": \"ADTDBAKUQAKBGZ\", \"lead\": \"CC=C1C[N+]2([O-])C3CC1C1C(OC(C)=O)C4(CC12)C3=Nc1ccccc14\", \"chal\": \"O=C1CC2OCC=C3C[N+]4([O-])CCC56c7ccccc7N1C5C2C3CC64\", \"rank\": 2, \"f_lead\": 0.250801, \"f_chal\": 0.367019, \"margin\": 0.116219, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.603680455,"data":"[fio] {\"mid\": \"ZGLXUQQMLLIKAN\", \"lead\": \"COc1cc(C=CC(=O)CC(=O)C=Cc2cc(OC)c(O)c(OC)c2)ccc1O\", \"chal\": \"COc1cc(C2c3cc4c(cc3CC3COC(=O)C32)OCO4)cc(OC)c1OC\", \"rank\": 2, \"f_lead\": 0.001748, \"f_chal\": 0.116478, \"margin\": 0.11473, \"lib\": 0.0}\n"}
+,{"stream_name":"stdout","time":204.604586604,"data":"[xts   188s] FIORA rule: 137.1 s, written 30\n"}
+,{"stream_name":"stdout","time":204.607184563,"data":"[xts   188s] FIORA parity: expected 30 cell 30 missing [] extra []\n"}
+,{"stream_name":"stdout","time":430.21085238,"data":"FIORA_DONE {'predictions': 1841, 'candidates': 1849, 'valid_scores': 1839, 'unsupported_rows': 0, 'energy_rejected_rows': 0, 'empty_spectra_rows': 6, 'errors': [], 'timed_out': False, 'finished_molecules': 785, 'selected_molecules': 785, 'seconds': 174.899}\n"}
+,{"stream_name":"stdout","time":430.273212508,"data":"[fg] swap written: fires 15 | {\"rule\": \"fiora groups P2|E2\", \"rerun\": true, \"session_h\": 1.038, \"npos\": 3, \"maxrank\": 3, \"p2_margin\": 0.05, \"e2_min\": 3, \"cap\": 20, \"molecules\": 516, \"skipped_fiora_lists\": 30, \"stats\": {\"lists\": 486, \"prefiltered\": 173, \"query_rows\": 1332, \"predictions\": 1841, \"fiora_errors\": 0, \"with_groups\": 170, \"no_groups\": 3, \"p2\": 8, \"e2\": 10}, \"eligible\": 15, \"changed\": 15, \"written\": 15, \"fallback_unchanged\": false, \"reason\": null, \"seconds\": 225.6}\n"}
+,{"stream_name":"stdout","time":430.274632394,"data":"[fg] {\"mid\": \"CEIUIHOQDSVZJQ\", \"lead\": \"CCCCCc1cc(=O)c2cccc(OC)c2n1C\", \"chal\": \"CCCCCCCc1[nH]c2ccccc2c(=O)c1O\", \"rank\": 2, \"margin\": 0.269806, \"rule\": \"P2\"}\n"}
+,{"stream_name":"stdout","time":430.275729037,"data":"[fg] {\"mid\": \"KKRXDNYRUZGPFM\", \"lead\": \"CCCCCCCCc1cc(=O)c2ccccc2n1C\", \"chal\": \"CCCCCCCCCc1cc(=O)c2ccccc2[nH]1\", \"rank\": 2, \"margin\": 0.206114, \"rule\": \"P2\"}\n"}
+,{"stream_name":"stdout","time":430.27691078,"data":"[fg] {\"mid\": \"WWYQJKVSCKMFCP\", \"lead\": \"COc1cc(-c2oc3cc(O)c(OC)c(O)c3c(=O)c2OC)ccc1O\", \"chal\": \"COc1cc(C2Oc3cc(O)cc(O)c3C(=O)C2OC(C)=O)ccc1O\", \"rank\": 3, \"margin\": 0.140515, \"rule\": \"P2\"}\n"}
+,{"stream_name":"stdout","time":430.277877444,"data":"[fg] {\"mid\": \"YZMKFMIZNSOPSN\", \"lead\": \"C=C1CCC2(C)C3=C(C(=O)C4(CC4COC(C)=O)C(OC(C)=O)C3=O)C(OC(C)=O)C(O)C2C1=C\", \"chal\": \"C=C1C2C(OC3CC(=O)OC4(C)COC(=O)CC4C32C)C(O)C2(C)C(c3ccoc3)CC(=O)C12O\", \"rank\": 2, \"margin\": 0.125368, \"rule\": \"P2\"}\n"}
+,{"stream_name":"stdout","time":430.279203474,"data":"[fg] {\"mid\": \"DMUAPQTXSSNEDD\", \"lead\": \"COC1CC(OC2C(C)C(=O)OC(C)C(C)C(OC(C)=O)C(C)C(=O)C3(CO3)CC(C)C(OC3OC(C)CC(N(C)C)C3OC(C)=O)C2C)OC(C)C1OC(C)=O\", \"chal\": \"CCC(=O)OC1CC(=O)OC(C)CC=CC=CC(O)C(C)CC(CC=O)C(OC2OC(C)C(OC3CC(C)(O)C(OC(=O)CC)C(C)O3)C(N(C)C)C2O)C1OC\", \"rank\": 2, \"margin\": 0.104963, \"rule\": \"E2\"}\n"}
+,{"stream_name":"stdout","time":430.280171478,"data":"[fg] {\"mid\": \"NYSZJNUIVUBQMM\", \"lead\": \"COc1cc(O)cc2c1C(=O)CC(c1ccccc1)O2\", \"chal\": \"COc1cc(O)c(C(=O)C=Cc2ccccc2)c(O)c1\", \"rank\": 3, \"margin\": 0.101668, \"rule\": \"P2\"}\n"}
+,{"stream_name":"stdout","time":430.281145145,"data":"[fg] {\"mid\": \"CGKWSLSAYABZTL\", \"lead\": \"CC(C)=CCc1c(O)cc(O)c2c1OC(c1ccc(O)cc1)CC2=O\", \"chal\": \"CC(C)=CCc1cc(C2CC(=O)c3c(O)cc(O)cc3O2)ccc1O\", \"rank\": 2, \"margin\": 0.067052, \"rule\": \"P2\"}\n"}
+,{"stream_name":"stdout","time":430.28203394,"data":"[fg] {\"mid\": \"SDIVYZXRQHWCKF\", \"lead\": \"O=C(O)Cc1cn[nH]c1-c1ccccc1\", \"chal\": \"Cc1c(-c2ccccc2)n[nH]c1C(=O)O\", \"rank\": 3, \"margin\": 0.055698, \"rule\": \"E2\"}\n"}
+,{"stream_name":"stdout","time":430.282883456,"data":"[fg] {\"mid\": \"BZCALJIHZVNMGJ\", \"lead\": \"COc1ccc(C=CC(=O)OC2CC(C)(O)C3C(OC4OC(CO)C(O)C(O)C4O)OC=CC23O)cc1\", \"chal\": \"CC1CC2OC(=O)C(COC3OC(COC(=O)C=Cc4ccc(O)cc4)C(O)C(O)C3O)C2C1(O)CO\", \"rank\": 2, \"margin\": 0.051329, \"rule\": \"P2\"}\n"}
+,{"stream_name":"stdout","time":430.283722496,"data":"[fg] {\"mid\": \"DZNNIRHFSWTOJH\", \"lead\": \"O=C(O)Cn1ccc(=O)c2ccccc21\", \"chal\": \"Cn1c(=O)cc(C(=O)O)c2ccccc21\", \"rank\": 3, \"margin\": 0.051165, \"rule\": \"P2\"}\n"}
+,{"stream_name":"stdout","time":430.284631852,"data":"[fg] {\"mid\": \"IYGYMKDQCDOMRE\", \"lead\": \"CC(N)C(=O)Oc1ccc2c(=O)c(-c3ccc4c(c3)OCCO4)coc2c1\", \"chal\": \"CN1CCc2cc3c(cc2C1C1OC(=O)c2cc4c(cc21)OCO4)OCO3\", \"rank\": 2, \"margin\": 0.045059, \"rule\": \"E2\"}\n"}
+,{"stream_name":"stdout","time":430.285530181,"data":"[fg] {\"mid\": \"FUQGIYDZGLORRC\", \"lead\": \"COc1ccc(C=CC(=O)c2ccc(O)cc2O)cc1\", \"chal\": \"COc1ccc(C=CC(=O)c2cc(O)ccc2O)cc1\", \"rank\": 2, \"margin\": 0.039167, \"rule\": \"E2\"}\n"}
+,{"stream_name":"stdout","time":430.286433238,"data":"[fg] {\"mid\": \"XOJVHLIYNSOZOO\", \"lead\": \"COc1ccc(CC2C(=O)OCC2Cc2ccc(OC3OC(CO)C(O)C(O)C3O)c(OC)c2)cc1OC\", \"chal\": \"COc1ccc(CC2COC(=O)C2Cc2ccc(OC3OC(CO)C(O)C(O)C3O)c(OC)c2)cc1OC\", \"rank\": 3, \"margin\": 0.029678, \"rule\": \"E2\"}\n"}
+,{"stream_name":"stdout","time":430.287362984,"data":"[fg] {\"mid\": \"CHERCCPWQNZOOH\", \"lead\": \"O=C1c2ccccc2C(=O)c2c1cc(O)c(O)c2O\", \"chal\": \"Cc1cc2c(oc1=O)C(=O)c1c(O)cccc1C2=O\", \"rank\": 3, \"margin\": 0.014076, \"rule\": \"E2\"}\n"}
+,{"stream_name":"stdout","time":430.28825303,"data":"[fg] {\"mid\": \"HPNSFSBZBAHARI\", \"lead\": \"COc1c(C)c2c(c(O)c1CC=C(C)CCC(=O)O)C(=O)OC2\", \"chal\": \"COc1c(CC=C(C)CCC(=O)O)c(O)c(C)c2c1C(=O)OC2\", \"rank\": 2, \"margin\": 0.011989, \"rule\": \"E2\"}\n"}
+,{"stream_name":"stdout","time":430.289515347,"data":"[xts   414s] GROUP rules: 225.7 s | {\"eligible\": 15, \"written\": 15, \"stats\": {\"lists\": 486, \"prefiltered\": 173, \"query_rows\": 1332, \"predictions\": 1841, \"fiora_errors\": 0, \"with_groups\": 170, \"no_groups\": 3, \"p2\": 8, \"e2\": 10}, \"reason\": null, \"skipped_fiora_lists\": 30}\n"}
+,{"stream_name":"stdout","time":430.290689458,"data":"[xts   414s] GROUP parity: expected 15 cell 15 | missing [] | extra [] | other challenger []\n"}
+,{"stream_name":"stdout","time":430.291780717,"data":"[xts   414s]     BZCALJIHZVNMGJ exp P2 0.051329 | cell P2 0.051329\n"}
+,{"stream_name":"stdout","time":430.292884947,"data":"[xts   414s]     CEIUIHOQDSVZJQ exp P2 0.269806 | cell P2 0.269806\n"}
+,{"stream_name":"stdout","time":430.293777727,"data":"[xts   414s]     CGKWSLSAYABZTL exp P2 0.067052 | cell P2 0.067052\n"}
+,{"stream_name":"stdout","time":430.294703661,"data":"[xts   414s]     CHERCCPWQNZOOH exp E2 0.014076 | cell E2 0.014076\n"}
+,{"stream_name":"stdout","time":430.295575647,"data":"[xts   414s]     DMUAPQTXSSNEDD exp E2 0.104963 | cell E2 0.104963\n"}
+,{"stream_name":"stdout","time":430.296516584,"data":"[xts   414s]     DZNNIRHFSWTOJH exp P2 0.051165 | cell P2 0.051165\n"}
+,{"stream_name":"stdout","time":430.29744218,"data":"[xts   414s]     FUQGIYDZGLORRC exp E2 0.039167 | cell E2 0.039167\n"}
+,{"stream_name":"stdout","time":430.29835328,"data":"[xts   414s]     HPNSFSBZBAHARI exp E2 0.011989 | cell E2 0.011989\n"}
+,{"stream_name":"stdout","time":430.299268865,"data":"[xts   414s]     IYGYMKDQCDOMRE exp E2 0.045059 | cell E2 0.045059\n"}
+,{"stream_name":"stdout","time":430.300158298,"data":"[xts   414s]     KKRXDNYRUZGPFM exp P2 0.206114 | cell P2 0.206114\n"}
+,{"stream_name":"stdout","time":430.300991695,"data":"[xts   414s]     NYSZJNUIVUBQMM exp P2 0.101668 | cell P2 0.101668\n"}
+,{"stream_name":"stdout","time":430.301838605,"data":"[xts   414s]     SDIVYZXRQHWCKF exp E2 0.055698 | cell E2 0.055698\n"}
+,{"stream_name":"stdout","time":430.302657412,"data":"[xts   414s]     WWYQJKVSCKMFCP exp P2 0.140515 | cell P2 0.140515\n"}
+,{"stream_name":"stdout","time":430.303543207,"data":"[xts   414s]     XOJVHLIYNSOZOO exp E2 0.029678 | cell E2 0.029678\n"}
+,{"stream_name":"stdout","time":430.30457443,"data":"[xts   414s]     YZMKFMIZNSOPSN exp P2 0.125368 | cell P2 0.125368\n"}
+,{"stream_name":"stdout","time":430.305718087,"data":"[xts   414s] XW SMOKE OK\n"}
+,{"stream_name":"stderr","time":436.687995394,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":436.688048603,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":436.917883065,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":436.917924754,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":437.992170161,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":438.108151972,"data":"[NbConvertApp] Writing 388611 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":441.620810542,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":442.467253901,"data":"[NbConvertApp] Writing 1877514 bytes to __results__.html\n"}
+]

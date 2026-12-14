@@ -1,0 +1,86 @@
+sanity: corr(FIO1, S_ref) over 1461 shared candidate scores r = 0.972
+corr(S_ref, S_np) over 1446 = 0.906
+
+MRR cohort: XIW3 0.6652 | real XF3 0.6842 | real XFU 0.6920
+  rules on FIO1 : XF3 0.6842 (rank-1 differs from real XF3 on 0) | XFU 0.6949 (differs from real XFU on 9)
+  rules on S_ref: XF3 0.6807 (rank-1 differs from real XF3 on 5) | XFU 0.6875 (differs from real XFU on 12)
+  rules on S_np : XF3 0.6774 (rank-1 differs from real XF3 on 10) | XFU 0.6891 (differs from real XFU on 22)
+
+pairwise accuracy, truth vs same-formula wrong (top 4), identical pairs where FIO1, S_ref and S_np all score and none ties: n = 683
+  all           n 683 | FIO1 500/683 = 0.732 | S_ref 505/683 = 0.739 | S_np 506/683 = 0.741
+  fiora-unseen  n 107 | FIO1 77/107 = 0.720 | S_ref 79/107 = 0.738 | S_np 75/107 = 0.701
+  clean         n  85 | FIO1 61/85 = 0.718 | S_ref 63/85 = 0.741 | S_np 60/85 = 0.706
+  scaf-disjoint n 193 | FIO1 153/193 = 0.793 | S_ref 154/193 = 0.798 | S_np 149/193 = 0.772
+  np            n 363 | FIO1 252/363 = 0.694 | S_ref 250/363 = 0.689 | S_np 252/363 = 0.694
+  tims          n 330 | FIO1 228/330 = 0.691 | S_ref 228/330 = 0.691 | S_np 229/330 = 0.694
+  contingency S_ref x S_np (all): ref right & np right 476, ref right & np wrong 29, ref wrong & np right 30, ref wrong & np wrong 148
+
+XFUP (XFU rules on S_np) vs real XFU: lists whose rank 1 differs 22
+  all           n 516 changed 22 up  5 down  7 neutral 10 dMRR -0.0029 [-0.0097, +0.0036]
+  fiora-unseen  n 210 changed 10 up  2 down  6 neutral  2 dMRR -0.0119 [-0.0262, +0.0000]
+  np            n 201 changed  8 up  2 down  1 neutral  5 dMRR +0.0025 [-0.0050, +0.0100]
+  tims          n 177 changed  7 up  1 down  1 neutral  5 dMRR +0.0000 [-0.0085, +0.0085]
+  no-tims       n 339 changed 15 up  4 down  6 neutral  5 dMRR -0.0044 [-0.0138, +0.0039]
+  overlap       n 318 changed 12 up  3 down  1 neutral  8 dMRR +0.0031 [-0.0031, +0.0094]
+  clean         n 198 changed 10 up  2 down  6 neutral  2 dMRR -0.0126 [-0.0269, +0.0000]
+  scaf-disjoint n 137 changed  4 up  2 down  2 neutral  0 dMRR +0.0000 [-0.0146, +0.0146]
+  conf          n 265 changed 10 up  1 down  5 neutral  4 dMRR -0.0082 [-0.0182, +0.0013]
+
+XF3P (XF3 rule on S_np) vs real XF3: lists whose rank 1 differs 10
+  all           n 516 changed 10 up  1 down  7 neutral  2 dMRR -0.0068 [-0.0123, -0.0019]
+  fiora-unseen  n 210 changed  7 up  1 down  6 neutral  0 dMRR -0.0143 [-0.0270, -0.0032]
+  np            n 201 changed  1 up  0 down  1 neutral  0 dMRR -0.0025 [-0.0075, +0.0000]
+  tims          n 177 changed  1 up  0 down  1 neutral  0 dMRR -0.0028 [-0.0085, +0.0000]
+  no-tims       n 339 changed  9 up  1 down  6 neutral  2 dMRR -0.0088 [-0.0167, -0.0020]
+  overlap       n 318 changed  3 up  0 down  1 neutral  2 dMRR -0.0016 [-0.0047, +0.0000]
+  clean         n 198 changed  7 up  1 down  6 neutral  0 dMRR -0.0152 [-0.0286, -0.0042]
+  scaf-disjoint n 137 changed  2 up  0 down  2 neutral  0 dMRR -0.0073 [-0.0182, +0.0000]
+  conf          n 265 changed  5 up  0 down  4 neutral  1 dMRR -0.0082 [-0.0170, -0.0019]
+
+control: XFU rules on S_ref vs real XFU: lists whose rank 1 differs 12
+  all           n 516 changed 12 up  2 down  6 neutral  4 dMRR -0.0045 [-0.0097, +0.0003]
+  fiora-unseen  n 210 changed  8 up  1 down  5 neutral  2 dMRR -0.0111 [-0.0222, -0.0016]
+  np            n 201 changed  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  tims          n 177 changed  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 changed 11 up  2 down  6 neutral  3 dMRR -0.0069 [-0.0147, +0.0000]
+  overlap       n 318 changed  4 up  1 down  1 neutral  2 dMRR +0.0000 [-0.0047, +0.0047]
+  clean         n 198 changed  8 up  1 down  5 neutral  2 dMRR -0.0118 [-0.0244, -0.0017]
+  scaf-disjoint n 137 changed  2 up  0 down  2 neutral  0 dMRR -0.0073 [-0.0182, +0.0000]
+  conf          n 265 changed  9 up  1 down  5 neutral  3 dMRR -0.0075 [-0.0170, +0.0000]
+
+XFUP vs XFU rules on S_ref (same data, precursor only): lists whose rank 1 differs 12
+  all           n 516 changed 12 up  4 down  2 neutral  6 dMRR +0.0016 [-0.0029, +0.0068]
+  fiora-unseen  n 210 changed  2 up  1 down  1 neutral  0 dMRR -0.0008 [-0.0095, +0.0071]
+  np            n 201 changed  7 up  2 down  1 neutral  4 dMRR +0.0025 [-0.0050, +0.0124]
+  tims          n 177 changed  6 up  1 down  1 neutral  4 dMRR +0.0000 [-0.0085, +0.0085]
+  no-tims       n 339 changed  6 up  3 down  1 neutral  2 dMRR +0.0025 [-0.0039, +0.0088]
+  overlap       n 318 changed 10 up  3 down  1 neutral  6 dMRR +0.0031 [-0.0031, +0.0094]
+  clean         n 198 changed  2 up  1 down  1 neutral  0 dMRR -0.0008 [-0.0101, +0.0076]
+  scaf-disjoint n 137 changed  4 up  3 down  1 neutral  0 dMRR +0.0073 [-0.0073, +0.0219]
+  conf          n 265 changed  3 up  1 down  1 neutral  1 dMRR -0.0006 [-0.0075, +0.0057]
+
+XFUP vs XIW3: lists whose rank 1 differs 50
+  all           n 516 changed 50 up 28 down  5 neutral 17 dMRR +0.0239 [+0.0132, +0.0349]
+  fiora-unseen  n 210 changed  6 up  4 down  1 neutral  1 dMRR +0.0071 [-0.0024, +0.0190]
+  np            n 201 changed 29 up 15 down  4 neutral 10 dMRR +0.0315 [+0.0108, +0.0539]
+  tims          n 177 changed 27 up 13 down  4 neutral 10 dMRR +0.0301 [+0.0075, +0.0546]
+  no-tims       n 339 changed 23 up 15 down  1 neutral  7 dMRR +0.0206 [+0.0103, +0.0324]
+  overlap       n 318 changed 45 up 25 down  4 neutral 16 dMRR +0.0356 [+0.0194, +0.0524]
+  clean         n 198 changed  5 up  3 down  1 neutral  1 dMRR +0.0051 [-0.0051, +0.0152]
+  scaf-disjoint n 137 changed 17 up 12 down  1 neutral  4 dMRR +0.0426 [+0.0182, +0.0706]
+  conf          n 265 changed 16 up 11 down  0 neutral  5 dMRR +0.0208 [+0.0094, +0.0340]
+
+real XFU vs XIW3: lists whose rank 1 differs 47
+  all           n 516 changed 47 up 30 down  5 neutral 12 dMRR +0.0268 [+0.0155, +0.0388]
+  fiora-unseen  n 210 changed 12 up  9 down  2 neutral  1 dMRR +0.0190 [+0.0048, +0.0349]
+  np            n 201 changed 21 up 13 down  3 neutral  5 dMRR +0.0290 [+0.0100, +0.0498]
+  tims          n 177 changed 20 up 12 down  3 neutral  5 dMRR +0.0301 [+0.0085, +0.0527]
+  no-tims       n 339 changed 27 up 18 down  2 neutral  7 dMRR +0.0251 [+0.0128, +0.0383]
+  overlap       n 318 changed 36 up 22 down  3 neutral 11 dMRR +0.0325 [+0.0173, +0.0487]
+  clean         n 198 changed 11 up  8 down  2 neutral  1 dMRR +0.0177 [+0.0025, +0.0345]
+  scaf-disjoint n 137 changed 15 up 11 down  0 neutral  4 dMRR +0.0426 [+0.0195, +0.0693]
+  conf          n 265 changed 20 up 15 down  0 neutral  5 dMRR +0.0289 [+0.0151, +0.0440]
+
+XFUP: pairwise S_np >= S_ref (all, fiora-unseen): False | ACCEPTANCE BAR (frozen): FAIL
+
+XF3P: pairwise S_np >= S_ref (all, fiora-unseen): False | ACCEPTANCE BAR (frozen): FAIL

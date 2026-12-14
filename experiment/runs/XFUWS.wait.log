@@ -1,0 +1,61 @@
+17:50 running
+17:51 running
+17:52 running
+17:53 running
+17:54 running
+17:55 running
+17:56 running
+17:57 complete
+C)c(=O)c1ccccc1n2C", "rank": 2, "f_lead": 0.339281, "f_chal": 0.41723, "margin": 0.07795, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "CNPNWGHRMBQHBZ", "lead": "CCC(C)C(N)C(=O)NC(CCC(N)=O)C(=O)O", "chal": "CCC(C)C(N)C(=O)NC(=O)CCC(N)C(=O)O", "rank": 2, "f_lead": 0.372409, "f_chal": 0.448117, "margin": 0.075708, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "DEXCTPMEHCPESZ", "lead": "CCCCCCCC(C)NC(=N)NOCCC(N)C(=O)O", "chal": "CCCCCCCCCNC(CCONC(=N)N)C(=O)O", "rank": 2, "f_lead": 0.255286, "f_chal": 0.324163, "margin": 0.068877, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "AIONOLUJZLIMTK", "lead": "Oc1cc2c(cc1O)C1c3ccc(O)c(O)c3OCC1(O)C2", "chal": "COc1ccc(C2CC(=O)c3c(O)cc(O)cc3O2)cc1O", "rank": 2, "f_lead": 0.204991, "f_chal": 0.257888, "margin": 0.052897, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "IYGYMKDQCDOMRE", "lead": "CC(N)C(=O)Oc1ccc2c(=O)c(-c3ccc4c(c3)OCCO4)coc2c1", "chal": "CN1CCc2cc3c(cc2C1C1OC(=O)c2cc4c(cc21)OCO4)OCO3", "rank": 2, "f_lead": 0.070931, "f_chal": 0.11599, "margin": 0.045059, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "MYQAATJJIDGOMQ", "lead": "C=C(C)C1Cc2c(cc(O)c3c2OC2COc4cc(OC)c(OC)cc4C2(O)C3=O)O1", "chal": "C=C(CO)C1Cc2c(ccc3c2OC2COc4cc(OC)c(OC)cc4C2(O)C3=O)O1", "rank": 2, "f_lead": 0.055686, "f_chal": 0.097147, "margin": 0.041461, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "DFMAXQKDIGCMTL", "lead": "O=C(c1cccc(O)c1)c1c(O)cc(O)cc1O", "chal": "COc1c2ccoc2c(OC)c2oc(=O)ccc12", "rank": 2, "f_lead": 0.045741, "f_chal": 0.082551, "margin": 0.03681, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "ASUTZQLVASHGKV", "lead": "COc1ccc(C23CCC(=O)C=C2N(C)CC3)cc1OC", "chal": "COc1ccc2c3c1OC1CC(O)C=CC31CCN(C)C2", "rank": 2, "f_lead": 0.12469, "f_chal": 0.161418, "margin": 0.036728, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "UYQMTWMXBKEHJQ", "lead": "COC1CC(OC2CCC3(C)C(CCC4C3CCC3(C)C(C5=CC(=O)OC5)C(OC(C)=O)CC43O)C2)OC(C)C1O", "chal": "COC1C(O)C(OC2CCC3(C)C(CCC4C3CCC3(C)C(C5=CC(=O)OC5)CCC43O)C2)OC(C)C1OC(C)=O", "rank": 2, "f_lead": 0.024346, "f_chal": 0.053781, "margin": 0.029435, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "IECSQLKWZBEUGA", "lead": "COc1ccc2c(c1)OC(=Cc1ccccc1)C2=O", "chal": "COc1ccc2c(=O)cc(-c3ccccc3)oc2c1", "rank": 2, "f_lead": 0.258399, "f_chal": 0.284653, "margin": 0.026254, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "OIGNJSKKLXVSLS", "lead": "CC12CCC(=O)C=C1CCC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO", "chal": "CC12CCC(=O)C=C1CCC1C2C(O)CC2(C=O)C(C(=O)CO)CCC12", "rank": 2, "f_lead": 0.148575, "f_chal": 0.173189, "margin": 0.024614, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "CGKWSLSAYABZTL", "lead": "CC(C)=CCc1c(O)cc(O)c2c1OC(c1ccc(O)cc1)CC2=O", "chal": "CC(C)=CCc1cc(C2CC(=O)c3c(O)cc(O)cc3O2)ccc1O", "rank": 2, "f_lead": 0.175064, "f_chal": 0.190054, "margin": 0.01499, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "HPNSFSBZBAHARI", "lead": "COc1c(C)c2c(c(O)c1CC=C(C)CCC(=O)O)C(=O)OC2", "chal": "COc1c(CC=C(C)CCC(=O)O)c(O)c(C)c2c1C(=O)OC2", "rank": 2, "f_lead": 0.385707, "f_chal": 0.392722, "margin": 0.007015, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "JBGSWIBJAGBGOP", "lead": "CC1(C)c2ccccc2-c2c3c(cc4c2C1NCC4)OCO3", "chal": "COc1cc2c3c(cc4ccccc4c3c1OC)N(C)CC2", "rank": 2, "f_lead": 0.002584, "f_chal": 0.00907, "margin": 0.006486, "lib": 0.0, "tier": "w2"}
+[fio] {"mid": "XTWQFJODFQFTIT", "lead": "COc1c(O)cc(-c2oc3cc(O)cc(O)c3c(=O)c2OC2OC(CO)C(O)C(O)C2O)cc1O", "chal": "COc1cc(-c2oc3cc(O)c(O)c(O)c3c(=O)c2OC2OC(CO)C(O)C(O)C2O)ccc1O", "rank": 2, "f_lead": 0.423873, "f_chal": 0.427218, "margin": 0.003345, "lib": 0.0, "tier": "w2"}
+[xts   170s] FIORA rule: 129.0 s, written 47
+[xts   170s] FIORA parity: expected 47 cell 47 missing [] extra []
+FIORA_DONE {'predictions': 1618, 'candidates': 1620, 'valid_scores': 1616, 'unsupported_rows': 0, 'energy_rejected_rows': 0, 'empty_spectra_rows': 3, 'errors': [], 'timed_out': False, 'finished_molecules': 703, 'selected_molecules': 703, 'seconds': 147.898}
+[fg] swap written: fires 11 | {"rule": "fiora groups P2|E2", "rerun": true, "session_h": 1.036, "npos": 3, "maxrank": 3, "p2_margin": 0.05, "e2_min": 3, "cap": 20, "molecules": 516, "skipped_fiora_lists": 47, "stats": {"lists": 469, "prefiltered": 156, "query_rows": 1215, "predictions": 1618, "fiora_errors": 0, "with_groups": 153, "no_groups": 3, "p2": 7, "e2": 7}, "eligible": 11, "changed": 11, "written": 11, "fallback_unchanged": false, "reason": null, "seconds": 194.1}
+[fg] {"mid": "CEIUIHOQDSVZJQ", "lead": "CCCCCc1cc(=O)c2cccc(OC)c2n1C", "chal": "CCCCCCCc1[nH]c2ccccc2c(=O)c1O", "rank": 2, "margin": 0.269806, "rule": "P2"}
+[fg] {"mid": "KKRXDNYRUZGPFM", "lead": "CCCCCCCCc1cc(=O)c2ccccc2n1C", "chal": "CCCCCCCCCc1cc(=O)c2ccccc2[nH]1", "rank": 2, "margin": 0.206114, "rule": "P2"}
+[fg] {"mid": "WWYQJKVSCKMFCP", "lead": "COc1cc(-c2oc3cc(O)c(OC)c(O)c3c(=O)c2OC)ccc1O", "chal": "COc1cc(C2Oc3cc(O)cc(O)c3C(=O)C2OC(C)=O)ccc1O", "rank": 3, "margin": 0.140515, "rule": "P2"}
+[fg] {"mid": "YZMKFMIZNSOPSN", "lead": "C=C1CCC2(C)C3=C(C(=O)C4(CC4COC(C)=O)C(OC(C)=O)C3=O)C(OC(C)=O)C(O)C2C1=C", "chal": "C=C1C2C(OC3CC(=O)OC4(C)COC(=O)CC4C32C)C(O)C2(C)C(c3ccoc3)CC(=O)C12O", "rank": 2, "margin": 0.125368, "rule": "P2"}
+[fg] {"mid": "NYSZJNUIVUBQMM", "lead": "COc1cc(O)cc2c1C(=O)CC(c1ccccc1)O2", "chal": "COc1cc(O)c(C(=O)C=Cc2ccccc2)c(O)c1", "rank": 3, "margin": 0.101668, "rule": "P2"}
+[fg] {"mid": "SDIVYZXRQHWCKF", "lead": "O=C(O)Cc1cn[nH]c1-c1ccccc1", "chal": "Cc1c(-c2ccccc2)n[nH]c1C(=O)O", "rank": 3, "margin": 0.055698, "rule": "E2"}
+[fg] {"mid": "BZCALJIHZVNMGJ", "lead": "COc1ccc(C=CC(=O)OC2CC(C)(O)C3C(OC4OC(CO)C(O)C(O)C4O)OC=CC23O)cc1", "chal": "CC1CC2OC(=O)C(COC3OC(COC(=O)C=Cc4ccc(O)cc4)C(O)C(O)C3O)C2C1(O)CO", "rank": 2, "margin": 0.051329, "rule": "P2"}
+[fg] {"mid": "DZNNIRHFSWTOJH", "lead": "O=C(O)Cn1ccc(=O)c2ccccc21", "chal": "Cn1c(=O)cc(C(=O)O)c2ccccc21", "rank": 3, "margin": 0.051165, "rule": "P2"}
+[fg] {"mid": "FUQGIYDZGLORRC", "lead": "COc1ccc(C=CC(=O)c2ccc(O)cc2O)cc1", "chal": "COc1ccc(C=CC(=O)c2cc(O)ccc2O)cc1", "rank": 2, "margin": 0.039167, "rule": "E2"}
+[fg] {"mid": "XOJVHLIYNSOZOO", "lead": "COc1ccc(CC2C(=O)OCC2Cc2ccc(OC3OC(CO)C(O)C(O)C3O)c(OC)c2)cc1OC", "chal": "COc1ccc(CC2COC(=O)C2Cc2ccc(OC3OC(CO)C(O)C(O)C3O)c(OC)c2)cc1OC", "rank": 3, "margin": 0.029678, "rule": "E2"}
+[fg] {"mid": "CHERCCPWQNZOOH", "lead": "O=C1c2ccccc2C(=O)c2c1cc(O)c(O)c2O", "chal": "Cc1cc2c(oc1=O)C(=O)c1c(O)cccc1C2=O", "rank": 3, "margin": 0.014076, "rule": "E2"}
+[xts   364s] GROUP rules: 194.1 s | {"eligible": 11, "written": 11, "stats": {"lists": 469, "prefiltered": 156, "query_rows": 1215, "predictions": 1618, "fiora_errors": 0, "with_groups": 153, "no_groups": 3, "p2": 7, "e2": 7}, "reason": null, "skipped_fiora_lists": 47}
+[xts   364s] GROUP parity: expected 11 cell 11 | missing [] | extra [] | other challenger []
+[xts   364s]     BZCALJIHZVNMGJ exp P2 0.051329 | cell P2 0.051329
+[xts   364s]     CEIUIHOQDSVZJQ exp P2 0.269806 | cell P2 0.269806
+[xts   364s]     CHERCCPWQNZOOH exp E2 0.014076 | cell E2 0.014076
+[xts   364s]     DZNNIRHFSWTOJH exp P2 0.051165 | cell P2 0.051165
+[xts   364s]     FUQGIYDZGLORRC exp E2 0.039167 | cell E2 0.039167
+[xts   364s]     KKRXDNYRUZGPFM exp P2 0.206114 | cell P2 0.206114
+[xts   364s]     NYSZJNUIVUBQMM exp P2 0.101668 | cell P2 0.101668
+[xts   364s]     SDIVYZXRQHWCKF exp E2 0.055698 | cell E2 0.055698
+[xts   364s]     WWYQJKVSCKMFCP exp P2 0.140515 | cell P2 0.140515
+[xts   364s]     XOJVHLIYNSOZOO exp E2 0.029678 | cell E2 0.029678
+[xts   364s]     YZMKFMIZNSOPSN exp P2 0.125368 | cell P2 0.125368
+[xts   364s] XW SMOKE OK
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 384865 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 1839136 bytes to __results__.html
+

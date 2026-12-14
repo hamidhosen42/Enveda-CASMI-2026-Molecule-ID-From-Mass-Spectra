@@ -1,0 +1,45 @@
+[{"stream_name":"stderr","time":10.515053794,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.515130604,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.515144606,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.515148833,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.382855881,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.382894908,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.382900389,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.382905036,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":22.254344337,"data":"[fio      8s] python 3.13.18 rdkit 2026.03.3 torch 2.11.0+cpu cuda False\n"}
+,{"stream_name":"stdout","time":22.618711666,"data":"[fio      8s] fiora root /kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1\n"}
+,{"stream_name":"stdout","time":25.261232324,"data":"[fio     11s] wheels ['appdirs-1.4.4-py2.py3-none-any.whl', 'lark-1.2.2-py3-none-any.whl', 'pyteomics-4.7.5-py3-none-any.whl', 'spectrum_utils-0.4.2-py3-none-any.whl', 'torch_geometric-2.6.1-py3-none-any.whl', 'treelib-1.7.1-py3-none-any.whl'] rc 0 \n"}
+,{"stream_name":"stdout","time":51.319651144,"data":"[fio     37s] torch_geometric 2.6.1\n"}
+,{"stream_name":"stdout","time":60.98007286,"data":"[fio     47s] FIORA ready FIORA OS v1.0.0 on cpu\n"}
+,{"stream_name":"stdout","time":82.579422249,"data":"[fio     68s] cohort rows 51712 molecules 516 of 516\n"}
+,{"stream_name":"stdout","time":82.922552717,"data":"[fio     69s] mol 0 preds 0 errors 0 sec/pred 0.346\n"}
+,{"stream_name":"stdout","time":112.644115009,"data":"[fio     98s] mol 25 preds 580 errors 0 sec/pred 0.052\n"}
+,{"stream_name":"stdout","time":149.55366601,"data":"[fio    135s] mol 50 preds 1332 errors 0 sec/pred 0.05\n"}
+,{"stream_name":"stdout","time":181.744498749,"data":"[fio    168s] mol 75 preds 2016 errors 0 sec/pred 0.049\n"}
+,{"stream_name":"stdout","time":215.640423619,"data":"[fio    201s] mol 100 preds 2700 errors 0 sec/pred 0.049\n"}
+,{"stream_name":"stdout","time":248.47361115,"data":"[fio    234s] mol 125 preds 3398 errors 0 sec/pred 0.049\n"}
+,{"stream_name":"stdout","time":299.432722828,"data":"[fio    285s] mol 150 preds 4158 errors 0 sec/pred 0.052\n"}
+,{"stream_name":"stdout","time":330.102376364,"data":"[fio    316s] mol 175 preds 4714 errors 0 sec/pred 0.053\n"}
+,{"stream_name":"stdout","time":367.154070786,"data":"[fio    353s] mol 200 preds 5318 errors 0 sec/pred 0.054\n"}
+,{"stream_name":"stdout","time":389.593839118,"data":"[fio    375s] mol 225 preds 5750 errors 0 sec/pred 0.053\n"}
+,{"stream_name":"stdout","time":415.26633001,"data":"[fio    401s] mol 250 preds 6210 errors 0 sec/pred 0.054\n"}
+,{"stream_name":"stdout","time":458.918348289,"data":"[fio    445s] mol 275 preds 6986 errors 0 sec/pred 0.054\n"}
+,{"stream_name":"stdout","time":486.911594122,"data":"[fio    473s] mol 300 preds 7462 errors 0 sec/pred 0.054\n"}
+,{"stream_name":"stdout","time":517.950904557,"data":"[fio    504s] mol 325 preds 8070 errors 0 sec/pred 0.054\n"}
+,{"stream_name":"stdout","time":558.505664669,"data":"[fio    544s] mol 350 preds 8946 errors 0 sec/pred 0.053\n"}
+,{"stream_name":"stdout","time":592.586238436,"data":"[fio    578s] mol 375 preds 9682 errors 0 sec/pred 0.053\n"}
+,{"stream_name":"stdout","time":623.177278858,"data":"[fio    609s] mol 400 preds 10222 errors 0 sec/pred 0.053\n"}
+,{"stream_name":"stdout","time":650.295393863,"data":"[fio    636s] mol 425 preds 10826 errors 0 sec/pred 0.052\n"}
+,{"stream_name":"stdout","time":682.118071777,"data":"[fio    668s] mol 450 preds 11510 errors 0 sec/pred 0.052\n"}
+,{"stream_name":"stdout","time":718.168289372,"data":"[fio    704s] mol 475 preds 12078 errors 0 sec/pred 0.053\n"}
+,{"stream_name":"stdout","time":757.760626539,"data":"[fio    744s] mol 500 preds 12878 errors 0 sec/pred 0.052\n"}
+,{"stream_name":"stdout","time":776.391514285,"data":"[fio    762s] FIO3 DONE molecules 516 predictions 13262 errors 0\n"}
+,{"stream_name":"stderr","time":782.897287146,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":782.897329852,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":783.16779722,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":783.167837993,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":784.223551871,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":784.323193279,"data":"[NbConvertApp] Writing 74728 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":787.713485039,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":788.449211467,"data":"[NbConvertApp] Writing 618012 bytes to __results__.html\n"}
+]

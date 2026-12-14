@@ -1,0 +1,113 @@
+FIO3 molecules 516 cohort 516 overlap 516
+molecules with FIO3 data 516 | with >= 1 block of >= 2 energies 331
+
+feasibility pairs (truth vs same-formula wrong, top 4): 1007 from 368 molecules
+ES(truth): n 240 mean +0.0111 95% CI [+0.0092, +0.0130] share > 0 0.833
+
+pairwise accuracy (truth beats same-formula wrong), n in brackets
+score                  all              clean       fiora-unseen               tims      scaf-disjoint        MATCH-wrong
+MATCH      0.744 ( 714)        0.703 (  91)        0.672 ( 116)        0.687 ( 348)        0.745 ( 204)        0.000 ( 183)    
+ES         0.629 ( 623)        0.687 (  67)        0.663 (  86)        0.594 ( 281)        0.640 ( 186)        0.418 ( 153)    
+TRJ        0.474 ( 456)        0.426 (  54)        0.400 (  70)        0.447 ( 219)        0.488 ( 125)        0.458 ( 120)    
+RAT        0.385 ( 322)        0.318 (  44)        0.254 (  59)        0.374 ( 171)        0.338 (  74)        0.257 ( 101)    
+DF         0.820 ( 401)        0.792 (  48)        0.780 (  59)        0.781 ( 183)        0.835 ( 139)        0.088 (  57)    
+
+GATES (frozen): {'XCE': 'PASS', 'XRAT': 'REJECT', 'XFRAG': 'PASS'} | G1 energy sensitivity PASS
+
+================ base XF3: pool pairs 733 in 386 lists; tES 0.0110 tDF 0.8199
+
+XF3 + XCE-A (PRIMARY): eligible 7, swaps 7
+  all           n 516 swaps  7 up  1 down  1 neutral  5 dMRR +0.0006 [-0.0010, +0.0029]
+  fiora-unseen  n 210 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  4 up  0 down  0 neutral  4 dMRR +0.0000 [+0.0000, +0.0000]
+  tims          n 177 swaps  2 up  0 down  0 neutral  2 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  5 up  1 down  1 neutral  3 dMRR +0.0010 [-0.0015, +0.0044]
+  overlap       n 318 swaps  6 up  1 down  1 neutral  4 dMRR +0.0010 [-0.0016, +0.0047]
+  clean         n 198 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  scaf-disjoint n 137 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  2 up  1 down  1 neutral  0 dMRR +0.0013 [-0.0019, +0.0057]
+   gate PASS | acceptance bar FAIL -> REJECT
+
+XF3 + XRAT-A (PRIMARY): eligible 13, swaps 13
+  all           n 516 swaps 13 up  6 down  4 neutral  3 dMRR +0.0036 [-0.0019, +0.0097]
+  fiora-unseen  n 210 swaps  3 up  0 down  2 neutral  1 dMRR -0.0016 [-0.0040, +0.0000]
+  np            n 201 swaps  8 up  3 down  3 neutral  2 dMRR +0.0025 [-0.0091, +0.0149]
+  tims          n 177 swaps  7 up  2 down  3 neutral  2 dMRR -0.0009 [-0.0122, +0.0104]
+  no-tims       n 339 swaps  6 up  4 down  1 neutral  1 dMRR +0.0059 [+0.0005, +0.0133]
+  overlap       n 318 swaps 11 up  6 down  3 neutral  2 dMRR +0.0063 [-0.0026, +0.0157]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 dMRR -0.0008 [-0.0025, +0.0000]
+  scaf-disjoint n 137 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  5 up  3 down  1 neutral  1 dMRR +0.0050 [-0.0006, +0.0119]
+   gate REJECT | acceptance bar FAIL -> REJECT
+
+XF3 + XFRAG-A (PRIMARY): eligible 1, swaps 1
+  all           n 516 swaps  1 up  1 down  0 neutral  0 dMRR +0.0010 [+0.0000, +0.0029]
+  fiora-unseen  n 210 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  1 up  1 down  0 neutral  0 dMRR +0.0025 [+0.0000, +0.0075]
+  tims          n 177 swaps  1 up  1 down  0 neutral  0 dMRR +0.0028 [+0.0000, +0.0085]
+  no-tims       n 339 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  overlap       n 318 swaps  1 up  1 down  0 neutral  0 dMRR +0.0016 [+0.0000, +0.0047]
+  clean         n 198 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  scaf-disjoint n 137 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+   gate PASS | acceptance bar FAIL -> REJECT
+
+XF3 + XCOMB (secondary): eligible 20, swaps 20
+  all           n 516 swaps 20 up 11 down  3 neutral  6 dMRR +0.0097 [+0.0032, +0.0171]
+  fiora-unseen  n 210 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps 11 up  6 down  2 neutral  3 dMRR +0.0133 [+0.0000, +0.0290]
+  tims          n 177 swaps 10 up  5 down  2 neutral  3 dMRR +0.0113 [-0.0019, +0.0264]
+  no-tims       n 339 swaps 10 up  6 down  1 neutral  3 dMRR +0.0088 [+0.0025, +0.0167]
+  overlap       n 318 swaps 19 up 11 down  3 neutral  5 dMRR +0.0157 [+0.0047, +0.0273]
+  clean         n 198 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  scaf-disjoint n 137 swaps  5 up  1 down  1 neutral  3 dMRR +0.0036 [-0.0036, +0.0146]
+  conf          n 265 swaps  8 up  5 down  1 neutral  2 dMRR +0.0088 [+0.0013, +0.0182]
+
+================ base XFU: pool pairs 700 in 369 lists; tES 0.0110 tDF 0.8295
+
+XFU + XCE-A (PRIMARY): eligible 5, swaps 5
+  all           n 516 swaps  5 up  0 down  1 neutral  4 dMRR -0.0003 [-0.0010, +0.0000]
+  fiora-unseen  n 210 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  3 up  0 down  0 neutral  3 dMRR +0.0000 [+0.0000, +0.0000]
+  tims          n 177 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  4 up  0 down  1 neutral  3 dMRR -0.0005 [-0.0015, +0.0000]
+  overlap       n 318 swaps  4 up  0 down  1 neutral  3 dMRR -0.0005 [-0.0016, +0.0000]
+  clean         n 198 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  scaf-disjoint n 137 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  1 up  0 down  1 neutral  0 dMRR -0.0006 [-0.0019, +0.0000]
+   gate PASS | acceptance bar FAIL -> REJECT
+
+XFU + XRAT-A (PRIMARY): eligible 10, swaps 10
+  all           n 516 swaps 10 up  4 down  3 neutral  3 dMRR +0.0019 [-0.0029, +0.0068]
+  fiora-unseen  n 210 swaps  2 up  0 down  1 neutral  1 dMRR -0.0008 [-0.0024, +0.0000]
+  np            n 201 swaps  7 up  3 down  2 neutral  2 dMRR +0.0033 [-0.0075, +0.0158]
+  tims          n 177 swaps  6 up  2 down  2 neutral  2 dMRR +0.0000 [-0.0113, +0.0113]
+  no-tims       n 339 swaps  4 up  2 down  1 neutral  1 dMRR +0.0029 [-0.0010, +0.0088]
+  overlap       n 318 swaps  8 up  4 down  2 neutral  2 dMRR +0.0037 [-0.0047, +0.0121]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 dMRR -0.0008 [-0.0025, +0.0000]
+  scaf-disjoint n 137 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  3 up  1 down  1 neutral  1 dMRR +0.0013 [-0.0019, +0.0057]
+   gate REJECT | acceptance bar FAIL -> REJECT
+
+XFU + XFRAG-A (PRIMARY): eligible 0, swaps 0
+  all           n 516 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  fiora-unseen  n 210 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  tims          n 177 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  overlap       n 318 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  clean         n 198 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  scaf-disjoint n 137 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  0 up  0 down  0 neutral  0 dMRR +0.0000 [+0.0000, +0.0000]
+   gate PASS | acceptance bar FAIL -> REJECT
+
+XFU + XCOMB (secondary): eligible 16, swaps 16
+  all           n 516 swaps 16 up  7 down  3 neutral  6 dMRR +0.0058 [+0.0003, +0.0120]
+  fiora-unseen  n 210 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  9 up  4 down  2 neutral  3 dMRR +0.0083 [-0.0033, +0.0216]
+  tims          n 177 swaps  8 up  3 down  2 neutral  3 dMRR +0.0056 [-0.0056, +0.0188]
+  no-tims       n 339 swaps  8 up  4 down  1 neutral  3 dMRR +0.0059 [+0.0005, +0.0133]
+  overlap       n 318 swaps 15 up  7 down  3 neutral  5 dMRR +0.0094 [+0.0005, +0.0194]
+  clean         n 198 swaps  1 up  0 down  0 neutral  1 dMRR +0.0000 [+0.0000, +0.0000]
+  scaf-disjoint n 137 swaps  5 up  1 down  1 neutral  3 dMRR +0.0036 [-0.0036, +0.0146]
+  conf          n 265 swaps  6 up  3 down  1 neutral  2 dMRR +0.0050 [-0.0006, +0.0119]

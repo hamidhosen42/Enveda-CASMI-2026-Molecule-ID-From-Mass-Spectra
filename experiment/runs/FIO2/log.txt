@@ -1,0 +1,251 @@
+[{"stream_name":"stderr","time":11.652585981,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.652643278,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.652648861,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.652651949,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.58235695,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.582420574,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.58242885,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.582439068,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":24.570382397,"data":"[fio      9s] python 3.13.18 rdkit 2026.03.3 torch 2.11.0+cpu cuda False\n"}
+,{"stream_name":"stdout","time":25.009566087,"data":"[fio      9s] fiora root /kaggle/input/datasets/ahmedberatozer/casmi26-fiora-os-v1\n"}
+,{"stream_name":"stdout","time":27.758792027,"data":"[fio     12s] wheels ['appdirs-1.4.4-py2.py3-none-any.whl', 'lark-1.2.2-py3-none-any.whl', 'pyteomics-4.7.5-py3-none-any.whl', 'spectrum_utils-0.4.2-py3-none-any.whl', 'torch_geometric-2.6.1-py3-none-any.whl', 'treelib-1.7.1-py3-none-any.whl'] rc 0 \n"}
+,{"stream_name":"stdout","time":57.349850786,"data":"[fio     42s] torch_geometric 2.6.1\n"}
+,{"stream_name":"stdout","time":67.043529382,"data":"[fio     51s] FIORA ready FIORA OS v1.0.0 on cpu\n"}
+,{"stream_name":"stdout","time":95.40700451,"data":"[fio     80s] cohort rows 51712 molecules 516 of 516\n"}
+,{"stream_name":"stdout","time":96.89680314,"data":"[fio     81s] query rows 3594 ce_ev usable 2232 rejected 1362 range (4.6, 100.0)\n"}
+,{"stream_name":"stdout","time":96.898070309,"data":"[fio     81s] pseudo-molecules (molecule x adduct x energy x instrument) 2239\n"}
+,{"stream_name":"stdout","time":96.899276326,"data":"[fio     81s] candidates 21644\n"}
+,{"stream_name":"stdout","time":108.999544186,"data":"FIORA 10 / 2239 molecules; 100 predictions; 100 scores; 12.1 s\n"}
+,{"stream_name":"stdout","time":117.705065148,"data":"FIORA 20 / 2239 molecules; 200 predictions; 200 scores; 20.8 s\n"}
+,{"stream_name":"stdout","time":127.902836356,"data":"FIORA 30 / 2239 molecules; 296 predictions; 296 scores; 31.0 s\n"}
+,{"stream_name":"stdout","time":140.38358007,"data":"FIORA 40 / 2239 molecules; 372 predictions; 372 scores; 43.5 s\n"}
+,{"stream_name":"stdout","time":147.433694132,"data":"FIORA 50 / 2239 molecules; 472 predictions; 472 scores; 50.5 s\n"}
+,{"stream_name":"stdout","time":157.585077433,"data":"FIORA 60 / 2239 molecules; 572 predictions; 572 scores; 60.7 s\n"}
+,{"stream_name":"stdout","time":165.457647248,"data":"FIORA 70 / 2239 molecules; 672 predictions; 672 scores; 68.6 s\n"}
+,{"stream_name":"stdout","time":170.969157891,"data":"FIORA 80 / 2239 molecules; 772 predictions; 772 scores; 74.1 s\n"}
+,{"stream_name":"stdout","time":178.612700412,"data":"FIORA 90 / 2239 molecules; 872 predictions; 872 scores; 81.7 s\n"}
+,{"stream_name":"stdout","time":185.714517651,"data":"FIORA 100 / 2239 molecules; 972 predictions; 972 scores; 88.8 s\n"}
+,{"stream_name":"stdout","time":195.677697668,"data":"FIORA 110 / 2239 molecules; 1072 predictions; 1072 scores; 98.8 s\n"}
+,{"stream_name":"stdout","time":206.93680549,"data":"FIORA 120 / 2239 molecules; 1162 predictions; 1162 scores; 110.0 s\n"}
+,{"stream_name":"stdout","time":217.66595115,"data":"FIORA 130 / 2239 molecules; 1262 predictions; 1262 scores; 120.8 s\n"}
+,{"stream_name":"stdout","time":226.871151671,"data":"FIORA 140 / 2239 molecules; 1362 predictions; 1362 scores; 130.0 s\n"}
+,{"stream_name":"stdout","time":235.783153905,"data":"FIORA 150 / 2239 molecules; 1462 predictions; 1462 scores; 138.9 s\n"}
+,{"stream_name":"stdout","time":246.55049055,"data":"FIORA 160 / 2239 molecules; 1562 predictions; 1562 scores; 149.6 s\n"}
+,{"stream_name":"stdout","time":255.007710546,"data":"FIORA 170 / 2239 molecules; 1662 predictions; 1662 scores; 158.1 s\n"}
+,{"stream_name":"stdout","time":265.009176327,"data":"FIORA 180 / 2239 molecules; 1762 predictions; 1762 scores; 168.1 s\n"}
+,{"stream_name":"stdout","time":273.669673325,"data":"FIORA 190 / 2239 molecules; 1862 predictions; 1862 scores; 176.8 s\n"}
+,{"stream_name":"stdout","time":282.48503892,"data":"FIORA 200 / 2239 molecules; 1962 predictions; 1962 scores; 185.6 s\n"}
+,{"stream_name":"stdout","time":290.765556131,"data":"FIORA 210 / 2239 molecules; 2062 predictions; 2062 scores; 193.9 s\n"}
+,{"stream_name":"stdout","time":299.384446668,"data":"FIORA 220 / 2239 molecules; 2162 predictions; 2162 scores; 202.5 s\n"}
+,{"stream_name":"stdout","time":309.631125026,"data":"FIORA 230 / 2239 molecules; 2262 predictions; 2262 scores; 212.7 s\n"}
+,{"stream_name":"stdout","time":317.728520495,"data":"FIORA 240 / 2239 molecules; 2361 predictions; 2361 scores; 220.8 s\n"}
+,{"stream_name":"stdout","time":326.225738133,"data":"FIORA 250 / 2239 molecules; 2461 predictions; 2461 scores; 229.3 s\n"}
+,{"stream_name":"stdout","time":333.720537913,"data":"FIORA 260 / 2239 molecules; 2561 predictions; 2561 scores; 236.8 s\n"}
+,{"stream_name":"stdout","time":342.425045873,"data":"FIORA 270 / 2239 molecules; 2661 predictions; 2661 scores; 245.5 s\n"}
+,{"stream_name":"stdout","time":351.650033048,"data":"FIORA 280 / 2239 molecules; 2757 predictions; 2757 scores; 254.7 s\n"}
+,{"stream_name":"stdout","time":360.923514481,"data":"FIORA 290 / 2239 molecules; 2850 predictions; 2850 scores; 264.0 s\n"}
+,{"stream_name":"stdout","time":367.097647893,"data":"FIORA 300 / 2239 molecules; 2950 predictions; 2950 scores; 270.2 s\n"}
+,{"stream_name":"stdout","time":374.249027213,"data":"FIORA 310 / 2239 molecules; 3050 predictions; 3050 scores; 277.3 s\n"}
+,{"stream_name":"stdout","time":389.377089191,"data":"FIORA 320 / 2239 molecules; 3146 predictions; 3146 scores; 292.5 s\n"}
+,{"stream_name":"stdout","time":397.525069975,"data":"FIORA 330 / 2239 molecules; 3242 predictions; 3242 scores; 300.6 s\n"}
+,{"stream_name":"stdout","time":407.716924381,"data":"FIORA 340 / 2239 molecules; 3342 predictions; 3342 scores; 310.8 s\n"}
+,{"stream_name":"stdout","time":418.825528683,"data":"FIORA 350 / 2239 molecules; 3442 predictions; 3442 scores; 321.9 s\n"}
+,{"stream_name":"stdout","time":434.214332204,"data":"FIORA 360 / 2239 molecules; 3542 predictions; 3542 scores; 337.3 s\n"}
+,{"stream_name":"stdout","time":447.981835883,"data":"FIORA 370 / 2239 molecules; 3632 predictions; 3632 scores; 351.1 s\n"}
+,{"stream_name":"stdout","time":455.712736426,"data":"FIORA 380 / 2239 molecules; 3732 predictions; 3732 scores; 358.8 s\n"}
+,{"stream_name":"stdout","time":463.068938124,"data":"FIORA 390 / 2239 molecules; 3832 predictions; 3832 scores; 366.2 s\n"}
+,{"stream_name":"stdout","time":469.904726606,"data":"FIORA 400 / 2239 molecules; 3932 predictions; 3932 scores; 373.0 s\n"}
+,{"stream_name":"stdout","time":476.55232419,"data":"FIORA 410 / 2239 molecules; 4032 predictions; 4032 scores; 379.7 s\n"}
+,{"stream_name":"stdout","time":485.372544186,"data":"FIORA 420 / 2239 molecules; 4132 predictions; 4132 scores; 388.5 s\n"}
+,{"stream_name":"stdout","time":494.602850659,"data":"FIORA 430 / 2239 molecules; 4229 predictions; 4229 scores; 397.7 s\n"}
+,{"stream_name":"stdout","time":500.884972139,"data":"FIORA 440 / 2239 molecules; 4329 predictions; 4329 scores; 404.0 s\n"}
+,{"stream_name":"stdout","time":507.559210939,"data":"FIORA 450 / 2239 molecules; 4423 predictions; 4423 scores; 410.7 s\n"}
+,{"stream_name":"stdout","time":516.722794713,"data":"FIORA 460 / 2239 molecules; 4523 predictions; 4523 scores; 419.8 s\n"}
+,{"stream_name":"stdout","time":524.162389244,"data":"FIORA 470 / 2239 molecules; 4617 predictions; 4617 scores; 427.3 s\n"}
+,{"stream_name":"stdout","time":532.047977998,"data":"FIORA 480 / 2239 molecules; 4717 predictions; 4717 scores; 435.1 s\n"}
+,{"stream_name":"stdout","time":539.882216104,"data":"FIORA 490 / 2239 molecules; 4817 predictions; 4817 scores; 443.0 s\n"}
+,{"stream_name":"stdout","time":548.622817887,"data":"FIORA 500 / 2239 molecules; 4917 predictions; 4917 scores; 451.7 s\n"}
+,{"stream_name":"stdout","time":556.301483137,"data":"FIORA 510 / 2239 molecules; 5017 predictions; 5017 scores; 459.4 s\n"}
+,{"stream_name":"stdout","time":566.455573082,"data":"FIORA 520 / 2239 molecules; 5117 predictions; 5117 scores; 469.5 s\n"}
+,{"stream_name":"stdout","time":577.152759435,"data":"FIORA 530 / 2239 molecules; 5217 predictions; 5217 scores; 480.2 s\n"}
+,{"stream_name":"stdout","time":587.232617568,"data":"FIORA 540 / 2239 molecules; 5317 predictions; 5317 scores; 490.3 s\n"}
+,{"stream_name":"stdout","time":590.555306364,"data":"FIORA 550 / 2239 molecules; 5354 predictions; 5354 scores; 493.7 s\n"}
+,{"stream_name":"stdout","time":597.806368381,"data":"FIORA 560 / 2239 molecules; 5433 predictions; 5433 scores; 500.9 s\n"}
+,{"stream_name":"stdout","time":606.657264176,"data":"FIORA 570 / 2239 molecules; 5533 predictions; 5533 scores; 509.8 s\n"}
+,{"stream_name":"stdout","time":616.514946324,"data":"FIORA 580 / 2239 molecules; 5633 predictions; 5633 scores; 519.6 s\n"}
+,{"stream_name":"stdout","time":626.91838214,"data":"FIORA 590 / 2239 molecules; 5733 predictions; 5733 scores; 530.0 s\n"}
+,{"stream_name":"stdout","time":634.953590857,"data":"FIORA 600 / 2239 molecules; 5824 predictions; 5824 scores; 538.0 s\n"}
+,{"stream_name":"stdout","time":642.674598549,"data":"FIORA 610 / 2239 molecules; 5903 predictions; 5903 scores; 545.8 s\n"}
+,{"stream_name":"stdout","time":656.547340915,"data":"FIORA 620 / 2239 molecules; 5991 predictions; 5991 scores; 559.6 s\n"}
+,{"stream_name":"stdout","time":678.408077789,"data":"FIORA 630 / 2239 molecules; 6091 predictions; 6091 scores; 581.5 s\n"}
+,{"stream_name":"stdout","time":703.809639263,"data":"FIORA 640 / 2239 molecules; 6191 predictions; 6191 scores; 606.9 s\n"}
+,{"stream_name":"stdout","time":736.480292542,"data":"FIORA 650 / 2239 molecules; 6291 predictions; 6291 scores; 639.6 s\n"}
+,{"stream_name":"stdout","time":762.536754653,"data":"FIORA 660 / 2239 molecules; 6391 predictions; 6391 scores; 665.6 s\n"}
+,{"stream_name":"stdout","time":783.108540865,"data":"FIORA 670 / 2239 molecules; 6473 predictions; 6473 scores; 686.2 s\n"}
+,{"stream_name":"stdout","time":794.203069905,"data":"FIORA 680 / 2239 molecules; 6573 predictions; 6573 scores; 697.3 s\n"}
+,{"stream_name":"stdout","time":802.755250046,"data":"FIORA 690 / 2239 molecules; 6673 predictions; 6673 scores; 705.9 s\n"}
+,{"stream_name":"stdout","time":810.699637619,"data":"FIORA 700 / 2239 molecules; 6773 predictions; 6773 scores; 713.8 s\n"}
+,{"stream_name":"stdout","time":823.154167752,"data":"FIORA 710 / 2239 molecules; 6873 predictions; 6873 scores; 726.2 s\n"}
+,{"stream_name":"stdout","time":836.203041899,"data":"FIORA 720 / 2239 molecules; 6973 predictions; 6973 scores; 739.3 s\n"}
+,{"stream_name":"stdout","time":848.234814026,"data":"FIORA 730 / 2239 molecules; 7073 predictions; 7073 scores; 751.3 s\n"}
+,{"stream_name":"stdout","time":862.214653084,"data":"FIORA 740 / 2239 molecules; 7173 predictions; 7173 scores; 765.3 s\n"}
+,{"stream_name":"stdout","time":874.998098843,"data":"FIORA 750 / 2239 molecules; 7269 predictions; 7269 scores; 778.1 s\n"}
+,{"stream_name":"stdout","time":881.693368303,"data":"FIORA 760 / 2239 molecules; 7369 predictions; 7369 scores; 784.8 s\n"}
+,{"stream_name":"stdout","time":892.04318868,"data":"FIORA 770 / 2239 molecules; 7469 predictions; 7469 scores; 795.1 s\n"}
+,{"stream_name":"stdout","time":904.975715545,"data":"FIORA 780 / 2239 molecules; 7569 predictions; 7569 scores; 808.1 s\n"}
+,{"stream_name":"stdout","time":913.279829125,"data":"FIORA 790 / 2239 molecules; 7669 predictions; 7669 scores; 816.4 s\n"}
+,{"stream_name":"stdout","time":919.69596791,"data":"FIORA 800 / 2239 molecules; 7739 predictions; 7739 scores; 822.8 s\n"}
+,{"stream_name":"stdout","time":927.562437948,"data":"FIORA 810 / 2239 molecules; 7829 predictions; 7829 scores; 830.7 s\n"}
+,{"stream_name":"stdout","time":936.785503628,"data":"FIORA 820 / 2239 molecules; 7903 predictions; 7903 scores; 839.9 s\n"}
+,{"stream_name":"stdout","time":951.078741974,"data":"FIORA 830 / 2239 molecules; 7987 predictions; 7987 scores; 854.2 s\n"}
+,{"stream_name":"stdout","time":963.831306784,"data":"FIORA 840 / 2239 molecules; 8087 predictions; 8087 scores; 866.9 s\n"}
+,{"stream_name":"stdout","time":973.550809578,"data":"FIORA 850 / 2239 molecules; 8187 predictions; 8187 scores; 876.6 s\n"}
+,{"stream_name":"stdout","time":989.264648266,"data":"FIORA 860 / 2239 molecules; 8263 predictions; 8263 scores; 892.4 s\n"}
+,{"stream_name":"stdout","time":1003.880739228,"data":"FIORA 870 / 2239 molecules; 8363 predictions; 8363 scores; 907.0 s\n"}
+,{"stream_name":"stdout","time":1013.839713141,"data":"FIORA 880 / 2239 molecules; 8463 predictions; 8463 scores; 916.9 s\n"}
+,{"stream_name":"stdout","time":1032.040583293,"data":"FIORA 890 / 2239 molecules; 8557 predictions; 8557 scores; 935.1 s\n"}
+,{"stream_name":"stdout","time":1041.266774688,"data":"FIORA 900 / 2239 molecules; 8657 predictions; 8657 scores; 944.4 s\n"}
+,{"stream_name":"stdout","time":1051.075830221,"data":"FIORA 910 / 2239 molecules; 8755 predictions; 8755 scores; 954.2 s\n"}
+,{"stream_name":"stdout","time":1063.77135036,"data":"FIORA 920 / 2239 molecules; 8855 predictions; 8855 scores; 966.9 s\n"}
+,{"stream_name":"stdout","time":1073.650704194,"data":"FIORA 930 / 2239 molecules; 8955 predictions; 8955 scores; 976.7 s\n"}
+,{"stream_name":"stdout","time":1081.992528838,"data":"FIORA 940 / 2239 molecules; 9055 predictions; 9055 scores; 985.1 s\n"}
+,{"stream_name":"stdout","time":1090.812741407,"data":"FIORA 950 / 2239 molecules; 9155 predictions; 9155 scores; 993.9 s\n"}
+,{"stream_name":"stdout","time":1099.692794336,"data":"FIORA 960 / 2239 molecules; 9255 predictions; 9255 scores; 1002.8 s\n"}
+,{"stream_name":"stdout","time":1109.08252017,"data":"FIORA 970 / 2239 molecules; 9355 predictions; 9355 scores; 1012.2 s\n"}
+,{"stream_name":"stdout","time":1121.123526457,"data":"FIORA 980 / 2239 molecules; 9445 predictions; 9445 scores; 1024.2 s\n"}
+,{"stream_name":"stdout","time":1135.031055975,"data":"FIORA 990 / 2239 molecules; 9541 predictions; 9541 scores; 1038.1 s\n"}
+,{"stream_name":"stdout","time":1143.622575819,"data":"FIORA 1000 / 2239 molecules; 9641 predictions; 9641 scores; 1046.7 s\n"}
+,{"stream_name":"stdout","time":1153.696398579,"data":"FIORA 1010 / 2239 molecules; 9716 predictions; 9716 scores; 1056.8 s\n"}
+,{"stream_name":"stdout","time":1164.898351569,"data":"FIORA 1020 / 2239 molecules; 9812 predictions; 9812 scores; 1068.0 s\n"}
+,{"stream_name":"stdout","time":1174.469968307,"data":"FIORA 1030 / 2239 molecules; 9912 predictions; 9912 scores; 1077.6 s\n"}
+,{"stream_name":"stdout","time":1185.384158092,"data":"FIORA 1040 / 2239 molecules; 10012 predictions; 10012 scores; 1088.5 s\n"}
+,{"stream_name":"stdout","time":1197.355231693,"data":"FIORA 1050 / 2239 molecules; 10112 predictions; 10112 scores; 1100.4 s\n"}
+,{"stream_name":"stdout","time":1206.973449933,"data":"FIORA 1060 / 2239 molecules; 10212 predictions; 10212 scores; 1110.1 s\n"}
+,{"stream_name":"stdout","time":1217.541992272,"data":"FIORA 1070 / 2239 molecules; 10305 predictions; 10305 scores; 1120.6 s\n"}
+,{"stream_name":"stdout","time":1228.896548973,"data":"FIORA 1080 / 2239 molecules; 10405 predictions; 10405 scores; 1132.0 s\n"}
+,{"stream_name":"stdout","time":1238.764702584,"data":"FIORA 1090 / 2239 molecules; 10505 predictions; 10505 scores; 1141.9 s\n"}
+,{"stream_name":"stdout","time":1245.546139967,"data":"FIORA 1100 / 2239 molecules; 10589 predictions; 10589 scores; 1148.6 s\n"}
+,{"stream_name":"stdout","time":1251.981015854,"data":"FIORA 1110 / 2239 molecules; 10689 predictions; 10689 scores; 1155.1 s\n"}
+,{"stream_name":"stdout","time":1263.064983138,"data":"FIORA 1120 / 2239 molecules; 10789 predictions; 10789 scores; 1166.2 s\n"}
+,{"stream_name":"stdout","time":1274.70966035,"data":"FIORA 1130 / 2239 molecules; 10854 predictions; 10854 scores; 1177.8 s\n"}
+,{"stream_name":"stdout","time":1285.117759361,"data":"FIORA 1140 / 2239 molecules; 10919 predictions; 10919 scores; 1188.2 s\n"}
+,{"stream_name":"stdout","time":1297.300000839,"data":"FIORA 1150 / 2239 molecules; 11007 predictions; 11007 scores; 1200.4 s\n"}
+,{"stream_name":"stdout","time":1317.988783723,"data":"FIORA 1160 / 2239 molecules; 11107 predictions; 11107 scores; 1221.1 s\n"}
+,{"stream_name":"stdout","time":1326.188856659,"data":"FIORA 1170 / 2239 molecules; 11207 predictions; 11207 scores; 1229.3 s\n"}
+,{"stream_name":"stdout","time":1341.14313585,"data":"FIORA 1180 / 2239 molecules; 11307 predictions; 11307 scores; 1244.2 s\n"}
+,{"stream_name":"stdout","time":1349.192963645,"data":"FIORA 1190 / 2239 molecules; 11407 predictions; 11407 scores; 1252.3 s\n"}
+,{"stream_name":"stdout","time":1363.11084768,"data":"FIORA 1200 / 2239 molecules; 11507 predictions; 11507 scores; 1266.2 s\n"}
+,{"stream_name":"stdout","time":1375.561248924,"data":"FIORA 1210 / 2239 molecules; 11605 predictions; 11605 scores; 1278.7 s\n"}
+,{"stream_name":"stdout","time":1390.666691412,"data":"FIORA 1220 / 2239 molecules; 11702 predictions; 11702 scores; 1293.8 s\n"}
+,{"stream_name":"stdout","time":1400.999584388,"data":"FIORA 1230 / 2239 molecules; 11802 predictions; 11802 scores; 1304.1 s\n"}
+,{"stream_name":"stdout","time":1420.609232622,"data":"FIORA 1240 / 2239 molecules; 11902 predictions; 11902 scores; 1323.7 s\n"}
+,{"stream_name":"stdout","time":1435.749802564,"data":"FIORA 1250 / 2239 molecules; 12002 predictions; 12002 scores; 1338.8 s\n"}
+,{"stream_name":"stdout","time":1444.518329584,"data":"FIORA 1260 / 2239 molecules; 12102 predictions; 12102 scores; 1347.6 s\n"}
+,{"stream_name":"stdout","time":1454.99420302,"data":"FIORA 1270 / 2239 molecules; 12202 predictions; 12202 scores; 1358.1 s\n"}
+,{"stream_name":"stdout","time":1466.013819191,"data":"FIORA 1280 / 2239 molecules; 12302 predictions; 12302 scores; 1369.1 s\n"}
+,{"stream_name":"stdout","time":1477.826376145,"data":"FIORA 1290 / 2239 molecules; 12402 predictions; 12402 scores; 1380.9 s\n"}
+,{"stream_name":"stdout","time":1487.203844448,"data":"FIORA 1300 / 2239 molecules; 12492 predictions; 12492 scores; 1390.3 s\n"}
+,{"stream_name":"stdout","time":1497.831681809,"data":"FIORA 1310 / 2239 molecules; 12592 predictions; 12592 scores; 1400.9 s\n"}
+,{"stream_name":"stdout","time":1509.17367488,"data":"FIORA 1320 / 2239 molecules; 12692 predictions; 12692 scores; 1412.3 s\n"}
+,{"stream_name":"stdout","time":1521.786478804,"data":"FIORA 1330 / 2239 molecules; 12792 predictions; 12792 scores; 1424.9 s\n"}
+,{"stream_name":"stdout","time":1533.698674856,"data":"FIORA 1340 / 2239 molecules; 12892 predictions; 12892 scores; 1436.8 s\n"}
+,{"stream_name":"stdout","time":1545.657737807,"data":"FIORA 1350 / 2239 molecules; 12983 predictions; 12983 scores; 1448.8 s\n"}
+,{"stream_name":"stdout","time":1553.27096003,"data":"FIORA 1360 / 2239 molecules; 13031 predictions; 13031 scores; 1456.4 s\n"}
+,{"stream_name":"stdout","time":1561.199054029,"data":"FIORA 1370 / 2239 molecules; 13107 predictions; 13107 scores; 1464.3 s\n"}
+,{"stream_name":"stdout","time":1570.279468208,"data":"FIORA 1380 / 2239 molecules; 13207 predictions; 13207 scores; 1473.3 s\n"}
+,{"stream_name":"stdout","time":1584.092896757,"data":"FIORA 1390 / 2239 molecules; 13307 predictions; 13307 scores; 1487.2 s\n"}
+,{"stream_name":"stdout","time":1593.724859398,"data":"FIORA 1400 / 2239 molecules; 13407 predictions; 13407 scores; 1496.8 s\n"}
+,{"stream_name":"stdout","time":1602.651949469,"data":"FIORA 1410 / 2239 molecules; 13507 predictions; 13507 scores; 1505.7 s\n"}
+,{"stream_name":"stdout","time":1610.902658348,"data":"FIORA 1420 / 2239 molecules; 13601 predictions; 13601 scores; 1514.0 s\n"}
+,{"stream_name":"stdout","time":1619.679479172,"data":"FIORA 1430 / 2239 molecules; 13691 predictions; 13691 scores; 1522.8 s\n"}
+,{"stream_name":"stdout","time":1630.373350962,"data":"FIORA 1440 / 2239 molecules; 13791 predictions; 13791 scores; 1533.5 s\n"}
+,{"stream_name":"stdout","time":1639.580441962,"data":"FIORA 1450 / 2239 molecules; 13891 predictions; 13891 scores; 1542.7 s\n"}
+,{"stream_name":"stdout","time":1651.169238887,"data":"FIORA 1460 / 2239 molecules; 13991 predictions; 13991 scores; 1554.3 s\n"}
+,{"stream_name":"stdout","time":1663.901489649,"data":"FIORA 1470 / 2239 molecules; 14091 predictions; 14091 scores; 1567.0 s\n"}
+,{"stream_name":"stdout","time":1674.969425094,"data":"FIORA 1480 / 2239 molecules; 14191 predictions; 14191 scores; 1578.1 s\n"}
+,{"stream_name":"stdout","time":1683.025540079,"data":"FIORA 1490 / 2239 molecules; 14287 predictions; 14287 scores; 1586.1 s\n"}
+,{"stream_name":"stdout","time":1691.937728574,"data":"FIORA 1500 / 2239 molecules; 14387 predictions; 14387 scores; 1595.0 s\n"}
+,{"stream_name":"stdout","time":1702.697729066,"data":"FIORA 1510 / 2239 molecules; 14487 predictions; 14487 scores; 1605.8 s\n"}
+,{"stream_name":"stdout","time":1712.758632252,"data":"FIORA 1520 / 2239 molecules; 14587 predictions; 14587 scores; 1615.8 s\n"}
+,{"stream_name":"stdout","time":1730.610934041,"data":"FIORA 1530 / 2239 molecules; 14687 predictions; 14687 scores; 1633.7 s\n"}
+,{"stream_name":"stdout","time":1743.17505716,"data":"FIORA 1540 / 2239 molecules; 14787 predictions; 14787 scores; 1646.3 s\n"}
+,{"stream_name":"stdout","time":1753.31608547,"data":"FIORA 1550 / 2239 molecules; 14887 predictions; 14887 scores; 1656.4 s\n"}
+,{"stream_name":"stdout","time":1764.375103777,"data":"FIORA 1560 / 2239 molecules; 14987 predictions; 14987 scores; 1667.5 s\n"}
+,{"stream_name":"stdout","time":1774.788060058,"data":"FIORA 1570 / 2239 molecules; 15087 predictions; 15087 scores; 1677.9 s\n"}
+,{"stream_name":"stdout","time":1785.393321669,"data":"FIORA 1580 / 2239 molecules; 15187 predictions; 15187 scores; 1688.5 s\n"}
+,{"stream_name":"stdout","time":1798.650174579,"data":"FIORA 1590 / 2239 molecules; 15287 predictions; 15287 scores; 1701.7 s\n"}
+,{"stream_name":"stdout","time":1806.88997099,"data":"FIORA 1600 / 2239 molecules; 15387 predictions; 15387 scores; 1710.0 s\n"}
+,{"stream_name":"stdout","time":1816.48987974,"data":"FIORA 1610 / 2239 molecules; 15487 predictions; 15487 scores; 1719.6 s\n"}
+,{"stream_name":"stdout","time":1827.618749125,"data":"FIORA 1620 / 2239 molecules; 15587 predictions; 15587 scores; 1730.7 s\n"}
+,{"stream_name":"stdout","time":1839.7376745,"data":"FIORA 1630 / 2239 molecules; 15687 predictions; 15687 scores; 1742.8 s\n"}
+,{"stream_name":"stdout","time":1850.845391902,"data":"FIORA 1640 / 2239 molecules; 15787 predictions; 15787 scores; 1753.9 s\n"}
+,{"stream_name":"stdout","time":1863.63466822,"data":"FIORA 1650 / 2239 molecules; 15897 predictions; 15887 scores; 1766.7 s\n"}
+,{"stream_name":"stdout","time":1874.066566933,"data":"FIORA 1660 / 2239 molecules; 15997 predictions; 15987 scores; 1777.2 s\n"}
+,{"stream_name":"stdout","time":1885.019093068,"data":"FIORA 1670 / 2239 molecules; 16092 predictions; 16082 scores; 1788.1 s\n"}
+,{"stream_name":"stdout","time":1895.221966166,"data":"FIORA 1680 / 2239 molecules; 16175 predictions; 16165 scores; 1798.3 s\n"}
+,{"stream_name":"stdout","time":1905.419489681,"data":"FIORA 1690 / 2239 molecules; 16260 predictions; 16250 scores; 1808.5 s\n"}
+,{"stream_name":"stdout","time":1914.632216126,"data":"FIORA 1700 / 2239 molecules; 16360 predictions; 16350 scores; 1817.7 s\n"}
+,{"stream_name":"stdout","time":1926.004699397,"data":"FIORA 1710 / 2239 molecules; 16460 predictions; 16450 scores; 1829.1 s\n"}
+,{"stream_name":"stdout","time":1937.536553714,"data":"FIORA 1720 / 2239 molecules; 16560 predictions; 16550 scores; 1840.6 s\n"}
+,{"stream_name":"stdout","time":1948.417374618,"data":"FIORA 1730 / 2239 molecules; 16660 predictions; 16650 scores; 1851.5 s\n"}
+,{"stream_name":"stdout","time":1970.378046383,"data":"FIORA 1740 / 2239 molecules; 16760 predictions; 16750 scores; 1873.5 s\n"}
+,{"stream_name":"stdout","time":1993.504361116,"data":"FIORA 1750 / 2239 molecules; 16860 predictions; 16850 scores; 1896.6 s\n"}
+,{"stream_name":"stdout","time":2008.939650045,"data":"FIORA 1760 / 2239 molecules; 16960 predictions; 16950 scores; 1912.0 s\n"}
+,{"stream_name":"stdout","time":2021.164212698,"data":"FIORA 1770 / 2239 molecules; 17060 predictions; 17050 scores; 1924.3 s\n"}
+,{"stream_name":"stdout","time":2030.659278263,"data":"FIORA 1780 / 2239 molecules; 17140 predictions; 17130 scores; 1933.8 s\n"}
+,{"stream_name":"stdout","time":2041.189324734,"data":"FIORA 1790 / 2239 molecules; 17240 predictions; 17230 scores; 1944.3 s\n"}
+,{"stream_name":"stdout","time":2054.575964493,"data":"FIORA 1800 / 2239 molecules; 17340 predictions; 17330 scores; 1957.7 s\n"}
+,{"stream_name":"stdout","time":2066.985223571,"data":"FIORA 1810 / 2239 molecules; 17440 predictions; 17430 scores; 1970.1 s\n"}
+,{"stream_name":"stdout","time":2077.515418652,"data":"FIORA 1820 / 2239 molecules; 17540 predictions; 17530 scores; 1980.6 s\n"}
+,{"stream_name":"stdout","time":2088.374092345,"data":"FIORA 1830 / 2239 molecules; 17640 predictions; 17630 scores; 1991.5 s\n"}
+,{"stream_name":"stdout","time":2098.707768198,"data":"FIORA 1840 / 2239 molecules; 17738 predictions; 17728 scores; 2001.8 s\n"}
+,{"stream_name":"stdout","time":2106.26472556,"data":"FIORA 1850 / 2239 molecules; 17798 predictions; 17788 scores; 2009.4 s\n"}
+,{"stream_name":"stdout","time":2117.933189151,"data":"FIORA 1860 / 2239 molecules; 17898 predictions; 17888 scores; 2021.0 s\n"}
+,{"stream_name":"stdout","time":2127.487663449,"data":"FIORA 1870 / 2239 molecules; 17998 predictions; 17988 scores; 2030.6 s\n"}
+,{"stream_name":"stdout","time":2141.9508614,"data":"FIORA 1880 / 2239 molecules; 18098 predictions; 18088 scores; 2045.0 s\n"}
+,{"stream_name":"stdout","time":2157.738249805,"data":"FIORA 1890 / 2239 molecules; 18198 predictions; 18188 scores; 2060.8 s\n"}
+,{"stream_name":"stdout","time":2169.190828821,"data":"FIORA 1900 / 2239 molecules; 18298 predictions; 18288 scores; 2072.3 s\n"}
+,{"stream_name":"stdout","time":2182.300007468,"data":"FIORA 1910 / 2239 molecules; 18392 predictions; 18382 scores; 2085.4 s\n"}
+,{"stream_name":"stdout","time":2194.432786861,"data":"FIORA 1920 / 2239 molecules; 18492 predictions; 18482 scores; 2097.5 s\n"}
+,{"stream_name":"stdout","time":2207.495627292,"data":"FIORA 1930 / 2239 molecules; 18592 predictions; 18582 scores; 2110.6 s\n"}
+,{"stream_name":"stdout","time":2218.749202227,"data":"FIORA 1940 / 2239 molecules; 18692 predictions; 18682 scores; 2121.8 s\n"}
+,{"stream_name":"stdout","time":2230.517592813,"data":"FIORA 1950 / 2239 molecules; 18792 predictions; 18782 scores; 2133.6 s\n"}
+,{"stream_name":"stdout","time":2242.061937132,"data":"FIORA 1960 / 2239 molecules; 18892 predictions; 18882 scores; 2145.2 s\n"}
+,{"stream_name":"stdout","time":2255.319601181,"data":"FIORA 1970 / 2239 molecules; 18986 predictions; 18976 scores; 2158.4 s\n"}
+,{"stream_name":"stdout","time":2268.491705677,"data":"FIORA 1980 / 2239 molecules; 19086 predictions; 19076 scores; 2171.6 s\n"}
+,{"stream_name":"stdout","time":2279.084217167,"data":"FIORA 1990 / 2239 molecules; 19186 predictions; 19176 scores; 2182.2 s\n"}
+,{"stream_name":"stdout","time":2291.643711344,"data":"FIORA 2000 / 2239 molecules; 19284 predictions; 19274 scores; 2194.7 s\n"}
+,{"stream_name":"stdout","time":2304.538081423,"data":"FIORA 2010 / 2239 molecules; 19384 predictions; 19374 scores; 2207.6 s\n"}
+,{"stream_name":"stdout","time":2320.712684804,"data":"FIORA 2020 / 2239 molecules; 19484 predictions; 19474 scores; 2223.8 s\n"}
+,{"stream_name":"stdout","time":2335.479646647,"data":"FIORA 2030 / 2239 molecules; 19584 predictions; 19574 scores; 2238.6 s\n"}
+,{"stream_name":"stdout","time":2345.512365599,"data":"FIORA 2040 / 2239 molecules; 19684 predictions; 19674 scores; 2248.6 s\n"}
+,{"stream_name":"stdout","time":2356.737122349,"data":"FIORA 2050 / 2239 molecules; 19774 predictions; 19764 scores; 2259.8 s\n"}
+,{"stream_name":"stdout","time":2372.554531236,"data":"FIORA 2060 / 2239 molecules; 19874 predictions; 19864 scores; 2275.6 s\n"}
+,{"stream_name":"stdout","time":2384.60120234,"data":"FIORA 2070 / 2239 molecules; 19974 predictions; 19964 scores; 2287.7 s\n"}
+,{"stream_name":"stdout","time":2396.221597805,"data":"FIORA 2080 / 2239 molecules; 20074 predictions; 20064 scores; 2299.3 s\n"}
+,{"stream_name":"stdout","time":2409.182052514,"data":"FIORA 2090 / 2239 molecules; 20174 predictions; 20164 scores; 2312.3 s\n"}
+,{"stream_name":"stdout","time":2423.755259206,"data":"FIORA 2100 / 2239 molecules; 20274 predictions; 20264 scores; 2326.9 s\n"}
+,{"stream_name":"stdout","time":2437.926397069,"data":"FIORA 2110 / 2239 molecules; 20374 predictions; 20364 scores; 2341.0 s\n"}
+,{"stream_name":"stdout","time":2453.487040674,"data":"FIORA 2120 / 2239 molecules; 20474 predictions; 20464 scores; 2356.6 s\n"}
+,{"stream_name":"stdout","time":2465.430007291,"data":"FIORA 2130 / 2239 molecules; 20574 predictions; 20564 scores; 2368.5 s\n"}
+,{"stream_name":"stdout","time":2479.580663416,"data":"FIORA 2140 / 2239 molecules; 20674 predictions; 20664 scores; 2382.7 s\n"}
+,{"stream_name":"stdout","time":2490.361327754,"data":"FIORA 2150 / 2239 molecules; 20774 predictions; 20764 scores; 2393.4 s\n"}
+,{"stream_name":"stdout","time":2503.379853556,"data":"FIORA 2160 / 2239 molecules; 20874 predictions; 20864 scores; 2406.5 s\n"}
+,{"stream_name":"stdout","time":2518.127297575,"data":"FIORA 2170 / 2239 molecules; 20974 predictions; 20964 scores; 2421.2 s\n"}
+,{"stream_name":"stdout","time":2529.802899756,"data":"FIORA 2180 / 2239 molecules; 21066 predictions; 21056 scores; 2432.9 s\n"}
+,{"stream_name":"stdout","time":2538.344615346,"data":"FIORA 2190 / 2239 molecules; 21124 predictions; 21114 scores; 2441.4 s\n"}
+,{"stream_name":"stdout","time":2549.625120885,"data":"FIORA 2200 / 2239 molecules; 21224 predictions; 21214 scores; 2452.7 s\n"}
+,{"stream_name":"stdout","time":2560.502572579,"data":"FIORA 2210 / 2239 molecules; 21324 predictions; 21314 scores; 2463.6 s\n"}
+,{"stream_name":"stdout","time":2572.031289573,"data":"FIORA 2220 / 2239 molecules; 21424 predictions; 21414 scores; 2475.1 s\n"}
+,{"stream_name":"stdout","time":2582.707443448,"data":"FIORA 2230 / 2239 molecules; 21524 predictions; 21514 scores; 2485.8 s\n"}
+,{"stream_name":"stdout","time":2595.721132422,"data":"FIORA_DONE {'predictions': 21614, 'candidates': 21644, 'valid_scores': 21604, 'unsupported_rows': 0, 'energy_rejected_rows': 0, 'empty_spectra_rows': 6, 'errors': [], 'timed_out': False, 'finished_molecules': 2239, 'selected_molecules': 2239, 'seconds': 2498.398}\n"}
+,{"stream_name":"stdout","time":2595.730173333,"data":"[fio   2580s] FIO DONE {\"predictions\": 21614, \"candidates\": 21644, \"valid_scores\": 21604, \"unsupported_rows\": 0, \"energy_rejected_rows\": 0, \"empty_spectra_rows\": 6, \"timed_out\": false, \"finished_molecules\": 2239, \"seconds\": 2498.398} errors []\n"}
+,{"stream_name":"stderr","time":2602.552608691,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2602.552674588,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2602.82362943,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2602.823674952,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2604.094596626,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2604.233719249,"data":"[NbConvertApp] Writing 160693 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2608.040697135,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2608.930871062,"data":"[NbConvertApp] Writing 964220 bytes to __results__.html\n"}
+]

@@ -1,0 +1,59 @@
+07:21 running
+07:22 running
+07:23 running
+07:24 running
+07:25 running
+07:26 running
+07:27 running
+07:28 running
+07:29 running
+07:30 running
+07:31 running
+07:32 complete
+": null, "seconds": 436.8}
+[ti] {"mid": "OGMMHVDSLPLLTH", "lead": "NNc1ccc(C(=O)OC(CO)C(O)C(O)C(O)C=O)cc1", "chal": "Cc1ccc([N+](=O)[O-])cc1NC1OC(CO)C(O)C(O)C1O", "rank": 3, "ice_margin": 0.282352, "fiora_margin": 0.025916, "lib": 0.0}
+[ti] {"mid": "XZTUSOXSLKTKJQ", "lead": "CCC1C2CCCCC3C(C4CC(C)C(=O)O4)CC(C32)C2C(C)C(=O)OC12", "chal": "C=C1C(=CC=C2CCCC3(C)C2CCC3C(C)CC(=O)O)CC(O)CC1O", "rank": 2, "ice_margin": 0.249921, "fiora_margin": 0.00513, "lib": 0.0}
+[ti] {"mid": "VDOSGJCSBVSXDK", "lead": "C=C1CCC2CCC(=O)C(O)(C(=O)CC(C)=CC(OC(C)=O)C1)C2(C)C", "chal": "CC(=O)OC1CC(=O)OC(CCC2C(C)C=CC3=CC(C)CC(O)C32)C1", "rank": 2, "ice_margin": 0.24429, "fiora_margin": 0.015186, "lib": 0.0}
+[ti] {"mid": "WWYQJKVSCKMFCP", "lead": "COc1cc(-c2oc3cc(O)c(OC)c(O)c3c(=O)c2OC)ccc1O", "chal": "COc1cc(C2Oc3cc(O)cc(O)c3C(=O)C2OC(C)=O)ccc1O", "rank": 3, "ice_margin": 0.211785, "fiora_margin": 0.063593, "lib": 0.0}
+[ti] {"mid": "CEIUIHOQDSVZJQ", "lead": "CCCCCc1cc(=O)c2cccc(OC)c2n1C", "chal": "CCCCCCCc1[nH]c2ccccc2c(=O)c1O", "rank": 2, "ice_margin": 0.172531, "fiora_margin": 0.158396, "lib": 0.0}
+[ti] {"mid": "NTBUBTCXACOEEC", "lead": "COc1ccc2c(=O)c(O)c(-c3ccccc3)oc2c1", "chal": "COc1ccc2c(=O)cc(-c3ccccc3)oc2c1O", "rank": 3, "ice_margin": 0.15641, "fiora_margin": 0.014758, "lib": 0.0}
+[ti] {"mid": "YZMKFMIZNSOPSN", "lead": "C=C1CCC2(C)C3=C(C(=O)C4(CC4COC(C)=O)C(OC(C)=O)C3=O)C(OC(C)=O)C(O)C2C1=C", "chal": "C=C1C2C(OC3CC(=O)OC4(C)COC(=O)CC4C32C)C(O)C2(C)C(c3ccoc3)CC(=O)C12O", "rank": 2, "ice_margin": 0.148243, "fiora_margin": 0.090248, "lib": 0.0}
+[ti] {"mid": "VPGMCCIECGDASG", "lead": "COc1cc(OC)c2c(c1O)OC(c1ccccc1)CC2=O", "chal": "COc1cc(O)c(O)c(OC)c1C(=O)C=Cc1ccccc1", "rank": 2, "ice_margin": 0.146353, "fiora_margin": 0.346527, "lib": 0.0}
+[ti] {"mid": "KKRXDNYRUZGPFM", "lead": "CCCCCCCCc1cc(=O)c2ccccc2n1C", "chal": "CCCCCCCCCc1cc(=O)c2ccccc2[nH]1", "rank": 2, "ice_margin": 0.123761, "fiora_margin": 0.185302, "lib": 0.0}
+[ti] {"mid": "JQWFJSITMYCDOV", "lead": "COc1ccc(C2CC(=O)c3ccccc3O2)cc1OC", "chal": "COc1ccc(C=CC(=O)c2ccccc2O)c(OC)c1", "rank": 3, "ice_margin": 0.122203, "fiora_margin": 0.306273, "lib": 0.0}
+[ti] {"mid": "WLTYMLUGXVMIBT", "lead": "O=C(C=CCCc1ccc(O)c(O)c1)CCc1ccc(O)c(O)c1", "chal": "CC(=O)c1c(O)cc(O)cc1CCCCc1ccc2c(c1)OCO2", "rank": 3, "ice_margin": 0.109053, "fiora_margin": 0.055724, "lib": 0.0}
+[ti] {"mid": "CTRLABGOLIVAIY", "lead": "NC(=O)N1c2ccccc2C2OC2c2ccccc21", "chal": "NC(=O)N1c2ccccc2C=Cc2ccc(O)cc21", "rank": 2, "ice_margin": 0.10302, "fiora_margin": 0.013571, "lib": 0.0}
+[ti] {"mid": "QJKZQZYKOMVBQO", "lead": "COc1ccc(-c2oc3ccccc3c(=O)c2O)cc1OC", "chal": "COc1ccc(-c2coc3cc(OC)c(O)cc3c2=O)cc1", "rank": 3, "ice_margin": 0.102748, "fiora_margin": 0.037906, "lib": 0.0}
+[ti] {"mid": "UGQMRVRMYYASKQ", "lead": "OCC1OC(n2ncc3c(O)ncnc32)C(O)C1O", "chal": "O=c1nc[nH]c2c1ncn2C1OC(CO)C(O)C1O", "rank": 2, "ice_margin": 0.089485, "fiora_margin": 0.00045, "lib": 0.0}
+[ti] {"mid": "VMMBHAPOTZQXCR", "lead": "CCC(C)C(C)NC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccccc1", "chal": "CCCCCCNC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccccc1", "rank": 2, "ice_margin": 0.087938, "fiora_margin": 0.001602, "lib": 0.0}
+[ti] {"mid": "DVSZTYJRXBBIFA", "lead": "COC(CC1CCC(C)C(O)(C(=O)C(=O)N2CCCCC2C(=O)O)O1)C(C)=CC=CC=CC(C)CC(C)C(=O)C(OC)C(O)C(C)=CC(C)C(=O)C=CC(C)CC1CCC(O)C(OC)C1", "chal": "COC1CC2CCC(C)C(O)(O2)C(=O)C(=O)N2CCCC(C2)C(=O)OC(C(C)CC2CCC(O)C(OC)C2)CC(=O)C(C)C=C(C)C(O)C(OC)C(=O)C(C)CC(C)C=CC=CC=C1C", "rank": 2, "ice_margin": 0.083645, "fiora_margin": 0.003367, "lib": 0.0}
+[ti] {"mid": "DZNNIRHFSWTOJH", "lead": "O=C(O)Cn1ccc(=O)c2ccccc21", "chal": "Cn1c(=O)cc(C(=O)O)c2ccccc21", "rank": 3, "ice_margin": 0.083562, "fiora_margin": 0.009472, "lib": 0.0}
+[ti] {"mid": "DVGGLGXQSFURLP", "lead": "O=C(C=Cc1ccc(O)cc1)OCC1OC(Oc2ccc3c(=O)cc(-c4ccc(O)c(O)c4)oc3c2O)C(O)C(O)C1O", "chal": "O=C(C=Cc1ccc(O)cc1)OCC1OC(Oc2c(-c3ccc(O)cc3)oc3cc(O)cc(O)c3c2=O)C(O)C(O)C1O", "rank": 3, "ice_margin": 0.075065, "fiora_margin": 0.003549, "lib": 0.0}
+[ti] {"mid": "BZCALJIHZVNMGJ", "lead": "COc1ccc(C=CC(=O)OC2CC(C)(O)C3C(OC4OC(CO)C(O)C(O)C4O)OC=CC23O)cc1", "chal": "CC1CC2OC(=O)C(COC3OC(COC(=O)C=Cc4ccc(O)cc4)C(O)C(O)C3O)C2C1(O)CO", "rank": 2, "ice_margin": 0.074372, "fiora_margin": 0.071886, "lib": 0.0}
+[ti] {"mid": "RHVWQVSLVMXMBR", "lead": "CCC=CCC=CC=CC(=O)CCCCCCCC(=O)O", "chal": "CCC=CCC1C=CC(=O)C1CCCCCCCC(=O)O", "rank": 2, "ice_margin": 0.069202, "fiora_margin": 0.046944, "lib": 0.0}
+[ti] {"mid": "YLTPWCZXKJSORQ", "lead": "C=C(C)C(CC=C(C)C)Cc1c(O)cc(OC)c2c1OC(c1ccc(O)cc1O)CC2=O", "chal": "C=C(C)C(CC=C(C)C)Cc1c(O)cc(O)c2c1OC(c1ccc(O)cc1OC)CC2=O", "rank": 2, "ice_margin": 0.068279, "fiora_margin": 0.001476, "lib": 0.0}
+[ti] {"mid": "ZPGCWJYLDJUWDI", "lead": "CC12CCC(=O)CC1CCC1C2CCC2(C)C(C(=O)COC(=O)CCC(=O)O)CCC12", "chal": "CCCC(=O)OC1(C(=O)CO)CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC21C", "rank": 2, "ice_margin": 0.065042, "fiora_margin": 0.0, "lib": 0.0}
+[ti] {"mid": "FSKPDOZBWMKQBY", "lead": "COc1cc2c(cc1O)CN1CCc3cc(OC)c(OC)cc3C1C2", "chal": "COc1cc2c(cc1O)CCN1Cc3c(ccc(OC)c3OC)CC21", "rank": 3, "ice_margin": 0.063874, "fiora_margin": 0.0, "lib": 0.0}
+[ti] {"mid": "UVZZDDLIOJPDKX", "lead": "CC1CC23CC4C(CC5(C(=O)Nc6c5ccc5c6C(=O)CC(C)(C)O5)C4(C)C)(C[N+]2([O-])C1)N(C)C3=O", "chal": "CC1CN2C(O)C34CC5(C(=O)Nc6c5ccc5c6C(=O)CC(C)(C)O5)C(C)(C)C3CC2(C1)C(=O)N4C", "rank": 3, "ice_margin": 0.058704, "fiora_margin": 0.00241, "lib": 0.0}
+[ti] {"mid": "NYSZJNUIVUBQMM", "lead": "COc1cc(O)cc2c1C(=O)CC(c1ccccc1)O2", "chal": "COc1cc(O)c(C(=O)C=Cc2ccccc2)c(O)c1", "rank": 3, "ice_margin": 0.056311, "fiora_margin": 0.413768, "lib": 0.0}
+[ti] {"mid": "CMKFQVZJOWHHDV", "lead": "CCC1=CC2CN3CCc4c([nH]c5ccccc45)C(C(=O)OC)(C2)C13", "chal": "Cn1cc(CN2CCOCC(Oc3ccccc3)C2)c2ccccc21", "rank": 3, "ice_margin": 0.050603, "fiora_margin": 0.356386, "lib": 0.0}
+[ti] {"mid": "LBGLGTAQLROFTM", "lead": "COc1cc(CNC(=O)CCCCC=CC(C)C)cc(-c2cc(CNC(=O)CCCCCCC(C)C)cc(OC)c2O)c1O", "chal": "CCCCc1oc(CCc2ccc(O)c(OCCc3cc(C(C4CCCC4)C(CCCO)NCC(C)O)c[nH]3)c2)cc1CO", "rank": 3, "ice_margin": 0.049848, "fiora_margin": 0.007741, "lib": 0.0}
+[ti] {"mid": "SQOJOAFXDQDRGF", "lead": "CC1=CC(=O)C(O)C2(C)C1CC1OC(=O)C(O)C3(O)C4(CO4)C(O)C4(O)OCC13C42", "chal": "CC1C(=O)OC2C(O)C34C5CC(C(C)(C)C)C36C(OC(=O)C6O)OC4(C(=O)O5)C12O", "rank": 3, "ice_margin": 0.045075, "fiora_margin": 0.000205, "lib": 0.0}
+[ti] {"mid": "XRGWZIGGCNSFRY", "lead": "COc1ccc2c(=O)c(-c3ccccc3)c(C)oc2c1", "chal": "COc1ccc(-c2cc(=O)c3cc(C)ccc3o2)cc1", "rank": 3, "ice_margin": 0.045051, "fiora_margin": 0.000537, "lib": 0.0}
+[ti] {"mid": "KQYNNEFXSOOTEY", "lead": "Cc1ccc(NC(=O)C(Cc2c[nH]c3ccccc23)NC(=O)C2Cc3ccccc3CN2)c(C)c1", "chal": "CC(NC(=O)C(Cc1c[nH]c2ccccc12)NC(=O)C1Cc2ccccc2CN1)c1ccccc1", "rank": 2, "ice_margin": 0.044122, "fiora_margin": 0.082367, "lib": 0.0}
+[xts   587s] ICE rule: 436.9 s | {"eligible": 49, "written": 30, "stats": {"lists": 469, "prefiltered": 156, "fiora_scored": 153, "ice_scored": 153, "no_agreement": 104}, "reason": null, "skipped_fiora_lists": 47, "free_gb": 28.26}
+[xts   587s] ICE parity: expected 30 cell 30 | missing ['HGJXAVROWQLCTP', 'OHDQLTAYHMLRBA'] | extra ['FSKPDOZBWMKQBY', 'KQYNNEFXSOOTEY'] | other challenger ['ZPGCWJYLDJUWDI']
+[xts   587s]    diff FSKPDOZBWMKQBY cell-only None 0.063874
+[xts   587s]    diff HGJXAVROWQLCTP expected 0.219289 None
+[xts   587s]    diff KQYNNEFXSOOTEY cell-only None 0.044122
+[xts   587s]    diff OHDQLTAYHMLRBA expected 0.13913 None
+[xts   587s] XT SMOKE DIFFERENCES (inspect)
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 390979 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 1852434 bytes to __results__.html
+

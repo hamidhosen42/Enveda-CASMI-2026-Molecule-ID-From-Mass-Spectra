@@ -1,6 +1,7 @@
 """CPU unit test of the XF FIORA rank-1 rule (_fio_run) with a table scorer in place of the model (g['FIO_SCORER']).
 usage: python work/fiora/test_fio.py <cell.py> <expected changed mids, comma-separated> [--commit] [--boom] [--xfg] [--xf2w]
   (--xf2w = rank 2 only, 4/4, margin 0 -> expected f1,f3,f8 with G2 on f8)
+  (--xfu = XF3 rule + XF2W rule on the remaining lists -> expected f1,f3,f8 with G3 on f8 (XF3 keeps its pick); only f3 added by w2)
   (--xfg = the XFG parameters: rank 2 only, 3/4 neural, margin 0.08, rank-3 gap 0.04 -> expected f1,f2 ; f8 is rejected by the gap)
   f1  4/4 neural prefer rank 2, FIORA margin 0.15                      -> rank 2 takes rank 1
   f2  3/4 neural                                                       -> never
@@ -64,6 +65,8 @@ for m, x in zip(after.molecule_id, after.smiles):
     if m in changed:
         want = G3 if (m == 'f8' and '--xf2w' not in sys.argv) else G2
         o = x.split(';'); assert o[0] == want and o[1] == G1 and sorted(o) == sorted(LISTS[m]), (m, o)
+if '--xfu' in sys.argv and not boom:
+    assert audit.get('w2_added') == 1 and [e['mid'] for e in audit['fired'] if e.get('tier') == 'w2'] == ['f3'], audit
 if boom:
     assert audit['fallback_unchanged'] and 'injected' in audit['reason'] and not changed
 elif not commit:

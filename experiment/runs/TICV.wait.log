@@ -1,3 +1,83 @@
 00:13 running
 00:14 running
 00:15 running
+00:16 running
+00:17 running
+00:18 running
+00:19 running
+00:20 running
+00:21 running
+00:22 running
+00:23 running
+00:24 running
+00:25 running
+00:26 running
+00:27 running
+00:28 running
+00:29 running
+00:30 running
+00:31 running
+00:32 running
+00:33 running
+00:34 running
+00:35 running
+00:36 running
+00:37 running
+00:38 running
+00:39 running
+00:40 running
+00:41 running
+00:42 running
+00:43 running
+00:44 running
+00:45 running
+00:46 running
+00:47 running
+00:48 running
+00:49 running
+00:50 running
+00:51 running
+00:52 running
+00:53 running
+00:54 running
+00:55 running
+00:56 running
+00:57 running
+00:58 running
+00:59 running
+01:00 running
+01:01 running
+01:02 running
+01:03 complete
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[ticv     11s] wheels 8 6
+[ticv     12s] train columns ['ingest_lib', 'normalized_smiles', 'inchikey', 'inchikey14', 'molecular_formula', 'ionization_mode', 'instrument_type', 'adduct', 'adduct_orig', 'precursor_mz', 'precursor_error_ppm', 'ms2_mzs', 'ms2_normalized_intensities', 'num_peaks', 'base_peak_intensity', 'collision_energy_ev', 'collision_energy_orig', 'collision_energy_orig_units']
+[ticv     38s] cohort query rows 6779 molecules 516 {'[M+H]+': np.int64(2172), '[M-H]-': np.int64(1422), '[M+Na]+': np.int64(1277), '[M+K]+': np.int64(485), '[M+NH4]+': np.int64(436), '[M+CH2O2-H]-': np.int64(389), '[M-H2O+H]+': np.int64(290), '[M+Cl]-': np.int64(283), '[M]+': np.int64(25)} timsTOF rows 949
+ice_rerank: test spectra 6779, queries 1524, molecules 516, candidates 4933/4933
+ice_rerank: ICE predicted 4933/4933 candidates (tims_ft3+tims_ft2) in 2999s
+ice_rerank: sub_safe_w0.25.csv lists re-ordered 386/516, leaders changed 0
+ice_rerank: sub_free_w0.25.csv lists re-ordered 386/516, leaders changed 0
+ice_rerank: sub_safe_w0.5.csv lists re-ordered 472/516, leaders changed 0
+ice_rerank: sub_free_w0.5.csv lists re-ordered 474/516, leaders changed 61
+ice_rerank: sub_safe_w1.csv lists re-ordered 485/516, leaders changed 0
+ice_rerank: sub_free_w1.csv lists re-ordered 486/516, leaders changed 142
+ice_rerank:ok 3000s
+/kaggle/input/datasets/hjyact/casmi26-timstof-iceberg/ice_tree/sota/ms-pred/src/ms_pred/nn_utils/nn_utils.py:1155: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+
+[ticv   3046s] TICV DONE ['cohort_sub.csv', 'ice_scores.parquet', 'sub_free_w0.25.csv', 'sub_free_w0.5.csv', 'sub_free_w1.csv', 'sub_safe_w0.25.csv', 'sub_safe_w0.5.csv', 'sub_safe_w1.csv']
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 139618 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 934369 bytes to __results__.html
+

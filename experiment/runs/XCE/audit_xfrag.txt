@@ -1,0 +1,83 @@
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/xce/audit_xfrag.py:102: RuntimeWarning: divide by zero encountered in matmul
+  p = 1 / (1 + np.exp(-X @ b)); g = X.T @ (p - y) + lam * b
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/xce/audit_xfrag.py:102: RuntimeWarning: overflow encountered in matmul
+  p = 1 / (1 + np.exp(-X @ b)); g = X.T @ (p - y) + lam * b
+/Users/md.hamidhosen/Documents/Kaggle/Enveda CASMI 2026 - Molecule ID From Mass Spectra/work/xce/audit_xfrag.py:102: RuntimeWarning: invalid value encountered in matmul
+  p = 1 / (1 + np.exp(-X @ b)); g = X.T @ (p - y) + lam * b
+pairs (truth vs same-formula wrong, top 4): 1007 from 368 molecules
+
+1/2/4. per metric over all 1,007 pairs: accuracy = correct / (correct + wrong); ties and missing are dropped
+score   correct  wrong   tie  missing   accuracy
+MATCH       531    183    37      256   531/714 = 0.744
+ES          392    231    47      337   392/623 = 0.629
+TRJ         216    240     0      551   216/456 = 0.474
+RAT         124    198     0      685   124/322 = 0.385
+DF          329     72    52      554   329/401 = 0.820
+   missing: MATCH / ES / TRJ = None when the candidate has no prediction for any usable group (molecules whose spectra all lack a
+   usable energy are skipped by FIO3), ES needs a block with >= 2 energies, TRJ a block with >= 3; RAT = None when no diagnostic
+   shared-fragment pair is observed (NDIAG = 0); DF = None when no group has non-empty unique-fragment sets for BOTH candidates.
+   The "MATCH wrong" column of analyze_xce.txt conditions on dMATCH < 0 (MATCH missing or tied -> excluded), then drops the
+   metric's own ties and missing values. So the three DF numbers have three different denominators: 0.820 = DF over 401 pairs,
+   0.744 = MATCH over 714 pairs, 0.088 = DF over the 57 pairs where MATCH is wrong AND DF is scored.
+
+3/5. full 4x4 table MATCH x DF over all 1,007 pairs
+   rows MATCH, columns DF
+              correct    wrong      tie  missing      sum
+   correct        324       20       17      170      531
+   wrong            5       52       24      102      183
+   tie              0        0       11       26       37
+   missing          0        0        0      256      256
+
+   identical paired set (both scored, neither tied): n = 401
+     MATCH correct / DF correct 324
+     MATCH correct / DF wrong   20
+     MATCH wrong   / DF correct 5
+     MATCH wrong   / DF wrong   52
+   on this identical set: MATCH 344/401 = 0.858, DF 329/401 = 0.820, agreement 0.938
+   DF | MATCH correct = 324/344 = 0.942; DF | MATCH wrong = 5/57 = 0.088
+   discordant pairs: MATCH-only right 20, DF-only right 5  (McNemar: DF better than MATCH would need DF-only > MATCH-only)
+   user bound check on this set: MATCH acc + (1 - MATCH acc) * DF|MATCH wrong = 0.870 >= DF acc 0.820 -> consistent
+   DF scored but MATCH missing/tied: 0 pairs, DF correct 0
+   MATCH accuracy on the 401 DF-scored pairs vs the rest: 344/401 vs 187/313  (selection: DF is scored on easier pairs)
+
+6. identical paired set by subset: n | MATCH acc | DF acc | DF given MATCH wrong | discordant MATCH-only / DF-only
+   all           n 401 | MATCH 0.858 | DF 0.820 | 5/57 | 20 / 5
+   clean         n  48 | MATCH 0.896 | DF 0.792 | 1/5 | 6 / 1
+   fiora-unseen  n  59 | MATCH 0.898 | DF 0.780 | 1/6 | 8 / 1
+   scaf-disjoint n 139 | MATCH 0.842 | DF 0.835 | 2/22 | 3 / 2
+   np            n 198 | MATCH 0.803 | DF 0.778 | 3/39 | 8 / 3
+   tims          n 183 | MATCH 0.792 | DF 0.781 | 3/38 | 5 / 3
+
+7. pairwise vs per-molecule weighting (each molecule weight 1, split over its pairs)
+   MATCH  pairwise 0.744 over 714 pairs | per-molecule 0.740 over 258 molecules
+   DF     pairwise 0.820 over 401 pairs | per-molecule 0.807 over 197 molecules
+   identical set per-molecule: MATCH 0.846, DF 0.807 over 197 molecules
+
+8. incremental test on 453 pairs with MATCH and DF both present (220 molecules), grouped 5-fold by molecule,
+   symmetric logistic without intercept (each pair in both orientations), features standardised on the training folds only
+   MATCH only  out-of-fold pair accuracy 368/453 = 0.812, log-loss 0.4448
+   DF only     out-of-fold pair accuracy 329/453 = 0.726, log-loss 0.4600
+   MATCH + DF  out-of-fold pair accuracy 363/453 = 0.801, log-loss 0.4373
+   (exact ties z = 0 count as wrong)
+
+9/10. XFRAG-A eligibility funnel (frozen: rank 2-3 same formula, pool = rank 1 unchanged by rule i and base, dDF > tDF = 80th pct |dDF|, >= 3/4 neural)
+
+   base XF3: cohort lists 516 -> pool lists 456 -> lists with a rank 2-3 same-formula challenger 386 (733 pairs)
+     pool pairs              733 pairs in 386 lists | leader correct 336, challenger correct 104, neither 293
+     DF present              291 pairs in 192 lists | leader correct 154, challenger correct  34, neither 103
+     dDF > 0                  65 pairs in  50 lists | leader correct  16, challenger correct  18, neither  31
+     dDF > tDF (0.820)         6 pairs in   5 lists | leader correct   2, challenger correct   2, neither   2
+     + >= 3/4 neural           2 pairs in   1 lists | leader correct   0, challenger correct   1, neither   1
+     dDF distribution: share |dDF| = 1 0.058, share 0 0.186, quantiles of |dDF| 50/80/90 0.381/0.820/0.943
+     among dDF > 0 (DF prefers the challenger): challenger correct 18, leader correct 16, neither 31 -> a swap on these would be 18 up / 16 down / 31 neutral before the threshold and neural filter
+     dDF > 0 and >= 3/4 neural (no threshold, for information only, NOT a new rule): 33 pairs, challenger correct 15, leader correct 0, neither 18
+
+   base XFU: cohort lists 516 -> pool lists 439 -> lists with a rank 2-3 same-formula challenger 369 (700 pairs)
+     pool pairs              700 pairs in 369 lists | leader correct 332, challenger correct  92, neither 276
+     DF present              274 pairs in 181 lists | leader correct 153, challenger correct  25, neither  96
+     dDF > 0                  52 pairs in  42 lists | leader correct  16, challenger correct  10, neither  26
+     dDF > tDF (0.829)         4 pairs in   4 lists | leader correct   2, challenger correct   1, neither   1
+     + >= 3/4 neural           0 pairs in   0 lists | leader correct   0, challenger correct   0, neither   0
+     dDF distribution: share |dDF| = 1 0.062, share 0 0.193, quantiles of |dDF| 50/80/90 0.403/0.829/0.944
+     among dDF > 0 (DF prefers the challenger): challenger correct 10, leader correct 16, neither 26 -> a swap on these would be 10 up / 16 down / 26 neutral before the threshold and neural filter
+     dDF > 0 and >= 3/4 neural (no threshold, for information only, NOT a new rule): 20 pairs, challenger correct 7, leader correct 0, neither 13

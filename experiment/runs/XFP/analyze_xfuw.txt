@@ -1,0 +1,12 @@
+P2 fires 22, E2 fires 23; additions on lists XFU left unchanged: 11 (P2 7, E2 7)
+  all           n 516 changed 11 up  4 down  1 neutral  6 dMRR +0.0039 [+0.0003, +0.0087]
+  fiora-unseen  n 210 changed  2 up  1 down  0 neutral  1 dMRR +0.0024 [+0.0000, +0.0071]
+  np            n 201 changed  5 up  2 down  0 neutral  3 dMRR +0.0058 [+0.0000, +0.0149]
+  tims          n 177 changed  3 up  1 down  0 neutral  2 dMRR +0.0028 [+0.0000, +0.0085]
+  no-tims       n 339 changed  8 up  3 down  1 neutral  4 dMRR +0.0044 [-0.0005, +0.0108]
+  overlap       n 318 changed  9 up  3 down  1 neutral  5 dMRR +0.0047 [-0.0005, +0.0115]
+  clean         n 198 changed  2 up  1 down  0 neutral  1 dMRR +0.0025 [+0.0000, +0.0076]
+  scaf-disjoint n 137 changed  2 up  0 down  0 neutral  2 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 changed  5 up  2 down  1 neutral  2 dMRR +0.0031 [-0.0013, +0.0094]
+ACCEPTANCE BAR (frozen): PASS
+test coverage: molecules with both polarities 84 / 400; molecule-adducts with >= 3 energies 129

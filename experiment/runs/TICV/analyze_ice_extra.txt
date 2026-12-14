@@ -1,0 +1,255 @@
+A  cap-order check: offline re-implementation vs the Kaggle cell
+
+ XT3: skipped FIORA lists 30 | cell stats {'lists': 486, 'prefiltered': 173, 'fiora_scored': 170, 'ice_scored': 170, 'no_agreement': 107} eligible 63
+   offline stats {'lists': 486, 'prefiltered': 173, 'no_agreement': 106, 'leader_unscored': 3} eligible 64
+   top-30 set equal: False | same order: False | shared 28
+   cell #6 WWYQJKVSCKMFCP offline position 7
+   cell #7 JBGSWIBJAGBGOP offline position 8
+   cell #8 DEXCTPMEHCPESZ offline position 9
+   cell #9 DMUAPQTXSSNEDD offline position 10
+   cell #10 ASUTZQLVASHGKV offline position 11
+   cell #11 OIGNJSKKLXVSLS offline position 12
+   cell #12 CEIUIHOQDSVZJQ offline position 13
+   cell #13 ATBZZQPALSPNMF offline position 14
+   cell #14 NTBUBTCXACOEEC offline position 15
+   cell #15 CGKWSLSAYABZTL offline position 16
+   cell #16 YZMKFMIZNSOPSN offline position 17
+   cell #17 VPGMCCIECGDASG offline position 18
+   cell #18 KKRXDNYRUZGPFM offline position 20
+   cell #19 JQWFJSITMYCDOV offline position 21
+   cell #20 WLTYMLUGXVMIBT offline position 22
+   cell #21 CTRLABGOLIVAIY offline position 23
+   cell #22 QJKZQZYKOMVBQO offline position 24
+   cell #23 UGQMRVRMYYASKQ offline position 25
+   cell #24 VMMBHAPOTZQXCR offline position 26
+   cell #25 DVSZTYJRXBBIFA offline position 27
+   cell #26 UYQMTWMXBKEHJQ offline position 28
+   cell #27 DZNNIRHFSWTOJH offline position 29
+   cell #28 DVGGLGXQSFURLP offline position 30
+   cell #29 BZCALJIHZVNMGJ offline position 31
+   cell #30 RHVWQVSLVMXMBR offline position 32
+   offline #6 HGJXAVROWQLCTP not fired by the cell (offline fiora margin 1.53e-16, ice 0.2193)
+   offline #19 OHDQLTAYHMLRBA not fired by the cell (offline fiora margin 4.44e-16, ice 0.1391)
+   max |ICE margin diff| 6.21e-07 | max |FIORA margin diff| 4.89e-07 on 30 shared fires
+
+ XTU: skipped FIORA lists 47 | cell stats {'lists': 469, 'prefiltered': 156, 'fiora_scored': 153, 'ice_scored': 153, 'no_agreement': 104} eligible 49
+   offline stats {'lists': 469, 'prefiltered': 156, 'no_agreement': 103, 'leader_unscored': 3} eligible 50
+   top-30 set equal: False | same order: False | shared 28
+   cell #4 WWYQJKVSCKMFCP offline position 5
+   cell #5 CEIUIHOQDSVZJQ offline position 6
+   cell #6 NTBUBTCXACOEEC offline position 7
+   cell #7 YZMKFMIZNSOPSN offline position 8
+   cell #8 VPGMCCIECGDASG offline position 9
+   cell #9 KKRXDNYRUZGPFM offline position 11
+   cell #10 JQWFJSITMYCDOV offline position 12
+   cell #11 WLTYMLUGXVMIBT offline position 13
+   cell #12 CTRLABGOLIVAIY offline position 14
+   cell #13 QJKZQZYKOMVBQO offline position 15
+   cell #14 UGQMRVRMYYASKQ offline position 16
+   cell #15 VMMBHAPOTZQXCR offline position 17
+   cell #16 DVSZTYJRXBBIFA offline position 18
+   cell #17 DZNNIRHFSWTOJH offline position 19
+   cell #18 DVGGLGXQSFURLP offline position 20
+   cell #19 BZCALJIHZVNMGJ offline position 21
+   cell #20 RHVWQVSLVMXMBR offline position 22
+   cell #21 YLTPWCZXKJSORQ offline position 23
+   cell #22 ZPGCWJYLDJUWDI other challenger offline
+   cell #22 ZPGCWJYLDJUWDI offline position 26
+   cell #23 FSKPDOZBWMKQBY not eligible offline (cell fiora margin 0.0, ice 0.063874)
+   cell #26 CMKFQVZJOWHHDV offline position 27
+   cell #27 LBGLGTAQLROFTM offline position 28
+   cell #28 SQOJOAFXDQDRGF offline position 29
+   cell #29 XRGWZIGGCNSFRY offline position 30
+   cell #30 KQYNNEFXSOOTEY offline position 31
+   offline #4 HGJXAVROWQLCTP not fired by the cell (offline fiora margin 1.53e-16, ice 0.2193)
+   offline #10 OHDQLTAYHMLRBA not fired by the cell (offline fiora margin 4.44e-16, ice 0.1391)
+   max |ICE margin diff| 9.16e-03 | max |FIORA margin diff| 4.83e-02 on 29 shared fires
+
+B  swaps beyond the cap (offline eligible list, ICE-margin rank 31+), i.e. what the uncapped XT3N / XTUN add
+
+XT3 capped part (offline ranks 1-30): 30 swaps
+  all           n 516 swaps 30 up 13 down  4 neutral 13 sum dRR +6.333 dMRR +0.0123 [+0.0055, +0.0203]
+  fiora-unseen  n 210 swaps 12 up  4 down  1 neutral  7 sum dRR +2.000 dMRR +0.0095 [+0.0008, +0.0206]
+  np            n 201 swaps 13 up  4 down  3 neutral  6 sum dRR +1.833 dMRR +0.0091 [-0.0008, +0.0216]
+  tims          n 177 swaps 11 up  4 down  2 neutral  5 sum dRR +2.000 dMRR +0.0113 [-0.0000, +0.0254]
+  no-tims       n 339 swaps 19 up  9 down  2 neutral  8 sum dRR +4.333 dMRR +0.0128 [+0.0044, +0.0221]
+  overlap       n 318 swaps 19 up  9 down  4 neutral  6 sum dRR +4.167 dMRR +0.0131 [+0.0037, +0.0236]
+  clean         n 198 swaps 11 up  4 down  0 neutral  7 sum dRR +2.167 dMRR +0.0109 [+0.0025, +0.0227]
+  conf          n 265 swaps 16 up  9 down  1 neutral  6 sum dRR +4.500 dMRR +0.0170 [+0.0063, +0.0289]
+
+XT3 beyond-cap pool X (ranks 31+): 34 swaps
+  all           n 516 swaps 34 up 12 down  7 neutral 15 sum dRR +3.500 dMRR +0.0068 [-0.0010, +0.0149]
+  fiora-unseen  n 210 swaps 13 up  3 down  5 neutral  5 sum dRR -0.333 dMRR -0.0016 [-0.0135, +0.0095]
+  np            n 201 swaps 16 up  7 down  2 neutral  7 sum dRR +2.833 dMRR +0.0141 [+0.0000, +0.0299]
+  tims          n 177 swaps 13 up  6 down  2 neutral  5 sum dRR +2.167 dMRR +0.0122 [-0.0028, +0.0292]
+  no-tims       n 339 swaps 21 up  6 down  5 neutral 10 sum dRR +1.333 dMRR +0.0039 [-0.0049, +0.0133]
+  overlap       n 318 swaps 21 up  9 down  2 neutral 10 sum dRR +3.833 dMRR +0.0121 [+0.0016, +0.0236]
+  clean         n 198 swaps 13 up  3 down  5 neutral  5 sum dRR -0.333 dMRR -0.0017 [-0.0143, +0.0109]
+  conf          n 265 swaps 14 up  5 down  4 neutral  5 sum dRR +1.167 dMRR +0.0044 [-0.0050, +0.0151]
+   pool X by ICE-margin band: 0.00-0.01: 7 swaps up 2 down 3 | 0.01-0.02: 4 swaps up 3 down 0 | 0.02-0.05: 15 swaps up 6 down 3 | 0.05-1.00: 8 swaps up 1 down 1
+
+XTU capped part (offline ranks 1-30): 30 swaps
+  all           n 516 swaps 30 up  9 down  5 neutral 16 sum dRR +3.500 dMRR +0.0068 [+0.0003, +0.0142]
+  fiora-unseen  n 210 swaps 13 up  3 down  2 neutral  8 sum dRR +1.000 dMRR +0.0048 [-0.0048, +0.0167]
+  np            n 201 swaps 11 up  3 down  2 neutral  6 sum dRR +1.167 dMRR +0.0058 [-0.0050, +0.0182]
+  tims          n 177 swaps  8 up  3 down  1 neutral  4 sum dRR +1.333 dMRR +0.0075 [-0.0047, +0.0217]
+  no-tims       n 339 swaps 22 up  6 down  4 neutral 12 sum dRR +2.167 dMRR +0.0064 [-0.0015, +0.0148]
+  overlap       n 318 swaps 17 up  6 down  3 neutral  8 sum dRR +2.500 dMRR +0.0079 [-0.0005, +0.0178]
+  clean         n 198 swaps 13 up  3 down  2 neutral  8 sum dRR +1.000 dMRR +0.0051 [-0.0051, +0.0160]
+  conf          n 265 swaps 16 up  6 down  3 neutral  7 sum dRR +2.333 dMRR +0.0088 [-0.0013, +0.0201]
+
+XTU beyond-cap pool X (ranks 31+): 20 swaps
+  all           n 516 swaps 20 up  8 down  3 neutral  9 sum dRR +3.000 dMRR +0.0058 [+0.0000, +0.0123]
+  fiora-unseen  n 210 swaps  8 up  3 down  2 neutral  3 sum dRR +0.833 dMRR +0.0040 [-0.0056, +0.0143]
+  np            n 201 swaps 11 up  4 down  1 neutral  6 sum dRR +1.667 dMRR +0.0083 [-0.0025, +0.0199]
+  tims          n 177 swaps  9 up  3 down  1 neutral  5 sum dRR +1.000 dMRR +0.0056 [-0.0056, +0.0169]
+  no-tims       n 339 swaps 11 up  5 down  2 neutral  4 sum dRR +2.000 dMRR +0.0059 [-0.0010, +0.0143]
+  overlap       n 318 swaps 12 up  5 down  1 neutral  6 sum dRR +2.167 dMRR +0.0068 [+0.0000, +0.0152]
+  clean         n 198 swaps  8 up  3 down  2 neutral  3 sum dRR +0.833 dMRR +0.0042 [-0.0051, +0.0152]
+  conf          n 265 swaps  9 up  4 down  2 neutral  3 sum dRR +1.333 dMRR +0.0050 [-0.0025, +0.0138]
+   pool X by ICE-margin band: 0.00-0.01: 6 swaps up 2 down 2 | 0.01-0.02: 3 swaps up 2 down 0 | 0.02-0.05: 11 swaps up 4 down 1 | 0.05-1.00: 0 swaps up 0 down 0
+
+C  disagreement among XF3, XFU, XT3, XTU on the cohort (from the cells' own fire lists)
+  XF3: rank-1 changed vs XIW3 on 30 lists, dMRR +0.0191
+  XFU: rank-1 changed vs XIW3 on 47 lists, dMRR +0.0268
+  XT3: rank-1 changed vs XIW3 on 60 lists, dMRR +0.0317
+  XTU: rank-1 changed vs XIW3 on 77 lists, dMRR +0.0349
+  XF3 vs XFU: rank-1 differs on 17 lists (3.3%) | XF3 right 2, XFU right 10, neither 5 | dMRR XF3-XFU -0.0078
+  XF3 vs XT3: rank-1 differs on 30 lists (5.8%) | XF3 right 0, XT3 right 13, neither 17 | dMRR XF3-XT3 -0.0126
+  XF3 vs XTU: rank-1 differs on 47 lists (9.1%) | XF3 right 4, XTU right 20, neither 23 | dMRR XF3-XTU -0.0158
+  XFU vs XT3: rank-1 differs on 30 lists (5.8%) | XFU right 5, XT3 right 10, neither 15 | dMRR XFU-XT3 -0.0048
+  XFU vs XTU: rank-1 differs on 30 lists (5.8%) | XFU right 2, XTU right 10, neither 18 | dMRR XFU-XTU -0.0081
+  XT3 vs XTU: rank-1 differs on 20 lists (3.9%) | XT3 right 5, XTU right 8, neither 7 | dMRR XT3-XTU -0.0032
+  all four agree on rank 1 for 469 of 516 lists
+
+D  selective ICE on the beyond-cap pool X (frozen conditions, see docstring)
+
+ XT3: pool X 34 | E_ISDB 2 | E_POL 25 | E_UNAN 7
+
+ XT3 SEL1 (PRIMARY) X and E_ISDB: 2 swaps
+  all           n 516 swaps  2 up  1 down  0 neutral  1 sum dRR +0.667 dMRR +0.0013 [+0.0000, +0.0039]
+  fiora-unseen  n 210 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  1 up  0 down  0 neutral  1 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  clean         n 198 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  1 up  1 down  0 neutral  0 sum dRR +0.667 dMRR +0.0033 [+0.0000, +0.0100]
+  conf          n 265 swaps  1 up  0 down  0 neutral  1 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+
+ XT3 SEL2 X and E_UNAN: 7 swaps
+  all           n 516 swaps  7 up  2 down  1 neutral  4 sum dRR +0.833 dMRR +0.0016 [-0.0006, +0.0048]
+  fiora-unseen  n 210 swaps  2 up  0 down  1 neutral  1 sum dRR -0.167 dMRR -0.0008 [-0.0024, +0.0000]
+  no-tims       n 339 swaps  4 up  1 down  1 neutral  2 sum dRR +0.333 dMRR +0.0010 [-0.0015, +0.0044]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 sum dRR -0.167 dMRR -0.0008 [-0.0025, +0.0000]
+  np            n 201 swaps  3 up  1 down  0 neutral  2 sum dRR +0.500 dMRR +0.0025 [+0.0000, +0.0075]
+  conf          n 265 swaps  3 up  1 down  1 neutral  1 sum dRR +0.333 dMRR +0.0013 [-0.0019, +0.0057]
+
+ XT3 SEL3 X and E_POL: 25 swaps
+  all           n 516 swaps 25 up  7 down  6 neutral 12 sum dRR +1.333 dMRR +0.0026 [-0.0036, +0.0094]
+  fiora-unseen  n 210 swaps 12 up  3 down  5 neutral  4 sum dRR -0.333 dMRR -0.0016 [-0.0127, +0.0103]
+  no-tims       n 339 swaps 18 up  4 down  5 neutral  9 sum dRR +0.333 dMRR +0.0010 [-0.0069, +0.0098]
+  clean         n 198 swaps 12 up  3 down  5 neutral  4 sum dRR -0.333 dMRR -0.0017 [-0.0135, +0.0109]
+  np            n 201 swaps  9 up  4 down  1 neutral  4 sum dRR +1.667 dMRR +0.0083 [-0.0025, +0.0208]
+  conf          n 265 swaps 12 up  3 down  4 neutral  5 sum dRR +0.167 dMRR +0.0006 [-0.0075, +0.0094]
+
+ XT3 SEL4 X and >=2 of 3: 6 swaps
+  all           n 516 swaps  6 up  1 down  1 neutral  4 sum dRR +0.333 dMRR +0.0006 [-0.0010, +0.0029]
+  fiora-unseen  n 210 swaps  2 up  0 down  1 neutral  1 sum dRR -0.167 dMRR -0.0008 [-0.0024, +0.0000]
+  no-tims       n 339 swaps  4 up  0 down  1 neutral  3 sum dRR -0.167 dMRR -0.0005 [-0.0015, +0.0000]
+  clean         n 198 swaps  2 up  0 down  1 neutral  1 sum dRR -0.167 dMRR -0.0008 [-0.0025, +0.0000]
+  np            n 201 swaps  2 up  1 down  0 neutral  1 sum dRR +0.500 dMRR +0.0025 [+0.0000, +0.0075]
+  conf          n 265 swaps  3 up  0 down  1 neutral  2 sum dRR -0.167 dMRR -0.0006 [-0.0019, +0.0000]
+
+ XT3 X rejected by all three: 6 swaps
+  all           n 516 swaps  6 up  3 down  1 neutral  2 sum dRR +1.000 dMRR +0.0019 [-0.0019, +0.0058]
+  fiora-unseen  n 210 swaps  1 up  0 down  0 neutral  1 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  2 up  1 down  0 neutral  1 sum dRR +0.500 dMRR +0.0015 [+0.0000, +0.0044]
+  clean         n 198 swaps  1 up  0 down  0 neutral  1 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  5 up  2 down  1 neutral  2 sum dRR +0.500 dMRR +0.0025 [-0.0050, +0.0124]
+  conf          n 265 swaps  1 up  1 down  0 neutral  0 sum dRR +0.500 dMRR +0.0019 [+0.0000, +0.0057]
+   same conditions on the CAPPED 30 (for reference): E_ISDB 4 (up 2 down 1) | E_POL 28 (up 13 down 4) | E_UNAN 17 (up 9 down 3)
+
+ XTU: pool X 20 | E_ISDB 0 | E_POL 15 | E_UNAN 2
+
+ XTU SEL1 (PRIMARY) X and E_ISDB: 0 swaps
+  all           n 516 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  fiora-unseen  n 210 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  clean         n 198 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+
+ XTU SEL2 X and E_UNAN: 2 swaps
+  all           n 516 swaps  2 up  0 down  0 neutral  2 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  fiora-unseen  n 210 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  clean         n 198 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  2 up  0 down  0 neutral  2 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+
+ XTU SEL3 X and E_POL: 15 swaps
+  all           n 516 swaps 15 up  5 down  3 neutral  7 sum dRR +1.500 dMRR +0.0029 [-0.0019, +0.0087]
+  fiora-unseen  n 210 swaps  8 up  3 down  2 neutral  3 sum dRR +0.833 dMRR +0.0040 [-0.0048, +0.0143]
+  no-tims       n 339 swaps 10 up  4 down  2 neutral  4 sum dRR +1.500 dMRR +0.0044 [-0.0020, +0.0118]
+  clean         n 198 swaps  8 up  3 down  2 neutral  3 sum dRR +0.833 dMRR +0.0042 [-0.0059, +0.0152]
+  np            n 201 swaps  7 up  2 down  1 neutral  4 sum dRR +0.667 dMRR +0.0033 [-0.0050, +0.0133]
+  conf          n 265 swaps  8 up  3 down  2 neutral  3 sum dRR +0.833 dMRR +0.0031 [-0.0038, +0.0113]
+
+ XTU SEL4 X and >=2 of 3: 1 swaps
+  all           n 516 swaps  1 up  0 down  0 neutral  1 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  fiora-unseen  n 210 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  clean         n 198 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  1 up  0 down  0 neutral  1 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  conf          n 265 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+
+ XTU X rejected by all three: 4 swaps
+  all           n 516 swaps  4 up  3 down  0 neutral  1 sum dRR +1.500 dMRR +0.0029 [+0.0000, +0.0068]
+  fiora-unseen  n 210 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  no-tims       n 339 swaps  1 up  1 down  0 neutral  0 sum dRR +0.500 dMRR +0.0015 [+0.0000, +0.0044]
+  clean         n 198 swaps  0 up  0 down  0 neutral  0 sum dRR +0.000 dMRR +0.0000 [+0.0000, +0.0000]
+  np            n 201 swaps  3 up  2 down  0 neutral  1 sum dRR +1.000 dMRR +0.0050 [+0.0000, +0.0124]
+  conf          n 265 swaps  1 up  1 down  0 neutral  0 sum dRR +0.500 dMRR +0.0019 [+0.0000, +0.0057]
+   same conditions on the CAPPED 30 (for reference): E_ISDB 4 (up 2 down 0) | E_POL 24 (up 7 down 4) | E_UNAN 10 (up 4 down 2)
+
+E  the cells' own ICE fires (exact Kaggle output) by subset, and FIORA exact-tie lists
+
+XT3 cell ICE fires (exact): 30 swaps
+  all           n 516 swaps 30 up 13 down  3 neutral 14 sum dRR +6.500 dMRR +0.0126 [+0.0055, +0.0210]
+  fiora-unseen  n 210 swaps 12 up  4 down  1 neutral  7 sum dRR +2.000 dMRR +0.0095 [+0.0000, +0.0214]
+  np            n 201 swaps 13 up  4 down  2 neutral  7 sum dRR +2.000 dMRR +0.0100 [-0.0000, +0.0224]
+  tims          n 177 swaps 11 up  4 down  2 neutral  5 sum dRR +2.000 dMRR +0.0113 [-0.0000, +0.0254]
+  no-tims       n 339 swaps 19 up  9 down  1 neutral  9 sum dRR +4.500 dMRR +0.0133 [+0.0049, +0.0226]
+  overlap       n 318 swaps 19 up  9 down  3 neutral  7 sum dRR +4.333 dMRR +0.0136 [+0.0042, +0.0241]
+  clean         n 198 swaps 11 up  4 down  0 neutral  7 sum dRR +2.167 dMRR +0.0109 [+0.0025, +0.0227]
+  conf          n 265 swaps 15 up  9 down  1 neutral  5 sum dRR +4.500 dMRR +0.0170 [+0.0063, +0.0289]
+
+XTU cell ICE fires (exact): 30 swaps
+  all           n 516 swaps 30 up 10 down  4 neutral 16 sum dRR +4.167 dMRR +0.0081 [+0.0013, +0.0152]
+  fiora-unseen  n 210 swaps 14 up  4 down  2 neutral  8 sum dRR +1.500 dMRR +0.0071 [-0.0032, +0.0198]
+  np            n 201 swaps 10 up  3 down  1 neutral  6 sum dRR +1.333 dMRR +0.0066 [-0.0041, +0.0191]
+  tims          n 177 swaps  8 up  3 down  1 neutral  4 sum dRR +1.333 dMRR +0.0075 [-0.0047, +0.0217]
+  no-tims       n 339 swaps 22 up  7 down  3 neutral 12 sum dRR +2.833 dMRR +0.0084 [+0.0005, +0.0177]
+  overlap       n 318 swaps 16 up  6 down  2 neutral  8 sum dRR +2.667 dMRR +0.0084 [+0.0000, +0.0183]
+  clean         n 198 swaps 14 up  4 down  2 neutral  8 sum dRR +1.500 dMRR +0.0076 [-0.0034, +0.0194]
+  conf          n 265 swaps 17 up  7 down  3 neutral  7 sum dRR +2.833 dMRR +0.0107 [+0.0006, +0.0226]
+  XT3 offline eligible with |FIORA margin| < 1e-9 (exact ties, eligibility decided by float noise): HGJXAVROWQLCTP pos 6 d -0.167, OHDQLTAYHMLRBA pos 19 d +0.000, NJPPRUHMLBFESA pos 50 d -0.500
+  XTU offline eligible with |FIORA margin| < 1e-9 (exact ties, eligibility decided by float noise): HGJXAVROWQLCTP pos 4 d -0.167, OHDQLTAYHMLRBA pos 10 d +0.000, NJPPRUHMLBFESA pos 38 d -0.500
+  XT3 cell fires with |FIORA margin| < 1e-9: none
+  XTU cell fires with |FIORA margin| < 1e-9: ZPGCWJYLDJUWDI d +0.000, FSKPDOZBWMKQBY d +0.000
+
+XT3 beyond-cap pool X without exact FIORA ties: 33 swaps
+  all           n 516 swaps 33 up 12 down  6 neutral 15 sum dRR +4.000 dMRR +0.0078 [+0.0000, +0.0158]
+  fiora-unseen  n 210 swaps 12 up  3 down  4 neutral  5 sum dRR +0.167 dMRR +0.0008 [-0.0103, +0.0119]
+  no-tims       n 339 swaps 20 up  6 down  4 neutral 10 sum dRR +1.833 dMRR +0.0054 [-0.0029, +0.0147]
+  overlap       n 318 swaps 21 up  9 down  2 neutral 10 sum dRR +3.833 dMRR +0.0121 [+0.0016, +0.0241]
+  clean         n 198 swaps 12 up  3 down  4 neutral  5 sum dRR +0.167 dMRR +0.0008 [-0.0101, +0.0126]
+  np            n 201 swaps 16 up  7 down  2 neutral  7 sum dRR +2.833 dMRR +0.0141 [-0.0017, +0.0299]
+  conf          n 265 swaps 13 up  5 down  3 neutral  5 sum dRR +1.667 dMRR +0.0063 [-0.0025, +0.0157]
+
+XTU beyond-cap pool X without exact FIORA ties: 19 swaps
+  all           n 516 swaps 19 up  8 down  2 neutral  9 sum dRR +3.500 dMRR +0.0068 [+0.0013, +0.0129]
+  fiora-unseen  n 210 swaps  7 up  3 down  1 neutral  3 sum dRR +1.333 dMRR +0.0063 [-0.0008, +0.0159]
+  no-tims       n 339 swaps 10 up  5 down  1 neutral  4 sum dRR +2.500 dMRR +0.0074 [+0.0010, +0.0147]
+  overlap       n 318 swaps 12 up  5 down  1 neutral  6 sum dRR +2.167 dMRR +0.0068 [+0.0000, +0.0152]
+  clean         n 198 swaps  7 up  3 down  1 neutral  3 sum dRR +1.333 dMRR +0.0067 [-0.0008, +0.0168]
+  np            n 201 swaps 11 up  4 down  1 neutral  6 sum dRR +1.667 dMRR +0.0083 [-0.0025, +0.0207]
+  conf          n 265 swaps  8 up  4 down  1 neutral  3 sum dRR +1.833 dMRR +0.0069 [+0.0006, +0.0151]

@@ -1,0 +1,151 @@
+{
+ "rule": "fiora groups P2|E2",
+ "rerun": true,
+ "session_h": 1.038,
+ "npos": 3,
+ "maxrank": 3,
+ "p2_margin": 0.05,
+ "e2_min": 3,
+ "cap": 20,
+ "molecules": 516,
+ "skipped_fiora_lists": 30,
+ "stats": {
+  "lists": 486,
+  "prefiltered": 173,
+  "query_rows": 1332,
+  "predictions": 1841,
+  "fiora_errors": 0,
+  "with_groups": 170,
+  "no_groups": 3,
+  "p2": 8,
+  "e2": 10
+ },
+ "eligible": 15,
+ "fired": [
+  {
+   "mid": "CEIUIHOQDSVZJQ",
+   "lead": "CCCCCc1cc(=O)c2cccc(OC)c2n1C",
+   "chal": "CCCCCCCc1[nH]c2ccccc2c(=O)c1O",
+   "rank": 2,
+   "margin": 0.269806,
+   "rule": "P2"
+  },
+  {
+   "mid": "KKRXDNYRUZGPFM",
+   "lead": "CCCCCCCCc1cc(=O)c2ccccc2n1C",
+   "chal": "CCCCCCCCCc1cc(=O)c2ccccc2[nH]1",
+   "rank": 2,
+   "margin": 0.206114,
+   "rule": "P2"
+  },
+  {
+   "mid": "WWYQJKVSCKMFCP",
+   "lead": "COc1cc(-c2oc3cc(O)c(OC)c(O)c3c(=O)c2OC)ccc1O",
+   "chal": "COc1cc(C2Oc3cc(O)cc(O)c3C(=O)C2OC(C)=O)ccc1O",
+   "rank": 3,
+   "margin": 0.140515,
+   "rule": "P2"
+  },
+  {
+   "mid": "YZMKFMIZNSOPSN",
+   "lead": "C=C1CCC2(C)C3=C(C(=O)C4(CC4COC(C)=O)C(OC(C)=O)C3=O)C(OC(C)=O)C(O)C2C1=C",
+   "chal": "C=C1C2C(OC3CC(=O)OC4(C)COC(=O)CC4C32C)C(O)C2(C)C(c3ccoc3)CC(=O)C12O",
+   "rank": 2,
+   "margin": 0.125368,
+   "rule": "P2"
+  },
+  {
+   "mid": "DMUAPQTXSSNEDD",
+   "lead": "COC1CC(OC2C(C)C(=O)OC(C)C(C)C(OC(C)=O)C(C)C(=O)C3(CO3)CC(C)C(OC3OC(C)CC(N(C)C)C3OC(C)=O)C2C)OC(C)C1OC(C)=O",
+   "chal": "CCC(=O)OC1CC(=O)OC(C)CC=CC=CC(O)C(C)CC(CC=O)C(OC2OC(C)C(OC3CC(C)(O)C(OC(=O)CC)C(C)O3)C(N(C)C)C2O)C1OC",
+   "rank": 2,
+   "margin": 0.104963,
+   "rule": "E2"
+  },
+  {
+   "mid": "NYSZJNUIVUBQMM",
+   "lead": "COc1cc(O)cc2c1C(=O)CC(c1ccccc1)O2",
+   "chal": "COc1cc(O)c(C(=O)C=Cc2ccccc2)c(O)c1",
+   "rank": 3,
+   "margin": 0.101668,
+   "rule": "P2"
+  },
+  {
+   "mid": "CGKWSLSAYABZTL",
+   "lead": "CC(C)=CCc1c(O)cc(O)c2c1OC(c1ccc(O)cc1)CC2=O",
+   "chal": "CC(C)=CCc1cc(C2CC(=O)c3c(O)cc(O)cc3O2)ccc1O",
+   "rank": 2,
+   "margin": 0.067052,
+   "rule": "P2"
+  },
+  {
+   "mid": "SDIVYZXRQHWCKF",
+   "lead": "O=C(O)Cc1cn[nH]c1-c1ccccc1",
+   "chal": "Cc1c(-c2ccccc2)n[nH]c1C(=O)O",
+   "rank": 3,
+   "margin": 0.055698,
+   "rule": "E2"
+  },
+  {
+   "mid": "BZCALJIHZVNMGJ",
+   "lead": "COc1ccc(C=CC(=O)OC2CC(C)(O)C3C(OC4OC(CO)C(O)C(O)C4O)OC=CC23O)cc1",
+   "chal": "CC1CC2OC(=O)C(COC3OC(COC(=O)C=Cc4ccc(O)cc4)C(O)C(O)C3O)C2C1(O)CO",
+   "rank": 2,
+   "margin": 0.051329,
+   "rule": "P2"
+  },
+  {
+   "mid": "DZNNIRHFSWTOJH",
+   "lead": "O=C(O)Cn1ccc(=O)c2ccccc21",
+   "chal": "Cn1c(=O)cc(C(=O)O)c2ccccc21",
+   "rank": 3,
+   "margin": 0.051165,
+   "rule": "P2"
+  },
+  {
+   "mid": "IYGYMKDQCDOMRE",
+   "lead": "CC(N)C(=O)Oc1ccc2c(=O)c(-c3ccc4c(c3)OCCO4)coc2c1",
+   "chal": "CN1CCc2cc3c(cc2C1C1OC(=O)c2cc4c(cc21)OCO4)OCO3",
+   "rank": 2,
+   "margin": 0.045059,
+   "rule": "E2"
+  },
+  {
+   "mid": "FUQGIYDZGLORRC",
+   "lead": "COc1ccc(C=CC(=O)c2ccc(O)cc2O)cc1",
+   "chal": "COc1ccc(C=CC(=O)c2cc(O)ccc2O)cc1",
+   "rank": 2,
+   "margin": 0.039167,
+   "rule": "E2"
+  },
+  {
+   "mid": "XOJVHLIYNSOZOO",
+   "lead": "COc1ccc(CC2C(=O)OCC2Cc2ccc(OC3OC(CO)C(O)C(O)C3O)c(OC)c2)cc1OC",
+   "chal": "COc1ccc(CC2COC(=O)C2Cc2ccc(OC3OC(CO)C(O)C(O)C3O)c(OC)c2)cc1OC",
+   "rank": 3,
+   "margin": 0.029678,
+   "rule": "E2"
+  },
+  {
+   "mid": "CHERCCPWQNZOOH",
+   "lead": "O=C1c2ccccc2C(=O)c2c1cc(O)c(O)c2O",
+   "chal": "Cc1cc2c(oc1=O)C(=O)c1c(O)cccc1C2=O",
+   "rank": 3,
+   "margin": 0.014076,
+   "rule": "E2"
+  },
+  {
+   "mid": "HPNSFSBZBAHARI",
+   "lead": "COc1c(C)c2c(c(O)c1CC=C(C)CCC(=O)O)C(=O)OC2",
+   "chal": "COc1c(CC=C(C)CCC(=O)O)c(O)c(C)c2c1C(=O)OC2",
+   "rank": 2,
+   "margin": 0.011989,
+   "rule": "E2"
+  }
+ ],
+ "changed": 15,
+ "written": 15,
+ "fallback_unchanged": false,
+ "reason": null,
+ "seconds": 225.6
+}

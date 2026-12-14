@@ -1,0 +1,185 @@
+{
+ "rule": "XTU offline: ICE T2 cap 30 after the FIORA union (FIO1 FIORA scores; ~0 FIORA ties may differ in the cell)",
+ "fires": [
+  {
+   "mid": "OGMMHVDSLPLLTH",
+   "chal": "ZRDULDSITSDCQB",
+   "in_xf3": false,
+   "ice_margin": 0.282352
+  },
+  {
+   "mid": "XZTUSOXSLKTKJQ",
+   "chal": "MBLYZRMZFUWLOZ",
+   "in_xf3": false,
+   "ice_margin": 0.249921
+  },
+  {
+   "mid": "VDOSGJCSBVSXDK",
+   "chal": "VDOSGJCSBVSXDK",
+   "in_xf3": false,
+   "ice_margin": 0.24429
+  },
+  {
+   "mid": "HGJXAVROWQLCTP",
+   "chal": "OPGOQMMYBSLCLK",
+   "in_xf3": false,
+   "ice_margin": 0.219289
+  },
+  {
+   "mid": "WWYQJKVSCKMFCP",
+   "chal": "GOPRNCJZASYCJQ",
+   "in_xf3": false,
+   "ice_margin": 0.211785
+  },
+  {
+   "mid": "CEIUIHOQDSVZJQ",
+   "chal": "CEIUIHOQDSVZJQ",
+   "in_xf3": false,
+   "ice_margin": 0.172531
+  },
+  {
+   "mid": "NTBUBTCXACOEEC",
+   "chal": "YUFKWMXGTOJNRX",
+   "in_xf3": false,
+   "ice_margin": 0.156409
+  },
+  {
+   "mid": "YZMKFMIZNSOPSN",
+   "chal": "YNHDEFLYCIPDBN",
+   "in_xf3": false,
+   "ice_margin": 0.148243
+  },
+  {
+   "mid": "VPGMCCIECGDASG",
+   "chal": "VMTHPSSNJFUGBF",
+   "in_xf3": false,
+   "ice_margin": 0.146353
+  },
+  {
+   "mid": "OHDQLTAYHMLRBA",
+   "chal": "LZJRNLRASBVRRX",
+   "in_xf3": false,
+   "ice_margin": 0.13913
+  },
+  {
+   "mid": "KKRXDNYRUZGPFM",
+   "chal": "KKRXDNYRUZGPFM",
+   "in_xf3": false,
+   "ice_margin": 0.123761
+  },
+  {
+   "mid": "JQWFJSITMYCDOV",
+   "chal": "ORIBPRISLKRPRQ",
+   "in_xf3": false,
+   "ice_margin": 0.122203
+  },
+  {
+   "mid": "WLTYMLUGXVMIBT",
+   "chal": "WLTYMLUGXVMIBT",
+   "in_xf3": false,
+   "ice_margin": 0.109053
+  },
+  {
+   "mid": "CTRLABGOLIVAIY",
+   "chal": "QQCFBZCATDIWTH",
+   "in_xf3": false,
+   "ice_margin": 0.10302
+  },
+  {
+   "mid": "QJKZQZYKOMVBQO",
+   "chal": "CQULNEWSZBPFNL",
+   "in_xf3": false,
+   "ice_margin": 0.102748
+  },
+  {
+   "mid": "UGQMRVRMYYASKQ",
+   "chal": "UGQMRVRMYYASKQ",
+   "in_xf3": false,
+   "ice_margin": 0.089485
+  },
+  {
+   "mid": "VMMBHAPOTZQXCR",
+   "chal": "VMMBHAPOTZQXCR",
+   "in_xf3": false,
+   "ice_margin": 0.087938
+  },
+  {
+   "mid": "DVSZTYJRXBBIFA",
+   "chal": "NKWNFIPVJTZRHI",
+   "in_xf3": false,
+   "ice_margin": 0.083645
+  },
+  {
+   "mid": "DZNNIRHFSWTOJH",
+   "chal": "FPUDHXQUWBZZMY",
+   "in_xf3": false,
+   "ice_margin": 0.083562
+  },
+  {
+   "mid": "DVGGLGXQSFURLP",
+   "chal": "DVGGLGXQSFURLP",
+   "in_xf3": false,
+   "ice_margin": 0.075065
+  },
+  {
+   "mid": "BZCALJIHZVNMGJ",
+   "chal": "IWCWCYABXSEJSH",
+   "in_xf3": false,
+   "ice_margin": 0.074372
+  },
+  {
+   "mid": "RHVWQVSLVMXMBR",
+   "chal": "GNSHTSGCUGMNBL",
+   "in_xf3": false,
+   "ice_margin": 0.069202
+  },
+  {
+   "mid": "YLTPWCZXKJSORQ",
+   "chal": "YLTPWCZXKJSORQ",
+   "in_xf3": false,
+   "ice_margin": 0.068279
+  },
+  {
+   "mid": "UVZZDDLIOJPDKX",
+   "chal": "BZDSGPYPWVHLIA",
+   "in_xf3": false,
+   "ice_margin": 0.058704
+  },
+  {
+   "mid": "NYSZJNUIVUBQMM",
+   "chal": "CUGDOWNTXKLQMD",
+   "in_xf3": false,
+   "ice_margin": 0.056311
+  },
+  {
+   "mid": "ZPGCWJYLDJUWDI",
+   "chal": "RLKNBHVNXWPAIJ",
+   "in_xf3": false,
+   "ice_margin": 0.055886
+  },
+  {
+   "mid": "CMKFQVZJOWHHDV",
+   "chal": "XQASVHXFWTYIIG",
+   "in_xf3": false,
+   "ice_margin": 0.050604
+  },
+  {
+   "mid": "LBGLGTAQLROFTM",
+   "chal": "ZLUULKAMTCQCDH",
+   "in_xf3": false,
+   "ice_margin": 0.049848
+  },
+  {
+   "mid": "SQOJOAFXDQDRGF",
+   "chal": "SQOJOAFXDQDRGF",
+   "in_xf3": false,
+   "ice_margin": 0.045075
+  },
+  {
+   "mid": "XRGWZIGGCNSFRY",
+   "chal": "YTSXWTNKPYQBGN",
+   "in_xf3": false,
+   "ice_margin": 0.045051
+  }
+ ]
+}

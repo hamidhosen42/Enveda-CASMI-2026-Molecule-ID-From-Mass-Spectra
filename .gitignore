@@ -56,3 +56,5 @@ gpt/*.zip
 # kept local only: unpublished paper draft and third-party notebook archive
 IEEE Acess/
 public_0509_notebooks_20261127.zip
+experiment/public_0509_notebooks_20261127_part*.zip
+experiment/runs/paper_backup/

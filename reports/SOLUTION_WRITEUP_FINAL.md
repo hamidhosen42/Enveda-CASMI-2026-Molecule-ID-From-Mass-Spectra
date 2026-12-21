@@ -1,5 +1,6 @@
 **Team:** Hack2Publish (Md. Hamid Hosen, Esfer Sami, FOYSAL, Md Kishor Morol)
 **Result:** 591st of 7,275 teams (bronze) · 0.376 private MRR@25 · 0.535 public MRR@25
+**Code and experiment log:** [GitHub repository](https://github.com/hamidhosen42/Enveda-CASMI-2026-Molecule-ID-From-Mass-Spectra)
 
 Thanks to Enveda and Kaggle for the competition, and to everyone who shared notebooks, models and data. Our solution is built on that public work.
 
@@ -17,6 +18,8 @@ Our offline set had 516 training molecules that were held out from the fingerpri
 For each rule we counted how many lists got better or worse, and computed the change in MRR with a bootstrap interval. Before submitting, we checked that the notebook changed the same lists as the offline code.
 
 ## 2. Pipeline
+
+![Pipeline of the final submission: public community steps in grey, our ISDB and FIORA rules in blue](https://raw.githubusercontent.com/hamidhosen42/Enveda-CASMI-2026-Molecule-ID-From-Mass-Spectra/main/docs/assets/architecture.png)
 
 **Base (public work).** We started from sanpier's [Neural Rank-1 Swap notebook](https://www.kaggle.com/code/sanpier/casmi26-lb-0-531-neural-rank-1-swap). It does the following:
 
@@ -78,7 +81,7 @@ Each row is measured against the submission it was built on.
 
 *\*Measured on 265 molecules with a simpler base ranking, so not directly comparable with the other rows.*
 
-All eight looked positive offline. On private, five helped, two were flat and one was slightly negative. On public, five of the eight hurt. We rejected XC1 because it scored 0.526 on public, but at 0.379 it had the best private score of our last 50 submissions. Silver needed about 0.381, so choosing it would not have changed our medal.
+All eight looked positive offline. On private, five helped, two were flat and one was slightly negative. On public, five of the eight hurt. We rejected XC1 because it scored 0.526 on public, but at 0.379 it had the best private score of all our 224 submissions. Silver needed about 0.381, so choosing it would not have changed our medal.
 
 These differences are small, and the rules share the same base and scorers, so this is a hint rather than proof. The offline gains were also much larger than the private ones.
 

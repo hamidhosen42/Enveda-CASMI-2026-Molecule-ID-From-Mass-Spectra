@@ -1,0 +1,225 @@
+ref,date_utc,public,private,description
+56252377,2026-09-15,0.159,0.178,
+56259804,2026-09-15,0.180,0.191,
+56273224,2026-09-16,,,Notebook Enveda - Molecule Evidence Ranking | Version 1
+56273256,2026-09-16,0.255,0.249,Notebook Analog Propagation - CASMI 2026 baseline | Version 1
+56277092,2026-09-16,0.265,0.244,Notebook Analog Propagation - CASMI 2026 baseline | Version 2
+56280664,2026-09-16,,,Evidence ranking rerun v1: octaviograu pipeline + in-notebook GBDT ranker (tune split of enveda-np-examples)
+56280676,2026-09-16,,,
+56298440,2026-09-17,0.344,0.271,Notebook Enveda CASMI 2026 - Fast Spectral Cosine Baseline | Version 1
+56304528,2026-09-17,0.323,0.286,
+56382465,2026-09-20,0.342,0.275,"v2 two-ranker engine, w_pv=0.80, sim-ranker 4 seeds (main)"
+56454700,2026-09-22,0.346,0.279,Notebook CASMI26 Next Direct W088 | Version 1
+56462147,2026-09-22,0.335,0.278,v3: V17 pipeline + in-domain FPNet hh1 ensembled with public FPNet (no gate)
+56485011,2026-09-23,0.334,0.277,"v4: V17 pipeline, neural channel = in-domain hh2 FPNet only (replaces public model)"
+56489182,2026-09-23,0.333,0.283,"v5: V17 pipeline, hh2 FPNet only, logits x3.3 scale-calibrated to public ranker"
+56489196,2026-09-23,0.344,0.273,v6: V17 baseline (public FPNet) + ChEBI/LIPID MAPS in candidate pool (USE_BIO_DB=True)
+56597957,2026-09-27,0.344,0.277,"v1: 0.341 two-ranker engine + gated PubChem-only channel (lib_tau 0.9, slots 4,6..24"
+56600660,2026-09-27,0.350,0.286,Notebook CASMI'26: Two-Ranker Adduct-Shifted Engine | Version 1
+56608348,2026-09-27,0.350,0.286,Notebook Enveda CASMI 2026 | Version 1
+56644013,2026-09-28,0.371,0.333,Notebook Enveda 0.37 lb score | Version 1
+56673336,2026-09-29,0.378,0.339,Notebook casmi26-v4h-inference | Version 1
+56679324,2026-09-29,0.377,0.338,Notebook casmi26-v4m-inference | Version 1
+56688081,2026-09-29,0.376,0.336,"E1: V4M + merged FPNet view grouped by (mode, adduct)"
+56713185,2026-09-30,0.397,0.333,Notebook CASMI26 | v4n + Engine Fusion + Union [LB 0.399] | Version 1
+56713746,2026-09-30,0.400,0.337,Notebook Enveda CASMI 2026 V10 Apex Fusion SOTA | Version 1
+56748750,2026-10-01,,,Notebook casmi26 v29 fusion pop glmh | Version 1
+56749386,2026-10-01,0.394,0.338,
+56777147,2026-10-02,0.397,0.362,Notebook CASMI 26: From Spectra to Structures | Version 1
+56792254,2026-10-03,0.392,0.338,"E1: v29 anchor, public inputs only (no code change)"
+56792257,2026-10-03,0.397,0.338,E2: v29 + POP_LAM 0.25->0.15 (public popularity prior)
+56802778,2026-10-03,0.419,0.359,Notebook casmi26 v29 fusion pop glmh 0e8e2e | Version 1
+56808141,2026-10-03,0.420,0.356,Notebook CASMI26 V44 PairTail Locked Top1 | Version 1
+56816348,2026-10-04,0.380,0.340,E3: v29 + ICEBERG/GLACIER x0.5 when lib_max>=0.9 (public inputs; ref E1 0.397)
+56817668,2026-10-04,0.263,0.234,"own-v0.1 baseline: own S1 pool (COCONUT+train) + own FPNet single 34k, sum f.z, no library/ranker"
+56817673,2026-10-04,0.187,0.171,own-v0.1 train-first probe: baseline + every train.parquet structure ranked first
+56817678,2026-10-04,0.290,0.231,own-v0.1 coconut-only probe: baseline with COCONUT-only candidates (net value of train-only structures)
+56817686,2026-10-04,0.256,0.230,own-v0.1 adbal: baseline with adduct-balanced spectrum combination
+56849813,2026-10-05,0.290,0.235,own-v0.2 gate_top2 0.9 (primary): own COCONUT+FPNet + own library channel; strong = lib_top2_mean>=0.9; dev mix 0.346 vs 0.331
+56849816,2026-10-05,0.284,0.256,"own-v0.2 gate_conf (0.8,2) (secondary): strong = same-adduct>=0.8 & support08>=min(2,n_q); dev mix 0.361 vs 0.331"
+56871664,2026-10-06,0.433,0.363,Notebook Enveda CASMI 2026 V18 Sovereign Zenith | Version 1
+56872183,2026-10-06,0.433,0.361,Fork of public 0.425 V18 Sovereign Zenith (py313 rdkit fix included upstream)
+56913148,2026-10-07,0.420,0.358,Ablation v2: 0.417 v44 without decoy top-1 lock + py3.13 ICE/GL fix (ICE budget 300s as original)
+56929674,2026-10-08,0.419,0.365,Notebook CASMI26 Apex v180 Sovereign Titan | Version 1
+56941564,2026-10-08,0.419,0.363,Notebook CASMI26 Apex v180 Sovereign Titan | Version 1
+56945304,2026-10-08,0.419,0.364,Notebook CASMI26 Apex v180 Sovereign Titan | Version 2
+57002083,2026-10-09,0.433,0.361,Notebook CASMI26 V1.1 Metric Audit and Safe Tail | Version 1
+57050572,2026-10-10,0.440,0.364,Notebook CASMI26 E006 Window 40 ICE Fallback True | Version 1
+57096874,2026-10-12,0.438,0.369,Notebook CASMI26: Public Baseline Adaptation & Exper 6f3c10 | Version 1
+57143501,2026-10-13,0.441,0.360,Notebook casmi26-v7c-e006-fraggap | Version 1
+57258105,2026-10-16,0.451,0.358,Notebook CASMI26 V22 Rel150 E2R2 Clean | Version 1
+57340274,2026-10-18,0.454,0.356,Notebook casmi26 v459 e006 defaultimg | Version 1
+57360016,2026-10-18,0.455,0.357,Notebook casmi26-v14-pubchemlite | Version 1
+57418047,2026-10-20,0.456,0.356,Notebook 🔬 Forensics Lab: Apex Synthesis | Version 1
+57533419,2026-10-22,0.464,0.354,Notebook CASMI 26: The Data Behind Spectra to Structures | Version 1
+57650939,2026-10-26,0.467,0.355,Notebook LB [0.467] top-2 experiment | Version 1
+57707797,2026-10-27,0.472,0.352,Notebook CASMI 2026 | Spectral Parallax | Version 1
+57760566,2026-10-29,0.475,0.348,Notebook Enveda CASMI 2026 - MID | Version 1
+57811882,2026-10-30,0.477,0.348,Notebook Enveda CASMI 2026 - MID | Version 1
+57857906,2026-11-01,0.478,0.352,
+57953815,2026-11-03,0.480,0.356,Notebook Enveda CASMI 2026-0.480 | Version 1
+57971107,2026-11-04,0.469,0.349,Notebook casmi26-peaks-to-structures-v2 | Version 1
+58016893,2026-11-05,0.477,0.355,Notebook casmi26-peaks-to-structures-v2 20979b | Version 1
+58048976,2026-11-06,0.441,0.351,"EXP-1a: 0.478 base, engine FP bank = fold-safe FPNet x5 (published training code) instead of fpnet_full1"
+58051611,2026-11-06,0.481,0.357,"E-B1: team 0.480 + timsTOF mass prior ranks 2-25 (centre -1.5 ppm, free 3, full 8, w 0.15"
+58051734,2026-11-06,0.481,0.357,"E-B2: team 0.480 + timsTOF mass prior ranks 2-25 (centre -0.4 ppm electron-corrected, free 3, full 8, w 0.15)"
+58063260,2026-11-06,0.475,0.359,"E-A2: EB2 (0.481) + learned same-formula isomer reranker ranks 2-25 (LightGBM FR+DS+NN, alpha 2.0, FREEZE, lib<0.9)"
+58063457,2026-11-06,0.477,0.359,"E-A1: EB2 (0.481) + learned same-formula isomer reranker ranks 2-25 (LightGBM FR+DS+NN, alpha 1.0, FREEZE, lib<0.9)"
+58080618,2026-11-07,0.475,0.354,EB3: EB2 (0.481) + tri-force neural 0.50 sanpier + 0.25 bgunshui v2 + 0.25 bgunshui v4 (zz3 v30 recipe)
+58080857,2026-11-07,0.481,0.357,"EC1: EB2 (0.481) + newer open library overlay (MassBank 2026.03 open + GNPS CC0, not-in-train structures, TAU 0.80 K 5, lib<0.9)"
+58081384,2026-11-07,0.475,0.354,"EC3: EB3 (EB2 + tri-force neural) + newer open library overlay (MassBank 2026.03 open + GNPS CC0, not-in-train structures, TAU 0.80 K 5, lib<0.9)"
+58103756,2026-11-07,0.469,0.357,"ED1: EB2 + Variant M tuned on RP3 replay (mass w 0, neur 0.5, offset 6, CUSTOM leader)"
+58112879,2026-11-08,0.478,0.349,ED2: EB2 + Variant M neural weight 0.75 -> 1.0 (only change)
+58122713,2026-11-08,0.481,0.355,ed3: EB2 + NP_W 0.02->0.12 (only change)
+58123387,2026-11-08,0.481,0.357,ed4: EB2 + SPEC_W 0.05->0.10 (only change)
+58124082,2026-11-08,0.481,0.357,ed5: EB2 + LIB_HIT_GATE 0.87->0.78 (only change)
+58124790,2026-11-08,0.480,0.353,ed6: EB2 + POP_W 0.10->0.05 (only change)
+58144615,2026-11-09,0.470,0.356,"ED7: EB2 + public neural half sanpier v1 (16 ep) -> own retrain NN1 ep80, np-examples unseen (only change)"
+58146089,2026-11-09,0.451,0.354,"ED8: EB2 + public neural half sanpier v1 -> z-blend of own retrains NN2a ep160 (w192) + NN2b ep120 (w256), np-examples unseen (only change)"
+58151753,2026-11-09,0.483,0.354,Notebook casmi26-sovereign-zenith-v33 | Version 1
+58159640,2026-11-09,0.484,0.357,Notebook CASMI26 LB 0.484 | Peaks to Structures + ExtLib | Version 1
+58172915,2026-11-09,0.487,0.358,Notebook casmi26 v589 alex0484 extlib 87ae7d | Version 5
+58186624,2026-11-10,0.479,0.360,EE1: public 0.487 (zz3 v43) + v7 triple neural (heon29 verbatim)
+58186625,2026-11-10,0.483,0.356,"EE2: public 0.487 (zz3 v43), ExtLib promotion cosine 0.825 -> 0.80 (only change)"
+58186626,2026-11-10,0.483,0.356,"EE4: public 0.487 (zz3 v43), mass rank-1 rule MASS_LEAD_OFF 5.0 -> 4.0 ppm (only change)"
+58186740,2026-11-10,0.476,0.353,"EE3: public 0.487 (zz3 v43), neural ensemble public/v2 0.5/0.5 -> 0.65/0.35 (only change)"
+58211924,2026-11-10,0.487,0.358,EF1: team 0.487 (v589) + zz3 dual-mode neutral-mass guard (only change)
+58220295,2026-11-11,0.487,0.358,"KM1: alexchilton 0.487 (= guhongbin v589) verbatim, private fork on kishormorol, reproducibility check (no change)"
+58240393,2026-11-11,0.487,0.358,EF2: team 0.487 (v589) + zz3 LOTUS np_map augmentation (only change)
+58240538,2026-11-11,0.487,0.356,EF3: team 0.487 (v589) + zz3 library-leader and NP rank-1 promotions (only change)
+58240556,2026-11-11,0.487,0.358,"EF4: team 0.487 (v589) + ExtLib TAU 0.80->0.825, LIB_TAU 0.90->0.825 (only change)"
+58240870,2026-11-11,0.487,0.358,EF5: team 0.487 (v589) + mass rank-1 rule searches ranks 2-4 instead of 2-3 (only change)
+58276214,2026-11-12,0.480,0.357,EG1: team 0.487 (v589) + neural ensemble public/v80 0.5/0.5 -> 0.4/0.6 (only change)
+58276233,2026-11-12,0.476,0.353,EG2: team 0.487 (v589) + neural ensemble public/v80 0.5/0.5 -> 0.25/0.75 (only change)
+58276241,2026-11-12,0.467,0.356,EG3: team 0.487 (v589) + neural = v80 only (only change)
+58316013,2026-11-13,0.488,0.359,"EH1: team 0.487 (v589) + N-1c test-set network rerank LAM 0.25 TAU 0.6 (= public 0.488, verbatim)"
+58316026,2026-11-13,0.490,0.359,EH2: v589 + N-1c LAM 0.25 -> 0.40 (TAU 0.6)
+58316256,2026-11-13,0.487,0.358,EH3: v589 + N-1c LAM 0.25 -> 0.15 (TAU 0.6)
+58316264,2026-11-13,0.488,0.359,EH4: v589 + N-1c TAU 0.6 -> 0.5 (LAM 0.25)
+58316492,2026-11-13,0.488,0.359,EH5: v589 + N-1c TAU 0.6 -> 0.7 (LAM 0.25)
+58324493,2026-11-14,0.477,0.361,EI3: EH1 (v589 + N-1c) + ours neural half v80 -> NN1 ep80 (only change)
+58324639,2026-11-14,0.471,0.359,EI1: EH1 (v589 + N-1c) + public neural half sanpier v1 -> NN1 ep16 twin (only change)
+58324734,2026-11-14,0.475,0.360,EI2: EH1 (v589 + N-1c) + ours neural half v80 -> NN1 ep48 twin (only change)
+58332353,2026-11-14,0.473,0.354,EH7: v589 + N-1c LAM 0.80 (TAU 0.6)
+58332371,2026-11-14,0.472,0.353,EH8: v589 + N-1c LAM 1.00 (TAU 0.6)
+58360277,2026-11-15,0.484,0.357,EL3: v589 + N-1c LAM 0.40 -> 0.50 (TAU 0.6)
+58360344,2026-11-15,0.485,0.360,"EL2: EH2 (v589 + N-1c LAM 0.40) leaders kept, ranks 2-25 by LAM 0.80"
+58378762,2026-11-15,0.099,0.083,Notebook CASMI26 0.492 | Network Rerank + Learned Reranker | Version 1
+58388783,2026-11-15,0.492,0.359,"EL4: v589 + N-1c LAM 0.35 (TAU 0.6) = public 0.492 config, no learned reranker"
+58398751,2026-11-15,0.488,0.354,"EL6: EL4 (v589 + N-1c LAM 0.35) + N-1c v2 (pin lib>=0.9, anchors vote top-1, 2 rounds)"
+58414353,2026-11-16,0.492,0.359,EL7 c3gen: EL4 + network-delta analog generation
+58463669,2026-11-17,0.386,0.318,"EL8b: EL4 + ours half -> NN5 (nn4d recipe full data, SWA) + library-gated consensus 1/1"
+58493003,2026-11-18,0.492,0.359,EL9: EL4 + FRIGID (official weights) top-3 picks at ranks 2-4 for lib<0.9
+58508898,2026-11-18,0.490,0.368,"EL10: EL4 + EA2 learned isomer reranker ranks 2-25 (FREEZE, lib<0.9, alpha 1)"
+58519386,2026-11-18,0.495,0.367,Notebook CASMI26 LB 0.495 Network + FR + P5 Tail | Version 1
+58520082,2026-11-18,0.495,0.366,TP12: public 0.495 (taeyangg4) + P5 tail Engine-1 generator 12 parents / cap 300 (inserts ranks 3-25)
+58520404,2026-11-18,0.495,0.366,TP20: public 0.495 (taeyangg4) + P5 tail Engine-1 generator 20 parents / cap 500 (inserts ranks 3-25)
+58536134,2026-11-19,0.494,0.365,NL1: public 0.495 (taeyangg4) + D-L1 network library tau 0.5 / K 20 (rank 1 locked)
+58538455,2026-11-19,0.487,0.373,"NF1: public 0.495 (taeyangg4) + FR rank 2 unlocked (keep 1), W 5"
+58574855,2026-11-19,0.489,0.361,"LGA: public 0.495 + library-neighbour generation K5, best new product always at rank 2"
+58574856,2026-11-19,0.490,0.362,"LGB: public 0.495 + library-neighbour generation K5, rank 2 only if it beats rank 2 (FPNet z)"
+58575203,2026-11-19,0.494,0.364,"LGC: public 0.495 + library-neighbour generation K5, best new product always at rank 3"
+58613519,2026-11-20,0.488,0.367,AP1: 0.495 fork + APEX TAU 0.85
+58614023,2026-11-20,0.488,0.369,AP2: 0.495 fork + APEX TAU 0.90
+58614467,2026-11-20,0.495,0.364,AP3: 0.495 fork + APEX LIB_TAU 0.85
+58625732,2026-11-20,0.488,0.367,AP4: 0.495 fork + APEX promotions off (TAU 1.01)
+58626655,2026-11-20,0.488,0.364,AP5: 0.495 fork + APEX TAU 0.85 + LIB_TAU 0.85
+58641789,2026-11-21,0.495,0.363,AP6: 0.495 fork + APEX TAU 0.75
+58658871,2026-11-21,0.495,0.367,AP7: 0.495 fork + MassBank adduct precursor (E01b)
+58658872,2026-11-21,0.495,0.367,AP8: 0.495 fork + APEX window 20 ppm
+58677449,2026-11-21,0.498,0.368,AQ1: verbatim fork of goodpjw2008 APRIOR+UNIQ 0.498
+58683209,2026-11-21,0.498,0.368,AQ2: APRIOR 0.498 fork with UNIQ off (ablation)
+58703077,2026-11-22,0.498,0.368,"AQ3: AQ2 (APRIOR 0.498, UNIQ off) + NNET all ten adducts"
+58728063,2026-11-22,0.500,0.367,AQ4: verbatim fork of omerfarukmerey 0.500 (APRIOR stack + FR after P5)
+58735897,2026-11-22,0.501,0.367,Notebook casmi26-with-180x | Version 1
+58752438,2026-11-23,0.375,0.333,Notebook casmi26-v4g-inference_ | Version 1
+58755485,2026-11-23,0.500,0.367,AQ6 v3: AQ4 + NIST-row exclusion in APEX extlib
+58755879,2026-11-23,0.505,0.365,AQ7: AQ4 + NIST-row exclusion + NPX + E180X
+58801605,2026-11-24,0.506,0.365,AQ9: verbatim fork of pablodiegoo starter (public 0.506)
+58801620,2026-11-24,0.506,0.365,AQ9: verbatim fork of pablodiegoo starter (public 0.506)
+58817669,2026-11-24,0.509,0.362,Notebook CASMI26 | LB 0.509 | 47.7M Virtual Natural Product | Version 1
+58837100,2026-11-24,0.509,0.358,OZ515: verbatim fork of ozertuu 0.515+ v64 (AQ9-style base + VT 47.7M + NPX 0.38 + LOTUS)
+58848598,2026-11-24,0.506,0.361,"VTC075: 0.509 notebook, VT rank-2+ margin c 1.0->0.75 (c1 1.5 kept)"
+58920179,2026-11-26,0.508,0.362,"VA: 0.509 notebook, VT rank-2+ margin c 1.0->1.25"
+58931001,2026-11-26,0.505,0.362,DBX1: 0.509 notebook + DreaMS ssl/head library evidence on ranks 2-25 (rank 1 fixed)
+58960135,2026-11-26,0.509,0.362,"VC: 0.509 notebook, VT kmax 10->5"
+58960199,2026-11-26,0.507,0.369,"VD: 0.509 notebook, VT fill [3,8] removed"
+58960700,2026-11-26,0.509,0.362,"VB: 0.509 notebook, VT rank-1 margin c1 1.5->2.0"
+59029636,2026-11-28,0.511,0.358,Notebook casmi26 v35 kmax1 | Version 1
+59046255,2026-11-28,0.511,0.362,K1V-AXV: U509 + VT kmax 1 + v80 scorer 0.15 + v168 AXV adduct gate on VT rank-1 margin c1
+59063421,2026-11-28,0.506,0.357,"NE4: K1V (U509 + VT kmax 1 + v80 0.15) + main neural ensemble 0.25 each of public, v80, x1full, v2"
+59119915,2026-11-29,0.511,0.359,Notebook CASMI26 0.468 | Balanced Acquisition Evidence | Version 1
+59121346,2026-11-29,0.511,0.362,K1V-P2: K1V with VT pmin 2 (VT never takes rank 1)
+59122649,2026-11-29,0.509,0.362,E01: K1V + VT neural adduct-balanced spectrum aggregation
+59145061,2026-11-30,0.512,0.358,Notebook CASMI26 LB 0.512 | Parent-Spectrum Evidence | Version 1
+59168525,2026-11-30,0.511,0.362,"K1V-PS: K1V + VT parent-spectrum evidence (public 0.512 PS, w 1.0 minm 4)"
+59168801,2026-11-30,0.510,0.356,"K1VPS-G: K1V + VT parent-spectrum evidence w 1.0, gate on (PS also in the rank-1 margin)"
+59169050,2026-11-30,0.509,0.362,K1VPS-W2: K1V + VT parent-spectrum evidence w 2.0
+59169939,2026-11-30,0.512,0.358,P512: copy of public 0.512 (mizeroluckygall parent-spectrum evidence)
+59185154,2026-12-01,0.514,0.366,Notebook casmi26 exp355 0511 icegl only | Version 1
+59211094,2026-12-01,0.497,0.362,Notebook CASMI26 Parent Spectrum Reranking | Version 1
+59215865,2026-12-01,0.496,0.363,P515-NPF50: P515 with NPF lambda 0.35 -> 0.50
+59216281,2026-12-01,0.492,0.360,P515-OV2: P515 with documentation overlay scale 1.35 -> 2.0
+59239523,2026-12-02,0.515,0.367,"P515V5: exact copy of dennis parent-spectrum-reranking VERSION 5 (formula_consensus, the 0.515 version)"
+59256890,2026-12-02,0.517,0.358,E16 repro: josepedrosolano v66ag 0.517 with recovered analog dataset (no other change)
+59267004,2026-12-02,0.516,0.363,P516: exact copy of public 0.516 shalukumari456/casmi26-exp375-parent512-0516-h1n1 (v1 of 1)
+59269954,2026-12-02,0.517,0.358,P517 Dennis V8 parent-spectrum-reranking
+59270203,2026-12-02,0.517,0.365,P517 Dennis V11 parent-spectrum-reranking
+59281898,2026-12-03,,,Notebook CASMI26 LB 0.520 | v66ag + Overlay + ICE+GL | Version 1
+59285900,2026-12-03,0.520,0.363,P520: exact copy of public 0.520 kozykappa
+59300621,2026-12-03,0.520,0.363,E17 P520+NLC: kozykappa v66ag + NLC + overlay + ICE+GL (exact copy)
+59308685,2026-12-03,0.521,0.363,C1: 0.521 koushikrudra AN2 + kozykappa AS355 combo
+59311542,2026-12-03,0.521,0.363,Notebook CASMI26 LB[0.521] Isomer Fusion AS355 | Version 1
+59318227,2026-12-03,0.520,0.363,C2: C1 + AN2_TOP_SHARE 0.75
+59334263,2026-12-04,0.520,0.363,"S2: C1 (0.521) + dennis6886 candidate-rank-stability cell (rank-1 fixed, simulator-guarded promotion)"
+59349483,2026-12-04,0.522,0.360,Notebook casmi26-v214 | Version 1
+59354822,2026-12-04,0.520,0.362,"S3: C1 (0.521) + own leak-free analog ranker R4 (r4_noab, calibrated +0.5 test shift)"
+59363471,2026-12-04,0.521,0.359,"K1: C1 + leader-locked ICE+GL fusion (FUSE_KEEP1, H1N1) + AN2"
+59363472,2026-12-04,0.520,0.359,"K2: C1 + leader-locked ICE+GL fusion (FUSE_KEEP1, AS355) + AN2"
+59384650,2026-12-05,0.523,0.359,Notebook CASMI26 0.521 fuse75 as355 | Version 1
+59392245,2026-12-05,0.524,0.364,Notebook CASMI26 LB 0.524 | Rerank only where it helps | Version 1
+59406152,2026-12-05,0.524,0.362,G5: public 0.524 STRAT + fusion lam 1.0/1.0 + KEEP1 (FP1 panel + ChatGPT variant B)
+59407607,2026-12-05,0.524,0.362,G3: public 0.524 STRAT + fusion lam 1.0/1.0 + KEEP1 + FCLC gated leader release (variant A)
+59424153,2026-12-06,0.524,0.364,"T80: public 0.524, STRAT weak-group library gate 0.825 -> 0.80"
+59436081,2026-12-06,0.526,0.362,Notebook CASMI e160 0524 STRAT KEEP1 6P H1N1 | Version 1
+59436699,2026-12-06,0.524,0.364,"T85: public 0.524, STRAT weak-group library gate 0.825 -> 0.85"
+59438526,2026-12-06,0.526,0.362,"J1: exact copy of public 0.526 jnliang e160 (0524 STRAT KEEP1 6P H1N1, ver 378627924)"
+59456473,2026-12-06,0.527,0.366,"X2: public 0.526 jnliang e160 with all 6P isomer-fusion lams x2 (ICE/GL 0.5/0.5, sum 2.0)"
+59469152,2026-12-07,0.527,0.362,Notebook CASMI26 Candidate Rank Stability | Version 1
+59487158,2026-12-07,0.531,0.364,Notebook 🚀 CASMI26 LB 0.531 | Neural Rank-1 Swap | Version 1
+59497622,2026-12-07,0.532,0.368,X531: public 0.531 sanpier neural rank-1 swap with all 6P isomer-fusion lams x2 (as X2 0.527)
+59505851,2026-12-07,0.532,0.368,Z25: public 0.531 sanpier + 6P fusion lams x2 + neural swap arm a cap 25
+59508041,2026-12-07,0.531,0.364,"Y25: public 0.531 sanpier, neural rank-1 swap arm a cap 15 -> 25"
+59525452,2026-12-08,0.527,0.368,X4: public 0.531 sanpier + all 6P fusion lams x4 (ICE/GL 1.0/1.0
+59531006,2026-12-08,0.532,0.373,"XG2: X531 (0.531 sanpier + 6P lams x2, LB 0.532) + gated rank-1 release (ICE and GL both prefer by >= 0.2, same formula, no library match)"
+59557442,2026-12-08,0.532,0.366,XR4: X531 (LB 0.532) + own leak-free R4 analog ranker replacing analog_ranker3 (eligibility-safe)
+59558245,2026-12-08,0.532,0.370,"XG3: X531 (0.531 sanpier + 6P lams x2, LB 0.532) + gated rank-1 release (ICE and GL both prefer by >= 0.3, same formula, no library match)"
+59599911,2026-12-09,0.531,0.360,
+59599944,2026-12-09,0.531,0.362,
+59612036,2026-12-09,0.527,0.365,XK1: XR4 (0.532) + APRIOR_KEEP1 False (adduct-pattern prior may change rank 1
+59612305,2026-12-09,0.531,0.362,XK3: XR4 (0.532) + NPX rank-1 gate LEAD_MAX 0.02->0.5 + analog top-1 at rank 2 on weak lists
+59612399,2026-12-09,0.525,0.361,XK2: XK1 + weak lists: VT fill ranks 3-10 + analog top-1 at rank 2
+59632576,2026-12-10,0.532,0.366,"XR5: XR4 (0.532) minus scorer-v2 (unknown licence), its VT weight moved to x1full"
+59632592,2026-12-10,0.530,0.362,"XK5: XK3 (0.531) minus scorer-v2 (unknown licence), its VT weight moved to x1full"
+59660544,2026-12-10,0.532,0.370,XR5N: XR5 (0.532) + cosmorin Iter17 neon17 ranks 2-25 KEEP1 fusion (verbatim cell)
+59664637,2026-12-10,0.532,0.370,XR5N-J: XR5 (0.532) + neon17 ranks 2-25 KEEP1 fusion using only jnliang V10/V9/CP/V11 (no cosmorin checkpoints)
+59684297,2026-12-11,0.521,0.362,"S3C: S3 (C1+own R4, 0.520) minus bgunshui scorer-v2"
+59704113,2026-12-11,0.532,0.366,"XB3: XR5 + C2 arm b strict (4 neural + ICE/GL agree), weak lists only, cap 15"
+59704169,2026-12-11,0.532,0.371,"XB2: XR5 + C2 arm b strict (4 neural + ICE/GL agree), all ICE-covered lists, cap 15"
+59704257,2026-12-11,0.532,0.373,"XB4: XR5 + C2 arm b strict (4 neural + ICE/GL agree), non-weak lists only, cap 15"
+59704617,2026-12-11,0.532,0.371,"XB1: XR5 + C2 arm b as coded (4 neural agree, fused>0), all ICE-covered lists, cap 15"
+59722836,2026-12-12,0.526,0.379,"XC1: XR5 + frozen neural-only rank-1 swap rule N3 (>=3/4 scorers above leader, weighted z-margin >= 1.5) on ICE-covered lists, no cap"
+59722837,2026-12-12,0.532,0.376,"XC2: XC1 rule N3 on ICE-covered lists, only when the challenger is already at rank 2 of the final list"
+59739129,2026-12-12,0.532,0.366,"XH1: XR5 with V10 seed 2 replaced by own hard-negative fine-tuned V10 (hn_v10_cv_s10402), exploratory"
+59765929,2026-12-12,0.532,0.370,"XIW3 = XR5 + in-silico rank-1 rule i (ISDB v5 LOTUS + Wikidata CFM-ID 4, challenger rank 2-3, cos 0.3, 4 of 4 neural)"
+59766248,2026-12-12,0.532,0.366,"XI3 = XR5 + in-silico rank-1 rule i (ISDB-LOTUS CFM-ID 4, challenger rank 2-3, cos 0.3, 4 of 4 neural)"
+59789987,2026-12-13,0.531,0.370,XIW3I: XIW3 + ISDB candidate insertion at rank 3 (cos0.4 margin0.2 kmin3 cap40)
+59821847,2026-12-13,0.535,0.369,"XF3: XIW3 + FIORA OS v1.0.0 rank-1 rule (rank<=3, 4/4 neural, margin 0.10, same formula, cap 30)"
+59822157,2026-12-13,0.532,0.370,"XL: XIW3 + extra experimental reference-library overlay (2,740 structures absent from train and APEX libs"
+59822204,2026-12-13,0.535,0.369,"XFL: XF3 (XIW3 + FIORA rank-1 rule) + extra experimental reference-library overlay (2,740 structures absent from train and APEX libs)"
+59823594,2026-12-13,0.535,0.378,"XF2W: XIW3 + FIORA OS v1.0.0 rank-1 rule (rank 2 only, 4/4 neural, FIORA prefers challenger, same formula, cap 40)"
+59834538,2026-12-14,0.530,0.374,"XT3: XF3 + timsTOF-ICEBERG triple-agreement rank-1 rule (FIORA, ICE and >=3/4 neural prefer challenger, rank<=3, same formula, cap 30)"
+59840032,2026-12-14,0.522,0.376,XTU: XIW3 + FIORA union (XF3 rule + XF2W rule on remaining lists) + timsTOF-ICEBERG triple-agreement rank-1 rule (cap 30)
+59840077,2026-12-14,0.535,0.376,"XFU: XIW3 + FIORA union rank-1 rule (XF3 rule rank<=3 margin 0.1 cap 30, plus XF2W rule rank 2 margin 0 cap 40 on remaining lists)"
+59865334,2026-12-14,0.532,0.376,"XFUW: XFU + FIORA per-group rank-1 rules P2 (cross-polarity, margin 0.05) / E2 (wins every energy group >=3, ties >1e-9), >=3/4 neural, rank<=3, cap 20, on lists FIORA left unchanged"
+59867314,2026-12-14,0.532,0.372,"XF3W (information run, not a final candidate): XF3 + FIORA per-group rank-1 rules P2 / E2 (ties >1e-9), >=3/4 neural, rank<=3, cap 20, on lists FIORA left unchanged"

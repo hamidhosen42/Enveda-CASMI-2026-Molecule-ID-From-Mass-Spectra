@@ -1,45 +1,112 @@
-# Enveda CASMI 2026 — Molecule ID From Mass Spectra
+# Enveda CASMI 2026: 591st place solution (bronze)
 
-Work for the Kaggle competition [Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra): predict 2D structures (SMILES) of natural products from timsTOF MS/MS spectra, scored by MRR@25 on tautomer-canonical InChIKey14. Code competition: offline notebook, 9 h, T4 GPU.
+Our team's code and full experiment log for the Kaggle competition [Enveda CASMI 2026 – Molecule ID From Mass Spectra](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra). The task is to predict the 2D structure of a molecule from its MS/MS spectra, with up to 25 ranked guesses per molecule.
 
-Competition data and downloaded datasets are not in this repo. Put the competition files in `data/` and the public Kaggle datasets in `external/datasets/<owner>__<slug>/` to run the code.
+| Rank | Private MRR@25 | Public MRR@25 | Submissions |
+|---|---|---|---|
+| **591 of 7,275** | **0.376** | 0.535 | 224 |
 
-## Current standing (2026-11-20)
+**[Read the write-up on Kaggle](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/591st-place-rank-1-swaps-backed-by-independent-sp)** · **[Browse all experiments](docs/EXPERIMENTS.md)**
 
-- Best public LB: **0.495**, an unmodified fork of the public notebook `taeyangg4/casmi26-lb-0-495-network-fr-p5-tail` (local copy `work/tp/t0.ipynb`). It is the v589 two-engine pipeline plus four stages: APEX external-library promotion, the FR 3–25 fragment reranker, P5 tail generation and the D-L1 spectral network.
-- Single-change probes on this base, none above 0.495:
+Team Hack2Publish: Md. Hamid Hosen, Esfer Sami, FOYSAL, Md Kishor Morol
 
-| Variant | Change | Public LB |
-|---|---|---|
-| TP12 / TP20 | P5 tail from 12 / 20 parents (was 6) | 0.495 / 0.495 |
-| NL1 | network library tau 0.5, K 20 | 0.494 |
-| NF1 | FR reranker may move rank 2 | 0.487 |
-| LGA / LGB / LGC | library-neighbour generation at rank 2 / gated rank 2 / rank 3 | 0.489 / 0.490 / 0.494 |
-| AP1–AP5 | APEX: TAU 0.85, TAU 0.90, LIB_TAU 0.85, off, TAU 0.85 + LIB_TAU 0.85 | pending |
+## Architecture
 
-## Layout
+![Pipeline of the final submission](docs/assets/architecture.png)
+
+Most of the pipeline is public community work, credited [below](#credits). Our additions are shown in blue: rules that replace the top guess with a same-formula candidate only when all four neural scorers and an independent spectrum model agree.
+
+## Key ideas
+
+- **Work on rank 1.** Moving the correct structure from rank 2 to rank 1 gains 0.5 for that molecule. Many of our offline errors were between isomers with the same formula.
+- **Require independent evidence.** The neural scorers alone were often wrong together. FIORA, a forward fragmentation model, separated their good swaps (23 better, 1 worse) from coin flips (9 better, 9 worse) on our offline set.
+- **Fail safe.** Every rule is capped, and any error or timeout leaves the list unchanged.
+
+## Results
+
+How the final submission was built:
+
+| Version | Change | Public | Private |
+|---|---|---|---|
+| Base | Public 0.531 notebook, unmodified | 0.531 | 0.364 |
+| X531 | Isomer-fusion weights doubled | 0.532 | 0.368 |
+| XR4 | Our own analog ranker | 0.532 | 0.366 |
+| XR5 | One scorer with an unknown licence removed | 0.532 | 0.366 |
+| XIW3 | ISDB rule | 0.532 | 0.370 |
+| XF3 (final pick) | FIORA rule | 0.535 | 0.369 |
+| **XFU (final pick)** | Wider FIORA rule | **0.535** | **0.376** |
+
+### What we learned about the leaderboard
+
+![Best public score over time and the private score of the same submission](docs/assets/score_progression.png)
+
+- Between 10 October and 13 December our best public score rose from 0.440 to 0.535. The private score of those same submissions rose only from 0.364 to 0.369. XFU, submitted a day later, tied the public best and scored 0.376.
+- Our best private submission was XC1 (0.379). We rejected it because its public score was 0.526. Silver needed about 0.381.
+- All eight rank-1 rules we compared in the last week looked positive offline. Five of them improved the private score, while five lowered the public score.
+
+The [experiment log](docs/EXPERIMENTS.md) covers all nine phases, including the ideas that failed.
+
+## Navigating this repo
 
 | Path | Contents |
 |---|---|
-| `eda/` | Data analysis: train metadata, decoy-test check, Class 1 / Class 2 simulation, local MRR@25 metric |
-| `work/tp/` | The 0.495 base notebook (`t0.ipynb`) and its Kaggle metadata |
-| `work/<exp>/build_*.py` | One build script per experiment family (`nl`, `nf`, `lg`, `ap`, …): patch one thing in the base and write `experiment/<NAME>.ipynb` + `experiment/sources_<NAME>.json` |
-| `work/npv/` | NPV bench: runs the whole 0.495 notebook on a pseudo-test made from `enveda-np-examples` (`build_npv.py`, `npv_prelude.py`, `npv_eval.py`, `score_local.py`, `pop_split.py`) |
-| `work/lx/` | Library-expansion check (MoNA natural-product libraries vs train + extlib) |
-| `work/tools/` | Kaggle helpers: `push_when_free.py` (push when a GPU slot frees), `run_validate_submit.py` (wait, validate, submit, wait for score), `wait_kernel_sel.py` (download selected outputs) |
-| `work/gpt_pack/` | Brief and files for an independent review of the NPV method and results |
-| `experiment/` | Built notebooks; `experiment/runs/` holds run logs and downloaded outputs |
-| `work/engine/`, `work/submission/` | Early 0.341 engine and the gated PubChem-only channel (LB 0.339) |
-| `resources/` | Catalog of 840 public resources (datasets, notebooks, papers, repos, databases, tools) |
+| [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) | Every submission by phase: question, findings, scores |
+| [docs/submissions.csv](docs/submissions.csv) | The same scores as data |
+| [experiment/XFU.ipynb](experiment/XFU.ipynb), [XF3.ipynb](experiment/XF3.ipynb) | The two final notebooks, as submitted |
+| `experiment/<ID>.ipynb`, `sources_<ID>.json` | Notebooks for other experiments, with the Kaggle datasets each one needs |
+| `experiment/runs/` | Run logs, offline evaluations and findings |
+| [work/fiora/](work/fiora) | FIORA rules: scoring, offline evaluation, notebook builder, tests |
+| [work/isdb/](work/isdb), [work/isdbw/](work/isdbw) | ISDB rule and the predicted-spectrum library builder |
+| [work/abcv/](work/abcv) | Offline test set, with rules frozen before the confirmation run |
+| [work/analog_r4/](work/analog_r4) | Training code for our analog ranker |
+| [work/ticv/](work/ticv), [work/xfp/](work/xfp), [work/xce/](work/xce) | Later rules: timsTOF ICEBERG, polarity and energy groups, rejected ideas |
+| [work/tools/](work/tools) | Helpers to push, check and submit Kaggle notebooks |
 
-## Key findings
+## Reproducing the final submission
 
-- The downloadable `test.parquet` is 1,213 `enveda-180` training rows; the hidden test is ~400 natural products.
-- Offline benches have not predicted the LB direction (rp3, NB4 component bench, natural-product panels).
-- NPV bench (2026-11-20), full 0.495 pipeline on 250 `enveda-np-examples` molecules:
-  - C1 (np-example rows removed): inner pipeline MRR 0.942.
-  - C2 (all 56,783 rows of these structures removed): inner 0.918, and every later layer lowers MRR (final 0.851).
-  - The LB says the opposite, so NPV fails calibration. The public pretrained models were trained on train including these structures and spectra, so no train-derived bench can mimic hidden Class 2 without retraining every model.
-- The one model-independent signal from NPV-C2: when the truth has no library reference, APEX promoted a wrong neighbour to rank 1 in 18 of 19 cases. The AP1–AP5 probes test this on the LB.
-- Library expansion is exhausted: MoNA natural-product libraries (383k spectra, 51,467 structures) add only 124 structures that are in neither train nor the GNPS-full extlib.
-- One molecule moving from rank 2 to rank 1 on the public LB (~125–133 molecules) is worth about +0.004, so 3-decimal LB differences of 0.001–0.003 are noise.
+1. Upload [experiment/XFU.ipynb](experiment/XFU.ipynb) to Kaggle.
+2. Attach the competition data and every dataset and notebook output listed in [experiment/sources_XFU.json](experiment/sources_XFU.json).
+3. Use a T4 GPU with the internet off, then submit to the competition.
+
+Please note:
+
+- A normal run finishes in about a minute and writes placeholder answers. The full pipeline runs only when Kaggle scores the notebook, which took about 7–8 hours for us.
+- The visible `test.parquet` is a sample of training spectra, so the leaderboard score can only be reproduced through a Kaggle submission.
+- One input, the notebook output `hosen42/casmi26-isdbw`, is currently private. [work/isdbw/build_isdbw.py](work/isdbw/build_isdbw.py) builds the notebook that creates it from the public ISDB package.
+
+To rebuild the figures and the experiment log from the CSV:
+
+```bash
+python docs/build_figures.py
+python docs/build_experiments.py
+```
+
+## Not in this repo
+
+- Competition data and third-party datasets, which must be downloaded from Kaggle
+- Model weights, except small files embedded in the notebooks
+- Large run outputs such as `.npz`, `.npy` and `.parquet` files
+
+## Data and models
+
+| Component | Source | Licence |
+|---|---|---|
+| FIORA OS v1.0.0 | [BAMeScience/fiora](https://github.com/BAMeScience/fiora), weights trained on MSnLib | MIT; MSnLib CC BY 4.0 |
+| ISDB v5 predicted spectra (CFM-ID 4) | [Zenodo 14887271](https://zenodo.org/records/14887271) | CC BY 4.0 |
+| ICEBERG, GLACIER | ms-pred, packaged by ahmedberatozer | MIT |
+| Neural scorers V7, V9, V10, V11 | jnliang on Kaggle | CC0 |
+| Other pipeline datasets | Listed in [sources_XFU.json](experiment/sources_XFU.json) | See each Kaggle page |
+
+The external library used in the pipeline drops the rows marked as NIST-derived. See [work/audit/PROVENANCE_XR5.md](work/audit/PROVENANCE_XR5.md) for the component audit.
+
+## Credits
+
+This solution builds on work shared openly by the CASMI 2026 community:
+
+- **sanpier**: the [0.531 notebook](https://www.kaggle.com/code/sanpier/casmi26-lb-0-531-neural-rank-1-swap) we started from, and the public spectrum model
+- **jnliang**: the V7, V9, V10 and V11 scorers and the 0.526 fusion notebook
+- **omerfarukmerey**: [selective reranking](https://www.kaggle.com/code/omerfarukmerey/casmi26-lb-0-524-rerank-only-where-it-helps)
+- **José Pedro Solano** and **dennis6886**: the [V66AG pipeline](https://www.kaggle.com/code/josepedrosolano/casmi26-v66ag) and analog channel
+- **ahmedberatozer**, **ishankarnick**, **dmitriigluzdov**, **taeyangg4**, **samartalwar**, **popwenman**, **koushikrudra**, **kozykappa**, **jiyuhao1213**, **adityaraj0612**, **prvsiyan**, **megayak**, **n10705013**, **hemantkumarbk** and **hjyact**: models, libraries, data and ideas
+
+Copyright in third-party notebooks and code kept here stays with their authors.

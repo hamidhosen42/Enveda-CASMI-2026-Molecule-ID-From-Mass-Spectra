@@ -1,0 +1,51 @@
+ref,date_utc,public,private,submitted_by,description
+59867314,2026-12-14T12:46:22.85Z,0.532,0.372,hosen42,"XF3W (information run, not a final candidate): XF3 + FIORA per-group rank-1 rules P2 / E2 (ties >1e-9), >=3/4 neural, rank<=3, cap 20, on lists FIORA left unchanged"
+59865334,2026-12-14T11:59:24.61Z,0.532,0.376,hosen42,"XFUW: XFU + FIORA per-group rank-1 rules P2 (cross-polarity, margin 0.05) / E2 (wins every energy group >=3, ties >1e-9), >=3/4 neural, rank<=3, cap 20, on lists FIORA left unchanged"
+59840077,2026-12-14T02:00:09.803Z,0.535,0.376,hosen42,"XFU: XIW3 + FIORA union rank-1 rule (XF3 rule rank<=3 margin 0.1 cap 30, plus XF2W rule rank 2 margin 0 cap 40 on remaining lists)"
+59840032,2026-12-14T01:58:31.4Z,0.522,0.376,hosen42,XTU: XIW3 + FIORA union (XF3 rule + XF2W rule on remaining lists) + timsTOF-ICEBERG triple-agreement rank-1 rule (cap 30)
+59834538,2026-12-14T00:02:26.4Z,0.530,0.374,hosen42,"XT3: XF3 + timsTOF-ICEBERG triple-agreement rank-1 rule (FIORA, ICE and >=3/4 neural prefer challenger, rank<=3, same formula, cap 30)"
+59823594,2026-12-13T18:25:35.157Z,0.535,0.378,hosen42,"XF2W: XIW3 + FIORA OS v1.0.0 rank-1 rule (rank 2 only, 4/4 neural, FIORA prefers challenger, same formula, cap 40)"
+59822204,2026-12-13T17:50:36.79Z,0.535,0.369,hosen42,"XFL: XF3 (XIW3 + FIORA rank-1 rule) + extra experimental reference-library overlay (2,740 structures absent from train and APEX libs)"
+59822157,2026-12-13T17:49:15.403Z,0.532,0.370,hosen42,"XL: XIW3 + extra experimental reference-library overlay (2,740 structures absent from train and APEX libs"
+59821847,2026-12-13T17:41:00.087Z,0.535,0.369,hosen42,"XF3: XIW3 + FIORA OS v1.0.0 rank-1 rule (rank<=3, 4/4 neural, margin 0.10, same formula, cap 30)"
+59789987,2026-12-13T05:23:28.977Z,0.531,0.370,hosen42,XIW3I: XIW3 + ISDB candidate insertion at rank 3 (cos0.4 margin0.2 kmin3 cap40)
+59766248,2026-12-12T17:39:26.9Z,0.532,0.366,hosen42,"XI3 = XR5 + in-silico rank-1 rule i (ISDB-LOTUS CFM-ID 4, challenger rank 2-3, cos 0.3, 4 of 4 neural)"
+59765929,2026-12-12T17:30:17.923Z,0.532,0.370,hosen42,"XIW3 = XR5 + in-silico rank-1 rule i (ISDB v5 LOTUS + Wikidata CFM-ID 4, challenger rank 2-3, cos 0.3, 4 of 4 neural)"
+59739129,2026-12-12T07:25:12.383Z,0.532,0.366,hosen42,"XH1: XR5 with V10 seed 2 replaced by own hard-negative fine-tuned V10 (hn_v10_cv_s10402), exploratory"
+59722837,2026-12-12T00:02:05.653Z,0.532,0.376,hosen42,"XC2: XC1 rule N3 on ICE-covered lists, only when the challenger is already at rank 2 of the final list"
+59722836,2026-12-12T00:02:05.453Z,0.526,0.379,hosen42,"XC1: XR5 + frozen neural-only rank-1 swap rule N3 (>=3/4 scorers above leader, weighted z-margin >= 1.5) on ICE-covered lists, no cap"
+59704617,2026-12-11T13:41:38.187Z,0.532,0.371,hosen42,"XB1: XR5 + C2 arm b as coded (4 neural agree, fused>0), all ICE-covered lists, cap 15"
+59704257,2026-12-11T13:31:06.73Z,0.532,0.373,hosen42,"XB4: XR5 + C2 arm b strict (4 neural + ICE/GL agree), non-weak lists only, cap 15"
+59704169,2026-12-11T13:28:07.737Z,0.532,0.371,hosen42,"XB2: XR5 + C2 arm b strict (4 neural + ICE/GL agree), all ICE-covered lists, cap 15"
+59704113,2026-12-11T13:26:37.16Z,0.532,0.366,hosen42,"XB3: XR5 + C2 arm b strict (4 neural + ICE/GL agree), weak lists only, cap 15"
+59684297,2026-12-11T04:04:18.13Z,0.521,0.362,hosen42,"S3C: S3 (C1+own R4, 0.520) minus bgunshui scorer-v2"
+59664637,2026-12-10T17:34:33.26Z,0.532,0.370,hosen42,XR5N-J: XR5 (0.532) + neon17 ranks 2-25 KEEP1 fusion using only jnliang V10/V9/CP/V11 (no cosmorin checkpoints)
+59660544,2026-12-10T15:52:16.81Z,0.532,0.370,hosen42,XR5N: XR5 (0.532) + cosmorin Iter17 neon17 ranks 2-25 KEEP1 fusion (verbatim cell)
+59632592,2026-12-10T03:16:50.137Z,0.530,0.362,hosen42,"XK5: XK3 (0.531) minus scorer-v2 (unknown licence), its VT weight moved to x1full"
+59632576,2026-12-10T03:16:37.513Z,0.532,0.366,hosen42,"XR5: XR4 (0.532) minus scorer-v2 (unknown licence), its VT weight moved to x1full"
+59612399,2026-12-09T17:10:44.54Z,0.525,0.361,hosen42,XK2: XK1 + weak lists: VT fill ranks 3-10 + analog top-1 at rank 2
+59612305,2026-12-09T17:07:35.27Z,0.531,0.362,hosen42,XK3: XR4 (0.532) + NPX rank-1 gate LEAD_MAX 0.02->0.5 + analog top-1 at rank 2 on weak lists
+59612036,2026-12-09T16:59:34.25Z,0.527,0.365,hosen42,XK1: XR4 (0.532) + APRIOR_KEEP1 False (adduct-pattern prior may change rank 1
+59599944,2026-12-09T12:03:06.537Z,0.531,0.362,foysalemonshanto,
+59599911,2026-12-09T12:02:20.83Z,0.531,0.360,foysalemonshanto,
+59558245,2026-12-08T17:18:10.933Z,0.532,0.370,hosen42,"XG3: X531 (0.531 sanpier + 6P lams x2, LB 0.532) + gated rank-1 release (ICE and GL both prefer by >= 0.3, same formula, no library match)"
+59557442,2026-12-08T16:57:17.67Z,0.532,0.366,hosen42,XR4: X531 (LB 0.532) + own leak-free R4 analog ranker replacing analog_ranker3 (eligibility-safe)
+59531006,2026-12-08T06:35:03.3Z,0.532,0.373,hosen42,"XG2: X531 (0.531 sanpier + 6P lams x2, LB 0.532) + gated rank-1 release (ICE and GL both prefer by >= 0.2, same formula, no library match)"
+59525452,2026-12-08T04:00:03.14Z,0.527,0.368,hosen42,X4: public 0.531 sanpier + all 6P fusion lams x4 (ICE/GL 1.0/1.0
+59508041,2026-12-07T20:02:45.06Z,0.531,0.364,hosen42,"Y25: public 0.531 sanpier, neural rank-1 swap arm a cap 15 -> 25"
+59505851,2026-12-07T18:47:02.183Z,0.532,0.368,hosen42,Z25: public 0.531 sanpier + 6P fusion lams x2 + neural swap arm a cap 25
+59497622,2026-12-07T14:44:21.703Z,0.532,0.368,hosen42,X531: public 0.531 sanpier neural rank-1 swap with all 6P isomer-fusion lams x2 (as X2 0.527)
+59487158,2026-12-07T09:53:20.837Z,0.531,0.364,hosen42,Notebook 🚀 CASMI26 LB 0.531 | Neural Rank-1 Swap | Version 1
+59469152,2026-12-07T02:00:06.807Z,0.527,0.362,hosen42,Notebook CASMI26 Candidate Rank Stability | Version 1
+59456473,2026-12-06T19:44:33.977Z,0.527,0.366,hosen42,"X2: public 0.526 jnliang e160 with all 6P isomer-fusion lams x2 (ICE/GL 0.5/0.5, sum 2.0)"
+59438526,2026-12-06T11:26:45.11Z,0.526,0.362,hosen42,"J1: exact copy of public 0.526 jnliang e160 (0524 STRAT KEEP1 6P H1N1, ver 378627924)"
+59436699,2026-12-06T10:38:18.33Z,0.524,0.364,hosen42,"T85: public 0.524, STRAT weak-group library gate 0.825 -> 0.85"
+59436081,2026-12-06T10:21:52.623Z,0.526,0.362,hosen42,Notebook CASMI e160 0524 STRAT KEEP1 6P H1N1 | Version 1
+59424153,2026-12-06T05:22:48.14Z,0.524,0.364,hosen42,"T80: public 0.524, STRAT weak-group library gate 0.825 -> 0.80"
+59407607,2026-12-05T20:34:18.1Z,0.524,0.362,hosen42,G3: public 0.524 STRAT + fusion lam 1.0/1.0 + KEEP1 + FCLC gated leader release (variant A)
+59406152,2026-12-05T19:47:16.227Z,0.524,0.362,hosen42,G5: public 0.524 STRAT + fusion lam 1.0/1.0 + KEEP1 (FP1 panel + ChatGPT variant B)
+59392245,2026-12-05T13:10:29.723Z,0.524,0.364,hosen42,Notebook CASMI26 LB 0.524 | Rerank only where it helps | Version 1
+59384650,2026-12-05T09:29:26.477Z,0.523,0.359,hosen42,Notebook CASMI26 0.521 fuse75 as355 | Version 1
+59363472,2026-12-04T21:47:00.777Z,0.520,0.359,hosen42,"K2: C1 + leader-locked ICE+GL fusion (FUSE_KEEP1, AS355) + AN2"
+59363471,2026-12-04T21:47:00.753Z,0.521,0.359,hosen42,"K1: C1 + leader-locked ICE+GL fusion (FUSE_KEEP1, H1N1) + AN2"
+59354822,2026-12-04T16:09:07.577Z,0.520,0.362,hosen42,"S3: C1 (0.521) + own leak-free analog ranker R4 (r4_noab, calibrated +0.5 test shift)"

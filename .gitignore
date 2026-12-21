@@ -52,3 +52,7 @@ work/elig/*_fulltext.txt
 experiment/public_nb_1213/
 share/*.zip
 gpt/*.zip
+
+# kept local only: unpublished paper draft and third-party notebook archive
+IEEE Acess/
+public_0509_notebooks_20261127.zip
